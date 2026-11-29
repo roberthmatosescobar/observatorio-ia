@@ -287,8 +287,8 @@ kbd{font:11px var(--sans);border:1px solid var(--rule-strong);border-radius:4px;
 .seg--tabs{margin:0 0 24px;flex-wrap:wrap}
 .seg--tabs a{color:var(--muted);text-decoration:none;font:500 13px var(--sans);padding:6px 14px;border-radius:18px;display:inline-flex;align-items:center;gap:6px}
 .seg--tabs a svg{width:15px;height:15px}
-.seg--tabs a[aria-selected="true"]{background:var(--navy);color:var(--navy-ink)}
-[data-theme="dark"] .seg--tabs a[aria-selected="true"]{background:var(--bronze);color:#111}
+.seg--tabs a[aria-current="page"],.seg--tabs a[aria-selected="true"]{background:var(--navy);color:var(--navy-ink)}
+[data-theme="dark"] .seg--tabs a[aria-current="page"]{background:var(--bronze);color:#111}
 
 /* Ficha de nota */
 .sheet{position:fixed;inset:0;z-index:60;background:rgba(10,14,22,.45);display:flex;justify-content:flex-end}
@@ -468,3 +468,19 @@ code{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--surf
   .report__head{border-color:#13294B}
   a{color:inherit;text-decoration:none}
 }
+
+/* Portada ejecutiva */
+.executive{margin-bottom:24px;padding:clamp(18px,4vw,36px);background:var(--surface);border:1px solid var(--rule);border-top:3px solid var(--bronze);border-radius:12px}
+.executive h1{margin:0;font-size:clamp(1.65rem,4.5vw,3rem);line-height:1.08;letter-spacing:-.035em}
+.executive__subtitle{margin:.35rem 0 1.25rem;color:var(--bronze);font-weight:600}
+.executive__columns{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(12px,3vw,28px)}
+.executive h2{font-size:1.05rem;margin:0 0 .65rem}
+.executive__signals{list-style:none;padding:0;margin:0}
+.executive__signals li{padding:.75rem 0;border-top:1px solid var(--rule)}
+.executive a{font-weight:600;text-underline-offset:3px;overflow-wrap:anywhere}
+.executive p:not(.executive__subtitle){margin:.35rem 0}
+.executive__deadline{padding:1rem;border:1px solid var(--rule);border-radius:8px;align-self:start}
+.executive__date{color:var(--bronze);font-weight:600}
+.seg--tabs{flex-wrap:wrap}
+.timeline li[id^="plazo-"]:focus{outline:2px solid var(--bronze);outline-offset:4px}
+@media(max-width:640px){.executive__columns{grid-template-columns:1fr}.executive__deadline{padding:.8rem}}

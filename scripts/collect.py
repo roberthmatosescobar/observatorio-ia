@@ -4,8 +4,7 @@
 Lee las fuentes de config/sources.json, clasifica cada nota con
 config/taxonomy.json, calcula su relevancia ejecutiva, agrupa duplicados
 y escribe data/latest.json, data/week.json, data/status.json y el archivo
-mensual en data/archive/. Opcionalmente agrega una línea "Por qué importa"
-si el repositorio tiene el secreto ANTHROPIC_API_KEY.
+mensual en data/archive/.
 """
 import hashlib
 import html
@@ -172,7 +171,25 @@ AXIS_PRIORITY = ["regulacion", "gobierno", "empresas", "herramientas"]
 PCT = re.compile(r"\d+(?:[.,]\d+)?\s?%")
 
 
+POLITICAL_COVERAGE = ("campana electoral", "campanas electorales", "partido politico", "partidos politicos",
+                      "propaganda electoral", "mitin electoral", "sondeo electoral", "election campaign",
+                      "political party", "political parties", "campaign rally", "campanha eleitoral",
+                      "propaganda eleitoral")
+EDITORIAL_REFERENCES = ("cade", "guru motivacion", "jinmy espinoza")
+COMPARISON_MARKERS = ("comparacion", "comparativa", "comparativo", "contraste", "benchmark",
+                      "comparison", "comparative", "comparacao")
+
+
+def excluded_editorial(item):
+    title = norm(item["t"])
+    text = norm(item["t"] + " " + item["s"])
+    return (any_in(title, POLITICAL_COVERAGE)
+            or (any_in(text, EDITORIAL_REFERENCES) and not any_in(title, COMPARISON_MARKERS)))
+
+
 def classify(item, src, tax):
+    if excluded_editorial(item):
+        return None
     n = norm(item["t"] + " " + item["s"])
     if any_in(n, tax["exclude"]) or len(item["t"].split()) < tax.get("min_title_words", 0):
         return None
@@ -288,52 +305,6 @@ def cluster(items):
     for k in kept:
         k.pop("_tk", None)
     return kept
-
-
-MODEL_LOG = []
-
-
-def why_it_matters(items, cache):
-    """Síntesis opcional "Por qué importa". Solo se activa si existe el secreto ANTHROPIC_API_KEY.
-    Usa únicamente el titular y el extracto; nunca agrega datos."""
-    key = os.environ.get("ANTHROPIC_API_KEY")
-    for it in items:
-        if it["id"] in cache:
-            it["why"] = cache[it["id"]]
-    if not key:
-        MODEL_LOG.append("desactivado: no hay ANTHROPIC_API_KEY")
-        return 0
-    done = 0
-    for it in items[:15]:
-        if it["id"] in cache or done >= 12:
-            continue
-        prompt = (
-            "Eres analista de un vicepresidente de gestión corporativa (legal, finanzas, administración y tecnología) "
-            "de una institución peruana. Con SOLO la información de abajo, escribe UNA oración en español, de máximo 30 palabras, "
-            "que explique por qué esta noticia importa a quien dirige una organización. No inventes cifras, nombres ni hechos. "
-            "Si la información no alcanza, responde exactamente: SIN_DATOS.\n\n"
-            f"Título: {it['t']}\nExtracto: {it['s'] or '(sin extracto)'}\nFuente: {it['f']}"
-        )
-        try:
-            r = requests.post(
-                "https://api.anthropic.com/v1/messages",
-                headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                json={"model": os.environ.get("MODELO_SINTESIS", "claude-haiku-5-5"), "max_tokens": 120,
-                      "messages": [{"role": "user", "content": prompt}]},
-                timeout=30,
-            )
-            if r.status_code != 200:
-                MODEL_LOG.append(f"{r.status_code} {r.text[:200]}")
-                break
-            text = r.json()["content"][0]["text"].strip()
-            text = "" if "SIN_DATOS" in text else text
-            cache[it["id"]] = text
-            it["why"] = text
-            done += 1
-        except Exception as exc:  # noqa: BLE001
-            MODEL_LOG.append(str(exc)[:200])
-            break
-    return done
 
 
 META_RX = re.compile(r'<meta[^>]+(?:name|property)=["\'](?:og:description|description|twitter:description)["\'][^>]*content=["\']([^"\']{40,600})', re.I)
@@ -452,10 +423,6 @@ def main():
     items.sort(key=lambda x: x["score"], reverse=True)
     items = items[:MAX_LATEST]
 
-    cache = load(os.path.join(DATA, "why_cache.json"), {})
-    n_why = why_it_matters(items, cache)
-    save(os.path.join(DATA, "why_cache.json"), {k: v for k, v in list(cache.items())[-1500:]})
-
     updated = NOW.astimezone(LIMA)
     latest = {
         "updated": updated.isoformat(),
@@ -516,12 +483,10 @@ def main():
         "updated": updated.isoformat(),
         "sources_ok": ok,
         "sources_total": len(status),
-        "why_generated": n_why,
         "calidad": quality,
-        "model_log": MODEL_LOG[-3:],
         "sources": status,
     })
-    print(f"\n{len(items)} notas · {ok}/{len(status)} fuentes OK · {n_why} síntesis nuevas")
+    print(f"\n{len(items)} notas · {ok}/{len(status)} fuentes OK")
     return 0
 
 

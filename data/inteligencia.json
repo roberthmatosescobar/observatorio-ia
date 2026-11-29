@@ -6,16 +6,22 @@
       "titulo": "Vence el primer plazo del Reglamento de la Ley 31814",
       "detalle": "Desarrolladores e implementadores privados de IA en salud, educación, justicia, seguridad, economía y finanzas.",
       "jur": "Perú",
-      "fuente": "CMS Grau",
-      "url": "https://cms.law/en/per/publication/inteligencia-artificial-el-10-de-setiembre-vence-el-primer-plazo-de-adecuacion-a-la-ley-n.-31814-para-los-sectores-de-salud-educacion-justicia"
+      "fuente": "PCM · D. S. N.° 115-2025-PCM",
+      "url": "https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-",
+      "id": "pe-salud-educacion-2026",
+      "afecta": "Desarrolladores e implementadores privados de IA en salud, educación, justicia, seguridad, economía y finanzas.",
+      "revision": "Verifica si tus sistemas están comprendidos y documenta la adecuación realizada."
     },
     {
       "fecha": "2027-09-10",
       "titulo": "Plazo de adecuación: transporte, comercio y trabajo",
       "detalle": "Segundo tramo del cronograma del Reglamento de la Ley 31814 para el sector privado (2 años).",
       "jur": "Perú",
-      "fuente": "Payet, Rey, Cauvi, Pérez Abogados",
-      "url": "https://prcp-r2-prd.postedin.com/Client-Memo-Se-publica-el-reglamento-de-la-ley-que-promueve-el-uso-de-inteligencia-artificial-2.pdf"
+      "fuente": "PCM · D. S. N.° 115-2025-PCM",
+      "url": "https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-",
+      "id": "pe-transporte-2027",
+      "afecta": "Desarrolladores e implementadores privados de IA en transporte, comercio y trabajo.",
+      "revision": "Haz un inventario de los sistemas de IA y asigna un responsable de la adecuación."
     },
     {
       "fecha": "2027-12-02",
@@ -23,7 +29,10 @@
       "detalle": "Nueva fecha fijada por el Ómnibus Digital sobre IA, que pospuso el 2 de agosto de 2026.",
       "jur": "Unión Europea",
       "fuente": "Delegación de la UE en Chile",
-      "url": "https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en"
+      "url": "https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en",
+      "id": "ue-anexo-iii-2027",
+      "afecta": "Organizaciones con sistemas de IA de alto riesgo incluidos en el Anexo III.",
+      "revision": "Revisa si tus sistemas corresponden a un uso del Anexo III y qué rol cumple tu organización."
     },
     {
       "fecha": "2028-08-02",
@@ -31,23 +40,32 @@
       "detalle": "Sistemas de IA integrados en productos cubiertos por la legislación sectorial de la UE.",
       "jur": "Unión Europea",
       "fuente": "Delegación de la UE en Chile",
-      "url": "https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en"
+      "url": "https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en",
+      "id": "ue-anexo-i-2028",
+      "afecta": "Organizaciones con sistemas de IA de alto riesgo vinculados a productos regulados.",
+      "revision": "Identifica los productos sujetos a evaluación de conformidad y qué función cumple la IA."
     },
     {
       "fecha": "2028-09-10",
       "titulo": "Plazo de adecuación: producción, agricultura, energía y minería",
       "detalle": "Tercer tramo del cronograma del Reglamento de la Ley 31814 (3 años).",
       "jur": "Perú",
-      "fuente": "Payet, Rey, Cauvi, Pérez Abogados",
-      "url": "https://prcp-r2-prd.postedin.com/Client-Memo-Se-publica-el-reglamento-de-la-ley-que-promueve-el-uso-de-inteligencia-artificial-2.pdf"
+      "fuente": "PCM · D. S. N.° 115-2025-PCM",
+      "url": "https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-",
+      "id": "pe-produccion-2028",
+      "afecta": "Desarrolladores e implementadores privados de IA en producción, agricultura, energía y minería.",
+      "revision": "Clasifica los usos de IA y revisa con Legal las obligaciones y el plazo de tu sector."
     },
     {
       "fecha": "2029-09-10",
       "titulo": "Plazo de adecuación: resto de sectores",
       "detalle": "Último tramo del cronograma del Reglamento de la Ley 31814 para el sector privado.",
       "jur": "Perú",
-      "fuente": "EY Perú",
-      "url": "https://www.ey.com/es_pe/technical/tax-alert/reglamento-ley-promueve-uso-inteligencia-artificial"
+      "fuente": "PCM · D. S. N.° 115-2025-PCM",
+      "url": "https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-",
+      "id": "pe-otros-sectores-2029",
+      "afecta": "Desarrolladores e implementadores privados de IA de los demás sectores.",
+      "revision": "Confirma que tu actividad corresponde a este tramo y verifica el tratamiento aplicable si eres mype."
     }
   ],
   "paises": [

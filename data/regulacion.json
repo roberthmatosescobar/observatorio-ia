@@ -8,23 +8,47 @@
       "detalle": "Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y social del país.",
       "tipo": "Ley",
       "fuente": "Congreso de la República",
-      "url": "https://www3.congreso.gob.pe/didp/procedimientos-parlamentarios/leyes-reglamentadas-2023"
+      "url": "https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31814-TXM.pdf",
+      "id": "ley-31814",
+      "estado": "Ley publicada",
+      "afecta": "Entidades públicas, empresas y sociedad civil",
+      "revision": "Usa los principios de la ley para revisar tu política de uso de IA y los controles según el riesgo."
+    },
+    {
+      "id": "proyecto-reglamento",
+      "fecha": "2024-05-02",
+      "titulo": "Proyecto de Reglamento de la Ley 31814",
+      "detalle": "La PCM dispuso la publicación del proyecto y de su exposición de motivos.",
+      "tipo": "Consulta pública",
+      "estado": "Proyecto histórico",
+      "afecta": "Entidades públicas, empresas y ciudadanía que podían participar en la consulta.",
+      "revision": "Usa el decreto de 2025 para revisar obligaciones. La propuesta sirve para seguir la evolución del texto.",
+      "fuente": "PCM",
+      "url": "https://www.gob.pe/institucion/pcm/normas-legales/5516872-132-2024-pcm"
     },
     {
       "fecha": "2025-09-09",
       "titulo": "Reglamento de la Ley 31814 (D. S. N.° 115-2025-PCM)",
       "detalle": "Aprueba el reglamento: 6 títulos, 36 artículos y 6 disposiciones complementarias finales, con cronogramas escalonados por sector y tamaño de empresa.",
       "tipo": "Decreto supremo",
-      "fuente": "gob.pe · PCM",
-      "url": "https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-pcm"
+      "fuente": "PCM",
+      "url": "https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-",
+      "id": "ds-115-2025-pcm",
+      "estado": "Reglamento publicado",
+      "afecta": "Entidades públicas, desarrolladores e implementadores de IA",
+      "revision": "Identifica el rol de tu organización, la clasificación de riesgo de cada uso y el plazo aplicable."
     },
     {
       "fecha": "2026-01-22",
       "titulo": "Entrada en vigencia del reglamento",
       "detalle": "Desde esta fecha corren los plazos graduales de adecuación para entidades públicas, empresas privadas y mypes.",
       "tipo": "Plazo",
-      "fuente": "Cuatrecasas",
-      "url": "https://www.cuatrecasas.com/es/spain/tecnologia-medios-digitales/art/que-establece-el-reglamento-de-la-ley-de-inteligencia-artificial"
+      "fuente": "PCM",
+      "url": "https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-",
+      "id": "vigencia-reglamento",
+      "estado": "Reglamento vigente",
+      "afecta": "Entidades públicas y actores privados incluidos en el Reglamento",
+      "revision": "Verifica por separado los plazos de adecuación de tu sector y las disposiciones que te aplican."
     },
     {
       "fecha": "2026-05-01",
@@ -32,7 +56,11 @@
       "detalle": "Obligatoria para entidades públicas y empresas estatales; referencial para el sector privado. Crea el Catálogo IA Perú.",
       "tipo": "Resolución ministerial",
       "fuente": "El Peruano",
-      "url": "https://busquedas.elperuano.pe/dispositivo/NL/2511535-1"
+      "url": "https://busquedas.elperuano.pe/dispositivo/NL/2511535-1",
+      "id": "estrategia-nacional-ia",
+      "estado": "Estrategia aprobada",
+      "afecta": "Entidades públicas y empresas estatales. Referencial para el sector privado.",
+      "revision": "Revisa qué medidas de gobernanza y gestión de IA se pueden incorporar a tu planificación."
     },
     {
       "fecha": "2026-10-01",
@@ -41,7 +69,11 @@
       "detalle": "Define el rol del Oficial de IA en las entidades del Estado, en el marco de la ENIA 2026-2030.",
       "tipo": "Directiva",
       "fuente": "El Peruano",
-      "url": "https://elperuano.pe/noticia/307294-peru-define-el-rol-del-oficial-de-ia-para-una-transformacion-digital-responsable-del-estado"
+      "url": "https://elperuano.pe/noticia/307294-peru-define-el-rol-del-oficial-de-ia-para-una-transformacion-digital-responsable-del-estado",
+      "id": "oficial-ia",
+      "estado": "Directiva publicada",
+      "afecta": "Entidades públicas comprendidas en la directiva",
+      "revision": "Revisa quién coordina el uso de IA y qué responsabilidades debe cubrir esa función."
     }
   ]
 }
