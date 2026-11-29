@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:14:22.069024-05:00",
+ "updated": "2026-11-29T05:18:48.626824-05:00",
  "sources_ok": 30,
  "sources_total": 30,
  "why_generated": 0,
@@ -32,22 +32,22 @@
    "id": "andina-ia",
    "name": "Andina",
    "ok": true,
-   "items": 2,
-   "secs": 0.5
+   "items": 5,
+   "secs": 0.3
   },
   {
    "id": "gestion",
    "name": "Gestión",
    "ok": true,
    "items": 0,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "id": "gestion-tec",
    "name": "Gestión · Tecnología",
    "ok": true,
    "items": 0,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "id": "gestion-ia",
@@ -81,8 +81,8 @@
    "id": "infobae-pe-ia",
    "name": "Infobae Perú",
    "ok": true,
-   "items": 26,
-   "secs": 0.6
+   "items": 25,
+   "secs": 0.5
   },
   {
    "id": "peru-ia-general",
@@ -109,7 +109,7 @@
    "id": "bloomberglinea-ia",
    "name": "Bloomberg Línea",
    "ok": true,
-   "items": 18,
+   "items": 17,
    "secs": 0.5
   },
   {
@@ -117,7 +117,7 @@
    "name": "DPL News",
    "ok": true,
    "items": 34,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "americaeconomia-ia",
@@ -131,14 +131,14 @@
    "name": "El País América",
    "ok": true,
    "items": 8,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "id": "latam-regulacion-ia",
    "name": "Prensa latinoamericana",
    "ok": true,
    "items": 22,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "id": "oecd-ai",
@@ -186,21 +186,21 @@
    "id": "reuters-ai",
    "name": "Reuters",
    "ok": true,
-   "items": 33,
-   "secs": 0.6
+   "items": 23,
+   "secs": 0.4
   },
   {
    "id": "ft-ai",
    "name": "Financial Times",
    "ok": true,
-   "items": 33,
+   "items": 34,
    "secs": 0.5
   },
   {
    "id": "mckinsey-ai",
    "name": "McKinsey",
    "ok": true,
-   "items": 19,
+   "items": 18,
    "secs": 0.3
   },
   {
