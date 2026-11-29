@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:52:27.947803+00:00",
+ "updated": "2026-11-29T17:15:07.610999+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-05",
@@ -17,7 +17,7 @@
   0,
   0,
   0,
-  8,
+  9,
   186,
   360
  ],
@@ -30,7 +30,7 @@
    0,
    0,
    32,
-   71
+   70
   ],
   "gobierno": [
    0,
@@ -38,7 +38,7 @@
    0,
    0,
    0,
-   1,
+   2,
    29,
    53
   ],
@@ -48,9 +48,9 @@
    0,
    0,
    0,
-   3,
+   4,
    57,
-   160
+   158
   ],
   "herramientas": [
    0,
@@ -60,7 +60,7 @@
    0,
    6,
    68,
-   130
+   132
   ],
   "latam": [
    0,
@@ -68,16 +68,16 @@
    0,
    0,
    0,
-   0,
+   1,
    89,
-   162
+   161
   ]
  },
  "temas_suben": [
   {
    "id": "mercados",
    "nombre": "Mercados e inversión",
-   "actual": 37,
+   "actual": 38,
    "anterior": 10,
    "serie": [
     0,
@@ -85,9 +85,9 @@
     0,
     0,
     0,
-    0,
+    1,
     10,
-    37
+    38
    ]
   },
   {
@@ -109,7 +109,7 @@
   {
    "id": "regulacion-ia",
    "nombre": "Leyes y regulación de IA",
-   "actual": 25,
+   "actual": 24,
    "anterior": 13,
    "serie": [
     0,
@@ -119,13 +119,13 @@
     0,
     0,
     13,
-    25
+    24
    ]
   },
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "actual": 18,
+   "actual": 19,
    "anterior": 10,
    "serie": [
     0,
@@ -135,7 +135,7 @@
     0,
     1,
     10,
-    18
+    19
    ]
   },
   {
@@ -181,7 +181,7 @@
     0,
     0,
     0,
-    0,
+    1,
     4,
     10
    ]
@@ -285,6 +285,22 @@
    ]
   },
   {
+   "id": "google",
+   "nombre": "Google",
+   "actual": 15,
+   "anterior": 12,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    15
+   ]
+  },
+  {
    "id": "apple",
    "nombre": "Apple",
    "actual": 3,
@@ -301,25 +317,9 @@
    ]
   },
   {
-   "id": "google",
-   "nombre": "Google",
-   "actual": 14,
-   "anterior": 12,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    12,
-    14
-   ]
-  },
-  {
    "id": "openai",
    "nombre": "OpenAI",
-   "actual": 21,
+   "actual": 22,
    "anterior": 20,
    "serie": [
     0,
@@ -329,7 +329,7 @@
     0,
     2,
     20,
-    21
+    22
    ]
   }
  ],
@@ -343,7 +343,7 @@
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "mundo": 23,
+   "mundo": 24,
    "peru": 4
   },
   {
@@ -355,7 +355,7 @@
   {
    "id": "regulacion-ia",
    "nombre": "Leyes y regulación de IA",
-   "mundo": 18,
+   "mundo": 17,
    "peru": 6
   },
   {
@@ -372,15 +372,15 @@
   }
  ],
  "conteo_temas": {
-  "agentes": 29,
-  "regulacion-ia": 38,
+  "agentes": 30,
+  "regulacion-ia": 37,
   "empleo": 20,
   "banca": 19,
   "chips": 46,
   "ciberseguridad": 24,
-  "mercados": 47,
+  "mercados": 49,
   "salud": 8,
-  "educacion": 14,
+  "educacion": 15,
   "datos-personales": 4,
   "derechos-autor": 0,
   "sector-publico": 5,
@@ -388,9 +388,9 @@
   "mineria": 12
  },
  "conteo_entidades": {
-  "openai": 43,
+  "openai": 44,
   "anthropic": 29,
-  "google": 26,
+  "google": 27,
   "microsoft": 3,
   "nvidia": 34,
   "meta": 10,

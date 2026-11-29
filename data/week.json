@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:50:54.539161-05:00",
+ "updated": "2026-11-29T12:13:51.731338-05:00",
  "from": "2026-11-22",
  "to": "2026-11-29",
  "items": [
@@ -70,7 +70,7 @@
    "src": "gestion-economia",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.83,
+   "score": 5.71,
    "also": []
   }
  ]
