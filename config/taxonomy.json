@@ -541,5 +541,97 @@
     ]
   },
   "strong_estudio_pct": true,
-  "min_title_words": 5
+  "min_title_words": 5,
+  "outlet_trust": {
+    "Oficial": [
+      "gob.pe",
+      "el peruano",
+      "andina",
+      "congreso",
+      "pcm",
+      "sunat",
+      "indecopi",
+      "european commission",
+      "comision europea",
+      "nist",
+      "white house",
+      "casa blanca"
+    ],
+    "Organismo internacional": [
+      "cepal",
+      "bid",
+      "iadb",
+      "ocde",
+      "oecd",
+      "unesco",
+      "banco mundial",
+      "world bank",
+      "fmi",
+      "imf",
+      "onu",
+      "naciones unidas",
+      "foro economico mundial",
+      "world economic forum"
+    ],
+    "Prensa de negocios": [
+      "gestion",
+      "semana economica",
+      "bloomberg",
+      "financial times",
+      "the economist",
+      "america economia",
+      "forbes",
+      "expansion",
+      "portafolio",
+      "la republica",
+      "el economista",
+      "valor",
+      "wall street journal",
+      "diario financiero"
+    ],
+    "Agencia internacional": [
+      "reuters",
+      "efe",
+      "europa press",
+      "afp",
+      "associated press"
+    ],
+    "Especializada": [
+      "mercado negro",
+      "dpl news",
+      "xataka",
+      "wired",
+      "techcrunch",
+      "the verge",
+      "mit technology review",
+      "itusers",
+      "computerworld",
+      "tecnoaula",
+      "perucheck"
+    ],
+    "Análisis": [
+      "harvard business review",
+      "mckinsey",
+      "gartner",
+      "deloitte",
+      "pwc",
+      "kpmg",
+      "ey",
+      "mit sloan",
+      "enfoque derecho",
+      "lp derecho",
+      "ius et veritas",
+      "iapp"
+    ],
+    "Académica": [
+      "stanford",
+      "mit",
+      "universidad",
+      "university",
+      "pucp",
+      "esan",
+      "pacifico",
+      "uni"
+    ]
+  }
 }

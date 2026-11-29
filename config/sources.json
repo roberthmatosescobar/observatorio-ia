@@ -295,7 +295,8 @@
       "tier": 1,
       "trust": "Empresa (fuente primaria)",
       "ai_only": true,
-      "lang": "en"
+      "lang": "en",
+      "max": 12
     },
     {
       "id": "google-ai",
@@ -306,7 +307,8 @@
       "tier": 1,
       "trust": "Empresa (fuente primaria)",
       "ai_only": true,
-      "lang": "en"
+      "lang": "en",
+      "max": 8
     },
     {
       "id": "gobpe-ia",
@@ -356,7 +358,8 @@
       "region": "PE",
       "tier": 1,
       "ai_only": true,
-      "trust": "Prensa general"
+      "trust": "",
+      "max": 25
     },
     {
       "id": "cepal-ia",
@@ -396,7 +399,8 @@
       "region": "LATAM",
       "tier": 1,
       "ai_only": true,
-      "trust": "Prensa general"
+      "trust": "",
+      "max": 20
     },
     {
       "id": "oecd-ai",
@@ -439,7 +443,8 @@
       "tier": 2,
       "ai_only": true,
       "lang": "en",
-      "trust": "Agencia internacional"
+      "trust": "Agencia internacional",
+      "max": 20
     },
     {
       "id": "gartner-ai",
@@ -472,7 +477,8 @@
       "tier": 3,
       "ai_only": true,
       "lang": "en",
-      "trust": "Oficial"
+      "trust": "Oficial",
+      "max": 12
     }
   ]
 }

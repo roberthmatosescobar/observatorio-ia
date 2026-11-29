@@ -53,9 +53,19 @@ def norm(text):
     return " " + re.sub(r"\s+", " ", text.lower()) + " "
 
 
+def outlet_trust(outlet, default, tax):
+    """Tipo de fuente según el medio real; las búsquedas generales traen medios de todo tipo."""
+    n = norm(outlet)
+    for label, names in tax.get("outlet_trust", {}).items():
+        if any_in(n, names):
+            return label
+    return default or "Prensa"
+
+
 def clean(text, limit=320):
     text = html.unescape(re.sub(r"<[^>]+>", " ", text or ""))
     text = re.sub(r"\s+", " ", text).strip()
+    text = re.sub(r"([?!])([A-ZÁÉÍÓÚÑ¿¡])", r"\1 \2", text)
     if len(text) > limit:
         text = text[:limit].rsplit(" ", 1)[0] + "…"
     return text
@@ -63,9 +73,9 @@ def clean(text, limit=320):
 
 def gn_url(q, lang):
     if lang == "en":
-        params = {"q": q + " when:14d", "hl": "en-US", "gl": "US", "ceid": "US:en"}
+        params = {"q": q + " when:7d", "hl": "en-US", "gl": "US", "ceid": "US:en"}
     else:
-        params = {"q": q + " when:14d", "hl": "es-419", "gl": "PE", "ceid": "PE:es-419"}
+        params = {"q": q + " when:7d", "hl": "es-419", "gl": "PE", "ceid": "PE:es-419"}
     return "https://news.google.com/rss/search?" + urllib.parse.urlencode(params)
 
 
@@ -88,7 +98,7 @@ def fetch_feed(src):
     r.raise_for_status()
     feed = feedparser.parse(r.content)
     items = []
-    for e in feed.entries[:60]:
+    for e in feed.entries[: src.get("max", 60)]:
         title = clean(e.get("title", ""), 300)
         outlet = src["name"]
         if src["kind"] == "gn":
@@ -379,7 +389,7 @@ def main():
                 it["id"] = hashlib.sha1((it["u"] or it["t"]).encode()).hexdigest()[:12]
                 it["src"] = src["id"]
                 it["tier"] = src.get("tier", 1)
-                it["trust"] = src.get("trust", "Prensa")
+                it["trust"] = src.get("trust") or outlet_trust(it["f"], "", tax)
                 it["score"] = score(it, src)
                 collected.append(it)
                 n_in += 1
@@ -408,7 +418,7 @@ def main():
             continue
         old.update(c_old)
         old["d"] = d
-        old["trust"] = src_old.get("trust", "Prensa")
+        old["trust"] = src_old.get("trust") or outlet_trust(old["f"], "", tax)
         old["score"] = score(old, src_old)
         old.pop("also", None)
         old.pop("_tk", None)
