@@ -4365,6 +4365,29 @@
    "score": 3.5
   },
   {
+   "t": "Inteligencia artificial: ¿qué procesos financieros pueden automatizar las empresas peruanas con agentes de IA?",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUnRoekFhQnFabHRjV05wMmZoTUFxOWc2d0cxVXZWQlREYkp1Z3pTSUFSWl9XV3RpOUFFWWRQcjd3ay1STjlDSHBqb2xPV2p3NGRMd19zRUc5RjZIYlRETGtEcEQtcml3T3pSQkllLUhDMGQxYmN5V01JM1Q4WmdkVzlidlU3U1Y3ZjNMaUo0c1VOVlM3OEI3QmJaNF9UbTRfY216MjJ3UmhOSFNYRjBwakVFUHM2bGRuQkNFeGhseHF3WGcxUGtGUU8zNTlsRWFkWHpHWnlRZlRMYkk?oc=5",
+   "d": "2026-11-23T12:03:00+00:00",
+   "s": "",
+   "f": "El Peruano",
+   "axes": [
+    "empresas",
+    "herramientas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [
+    "Finanzas",
+    "Administración",
+    "Tecnología"
+   ],
+   "id": "05a1d33f04cd",
+   "src": "elperuano-ia",
+   "tier": 3,
+   "score": 6.4
+  },
+  {
    "t": "AI tools help brands curb Black Friday deals, from clothes to skincare",
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalEtTjcxRkpZeXFjX1k3Zkd2YXV6RE5IMGtGblV4ZzM0cURnSXdFcVFHcG9vRVBXaUdsRllSQnU5LWVCNW9MU3k3VDFUSjFBQXJkd3FvZjZMSll5MUtVX1F1RUc4SGpVR2c0X01oeXRXaGJmWUc4MXVMWFR4cUMwSWpNNGFyQ0xxaldmakNfR1BIaXV1X1NLZkNDNGtrZmx6WlpMcUJ3UjF0bVhZSFZlWDlUSFV0OVYxcS1NbTVKYw?oc=5",
    "d": "2026-11-23T11:39:49+00:00",
@@ -4748,6 +4771,25 @@
    "src": "mckinsey-ai",
    "tier": 2,
    "score": 2.6
+  },
+  {
+   "t": "Senior Software Engineer - QuantumBlack, AI by McKinsey",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzVuLWdVM0hYQ0FoSnoxbkVqVzc0WVh0MTFuOUxmb0hvZFpCZWF5cmlfMHI5SXNjR0FmZHZhZlduUWczYTNpNEtlTTZSYTA3eHJ4TDVWYmxhMEx5SjMzV2ZWZXlSWExXNzFFVGRPd2pNeVpzc2d1MExlYTdXOVFpMDNyT28zamtmZlF6dWNncW9FaE0tV1kwNXFFcklqSVVjTjcyaUFVSQ?oc=5",
+   "d": "2026-11-21T08:02:46+00:00",
+   "s": "",
+   "f": "McKinsey & Company",
+   "axes": [
+    "empresas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [
+    "Tecnología"
+   ],
+   "id": "62ae1c975495",
+   "src": "mckinsey-ai",
+   "tier": 2,
+   "score": 3.7
   },
   {
    "t": "OpenAI y Chile se alían para llevar IA a servicios públicos y startups",
@@ -5431,6 +5473,25 @@
    "src": "gobpe-ia",
    "tier": 2,
    "score": 3.7
+  },
+  {
+   "t": "PODER JUDICIAL CAPACITA A PERIODISTAS PARA INFORMAR CON RIGOR SOBRE PROCESOS PENALES EN ERA DE LA IA",
+   "u": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNMW80RjEzX29NQmhNU2FqZnQ2R1hmY1FfUjlHMXEwN3hpeWhPbjhiNDlzLU5LclpjOXA5dTFpMDJYRXV3MVA3QnpUUm9HVHhPZDRSSG9OWXNYUmlXNFY3VTFnZ2xRd25RX1ZzX3NtNnA2QlZWa2dxNVVGeXFERGRueTAxVWJpaWRsMXlJSk9TaXB4aTJYMjVBNmp5TmRVcGRWNFlIRHpVV0pPb0lJQWpUcy0wanZrSGpPR1AwM05GdllhcGpFejFndjlKZ01fWlE2OEJrdTZoWWhOSUJETWludDM2UDVXM1g4Tjd2ZWRRNkdSeDhTbm9YaFg3SFphWVY3U3lOQ1JFdGhfdXNVZW9RcmdIRVRXdkpyMmdFLVlxSTJuM0doTDlSSkR3Q0FfQUk3NGtBZzFxcGdWaldXcGFlTVdaamR6ZVdCNEpoeFZNUlRSRmVjZHZscg?oc=5",
+   "d": "2026-11-19T14:39:45+00:00",
+   "s": "",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "axes": [
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [
+    "Administración"
+   ],
+   "id": "0165b23bd6a9",
+   "src": "gobpe-ia",
+   "tier": 2,
+   "score": 4.1
   },
   {
    "t": "España | Publicada la ‘Guía para la adopción ética de la inteligencia artificial en las Administraciones públicas’",
