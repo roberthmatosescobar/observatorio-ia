@@ -153,35 +153,28 @@
     tecnologia: AXIS_ICON.herramientas
   };
 
-  function readingAccess(it) {
-    try {
-      const url = new URL(it.u);
-      const host = url.hostname.replace(/^www\./, '');
-      const config = lazy.lectura;
-      const entry = config?.articulos?.[host + url.pathname.replace(/\/$/, '')];
-      const notice = entry?.suscripcion ? 'Requiere suscripción' :
-        config?.pueden_requerir_suscripcion?.includes(host) ? 'Puede requerir suscripción' : '';
-      return { notice, open: entry?.abierto };
-    } catch { return {}; }
+  function publicReading(item) {
+    if (!item) return null;
+    const config = lazy.lectura || {};
+    let url;
+    try { url = new URL(item.u); } catch { return null; }
+    if (url.protocol !== 'https:') return null;
+    const host = url.hostname.replace(/^www\./, '');
+    const entry = config.articulos?.[host + url.pathname.replace(/\/$/, '')]?.abierto;
+    if (entry) return {...item, u:entry.url, f:entry.fuente, lectura:entry.nombre};
+    const approved = config.fuentes_publicas?.some(domain => host === domain || host.endsWith('.' + domain));
+    const verified = Object.values(config.articulos || {}).some(row => row.abierto?.url === item.u);
+    return approved || verified ? item : null;
   }
 
-  function readingLinks(it, showOriginal = false) {
-    const { notice, open } = readingAccess(it);
-    if (!notice && !open) return '';
-    const sources = lazy.lectura?.fuentes_publicas || [];
-    const publicCoverage = (it.also || []).filter(row => {
-      try {
-        const url = new URL(row.u);
-        const host = url.hostname.replace(/^www\./, '');
-        return url.protocol === 'https:' && sources.some(domain => host === domain || host.endsWith('.' + domain));
-      } catch { return false; }
-    }).slice(0, 2);
-    return `<div class="reading-access">
-      ${open ? `<a class="btn" href="${esc(open.url)}" target="_blank" rel="noopener noreferrer">${esc(open.nombre)}</a>` : ''}
-      ${publicCoverage.map(row => `<a class="btn btn--ghost" href="${esc(row.u)}" target="_blank" rel="noopener noreferrer">Cobertura relacionada en ${esc(row.f)}</a>`).join('')}
-      ${showOriginal ? `<a class="btn btn--ghost" href="${esc(it.u)}" target="_blank" rel="noopener noreferrer">${ICON.out} Leer en ${esc(it.f)}${notice ? ` · ${notice}` : ''}</a>` :
-        notice ? `<span class="stage-meta">${esc(it.f)} · ${notice}</span>` : ''}
-    </div>`;
+  function publicItems(items) {
+    return (items || []).map(publicReading).filter(Boolean).map(item => ({
+      ...item, also:(item.also || []).map(publicReading).filter(Boolean)
+    }));
+  }
+
+  function readingLinks(it) {
+    return it.lectura ? `<div class="reading-access"><a class="btn" href="${esc(it.u)}" target="_blank" rel="noopener noreferrer">${esc(it.lectura)}</a></div>` : '';
   }
 
   // ---------- tarjeta de noticia ----------
@@ -190,7 +183,7 @@
     const isSaved = !!saved[it.id];
     const isRead = read.has(it.id);
     const others = (it.also || []);
-    const { notice, open } = readingAccess(it);
+
     const meta = [
       `<strong>${esc(it.f)}</strong>`,
       `<time datetime="${esc(it.d || '')}">${ago(it.d)}</time>`,
@@ -203,7 +196,7 @@
     const actions = `<span class="story__actions">
           <button class="act" data-act="idea" aria-pressed="${isSaved}" title="Guardar como idea para post" aria-label="Guardar como idea para post">${ICON.idea}</button>
           <button class="act" data-act="read" aria-pressed="${isRead}" title="Marcar como leído" aria-label="Marcar como leído">${ICON.read}</button>
-          <a class="act" href="${esc(open?.url || it.u)}" target="_blank" rel="noopener" title="${esc(open?.nombre || notice || 'Abrir en ' + it.f)}" aria-label="${esc(open?.nombre || 'Abrir en ' + it.f + (notice ? '. ' + notice : ''))}">${ICON.out}</a>
+          <a class="act" href="${esc(it.u)}" target="_blank" rel="noopener" title="${esc(it.lectura || 'Abrir en ' + it.f)}" aria-label="${esc(it.lectura || 'Abrir en ' + it.f)}">${ICON.out}</a>
         </span>`;
     const title = `<a href="${esc(it.u)}" target="_blank" rel="noopener" data-open="${esc(it.id)}" title="Ver la ficha de la nota">${esc(it.t)}</a>`;
     if (size === 'compact') {
@@ -211,7 +204,7 @@
         <span class="dot" style="--axis-color:var(--ax-${axis})" title="${esc(AXES[axis])}"></span>
         <div class="story__body">
           <h3 class="story__title">${isNew(it) ? '<span class="new">Nuevo</span>' : ''}${title}</h3>
-          <div class="story__meta">${meta.slice(0, 2).join('<span class="sep">·</span>')}${notice ? `<span>${notice}</span>` : ''}${others.length ? `<span class="sep">·</span><span>+${others.length} medios</span>` : ''}</div>
+          <div class="story__meta">${meta.slice(0, 2).join('<span class="sep">·</span>')}${others.length ? `<span class="sep">·</span><span>+${others.length} medios</span>` : ''}</div>
         </div>
         ${actions}
       </article>`;
@@ -223,7 +216,7 @@
       ${it.s ? `<p class="story__extract">${esc(it.s)}</p>` : ''}
       ${areas}
       <div class="story__foot">
-        <div class="story__meta">${meta.join('<span class="sep">·</span>')}${notice ? `<span>${notice}</span>` : ''}</div>
+        <div class="story__meta">${meta.join('<span class="sep">·</span>')}</div>
         ${actions}
       </div>
       ${coverage}
@@ -269,7 +262,7 @@
     return [...t, ...e].join('');
   }
   async function openFicha(id) {
-    const it = byId(id); if (!it) return;
+    const it = publicReading(byId(id)); if (!it) return;
     const hash = location.hash;
     await Promise.all([need('intel', 'data/inteligencia.json', {}), need('temas', 'config/temas.json', { temas: [], entidades: [] })]);
     if (location.hash !== hash) return;
@@ -285,14 +278,14 @@
       <p class="axis" style="--axis-color:var(--ax-${axis})">${AXIS_ICON[axis]}${esc(AXES[axis])}</p>
       <h2 class="sheet__title" id="fichaTitle">${esc(editorial?.title || it.t)}</h2>
       <p class="story__meta"><strong>${esc(it.f)}</strong>${it.trust ? `<span class="sep">·</span><span class="trust${/Oficial|Organismo/.test(it.trust) ? ' trust--official' : ''}">${esc(it.trust)}</span>` : ''}<span class="sep">·</span>${esc(fmtDate(it.d, { day: 'numeric', month: 'long', year: 'numeric' }))}<span class="sep">·</span>${esc(TYPES[it.type] || 'Noticia')}<span class="sep">·</span>${esc(REGIONS[it.region] || 'Mundo')}</p>
-      ${readingLinks(it,true)}
+      ${readingLinks(it)}
       ${editorial && dashboard ? dashboard.readingBody(it, {...dashboardHelpers, editorial:lazy.editorial}) :
         `<section class="part"><h3>Qué pasó</h3>${it.s ? `<p>${esc(it.s)}</p><p class="note">Extracto publicado por ${esc(it.f)}.</p>` : `<p class="note">${esc(it.f)} no publica un resumen en su canal. Abre la nota original para leerla completa.</p>`}</section>
         <section class="part"><h3>Qué revisar en tu organización</h3><ul class="checks">${guide(it).map((g) => `<li>${esc(g)}</li>`).join('')}</ul><p class="note">Guía de revisión por tema.</p></section>`}
       <section class="part"><h3><span>3</span>Quién más lo cubre</h3>${others.length ? `<ul class="plain">${others.slice(0, 8).map((a) => `<li><a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.f)}</a></li>`).join('')}</ul>` : '<p class="note">Por ahora, solo este medio entre las fuentes del observatorio.</p>'}</section>
       <section class="part"><h3><span>4</span>Contexto</h3>${tagLinks(it) ? `<div class="tags">${tagLinks(it)}</div>` : ''}${rel.length ? `<div class="list list--compact">${rel.map((r) => story(r, 'compact')).join('')}</div>` : '<p class="note">Sin notas relacionadas en los últimos 14 días.</p>'}</section>
       <div class="sheet__actions">
-        ${readingAccess(it).notice || readingAccess(it).open ? '' : `<a class="btn" href="${esc(it.u)}" target="_blank" rel="noopener">${ICON.out} Leer en ${esc(it.f)}</a>`}
+        ${it.lectura ? '' : `<a class="btn" href="${esc(it.u)}" target="_blank" rel="noopener">${ICON.out} Leer en ${esc(it.f)}</a>`}
         <button class="btn btn--ghost" data-ficha-act="idea">${ICON.idea} ${saved[it.id] ? 'En Mis ideas' : 'Guardar idea'}</button>
         <button class="btn btn--ghost" data-ficha-act="draft">${ICON.copy} Copiar borrador</button>
         <a class="btn btn--ghost" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(it.u)}" target="_blank" rel="noopener">${ICON.share} Compartir en LinkedIn</a>
@@ -828,7 +821,7 @@
   }
 
   function viewIdeas() {
-    const list = Object.values(saved).sort((a, b) => (b._savedAt || 0) - (a._savedAt || 0));
+    const list = Object.values(saved).map(item => publicReading(item) || {...item,u:''}).sort((a, b) => (b._savedAt || 0) - (a._savedAt || 0));
     return `<p class="kicker">Mis ideas</p>
       <h1 class="section-title">Tu banco de temas para LinkedIn</h1>
       <p class="section-sub">Lo que marcaste con la bombilla. Se guarda en este navegador. Cópialo cuando prepares tus posts de martes, jueves o viernes.</p>
@@ -863,7 +856,7 @@
             <div class="kpi"><b>${q.enlace_directo_pct ?? '—'}%</b><span class="kpi__n">con enlace directo al medio</span></div>
             <div class="kpi"><b>${q.con_tipo_pct ?? '—'}%</b><span class="kpi__n">normas, estudios o casos</span></div>
           </div>
-          <p class="note">Límite conocido: algunas fuentes solo se consultan a través de búsquedas de Google News, que no entregan extracto ni enlace directo. Esas notas muestran titular, medio y fecha, y enlazan a la nota.</p>
+          <p class="note">Las notas sin un enlace directo de lectura abierta quedan fuera de la edición.</p>
         </section>
         <section class="card"><h3>Recíbelo sin entrar</h3>
           <p><b>Canal RSS propio.</b> Agrégalo a Feedly, Outlook o tu lector favorito.</p>
@@ -872,7 +865,7 @@
           <p><a class="btn btn--ghost btn--sm" href="https://ntfy.sh/${esc(alert.ntfy_topic)}" target="_blank" rel="noopener">${ICON.bell}<span>Ver alertas en la web</span></a></p>` : ''}
         </section>
         <section class="card"><h3>Uso responsable</h3><ul class="checks">
-          <li>El observatorio muestra titulares y extractos breves; el contenido pertenece a cada medio y cada nota enlaza a su fuente.</li>
+          <li>El observatorio selecciona artículos de fuentes abiertas o con una versión gratuita verificada. La ficha enlaza a la lectura completa.</li>
           <li>Las guías de "Qué revisar" y por área orientan la lectura; no son asesoría legal ni financiera.</li>
           <li>Tus temas, ideas y lecturas se guardan solo en tu navegador. No hay cuentas ni rastreo.</li>
         </ul></section>
@@ -1182,6 +1175,9 @@
     }
     await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], paises: [], indicadores: [] }), need('trends', 'data/trends.json', null), need('temas', 'config/temas.json', { temas: [], entidades: [] }), need('editorial', 'data/briefing-editorial.json', {})]);
     await Promise.all([need('etapa','data/observatorio.json',{}),need('sourceConfig','config/sources.json',{}),need('alertConfig','config/alertas.json',{}),need('lectura','config/lectura.json',{})]);
+    state.latest.items = publicItems(state.latest.items);
+    state.latest.count = state.latest.items.length;
+    if (state.week) state.week.items = publicItems(state.week.items);
     $('#editionDate').textContent = cap(new Date().toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: TZ }));
     if (state.latest.updated) {
       const s = state.status;
