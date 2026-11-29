@@ -346,9 +346,29 @@ def serial(it):
     return out
 
 
+def public_reading(item, config):
+    """Use a known public publisher or an individually verified author link."""
+    try:
+        url = urllib.parse.urlsplit(item.get("u", ""))
+        host = (url.hostname or "").removeprefix("www.")
+        key = host + url.path.rstrip("/")
+        alternative = config.get("articulos", {}).get(key, {}).get("abierto")
+        if alternative:
+            item.update(u=alternative["url"], f=alternative["fuente"], lectura=alternative["nombre"])
+            return True
+        if any(row.get("abierto", {}).get("url") == item["u"] for row in config.get("articulos", {}).values()):
+            return True
+        allowed = config.get("fuentes_publicas", [])
+        return url.scheme == "https" and any(host == domain or host.endswith("." + domain) for domain in allowed)
+    except ValueError:
+        return False
+
 def main():
     cfg = load(os.path.join(ROOT, "config", "sources.json"))
     tax = load(os.path.join(ROOT, "config", "taxonomy.json"))
+    reading = load(os.path.join(ROOT, "config", "lectura.json"), {})
+    if not reading.get("fuentes_publicas"):
+        raise RuntimeError("Falta el catálogo de fuentes abiertas")
     status = []
     collected = []
     for src in cfg["sources"]:
@@ -366,6 +386,8 @@ def main():
                     continue
                 it.update(c)
                 it["id"] = hashlib.sha1((it["u"] or it["t"]).encode()).hexdigest()[:12]
+                if not public_reading(it, reading):
+                    continue
                 it["src"] = src["id"]
                 it["tier"] = src.get("tier", 1)
                 it["trust"] = src.get("trust") or outlet_trust(it["f"], "", tax)
@@ -392,6 +414,8 @@ def main():
         via_gn = "news.google.com" in old.get("u", "")
         if src_old and via_gn and (src_old["kind"] != "gn" or (d and NOW - d > timedelta(days=GN_DAYS))):
             continue  # las notas sin enlace directo se guardan menos tiempo
+        if not public_reading(old, reading):
+            continue
         c_old = classify(old, src_old, tax) if src_old else None
         if not c_old:
             continue
