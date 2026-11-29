@@ -64,7 +64,8 @@
       "tier": 2,
       "trust": "Prensa de negocios",
       "ai_only": false,
-      "lang": "es"
+      "lang": "es",
+      "axis": "empresas"
     },
     {
       "id": "infobae-peru",
@@ -98,7 +99,8 @@
       "tier": 2,
       "trust": "Prensa de negocios",
       "ai_only": false,
-      "lang": "es"
+      "lang": "es",
+      "axis": "empresas"
     },
     {
       "id": "dplnews",
@@ -166,7 +168,8 @@
       "tier": 2,
       "trust": "Análisis",
       "ai_only": false,
-      "lang": "es"
+      "lang": "es",
+      "axis": "regulacion"
     },
     {
       "id": "camara-lima",
@@ -177,7 +180,8 @@
       "tier": 2,
       "trust": "Gremio empresarial",
       "ai_only": false,
-      "lang": "es"
+      "lang": "es",
+      "axis": "empresas"
     },
     {
       "id": "eu-digital",
@@ -188,7 +192,8 @@
       "tier": 3,
       "trust": "Oficial",
       "ai_only": false,
-      "lang": "en"
+      "lang": "en",
+      "axis": "regulacion"
     },
     {
       "id": "nist",
@@ -199,7 +204,8 @@
       "tier": 3,
       "trust": "Oficial",
       "ai_only": false,
-      "lang": "en"
+      "lang": "en",
+      "axis": "regulacion"
     },
     {
       "id": "mit-tr-ai",
@@ -243,7 +249,8 @@
       "tier": 2,
       "trust": "Análisis",
       "ai_only": false,
-      "lang": "en"
+      "lang": "en",
+      "axis": "empresas"
     },
     {
       "id": "mit-sloan",
@@ -254,7 +261,8 @@
       "tier": 2,
       "trust": "Análisis",
       "ai_only": false,
-      "lang": "en"
+      "lang": "en",
+      "axis": "empresas"
     },
     {
       "id": "techcrunch-ai",
@@ -334,7 +342,8 @@
       "region": "PE",
       "tier": 3,
       "ai_only": true,
-      "trust": "Oficial"
+      "trust": "Oficial",
+      "axis": "regulacion"
     },
     {
       "id": "peru-empresas-ia",
@@ -465,7 +474,8 @@
       "tier": 3,
       "ai_only": true,
       "lang": "en",
-      "trust": "Organismo internacional"
+      "trust": "Organismo internacional",
+      "axis": "regulacion"
     },
     {
       "id": "unesco-ia",
@@ -475,7 +485,8 @@
       "region": "INT",
       "tier": 3,
       "ai_only": true,
-      "trust": "Organismo internacional"
+      "trust": "Organismo internacional",
+      "axis": "gobierno"
     },
     {
       "id": "stanford-hai",
@@ -509,7 +520,8 @@
       "tier": 2,
       "ai_only": true,
       "lang": "en",
-      "trust": "Análisis"
+      "trust": "Análisis",
+      "axis": "empresas"
     },
     {
       "id": "hbr-ai",
@@ -520,7 +532,8 @@
       "tier": 2,
       "ai_only": true,
       "lang": "en",
-      "trust": "Análisis"
+      "trust": "Análisis",
+      "axis": "empresas"
     },
     {
       "id": "eu-ai-act",
@@ -532,7 +545,8 @@
       "ai_only": true,
       "lang": "en",
       "trust": "Oficial",
-      "max": 12
+      "max": 12,
+      "axis": "regulacion"
     }
   ]
 }

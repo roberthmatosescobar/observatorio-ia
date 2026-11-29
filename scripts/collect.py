@@ -219,6 +219,11 @@ def classify(item, src, tax):
     if region in ("PE", "LATAM"):
         axes.append("latam")
     areas = [a for a, terms in tax["areas"].items() if any_in(n, terms)]
+    hint = src.get("axis")
+    if hint and (not axes or axes[0] == "herramientas"):
+        if hint in axes:
+            axes.remove(hint)
+        axes.insert(0, hint)
     if not axes:
         axes = ["empresas"] if areas else ["herramientas"]
     return {"axes": axes, "region": region, "type": typ, "areas": areas}

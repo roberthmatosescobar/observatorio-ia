@@ -62,7 +62,11 @@
     "adjudicacion",
     "proceso de seleccion",
     "postitused",
-    "research reports"
+    "research reports",
+    "tree.2.b",
+    "events tagged",
+    "in photos",
+    "en fotos"
   ],
   "axes": {
     "regulacion": {
@@ -137,7 +141,28 @@
         "politica publica",
         "public policy",
         "agenda digital",
-        "bloque*"
+        "bloque*",
+        "watchdog",
+        "curb*",
+        "rules",
+        "veta",
+        "vetan",
+        "veto",
+        "labelling",
+        "labeling",
+        "etiquetado",
+        "disclosure",
+        "literacy",
+        "alfabetizacion",
+        "advisory",
+        "whole-of-government",
+        "ministry",
+        "ministerio",
+        "policy",
+        "politica*",
+        "oversight",
+        "supervisor*",
+        "crackdown"
       ]
     },
     "gobierno": {
@@ -192,7 +217,16 @@
         "escuelas",
         "menores",
         "ninos",
-        "children"
+        "children",
+        "abuse",
+        "abuso",
+        "charged",
+        "acusado",
+        "therapy",
+        "salud mental",
+        "wellbeing",
+        "sabotage",
+        "sabotaje"
       ]
     },
     "empresas": {
@@ -278,7 +312,24 @@
         "restructur*",
         "reestructura*",
         "despidos",
-        "layoff*"
+        "layoff*",
+        "stock*",
+        "wall street",
+        "nasdaq",
+        "s&p",
+        "shares",
+        "compan*",
+        "compania*",
+        "work organisation",
+        "work organization",
+        "superstar",
+        "trade",
+        "negocia*",
+        "data center*",
+        "centros de datos",
+        "neocloud*",
+        "huang",
+        "ceo*"
       ]
     },
     "herramientas": {
