@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:58:10.582117+00:00",
+ "updated": "2026-11-29T19:12:36.339462+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-05",
@@ -19,7 +19,7 @@
   0,
   9,
   187,
-  385
+  386
  ],
  "ejes": {
   "regulacion": [
@@ -60,7 +60,7 @@
    0,
    6,
    68,
-   149
+   150
   ],
   "latam": [
    0,
@@ -70,7 +70,7 @@
    0,
    1,
    89,
-   162
+   163
   ]
  },
  "temas_suben": [
@@ -189,7 +189,7 @@
   {
    "id": "educacion",
    "nombre": "Educación",
-   "actual": 10,
+   "actual": 11,
    "anterior": 4,
    "serie": [
     0,
@@ -199,7 +199,7 @@
     0,
     1,
     4,
-    10
+    11
    ]
   }
  ],
@@ -255,7 +255,7 @@
   {
    "id": "google",
    "nombre": "Google",
-   "actual": 18,
+   "actual": 19,
    "anterior": 12,
    "serie": [
     0,
@@ -265,7 +265,7 @@
     0,
     0,
     12,
-    18
+    19
    ]
   },
   {
@@ -380,7 +380,7 @@
   "ciberseguridad": 27,
   "mercados": 51,
   "salud": 8,
-  "educacion": 15,
+  "educacion": 16,
   "datos-personales": 4,
   "derechos-autor": 0,
   "sector-publico": 5,
@@ -390,7 +390,7 @@
  "conteo_entidades": {
   "openai": 45,
   "anthropic": 31,
-  "google": 30,
+  "google": 31,
   "microsoft": 6,
   "nvidia": 35,
   "meta": 11,
