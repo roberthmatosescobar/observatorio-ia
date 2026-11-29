@@ -9,7 +9,8 @@ Creado por **Roberth Matos Escobar**, cofundador y vicepresidente de Gestión Co
 - `scripts/collect.py` lee las fuentes de `config/sources.json` seis veces al día (GitHub Actions), clasifica cada nota con `config/taxonomy.json`, calcula su relevancia ejecutiva, agrupa duplicados y guarda los datos en `data/`.
 - `data/regulacion.json` contiene los hitos de la regulación peruana de IA, verificados a mano y con su fuente.
 - La página (`index.html`, `assets/`) es estática, funciona en el celular y se puede instalar como app.
-- Las síntesis "Por qué importa" son opcionales: se activan agregando el secreto `ANTHROPIC_API_KEY` al repositorio, usan solo el titular y el extracto, y se marcan como automáticas.
+- La recolección y las guías de revisión funcionan sin claves de IA ni llamadas a modelos de pago. Cada nota conserva su fuente. Si falta el extracto original, la ficha lo indica.
+- La cobertura prioriza Perú y la gestión corporativa en este orden: Legal, Finanzas, Administración y Tecnología. Se filtran la cobertura partidaria o electoral y las menciones promocionales, con espacio para comparaciones editoriales.
 
 ## Publicación y alertas
 
