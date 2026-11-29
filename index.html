@@ -29,7 +29,7 @@
       </span>
     </a>
     <div class="masthead__tools">
-      <button class="iconbtn" id="btnSearch" aria-label="Buscar (Ctrl+K)" title="Buscar (Ctrl+K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="iconbtn" id="btnSearch" data-search aria-label="Buscar (Ctrl+K)" title="Buscar (Ctrl+K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <button class="iconbtn" id="btnTheme" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
     </div>
   </div>
@@ -47,7 +47,7 @@
       <a href="#/regulacion" data-route="regulacion">Regulación</a>
       <a href="#/semana" data-route="semana">La semana</a>
       <a href="#/archivo" data-route="archivo">Archivo</a>
-      <a href="#/ideas" data-route="ideas">Mis ideas <span class="badge" id="ideasCount" hidden></span></a>
+      <a href="#/ideas" data-route="ideas">Mis ideas <span class="badge" data-ideas-count hidden></span></a>
     </div>
   </nav>
 </header>
@@ -55,6 +55,16 @@
 <main id="main" class="wrap" tabindex="-1">
   <div class="loading" id="loading">Preparando la edición de hoy…</div>
 </main>
+
+<button class="totop" id="toTop" hidden aria-label="Volver arriba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+
+<nav class="bottomnav" aria-label="Secciones">
+  <a href="#/hoy" data-route="hoy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg><span>Hoy</span></a>
+  <a href="#/noticias" data-route="noticias"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h11v14H5zM16 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/></svg><span>Noticias</span></a>
+  <a href="#/regulacion" data-route="regulacion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 8h14M7 8l-3 6h6zM17 8l-3 6h6zM8 20h8"/></svg><span>Regulación</span></a>
+  <a href="#/semana" data-route="semana"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>Semana</span></a>
+  <a href="#/ideas" data-route="ideas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2h5c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3Z"/></svg><span>Ideas</span><span class="badge" data-ideas-count hidden></span></a>
+</nav>
 
 <footer class="footer">
   <div class="wrap footer__row">
