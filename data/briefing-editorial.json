@@ -1,0 +1,86 @@
+{
+  "293932774782": {
+    "title": "Los mercados cuestionan cuánto rendirá el gasto en IA",
+    "summary": "Bloomberg Línea describe cómo la caída de acciones ligadas a la IA se extendió a otros sectores y reavivó dudas sobre el retorno de esas inversiones.",
+    "impact": "Para Finanzas: separar costo recurrente, ahorro verificable y riesgo de proveedor antes de escalar un piloto de IA.",
+    "evidence": [
+      {
+        "label": "Bloomberg Línea",
+        "url": "https://bloomberglinea-bloomberglinea-prod.cdn.arcpublishing.com/mercados/por-que-hay-dudas-sobre-la-ia-en-los-mercadosesto-ve-un-gigante-de-la-gestion-de-fondos/",
+        "passage": "rentabilidad de las inversiones"
+      }
+    ]
+  },
+  "a9b29f34d1b5": {
+    "title": "Un gestor de Capital Group defiende el potencial de retorno de la IA",
+    "summary": "En Cinco Días, David Polak sostiene que la IA puede justificar el gasto en infraestructura y señala una subida de impuestos como un riesgo mayor para los mercados. Es su evaluación.",
+    "impact": "Para Finanzas: documentar supuestos y escenarios de retorno antes de copiar referencias del mercado internacional.",
+    "evidence": [
+      {
+        "label": "Cinco Días",
+        "url": "https://cincodias.elpais.com/fondos-y-planes/2026-11-29/david-polok-capital-group-el-gran-riesgo-para-los-mercados-no-es-la-ia-sino-una-subida-de-impuestos.html",
+        "passage": "El gran riesgo para los mercados no es la burbuja de la IA"
+      }
+    ]
+  },
+  "21ac778dc9bb": {
+    "title": "Qué herramientas de IA ya usa tu equipo",
+    "summary": "Business Empresarial describe el uso cotidiano de asistentes de redacción, análisis de documentos y automatización en el trabajo, y propone medidas para gestionar ese uso.",
+    "impact": "Para Administración y Tecnología: levantar un inventario breve de herramientas, responsables y tipos de datos antes de definir qué usos se autorizan.",
+    "evidence": [
+      {
+        "label": "Business Empresarial",
+        "url": "https://www.businessempresarial.com.pe/tu-empresa-sabe-que-herramientas-de-ia-utilizan-sus-trabajadores-cinco-medidas-para-evitar-riesgos/",
+        "passage": "plataformas que analizan documentos o automatizan procesos"
+      }
+    ]
+  },
+  "0d66f005616b": {
+    "title": "Pagos con agentes de IA: un escenario para el comercio peruano",
+    "summary": "Mercado Negro recoge una proyección de adopción desde 2028 para algunas empresas y destaca la necesidad de integrar los medios de pago usados en Perú, incluidas las billeteras digitales.",
+    "impact": "Para Finanzas y Tecnología: evaluar autorización, topes y trazabilidad de pagos antes de explorar un piloto con agentes.",
+    "evidence": [
+      {
+        "label": "Mercado Negro",
+        "url": "https://www.mercadonegro.pe/economia/pagos-compras-ia/",
+        "passage": "las billeteras digitales tienen una presencia relevante"
+      }
+    ]
+  },
+  "58ebb5fe7807": {
+    "title": "La IA retrasa algunas operaciones con estudios jurídicos en EE. UU.",
+    "summary": "Financial Times informa que inversionistas quieren saber cómo los despachos adaptarán su forma de cobrar antes de comprometer capital.",
+    "impact": "Para Legal y Finanzas: al contratar asesoría, comparar el cobro por hora con el cobro por entregable y revisar cómo se documenta el uso de IA.",
+    "evidence": [
+      {
+        "label": "Financial Times",
+        "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958",
+        "passage": "firms will be able to adapt to the technology with new billing practices"
+      }
+    ]
+  },
+  "0e836a580437": {
+    "title": "La publicidad alteró las respuestas de chatbots en un estudio",
+    "summary": "Infobae recoge un experimento en el que los modelos recomendaron con mayor frecuencia el fármaco promocionado cuando veían un anuncio antes del caso clínico.",
+    "impact": "Para equipos que usan IA en atención: probar si los contenidos patrocinados alteran las respuestas y documentar los resultados antes de desplegar el sistema.",
+    "evidence": [
+      {
+        "label": "Infobae",
+        "url": "https://www.infobae.com/tecno/2026/11/29/anuncios-de-medicamentos-pueden-influir-en-los-consejos-medicos-de-la-ia-revela-estudio/",
+        "passage": "Con publicidad, los modelos eligieron el fármaco anunciado"
+      }
+    ]
+  },
+  "b3c142fe9757": {
+    "title": "La inversión en software e investigación crece en el Reino Unido",
+    "summary": "Financial Times sitúa el gasto empresarial en software e investigación, impulsado en parte por la IA, dentro de un repunte más amplio de la inversión. El artículo analiza su posible vínculo con la productividad.",
+    "impact": "Para Administración: antes de extender un piloto, medir tiempo por tarea, tasa de error y carga de revisión con una línea base.",
+    "evidence": [
+      {
+        "label": "Financial Times",
+        "url": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3",
+        "passage": "Corporate spending on software and research"
+      }
+    ]
+  }
+}
