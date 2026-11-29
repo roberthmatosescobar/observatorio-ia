@@ -313,5 +313,25 @@
   "fallos_seguidos": 0,
   "nombre": "arXiv · Artificial Intelligence",
   "ultimo_error": ""
+ },
+ "scmp-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "South China Morning Post",
+  "ultimo_error": ""
+ },
+ "imda-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "IMDA Singapur",
+  "ultimo_error": ""
+ },
+ "cnpq-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "CNPq Brasil",
+  "ultimo_error": ""
+ },
+ "ec-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Comisión Europea · IA",
+  "ultimo_error": ""
  }
 }

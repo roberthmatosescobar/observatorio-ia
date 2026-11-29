@@ -122,6 +122,33 @@
    "ent": []
   },
   {
+   "t": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3RjS3NTNklZNmJuemxqVWFyNG5GcmMtY0R6SDFtOGJFeUg1ZHZuMERMZmsxcXREV0s3UkpEamNuT3hTOEFHMWxyZXRuQkUweXRXeFJXOGhvc2RIZkwzdWtwTFRGUE5aQ3JJMkY4Y3llVnc4N052ckZRQVRzTHR2WVlzcE1JcHpWX2N5VU1EZWdPdVlmTEc0VTF2dTFjcVpxb1V5aTVXUmE4OUs0UEVPQ2ZwYnRaSFc1blHSAboBQVVfeXFMT3I4TUJjZ0JPLUFDUDF4cE81aE94ZGtUVzEyZlcwUFNMWjZtUXM2V0xWdGlZbE5aQllhbERES0xkLVp4TWZtMXFTcWdfUmNfQlBhOWtRZ0dKZGd1V2d4bVFFM2lpMHFVQWlsUXJjOFh6b1FKNmxlMlk5bURHNGRHd09fOWxSVGd6N2tISWd3TTExZlJBejNOUi1BdVM4ekNLcWFhQWhQRWpUVW10SEhzSzd3dnZoeEsyZ1B3?oc=5",
+   "d": "2026-11-29T12:58:29+00:00",
+   "s": "",
+   "f": "South China Morning Post",
+   "axes": [
+    "regulacion",
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [
+    "Tecnología"
+   ],
+   "id": "a37c5ad2005b",
+   "src": "scmp-ai",
+   "tier": 1,
+   "trust": "Prensa especializada",
+   "score": 4.53,
+   "temas": [
+    "chips"
+   ],
+   "ent": [
+    "china"
+   ]
+  },
+  {
    "t": "¿Tu empresa sabe qué herramientas de IA utilizan sus trabajadores? Cinco medidas para evitar riesgos",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVTRjZGI5ekVSZ3NOVTc2ZzY0cDB5R0NCcHA4TnI2NXNkWDI3akN1cHlzajkxMjRMdFFmaFhlc1U1UU1aV01UcmdLQzNQc1NEQ2J6QlgwLU1PTUZ0N0ZvWlVCOXhZT09hcXhBbzhTWlJ4LWRZZ0p2ZEh6WHl6OEtSZ3EyNHRVRVEtTUhHUXNOLXVPakZGY3FMVmtfNUdmMXYyNnN4aXdfTDA5LUR6YmUtVjFmMkNHLUMyOUFBNnBzUXRaampkRXVMYkxselYwdE9oQndfNA?oc=5",
    "d": "2026-11-29T12:44:00+00:00",
@@ -191,7 +218,7 @@
    "id": "0d66f005616b",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 6.32,
+   "score": 6.31,
    "temas": [
     "agentes",
     "banca"
@@ -257,7 +284,7 @@
    "id": "7a7f5b8b603d",
    "src": "ft-ai",
    "tier": 2,
-   "score": 4.61,
+   "score": 4.6,
    "temas": [],
    "ent": []
   },
@@ -279,7 +306,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.31,
+   "score": 5.3,
    "temas": [
     "mercados"
    ],
@@ -434,7 +461,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.18,
+   "score": 4.17,
    "temas": [],
    "ent": [
     "anthropic"
@@ -460,7 +487,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.68,
+   "score": 4.67,
    "temas": [
     "banca"
    ],
@@ -484,7 +511,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.33,
+   "score": 2.32,
    "temas": [],
    "ent": []
   },
@@ -601,7 +628,7 @@
    "id": "3c765d33c4c4",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 4.96,
+   "score": 4.95,
    "temas": [
     "chips"
    ],
@@ -786,7 +813,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.11,
+   "score": 2.1,
    "temas": [
     "mineria"
    ],
@@ -1059,6 +1086,28 @@
    "ent": []
   },
   {
+   "t": "DeepSeek is China’s latest developer to worry about losing control of AI",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3MyLUlMOU1UNWl5YUNQcjFtdlR3SkFHX2VrT2Q4Sko1MTVUZUtjMFhOQVk4RjNRS3U0NFZ4aDZBNjNPZFVjUW9SbEdzazl4SDR1Y0xHNllRdmdJVGlTdkl1LVFma1dzRmFJdVJFTzNsVHZmVWpxbzNKdlNZNDMyM3NQNWR5Z0pOb2xIeUpESnNSZFp0SW1zYUpPc2x0RnA1cG1DVURwY9IBpwFBVV95cUxNbVpnQmMzaHJ2RFhTV2VWTUZITlB4TGhLN2NfcGNnSzFSTk0ycjZGYnpWaDljOVU4b0xoOGZBMXRmZGNyWU13TC1tRmxmZTJvVUd5dVBiczFBam42UXJKaHh5V2EyRUliUEZkTGN1enpmeDRPNHNHTWY4ZHk0eVphSlk2eEtqX3B0Qk9xSE1kdFZHdk5lWnVqYUtrVGNNSkZoUHk5eVdyMA?oc=5",
+   "d": "2026-11-28T02:00:11+00:00",
+   "s": "",
+   "f": "South China Morning Post",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "bdd118ee6aac",
+   "src": "scmp-ai",
+   "tier": 1,
+   "trust": "Prensa especializada",
+   "score": 1.85,
+   "temas": [],
+   "ent": [
+    "china"
+   ]
+  },
+  {
    "t": "Inteligencia Artificial salva a economía y es el pilar exportador de México: Franklin Templeton",
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQck9aODNOcE54cGptLUM2bjY3UUVCUnB5VjkyY3EtdTBoZmprb3NvNlg5SDZSYzBSSWNPZGNORmUwZFpzdVdPSTJsSlBXMVdycGNpNENXMUdBaEJnX054VXZvWGdGdGF1SklFTWY5M2pJbGgxNm1LdXZzcEF6SmVsOFczYzRYMUpLdVJvN1NIM2xvdTNrbkQwaDJuZExZbVAtbGttcQ?oc=5",
    "d": "2026-11-28T01:42:37+00:00",
@@ -1157,7 +1206,7 @@
    "id": "7433f9cd0910",
    "src": "gestion-ia",
    "tier": 2,
-   "score": 4.78,
+   "score": 4.77,
    "temas": [
     "empleo"
    ],
@@ -1296,7 +1345,7 @@
    "id": "83e12120e126",
    "src": "cepal-ia",
    "tier": 3,
-   "score": 5.3,
+   "score": 5.29,
    "temas": [],
    "ent": []
   },
@@ -1316,7 +1365,7 @@
    "id": "99b02408a65a",
    "src": "cepal-ia",
    "tier": 3,
-   "score": 6.3,
+   "score": 6.29,
    "temas": [],
    "ent": []
   },
@@ -1499,7 +1548,7 @@
    "id": "04ec028c2ffb",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "score": 3.04,
+   "score": 3.03,
    "temas": [],
    "ent": []
   },
@@ -1624,7 +1673,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.4,
+   "score": 2.39,
    "temas": [],
    "ent": [
     "anthropic"
@@ -1717,7 +1766,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.79,
+   "score": 5.78,
    "temas": [
     "regulacion-ia",
     "chips"
@@ -2083,9 +2132,31 @@
    "src": "rundown-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.5,
+   "score": 1.49,
    "temas": [],
    "ent": []
+  },
+  {
+   "t": "China’s Tencent makes AI drug discovery breakthrough with Nature paper",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5",
+   "d": "2026-11-27T12:30:08+00:00",
+   "s": "",
+   "f": "South China Morning Post",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "fa7c9c2224b6",
+   "src": "scmp-ai",
+   "tier": 1,
+   "trust": "Prensa especializada",
+   "score": 1.48,
+   "temas": [],
+   "ent": [
+    "china"
+   ]
   },
   {
    "t": "Taiwán prevé un crecimiento del PBI del 13,28% en 2026 y de 6,51% en 2027 por la inteligencia artificial",
@@ -2236,6 +2307,34 @@
    "ent": []
   },
   {
+   "t": "Why did an AI chip frenzy send a Chinese blender maker’s stock soaring 370%?",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWEhIZWhQaWRVSUd5V3pDamN5UnMyb2VjX2dYRlZkRFdpQUMtWTRzSWZlbUR6cUc5SXhmRnRGcWt0Yl9uZF9YdWIyUDV2dy03WkM2TDkyZksyVUY0dnk2RXVwVV9rYnN1NHNWSUR5QU5ZM3QwUHgyQS1ldGVNRTBEZ213VjdUNnh5RWVuelJyYjRWazJQbVV6Q0FMNEdEdnVfaUlKbTdkWHl6bC1oSWREMFBsSGsyMTdteERwTTRPZ9IBvwFBVV95cUxPVTFQZDV0dmotRGdTdEUtR29DOWpmQV9OYnJudlZ4Q3dkSlhTYkJLVUlwSzl6Mk5vNVU5RVJmbFBsbldwUGxFRVktQzFTTzU1dTdTRE44M3lqaG0yQnRxaGw5OWhlNHJybkpJeXpaLU9uN3dsaE4tbkRjZjB0QlhpUlZLa25VSEpOTEtqek9OekZabHFrSHJSelFVRWR5akRSSml0VGFNellHUWFVa0NGQjdKQ0V1eVoxcGFiRG5nbw?oc=5",
+   "d": "2026-11-27T08:01:50+00:00",
+   "s": "",
+   "f": "South China Morning Post",
+   "axes": [
+    "empresas",
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "estudio",
+   "areas": [
+    "Tecnología"
+   ],
+   "id": "6fda52c270c5",
+   "src": "scmp-ai",
+   "tier": 1,
+   "trust": "Prensa especializada",
+   "score": 4.55,
+   "temas": [
+    "chips",
+    "mercados"
+   ],
+   "ent": [
+    "china"
+   ]
+  },
+  {
    "t": "El revuelo con T3 Code y programar con IA, explicado: un software open source que usa telemetría para identificar al usuario",
    "u": "https://www.xataka.com/robotica-e-ia/revuelo-t3-code-programar-ia-explicado-software-open-source-que-usa-telemetria-para-identificar-al-usuario",
    "d": "2026-11-27T08:00:21+00:00",
@@ -2253,7 +2352,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.06,
+   "score": 2.05,
    "temas": [],
    "ent": [
     "openai",
@@ -2508,7 +2607,7 @@
    "id": "fe02a704a54d",
    "src": "gestion-ia",
    "tier": 2,
-   "score": 4.1,
+   "score": 4.09,
    "temas": [
     "mineria"
    ],
@@ -3764,6 +3863,33 @@
    "ent": []
   },
   {
+   "t": "Chinese AI chips to jump nearly sixfold by 2030, UBS says, as Nvidia woes mount",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcVFkdmJnVXo4N3RKXzFIM2ZvZWFON2xURmNfOFNPN0twalpVcnJ5aFVTakUyMGxrT2RCTWRRTVd1N2ZFT2xVWEhIeUI0dWVsZjl6S2VGS2FBLWl6WHI4ZU1xd1J5T2Y3T0Y3ekU4VEt6QTVINjNGLWJUZ0UySWd2Sk5CUXdjRlNiVFhQMUpxclNYdDdKd3dldzRDTUFIalpLTkJaQ19kOGozTFJSV0RpZldfbzZiXzlfZEN4VHRLRdIBvwFBVV95cUxOczRWLVN4Z1Y4ZUh4TGZKUUllUlR2Xy0tSVJlbDNNS2ZWSzZpenc3ZldBMklVWGF3aklncTUtalZtcDBzY3ZMSVY1aFlJcFdMczF3NFJCd2dSdEpzeDhTRUtWc0FIcVBQX1dFRzNOOFBNWDR0TWkta1JsMS1TUzFZeDNCLVUwQXlrZUV0OWlVdTBpZGhWY1lBb0U4QTRGMkFFbHFSLXBYY0c4b0RIZEZDaXl2NHZRVFF2Zl9pQ0lDVQ?oc=5",
+   "d": "2026-11-26T04:00:11+00:00",
+   "s": "",
+   "f": "South China Morning Post",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [
+    "Tecnología"
+   ],
+   "id": "d26a409edd50",
+   "src": "scmp-ai",
+   "tier": 1,
+   "trust": "Prensa especializada",
+   "score": 1.7,
+   "temas": [
+    "chips"
+   ],
+   "ent": [
+    "nvidia",
+    "china"
+   ]
+  },
+  {
    "t": "OpenAI: ¿firmar primero y regular después?",
    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYy15VFJCNVdnWG9hRzN4dUdyV0FLSzE1NzlqeERYdG05eUNPeVRuU0tWM0FQZVduSW1rT05GaEdwVnphVm1hU1dFTXItN3ZfUjJyUG5mNWFLTVRKZE5qMTNDSkZ2eWZWYk45RlUyZnM4S0RzcDlKMTROS2FlWDF0dkRXZ0U?oc=5",
    "d": "2026-11-26T03:09:15+00:00",
@@ -4191,6 +4317,33 @@
    "score": 2.8,
    "temas": [],
    "ent": []
+  },
+  {
+   "t": "US chip-access curbs and anti-distillation measures are reportedly already slowing Chinese AI labs",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQVRkMl9VdTI5Y2xQTmZQWXlZRzdVZnVuRG9wNVIwLW5jQnpNcXpGMGM1T0YwWXdtYjBIM1JqTnJPZDBTc2ZoWnlKUHZMWkxBQXlTVExNbVlBWWdNUXNrcXFoZUx1eU5VRlBwbGFZaHY4ZWpTc01uT1FWZzd0NDlkcUhDeVVDbng4Ry1kY2dvdGMwZGViOGMzeFd4TWFJQTNPemlnTU9mUU4wbzJEVFhVeDROZHFnci1RRUtoSGoyNHQ?oc=5",
+   "d": "2026-11-25T20:51:02+00:00",
+   "s": "",
+   "f": "The Decoder",
+   "axes": [
+    "regulacion",
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [
+    "Tecnología"
+   ],
+   "id": "4c1da72edd2c",
+   "src": "decoder-ai",
+   "tier": 1,
+   "trust": "Especializada",
+   "score": 2.7,
+   "temas": [
+    "chips"
+   ],
+   "ent": [
+    "china"
+   ]
   },
   {
    "t": "Jorge Soto Yen: Minería peruana requiere profesionales preparados en inteligencia artificial, automatización y transformación digital",
@@ -6468,6 +6621,30 @@
    "score": 4.0,
    "temas": [
     "mercados"
+   ],
+   "ent": [
+    "anthropic"
+   ]
+  },
+  {
+   "t": "Anthropic tops 700 million monthly MCP SDK downloads and expands the protocol for more autonomous AI agents",
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS3ViM0lOMXZ2N1hHbTNrTUMtOTY1NXJVUmxVWXpfdUJCRmVVVzV5RU16a3dmRURqUHVqSkpuQlVQaE5kNFItMWdXQWZvQkhMbmNkRDh1M0JjekJTOXlTbDVDUDB5YzFfbXd6Q1FPZFZJclQ5R0xmdksxSzdMS1hfS1lNRUFDaEEyMC02VVg5SUFoc3VkU3Z1Q1N4SzRfMXg1eWpnaTZCeWFBUXpuaGlxaXhSUFVRa05MdVNIbUxGaEhQX2I1YmNmNDFDQUk?oc=5",
+   "d": "2026-11-24T19:23:41+00:00",
+   "s": "",
+   "f": "The Decoder",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "38f973f85454",
+   "src": "decoder-ai",
+   "tier": 1,
+   "trust": "Especializada",
+   "score": 1.0,
+   "temas": [
+    "agentes"
    ],
    "ent": [
     "anthropic"

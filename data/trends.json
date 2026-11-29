@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:12:36.339462+00:00",
+ "updated": "2026-11-29T19:15:03.203640+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-05",
@@ -19,7 +19,7 @@
   0,
   9,
   187,
-  386
+  393
  ],
  "ejes": {
   "regulacion": [
@@ -30,7 +30,7 @@
    0,
    0,
    32,
-   71
+   73
   ],
   "gobierno": [
    0,
@@ -50,7 +50,7 @@
    0,
    4,
    58,
-   167
+   168
   ],
   "herramientas": [
    0,
@@ -60,7 +60,7 @@
    0,
    6,
    68,
-   150
+   157
   ],
   "latam": [
    0,
@@ -77,7 +77,7 @@
   {
    "id": "mercados",
    "nombre": "Mercados e inversión",
-   "actual": 39,
+   "actual": 40,
    "anterior": 11,
    "serie": [
     0,
@@ -87,13 +87,13 @@
     0,
     1,
     11,
-    39
+    40
    ]
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "actual": 34,
+   "actual": 38,
    "anterior": 12,
    "serie": [
     0,
@@ -103,13 +103,13 @@
     0,
     1,
     12,
-    34
+    38
    ]
   },
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "actual": 26,
+   "actual": 27,
    "anterior": 10,
    "serie": [
     0,
@@ -119,7 +119,7 @@
     0,
     1,
     10,
-    26
+    27
    ]
   },
   {
@@ -207,7 +207,7 @@
   {
    "id": "nvidia",
    "nombre": "Nvidia",
-   "actual": 32,
+   "actual": 33,
    "anterior": 3,
    "serie": [
     0,
@@ -217,13 +217,13 @@
     0,
     0,
     3,
-    32
+    33
    ]
   },
   {
    "id": "anthropic",
    "nombre": "Anthropic",
-   "actual": 23,
+   "actual": 24,
    "anterior": 8,
    "serie": [
     0,
@@ -233,13 +233,13 @@
     0,
     0,
     8,
-    23
+    24
    ]
   },
   {
    "id": "china",
    "nombre": "China",
-   "actual": 14,
+   "actual": 20,
    "anterior": 5,
    "serie": [
     0,
@@ -249,7 +249,7 @@
     0,
     0,
     5,
-    14
+    20
    ]
   },
   {
@@ -343,13 +343,13 @@
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "mundo": 31,
+   "mundo": 32,
    "peru": 4
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "mundo": 32,
+   "mundo": 36,
    "peru": 7
   },
   {
@@ -372,13 +372,13 @@
   }
  ],
  "conteo_temas": {
-  "agentes": 37,
+  "agentes": 38,
   "regulacion-ia": 37,
   "empleo": 21,
   "banca": 19,
-  "chips": 47,
+  "chips": 51,
   "ciberseguridad": 27,
-  "mercados": 51,
+  "mercados": 52,
   "salud": 8,
   "educacion": 16,
   "datos-personales": 4,
@@ -389,15 +389,15 @@
  },
  "conteo_entidades": {
   "openai": 45,
-  "anthropic": 31,
+  "anthropic": 32,
   "google": 31,
   "microsoft": 6,
-  "nvidia": 35,
+  "nvidia": 36,
   "meta": 11,
   "amazon": 7,
   "apple": 3,
   "ue": 7,
-  "china": 19,
+  "china": 25,
   "pcm": 1,
   "indecopi": 0,
   "sunat": 1,
