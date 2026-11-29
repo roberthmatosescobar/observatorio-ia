@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:40:32.945674+00:00",
+ "updated": "2026-11-29T19:50:41.876750+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-05",
@@ -19,7 +19,7 @@
   0,
   9,
   187,
-  393
+  394
  ],
  "ejes": {
   "regulacion": [
@@ -50,7 +50,7 @@
    0,
    4,
    58,
-   168
+   169
   ],
   "herramientas": [
    0,
@@ -70,7 +70,7 @@
    0,
    1,
    89,
-   163
+   164
   ]
  },
  "temas_suben": [
@@ -374,7 +374,7 @@
  "conteo_temas": {
   "agentes": 38,
   "regulacion-ia": 37,
-  "empleo": 21,
+  "empleo": 22,
   "banca": 19,
   "chips": 51,
   "ciberseguridad": 27,
