@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:40:03.643163-05:00",
+ "updated": "2026-11-29T06:44:30.977946-05:00",
  "from": "2026-11-22",
  "to": "2026-11-29",
  "items": [
@@ -36,6 +36,7 @@
    "f": "El Peruano",
    "axes": [
     "empresas",
+    "regulacion",
     "latam"
    ],
    "region": "PE",
@@ -48,7 +49,7 @@
    "src": "elperuano-ia",
    "tier": 3,
    "trust": "Oficial",
-   "score": 7.4,
+   "score": 8.4,
    "also": []
   },
   {
