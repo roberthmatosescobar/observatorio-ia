@@ -193,7 +193,8 @@
       "trust": "Oficial",
       "ai_only": false,
       "lang": "en",
-      "axis": "regulacion"
+      "axis": "regulacion",
+      "radar": "EU"
     },
     {
       "id": "nist",
@@ -205,7 +206,8 @@
       "trust": "Oficial",
       "ai_only": false,
       "lang": "en",
-      "axis": "regulacion"
+      "axis": "regulacion",
+      "radar": "US"
     },
     {
       "id": "mit-tr-ai",
@@ -497,7 +499,8 @@
       "tier": 3,
       "ai_only": true,
       "lang": "en",
-      "trust": "Académica"
+      "trust": "Académica",
+      "radar": "US"
     },
     {
       "id": "reuters-ai",
@@ -546,7 +549,8 @@
       "lang": "en",
       "trust": "Oficial",
       "max": 12,
-      "axis": "regulacion"
+      "axis": "regulacion",
+      "radar": "EU"
     },
     {
       "id": "anthropic",
@@ -624,7 +628,8 @@
       "trust": "Empresa (fuente primaria)",
       "lang": "en",
       "axis": "herramientas",
-      "max": 5
+      "max": 5,
+      "radar": "ASIA"
     },
     {
       "id": "mistral-ai",
@@ -637,7 +642,8 @@
       "trust": "Empresa (fuente primaria)",
       "lang": "en",
       "axis": "herramientas",
-      "max": 5
+      "max": 5,
+      "radar": "EU"
     },
     {
       "id": "rundown-ai",
@@ -745,6 +751,58 @@
       "max": 6,
       "type": "estudio",
       "ai_only": true
+    },
+    {
+      "id": "scmp-ai",
+      "name": "South China Morning Post",
+      "homepage": "https://www.scmp.com/tech",
+      "q": "site:scmp.com/tech \"artificial intelligence\"",
+      "radar": "ASIA",
+      "lang": "en",
+      "trust": "Prensa especializada",
+      "kind": "gn",
+      "region": "INT",
+      "tier": 1,
+      "max": 8
+    },
+    {
+      "id": "imda-ai",
+      "name": "IMDA Singapur",
+      "homepage": "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches",
+      "q": "site:imda.gov.sg \"artificial intelligence\"",
+      "radar": "ASIA",
+      "lang": "en",
+      "trust": "Oficial",
+      "kind": "gn",
+      "region": "INT",
+      "tier": 2,
+      "max": 8
+    },
+    {
+      "id": "cnpq-ia",
+      "name": "CNPq Brasil",
+      "homepage": "https://www.gov.br/cnpq/pt-br",
+      "q": "site:gov.br/cnpq \"inteligência artificial\"",
+      "radar": "LATAM",
+      "lang": "es",
+      "trust": "Oficial",
+      "kind": "gn",
+      "region": "LATAM",
+      "tier": 2,
+      "max": 8
+    },
+    {
+      "id": "ec-ai",
+      "name": "Comisión Europea · IA",
+      "homepage": "https://digital-strategy.ec.europa.eu/en/policies/artificial-intelligence",
+      "q": "site:digital-strategy.ec.europa.eu \"artificial intelligence\"",
+      "radar": "EU",
+      "lang": "en",
+      "trust": "Oficial",
+      "kind": "gn",
+      "region": "INT",
+      "tier": 2,
+      "max": 8
     }
   ]
 }
