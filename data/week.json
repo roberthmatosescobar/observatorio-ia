@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:18:00.062496-05:00",
+ "updated": "2026-11-29T15:22:40.715663-05:00",
  "from": "2026-11-22",
  "to": "2026-11-29",
  "items": [
@@ -29,46 +29,48 @@
    "also": []
   },
   {
-   "t": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial",
-   "u": "https://lacamara.pe/google-cloud-summit-peru-nuevas-soluciones-de-ia-buscan-acelerar-la-transformacion-empresarial-ccl-asociados/",
-   "d": "2026-11-27T20:44:46+00:00",
-   "s": "Google Cloud celebró la segunda edición del Google Cloud Summit en Perú, el evento más importante de la compañía en el país sobre tecnología en la nube e inteligencia artificial. Ante líderes empresariales y tomadores de decisiones, la compañía presentó sus más recientes innovaciones, orientadas a acelerar la llegada…",
-   "f": "Cámara de Comercio de Lima",
+   "t": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFRTN00ycTI2VFQ0UUVaU2dlc21rUGo1d1BlVzZINXh4U0dzNXBDMzJ6Q2xMLTlNeEpob0twWWhvUDEyR21VQ1BFdVE2YTI5aldLNGR5QUUzT1pjQm5hTHd3Ykx3aFJoRVdkdUxpS3NLUlRJM3JQM1JZbnI5NlpvSWlJWVJXejB1enFBNEZjbDd3Y2NKY21hNzhQYWpkSkdOTi1wWW5zVC1IUEJqd3FtaDdKdGlMMkVhNVF3T2NuZUtjXzF1SW5oU1UwOTQyYzRvbmc?oc=5",
+   "d": "2026-11-25T18:35:00+00:00",
+   "s": "",
+   "f": "El Peruano",
    "axes": [
     "empresas",
+    "regulacion",
     "latam"
    ],
    "region": "PE",
    "type": "caso",
    "areas": [
-    "Tecnología"
+    "Legal",
+    "Finanzas"
    ],
-   "id": "da2cb28db0e1",
-   "src": "camara-lima",
-   "tier": 2,
-   "trust": "Gremio empresarial",
-   "score": 6.38,
+   "id": "852d015c5d92",
+   "src": "elperuano-ia",
+   "tier": 3,
+   "trust": "Oficial",
+   "score": 8.4,
    "also": []
   },
   {
-   "t": "Sí, debemos sentir pánico por la IA",
-   "u": "https://rutgerbregman.substack.com/p/yes-you-should-panic-about-ai",
-   "d": "2026-11-29T04:30:00+00:00",
-   "s": "Imaginemos un ordenador que construye otro ligeramente más inteligente, que, a su vez, construye otro aún más inteligente. Y así, cada vez más deprisa, hasta que ningún humano puede comprender ni controlar lo que ocurre. Es lo que sucede con la inteligencia artificial: la tecnología progresa a un ritmo exponencial,…",
-   "f": "Rutger Bregman",
+   "t": "Ciberataques: ¿quién asume las pérdidas económicas de las empresas?",
+   "u": "https://gestion.pe/economia/empresas/ciberataques-quien-asume-las-perdidas-economicas-de-las-empresas-noticia/",
+   "d": "2026-11-28T02:05:18+00:00",
+   "s": "Los ciberataques y los riesgos asociados con la inteligencia artificial (IA) se perfilan como una amenaza creciente para las empresas.",
+   "f": "Gestión Economía",
    "axes": [
     "gobierno",
+    "empresas",
     "latam"
    ],
-   "region": "LATAM",
+   "region": "PE",
    "type": "noticia",
    "areas": [],
-   "id": "691098b37368",
-   "lectura": "Versión completa del autor (inglés)",
-   "src": "elpais-america",
+   "id": "d6bd83a494c6",
+   "src": "gestion-economia",
    "tier": 2,
-   "trust": "Prensa general",
-   "score": 4.96,
+   "trust": "Prensa de negocios",
+   "score": 5.63,
    "also": []
   }
  ]

@@ -140,7 +140,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.2,
+   "score": 4.19,
    "temas": [
     "agentes"
    ],
@@ -165,7 +165,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 4.5,
+   "score": 4.49,
    "temas": [
     "chips"
    ],
@@ -288,7 +288,7 @@
    "id": "8c352de6c39b",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.58,
+   "score": 3.57,
    "temas": [],
    "ent": [
     "google"
@@ -422,7 +422,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.3,
+   "score": 5.29,
    "temas": [
     "salud"
    ],
@@ -626,7 +626,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.23,
+   "score": 5.22,
    "temas": [
     "empleo"
    ],
@@ -745,7 +745,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.76,
+   "score": 2.75,
    "temas": [],
    "ent": []
   },
@@ -816,7 +816,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.89,
+   "score": 4.88,
    "temas": [
     "ciberseguridad"
    ],
@@ -1104,7 +1104,7 @@
    "src": "gestion-economia",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.63,
+   "score": 5.62,
    "temas": [
     "ciberseguridad"
    ],
@@ -1209,7 +1209,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 2.8,
+   "score": 2.79,
    "temas": [],
    "ent": [
     "china"
@@ -1326,7 +1326,7 @@
    "src": "camara-lima",
    "tier": 2,
    "trust": "Gremio empresarial",
-   "score": 5.39,
+   "score": 5.38,
    "temas": [],
    "ent": []
   },
@@ -1475,7 +1475,7 @@
    "src": "venturebeat-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.64,
+   "score": 2.63,
    "temas": [],
    "ent": []
   },
@@ -1596,7 +1596,7 @@
    "id": "e8e790855da7",
    "src": "elperuano-ia",
    "tier": 3,
-   "score": 7.28,
+   "score": 7.27,
    "temas": [],
    "ent": []
   },
@@ -1616,7 +1616,7 @@
    "src": "larepublica-ia",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.58,
+   "score": 2.57,
    "temas": [],
    "ent": []
   },
@@ -1678,7 +1678,7 @@
    "id": "4d4ee0b3837c",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 6.27,
+   "score": 6.26,
    "temas": [],
    "ent": []
   },
@@ -1820,7 +1820,7 @@
    "src": "dplnews",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.85,
+   "score": 4.84,
    "temas": [],
    "ent": [
     "google"
@@ -2220,7 +2220,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.14,
+   "score": 2.13,
    "temas": [],
    "ent": []
   },
@@ -2239,7 +2239,7 @@
    "id": "4e552977605c",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.44,
+   "score": 3.43,
    "temas": [],
    "ent": []
   },
@@ -2327,7 +2327,7 @@
    "src": "futurepedia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.33,
+   "score": 1.32,
    "temas": [],
    "ent": []
   },
