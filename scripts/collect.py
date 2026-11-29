@@ -78,7 +78,12 @@ def parse_date(entry):
 
 def fetch_feed(src):
     url = gn_url(src["q"], src.get("lang", "es")) if src["kind"] == "gn" else src["url"]
-    r = requests.get(url, headers=UA, timeout=25)
+    for attempt in range(3):
+        r = requests.get(url, headers=UA, timeout=25)
+        if r.status_code == 429 and attempt < 2:
+            time.sleep(20 * (attempt + 1))
+            continue
+        break
     r.raise_for_status()
     feed = feedparser.parse(r.content)
     items = []
@@ -318,7 +323,7 @@ def main():
         except Exception as exc:  # noqa: BLE001
             status.append({"id": src["id"], "name": src["name"], "ok": False, "error": str(exc)[:160]})
             print(f"ERR {src['id']:<24} {exc}")
-        time.sleep(0.6)
+        time.sleep(2.0 if src["kind"] == "gn" else 0.5)
 
     # Mezclar con lo ya publicado (para no perder notas de fuentes que fallaron hoy)
     prev = load(os.path.join(DATA, "latest.json"), {"items": []})

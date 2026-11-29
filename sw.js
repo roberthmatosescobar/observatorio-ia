@@ -1,5 +1,5 @@
 /* Service worker: la interfaz funciona sin señal; los datos se piden primero a la red. */
-const SHELL = 'obs-ia-shell-v1';
+const SHELL = 'obs-ia-shell-v2';
 const ASSETS = ['./', './index.html', './assets/styles.css', './assets/app.js', './assets/icon.svg', './manifest.webmanifest'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(SHELL).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== SHELL && k !== 'obs-ia-data').map((k) => caches.delete(k)))).then(() => self.clients.claim())); });

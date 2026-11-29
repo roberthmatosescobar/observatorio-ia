@@ -224,7 +224,7 @@
         <select id="monthSel" aria-label="Mes">${state.months.map((m) => `<option value="${m}" ${m === month ? 'selected' : ''}>${monthName(m)}</option>`).join('')}</select>
         <input class="input" id="archQ" type="search" placeholder="Buscar en este mes" value="${esc(q.q || '')}" aria-label="Buscar en el archivo">
       </div>
-      <p class="count">${filtered.length} notas</p>
+      <p class="count">${filtered.length} notas${filtered.length > 200 ? ' · se muestran las 200 más recientes; usa el buscador para encontrar el resto' : ''}</p>
       <div class="list">${filtered.slice(0, 200).map((i) => story(i, { areas: false })).join('') || '<div class="empty"><b>Sin resultados</b></div>'}</div>`;
   }
 
