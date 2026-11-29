@@ -42,7 +42,10 @@
   }
 
   function fresh(d,hours) {
-    return d.items.filter(item=>age(item,d)>=0 && age(item,d)<=hours)
+    return d.items.filter(item=> {
+      const elapsed=age(item,d);
+      return elapsed>=0 && elapsed<=hours;
+    })
       .sort((a,b)=>Number(b.region==='PE' && b.type==='norma')-Number(a.region==='PE' && a.type==='norma') ||
         Number(d.isMine(b))-Number(d.isMine(a)) || (b.score||0)-(a.score||0) || Date.parse(b.d)-Date.parse(a.d));
   }
@@ -180,18 +183,49 @@
     return page('Más','Recursos para investigar, seguir y aplicar IA')+`<div class="module-grid">${links.map(([label,path])=>`<article class="dash-card"><h2><a href="#/${path}">${label}</a></h2></article>`).join('')}</div>`;
   }
 
-  function home(d, coverage) {
-    const latest=fresh(d,24).slice(0,5), [manual,detected]=changes(d,'lanzamientos'), now=d.today();
-    const warning=d.deadlines.filter(item=>item.jur==='Perú'&&item.fecha>=now&&
+  function home(d, coverage, icon) {
+    const {esc,state}=d;
+    const freshItems=fresh(d,24);
+    const latest=freshItems.slice(0,5);
+    const [manual,detected]=changes(d,'lanzamientos');
+    const now=d.today();
+    const warning=d.deadlines.filter(item=>item.jur==='Perú' && item.fecha>=now &&
       Date.parse(item.fecha)-Date.parse(now)<=30*864e5).sort((a,b)=>a.fecha.localeCompare(b.fecha))[0];
-    return page('Panorama ejecutivo',d.state.latest.updated?`Última edición · ${d.esc(d.fmtDay(d.dayKey(d.state.latest.updated)))} · ${d.esc(d.fmtTime(d.state.latest.updated))} (Lima)`:'')+
-      `<div class="dash-quick">${action('Desde mi última visita','#/noticias-clave?vista=visita')}${action('Radar global','#/radar')}</div>`+
-      (warning?`<aside class="stage-warning"><strong>Calendario regulatorio</strong><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(warning))}">${d.esc(warning.titulo)}</a> · ${d.esc(d.fmtDay(warning.fecha))}</p></aside>`:'')+
-      `<div class="dash-grid stage-home"><section class="dash-card"><h2>Noticias clave</h2>${latest.length?`<ul class="dash-lines">${latest.map(item=>`<li><a href="${noteLink(item,d)}">${d.esc(primary(d,item))}</a><p>${d.esc(regions[zone(item,d)])} · ${d.esc(item.f)}</p>${hint(d,item)?`<p>${d.esc(hint(d,item))}</p>`:''}</li>`).join('')}</ul>`:empty('Sin novedades en las últimas 24 horas. Consulta la semana.')}<a class="card__link" href="#/noticias-clave">Todas las noticias clave →</a></section>
-      <div class="dash-column"><section class="dash-card"><h2>Nuevos modelos y herramientas</h2>${detected.length?`<ul class="dash-lines">${detected.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${d.esc(i.t)}</a><p>${d.esc(i.f)}</p></li>`).join('')}</ul>`:manual.length?`<p>${d.esc(manual[0].name)} · ${d.esc(d.fmtDay(manual[0].date))}</p>`:empty('Sin novedades identificadas.')}<a class="card__link" href="#/herramientas">Explorar lanzamientos →</a></section>
-      <section class="dash-card"><h2>IA aplicada a la empresa</h2><p>Casos de Legal, Finanzas, Administración y Tecnología.</p><a class="card__link" href="#/ia-aplicada">Ver casos prácticos →</a></section>
-      <section class="dash-card"><h2>Para profundizar</h2><p><a href="#/libros">El libro de la semana</a></p><p><a href="#/podcasts?enfoque=Empresa">Podcasts sobre IA en empresas</a></p><p><a href="#/regulacion?tab=fechas">Calendario regulatorio de IA en Perú</a></p></section></div></div>
-      <details class="stage-coverage"><summary>Cobertura de la edición</summary><p class="stage-meta">${d.state.status?.sources_ok??'—'} fuentes respondieron · ${new Set(d.state.latest.items.map(item=>item.src).filter(Boolean)).size} fuentes de recolección aportaron notas · ${latest.filter(i=>d.editorial?.[i.id]).length} de ${latest.length} noticias de Inicio con revisión editorial</p>${coverage}</details>`;
+    const week=fresh(d,168);
+    const regional=Object.entries(regions).filter(([id])=>id!=='WORLD').map(([id,label])=>
+      [id,label,week.filter(item=>zone(item,d)===id).length]);
+    const greatest=Math.max(1,...regional.map(([, ,count])=>count));
+    const sourceCount=new Set(state.latest.items.map(item=>item.src).filter(Boolean)).size;
+    const reviewed=latest.filter(item=>d.editorial?.[item.id]).length;
+    const status=state.status;
+    const stats=[
+      ['Notas en 24 horas',freshItems.length,'news','cyan'],
+      ['Fuentes que respondieron',status?.sources_total != null ? `${status.sources_ok}/${status.sources_total}`:'—','archive','mint'],
+      ['Fuentes con notas',sourceCount,'grid','violet'],
+      ['Destacadas con revisión',latest.length?`${reviewed}/${latest.length}`:'—','case','amber']
+    ];
+    const updated=state.latest.updated?`Actualizado ${esc(d.fmtDay(d.dayKey(state.latest.updated)))} · ${esc(d.fmtTime(state.latest.updated))} (Lima)`:'Primera edición en preparación';
+    return `<div class="console-home">
+      <header class="console-heading"><div><h1>Panorama ejecutivo</h1><p>${updated}</p></div><div class="console-heading__actions">${action('Desde mi última visita','#/noticias-clave?vista=visita')}${action('Radar global','#/radar')}</div></header>
+      <section class="dash-kpis console-kpis" aria-label="Indicadores de la última edición">${stats.map(([label,value,glyph,color])=>`<div class="dash-kpi" style="--kpi-color:var(--intel-${color})"><span class="dash-kpi__icon">${icon(glyph)}</span><span>${label}</span><b>${value}</b></div>`).join('')}</section>
+      ${warning?`<aside class="stage-warning"><strong>Calendario regulatorio</strong><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(warning))}">${esc(warning.titulo)}</a> · ${esc(d.fmtDay(warning.fecha))}</p></aside>`:''}
+      <div class="console-grid">
+        <section class="dash-card console-news"><h2>${icon('news')} Noticias clave</h2><p class="dash-sub">Prioridades de las últimas 24 horas</p>
+          ${latest.length?`<ol class="console-news__list">${latest.map(item=>`<li><div><p class="stage-meta">${esc(regions[zone(item,d)])} · ${esc(item.f)}</p><a href="${noteLink(item,d)}">${esc(primary(d,item))}</a>${hint(d,item)?`<p class="console-news__impact">${esc(hint(d,item))}</p>`:''}</div></li>`).join('')}</ol>`:empty('Sin novedades en las últimas 24 horas. Consulta la semana.')}
+          <a class="card__link" href="#/noticias-clave">Todas las noticias clave →</a></section>
+        <section class="dash-card console-distribution"><h2>${icon('chart')} Distribución de cobertura</h2><p class="dash-sub">Notas de la edición por eje principal</p>${coverage.distribution}</section>
+        <div class="console-priorities">
+          <section class="dash-card"><h2>${icon('tool')} Nuevos modelos y herramientas</h2>
+          ${detected.length?`<ul class="dash-lines">${detected.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${esc(i.t)}</a><p>${esc(i.f)}</p></li>`).join('')}</ul>`:manual.length?`<p>${esc(manual[0].name)} · ${esc(d.fmtDay(manual[0].date))}</p>`:empty('Sin novedades identificadas.')}
+          <a class="card__link" href="#/herramientas">Explorar lanzamientos →</a></section>
+          <section class="dash-card"><h2>${icon('case')} IA aplicada a la empresa</h2><p>Casos de Legal, Finanzas, Administración y Tecnología.</p><a class="card__link" href="#/ia-aplicada">Ver casos prácticos →</a></section>
+        </div>
+        <section class="dash-card console-radar"><h2>${icon('trend')} Radar global</h2><p class="dash-sub">Notas identificadas en los últimos siete días</p>
+          <ul class="console-region-list">${regional.map(([id,label,count])=>`<li><a href="#/noticias-clave?vista=semana&amp;region=${id}"><span>${label}</span><b>${count}</b><i aria-hidden="true" style="--region-fill:${count/greatest*100}%"></i></a></li>`).join('')}</ul><a class="card__link" href="#/radar">Abrir Radar global →</a></section>
+        ${coverage.activity}
+        <section class="dash-card console-research"><h2>${icon('book')} Para profundizar</h2><ul><li><a href="#/libros">El libro de la semana</a></li><li><a href="#/podcasts?enfoque=Empresa">Podcasts sobre IA en empresas</a></li><li><a href="#/regulacion?tab=fechas">Calendario regulatorio de IA en Perú</a></li><li><a href="#/ideas">Mi lectura para LinkedIn</a></li></ul></section>
+      </div>
+    </div>`;
   }
 
   function openSave(kind,title,url) {

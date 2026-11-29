@@ -1,15 +1,38 @@
-/* Service worker: siempre intenta la red primero (versión más reciente) y usa la copia guardada solo sin señal. */
-const CACHE = 'obs-ia-dashboard-v1';
-const ASSETS = ['./', './index.html', './assets/styles.css', './assets/app.js', './assets/dashboard.css', './assets/dashboard.js', './assets/icon.svg', './manifest.webmanifest'];
-self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())); });
-self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
-self.addEventListener('fetch', (e) => {
-  const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
-  const key = url.origin + url.pathname;
-  e.respondWith(
-    fetch(e.request, { cache: 'no-store' })
-      .then((r) => { if (r.ok) { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(key, copy)); } return r; })
-      .catch(() => caches.match(key).then((hit) => hit || caches.match('./index.html')))
-  );
+/* La red tiene prioridad. Sin conexión, conserva la portada y la última edición consultada. */
+const PREFIX = 'obs-ia-';
+const CACHE = PREFIX + 'consola-v6';
+const INDEX = new URL('index.html', self.registration.scope).href;
+const ASSETS = [
+  './index.html', './assets/styles.css', './assets/app.js?v=6',
+  './assets/dashboard.css?v=6', './assets/dashboard.js?v=6',
+  './assets/observatorio.js?v=6', './assets/icon.svg', './manifest.webmanifest'
+];
+
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys =>
+    Promise.all(keys.filter(key => key.startsWith(PREFIX) && key !== CACHE).map(key => caches.delete(key)))
+  ).then(() => self.clients.claim()));
+});
+
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  const url = new URL(request.url);
+  if (request.method !== 'GET' || !url.href.startsWith(self.registration.scope)) return;
+  const visit = request.mode === 'navigate';
+  if (url.pathname.endsWith('.json')) url.search = '';
+  const key = visit ? INDEX : url.href;
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    try {
+      const response = await fetch(request, {cache:'no-store'});
+      if (response.ok) await cache.put(key, response.clone()).catch(() => {});
+      return response;
+    } catch {
+      return (await cache.match(key)) || new Response('Sin conexión', {status:503});
+    }
+  })());
 });
