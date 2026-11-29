@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T06:22:44.973076-05:00",
- "count": 351,
+ "updated": "2026-11-29T06:27:46.559250-05:00",
+ "count": 296,
  "items": [
   {
    "t": "¿Está realmente preparada la legislación penal peruana para combatir la estafa mediante inteligencia artificial? Análisis de la Ley N.º 32314",
@@ -99,33 +99,6 @@
    "also": []
   },
   {
-   "t": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial",
-   "u": "https://lacamara.pe/google-cloud-summit-peru-nuevas-soluciones-de-ia-buscan-acelerar-la-transformacion-empresarial-ccl-asociados/",
-   "d": "2026-11-27T20:44:46+00:00",
-   "s": "Google Cloud celebró la segunda edición del Google Cloud Summit en Perú, el evento más importante de la compañía en el país sobre tecnología en la nube e inteligencia artificial. Ante líderes empresariales y tomadores de decisiones, la compañía presentó sus más recientes innovaciones, orientadas a acelerar la llegada…",
-   "f": "Cámara de Comercio de Lima",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "caso",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "da2cb28db0e1",
-   "src": "camara-lima",
-   "tier": 2,
-   "trust": "Gremio empresarial",
-   "score": 7.03,
-   "also": [
-    {
-     "f": "Conectados | El Magazine de los Socios CCL",
-     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONV9IX3ZXV2F5NWs2ZDVKMGVnXzQ2MWs4blYzN0RxQXh4a2xCR3d2QVZucmhvUUY0UUNPaW5TS1NmMkdObzFFWFpqWG9lWUVteDVRc2ZsRjRtdl91VjZoWE9BTmY0WlZrQU5tQkx0cTlnb3l0UlRHclB1em51VjJzbEFxVldnZkZ1OHN2NTNFZ0JXVkthNVdsSFhQSGs3MG1NNjVHLWktbGstWi11SzdRcGNabF83VUF4MzhWNjZfdDJGZUl5QzAzQg?oc=5"
-    }
-   ]
-  },
-  {
    "t": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival",
    "u": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
    "d": "2026-11-29T05:00:11+00:00",
@@ -147,27 +120,31 @@
    "also": []
   },
   {
-   "t": "¿Por qué hay dudas sobre la IA en los mercados?Esto ve un gigante de la gestión de fondos",
-   "u": "https://www.bloomberglinea.com/mercados/por-que-hay-dudas-sobre-la-ia-en-los-mercadosesto-ve-un-gigante-de-la-gestion-de-fondos/",
-   "d": "2026-11-29T08:00:00+00:00",
-   "s": "La caída de las acciones vinculadas a la IA se extendió a otros sectores y alimentó las dudas sobre la rentabilidad de las inversiones.",
-   "f": "Bloomberg Línea",
+   "t": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial",
+   "u": "https://lacamara.pe/google-cloud-summit-peru-nuevas-soluciones-de-ia-buscan-acelerar-la-transformacion-empresarial-ccl-asociados/",
+   "d": "2026-11-27T20:44:46+00:00",
+   "s": "Google Cloud celebró la segunda edición del Google Cloud Summit en Perú, el evento más importante de la compañía en el país sobre tecnología en la nube e inteligencia artificial. Ante líderes empresariales y tomadores de decisiones, la compañía presentó sus más recientes innovaciones, orientadas a acelerar la llegada…",
+   "f": "Cámara de Comercio de Lima",
    "axes": [
     "empresas",
     "latam"
    ],
-   "region": "LATAM",
-   "type": "noticia",
+   "region": "PE",
+   "type": "caso",
    "areas": [
-    "Finanzas",
-    "Administración"
+    "Tecnología"
    ],
-   "id": "293932774782",
-   "src": "bloomberglinea",
+   "id": "da2cb28db0e1",
+   "src": "camara-lima",
    "tier": 2,
-   "trust": "Prensa de negocios",
-   "score": 6.91,
-   "also": []
+   "trust": "Gremio empresarial",
+   "score": 7.02,
+   "also": [
+    {
+     "f": "Conectados | El Magazine de los Socios CCL",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONV9IX3ZXV2F5NWs2ZDVKMGVnXzQ2MWs4blYzN0RxQXh4a2xCR3d2QVZucmhvUUY0UUNPaW5TS1NmMkdObzFFWFpqWG9lWUVteDVRc2ZsRjRtdl91VjZoWE9BTmY0WlZrQU5tQkx0cTlnb3l0UlRHclB1em51VjJzbEFxVldnZkZ1OHN2NTNFZ0JXVkthNVdsSFhQSGs3MG1NNjVHLWktbGstWi11SzdRcGNabF83VUF4MzhWNjZfdDJGZUl5QzAzQg?oc=5"
+    }
+   ]
   },
   {
    "t": "David Polak (Capital Group): “El gran riesgo para los mercados no es la IA sino una subida de impuestos”",
@@ -193,23 +170,26 @@
    "also": []
   },
   {
-   "t": "Commission seeks feedback on draft template for the fundamental rights impact assessment under the AI Act",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUGNrNTV6cGVzWXNyckJfa3FucGp6M2VSaXVLYWdQSGxrcjFkYXhsajNRUWItMmpwQTNWWEFXYXMwVHFleklQMHF1VmwxUUlrSG5UUDlUMW5DU3hILUh3aUIxUG5IMndSdjFjdE1HMjdjM3RKVzRVSnJZOURwOVV1WjRyNTcxZi03ZW9rbXVRelpIOVZIajE1TERQRXlNa0gtLUR0M2x1R1VTY2FnTEFlejR4WVMzQXdXMXh3MTVfOHBjZHVKMlNCUTJIUWs0MkhtbFE?oc=5",
-   "d": "2026-11-16T08:00:00+00:00",
-   "s": "",
-   "f": "Shaping Europe’s digital future",
+   "t": "¿Por qué hay dudas sobre la IA en los mercados? Esto ve un gigante de la gestión de fondos",
+   "u": "https://www.bloomberglinea.com/mercados/por-que-hay-dudas-sobre-la-ia-en-los-mercadosesto-ve-un-gigante-de-la-gestion-de-fondos/",
+   "d": "2026-11-29T08:00:00+00:00",
+   "s": "La caída de las acciones vinculadas a la IA se extendió a otros sectores y alimentó las dudas sobre la rentabilidad de las inversiones.",
+   "f": "Bloomberg Línea",
    "axes": [
-    "regulacion",
-    "gobierno"
+    "empresas",
+    "latam"
    ],
-   "region": "INT",
-   "type": "norma",
-   "areas": [],
-   "id": "0214f68334ac",
-   "src": "eu-ai-act",
-   "tier": 3,
-   "trust": "Oficial",
-   "score": 6.8,
+   "region": "LATAM",
+   "type": "noticia",
+   "areas": [
+    "Finanzas",
+    "Administración"
+   ],
+   "id": "293932774782",
+   "src": "bloomberglinea",
+   "tier": 2,
+   "trust": "Prensa de negocios",
+   "score": 6.9,
    "also": []
   },
   {
@@ -270,7 +250,7 @@
    "id": "0d66f005616b",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Especializada",
    "score": 6.53,
    "also": []
   },
@@ -361,27 +341,6 @@
    "also": []
   },
   {
-   "t": "Informe UNESCO-UCL: los modelos de IA se alejan de los hechos científicos sobre el clima si el usuario los cuestiona",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcVBOY2pzS24yMWRoM0RaMk1INGdUSTFfY3ozRWFveWtkVmVBSTNzZ0dOVU1KS2xPRENoM3FMUnNpTTdHNnVrYlRXd2FiVjNGOGZRX1RueTVqZElLZ0s3Y1p5cHBoNnNDbVNDRGVLRVhLQ21kSFJlQjZWUEVMRkdnMDdKYk1RaEZHUzh5OEtoakVLM1VOZFlzeEU1Z0p6Q0hmdlNNRkt4azE0cXg1UDhKOWVZeWVlem9CNHd2bVQxU3laSjJvRWZ3?oc=5",
-   "d": "2026-11-18T08:00:00+00:00",
-   "s": "",
-   "f": "UNESCO",
-   "axes": [
-    "empresas"
-   ],
-   "region": "INT",
-   "type": "estudio",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "b530099b91e6",
-   "src": "unesco-ia",
-   "tier": 3,
-   "trust": "Organismo internacional",
-   "score": 6.2,
-   "also": []
-  },
-  {
    "t": "Los chips Blackwell de Nvidia no deberían estar en China, pero han aparecido en un centro de datos de Shanghái vinculado a Alice Huang",
    "u": "https://www.xataka.com/empresas-y-economia/chips-blackwell-nvidia-aparecen-centro-datos-shanghai-vinculado-a-alice-huang",
    "d": "2026-11-27T16:18:00+00:00",
@@ -443,29 +402,6 @@
    "also": []
   },
   {
-   "t": "Perú avanza en soberanía de datos, pero solo el 5% de sus empresas integra la IA a procesos clave, según Tivit",
-   "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOLW5qUGk2OGtGdXJYWlZlVmNSZzZMdDNwVWpGZ0s4UEZLSHJ3VlV6alZfNklNTXZYNjdST3FNRXdoOVppajRFT0RrNmM5LXN0eFNqZnBMYzNJVEo4Tll6UGktNnFIb2dhV3lkVUkzWFRLNG1VTndUc0gyMm5FX2phNTBrOVhLbV9ybGdNMmF0b2E2MXRiZGV1b2NmbzZlN083SGYwa19FN29sZEYtdlRiU2tFbjBTZmxZNkV0ajJoaHVZQ0g0Wm1vY0otWTZTQkJaMk9jUFNHektldEZzZTJlQnAtU2RzWUEwNlQzdFBiLURXVjQwTFE?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "Forbes Perú",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "estudio",
-   "areas": [
-    "Administración",
-    "Tecnología"
-   ],
-   "id": "2bb4d858d8b5",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 5.9,
-   "also": []
-  },
-  {
    "t": "Ciberataques: ¿quién asume las pérdidas económicas de las empresas?",
    "u": "https://gestion.pe/economia/empresas/ciberataques-quien-asume-las-perdidas-economicas-de-las-empresas-noticia/",
    "d": "2026-11-28T02:05:18+00:00",
@@ -483,7 +419,7 @@
    "src": "gestion-economia",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.88,
+   "score": 5.87,
    "also": []
   },
   {
@@ -509,27 +445,6 @@
    "also": []
   },
   {
-   "t": "Claro Empresas y Cisco presentan soluciones para proteger negocios frente a riesgos de IA",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNU9JQkdfWndwclZ2UDB3SjN2RjlMZnBTd0NoTmZIS3dVYVFwMWJjaC1GaVNoTnFUTEZpWEJ2Tk5qXzBaNWZXY1hKY0RET0F3bk5iS21naEVYUDBXSWR2c1phWHRHZXgwaFIyM0tzVzUwUl9XXzdNNE5mZjF4VEFVYjhuRWt6WGt2U25MdGJLdXlsYm80QTBvOXBCMzBPbTZGSUU1Vm5oNVBTMTZzSkJXR2UwSVBPSm5tdE9weDF3?oc=5",
-   "d": "2026-11-27T16:25:03+00:00",
-   "s": "",
-   "f": "Serperuano",
-   "axes": [
-    "empresas",
-    "gobierno",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "caso",
-   "areas": [],
-   "id": "e68e200b803c",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 5.61,
-   "also": []
-  },
-  {
    "t": "Regulación de IA basada en riesgo es insuficiente: estudio",
    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0pIelNYX3F5SzduVEplcnphRmZ4LWo2Mnp5S0NER0FmdVkzaEVYR2JhUXFCQ2VKTjdWMHUxTi1ySlEteDRxLTlYa1ZucThiZnN1Z3hqWGVUNURFQVBOQW94cC10dUFseXMyQXh2WWJxMHptQXFQQjRLUGhsS3A5QVp4TFQyM0NJamoxSUFTaG5fYnZjVUg0MGlEZmpsclBOa280a3lpVHZmQkxITDlNaXB5eDZUdw?oc=5",
    "d": "2026-11-23T11:36:06+00:00",
@@ -548,7 +463,28 @@
    "id": "8f23efd3f379",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
+   "score": 5.6,
+   "also": []
+  },
+  {
+   "t": "Claro Empresas y Cisco presentan soluciones para proteger negocios frente a riesgos de IA",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNU9JQkdfWndwclZ2UDB3SjN2RjlMZnBTd0NoTmZIS3dVYVFwMWJjaC1GaVNoTnFUTEZpWEJ2Tk5qXzBaNWZXY1hKY0RET0F3bk5iS21naEVYUDBXSWR2c1phWHRHZXgwaFIyM0tzVzUwUl9XXzdNNE5mZjF4VEFVYjhuRWt6WGt2U25MdGJLdXlsYm80QTBvOXBCMzBPbTZGSUU1Vm5oNVBTMTZzSkJXR2UwSVBPSm5tdE9weDF3?oc=5",
+   "d": "2026-11-27T16:25:03+00:00",
+   "s": "",
+   "f": "Serperuano",
+   "axes": [
+    "empresas",
+    "gobierno",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "caso",
+   "areas": [],
+   "id": "e68e200b803c",
+   "src": "peru-ia-general",
+   "tier": 1,
+   "trust": "Prensa",
    "score": 5.6,
    "also": []
   },
@@ -574,6 +510,32 @@
    "also": []
   },
   {
+   "t": "Japón prepara multas para las empresas de IA, incluidas las extranjeras, que ignoren las órdenes del Gobierno",
+   "u": "https://www.infobae.com/tecno/2026/11/28/japon-prepara-multas-para-las-empresas-de-ia-incluidas-las-extranjeras-que-ignoren-las-ordenes-del-gobierno/",
+   "d": "2026-11-28T11:27:34+00:00",
+   "s": "El borrador exige bloquear respuestas que ayuden a ciberataques y avisar de daños graves; el tope de unos USD 627.000 figura en la prensa, no en el texto oficial",
+   "f": "Infobae Tecno",
+   "axes": [
+    "regulacion",
+    "gobierno",
+    "empresas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "84249b92df08",
+   "src": "infobae-tec",
+   "tier": 1,
+   "trust": "Prensa general",
+   "score": 5.53,
+   "also": [
+    {
+     "f": "Infobae",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM2hMUVY4aHBIdzVZalc5SmZwTnBTRXJfblVaYldWTnlOd3VHdUVKdUdOS1lQZGpfZHoyTUNaUW1tU1VaMWQ2TldLQXBvQ3NocHowTGZuVDRlMWE1QWJfd2ZvYWFYN3Y1RXh3YlJXa19RNV9fTElYYS1yZTE5a0lSbFZkZUp1WGlPM0ZyUFFEZVJIT1hRaE1nWThOREZKS2drWGlHNXZsNklsN05Jb1owWXEzUkZFaHRBSW5qQkVMZWoycFVCRk54LVp4c1RGRmgyYXQwQkJKUk5Qbmhya00tNHJha9IB_gFBVV95cUxPMmI5RktQYU4xUTlMV084Mkhydm1fcUpnMmpuTnV6ZXdfcHJiOUlDREFTTXdsWWowRlF3b01ETFQyaVQydXJNVHBiSnY1WjJjUlpnNDhVamtFWVVNbnBlcUZGTmQ2N0xOMlU3eFdoTk1vOUlZOTRnbTdQTFdwNXdsenU4QjZLYVBycFdfNjFDQVEtLXRjRllxNExlYVh4aHNyaFp0Z2FoQy01a21iRW52R0hHVElGU1Q4WHFBOVkzU08zWFRoTWNUNjliRVBuamN6R0pYX0pQTUNBdmd2MkZsNHJ0LV9GTDBkMGo3ckZoZlc0YWo0R3BvS3Bta3Ixdw?oc=5"
+    }
+   ]
+  },
+  {
    "t": "Inteligencia artificial en las empresas: ¿Basta su implementación para mejorar la productividad?",
    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSTV1Y1hlSTVvbFpmTndKaUgtNXFNX1BtcmNRYm0tQ2FxVkNRdGp5MUVBc2ItX1ZiWngzQ0F4QUx4N1R4WXd4QjhXUVhYZk5TcHljVndXbGRwVjVJNnIyZXlrR0NzVnhNdThzdTJ4S3lzZHByRkpoY0JiSV94MW1OSVRvUS1ZVFoyTGZ2ZlN4VUxVRXVsQ0VSRFFkU2d5NkRUVlIzX2loT2RMWVRJdWROVW1MX2hvWm03YmdQT2hBU1VUS0xfRnVMVk9pLWFSQzAtRUV0YkhRY0RJQdIB7gFBVV95cUxQZTBkendLcEZIUVFKQ2MwRHhGcWs2dndsQVlIc0xjdTJ0VlRxaGZCeFBzVkhlZVhlMWNkMVNYY2oyOFgzajFpZWNtTzBiTExlMHBPc0QxRGN4dVhVLTU3T0hXVi04eUNaMGFEak9YOXBQYW1tYUwxZWY2TXR1YTVicHFndGtyNENoZUNrN1FfaGtaRWppaEdLN2FXQ3BzLWE5QlBVam9WVUhZWmJPR2NEbkhKRXNMcHBpUTAyaEtrMEFzTzVhbWw1WmQ0ZGJ2VUM0S1dNMUZObEpFY0pKRWFXODZoV0w4MlVlUGtSclJn?oc=5",
    "d": "2026-11-27T16:41:15+00:00",
@@ -591,7 +553,7 @@
    "id": "4d4ee0b3837c",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 5.51,
    "also": []
   },
@@ -616,47 +578,6 @@
    "also": []
   },
   {
-   "t": "Anthropic debutó en la bolsa con un alza de 34% y una oferta récord de US$81,000 millones",
-   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ1MwYzJ2SF9YSkluZ1I4ejduU0UxXy11dFBTVFR5cW5uTW0yT2d6ZDRHaHZ2MjlfSENVRlNqV0xzMDBCYzE0UXFjMF9WNzZHcHdERDVFWHFHS2dVZHpZcnhnMjFqNlo0bGxhUEJTaGNkMWtvdEpPRmVXaFRwMUFITHFvaFdoQ0tmN1VkS1QxRkFVdjJvdTNZNlFVRHY5VG5iVWx6MlNGYU9mY21fTmJaTEtzMy1XYXRYQXRhdUpNTE9UcHpwZERyVE9MWXIxX1YwZGlHMzFHcWhLRFNJbVBWdDQ3Zkw4R0VuOG5v?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "Semana Económica",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "estudio",
-   "areas": [],
-   "id": "89120fb6d33d",
-   "src": "semanaeconomica-ia",
-   "tier": 2,
-   "trust": "Prensa de negocios",
-   "score": 5.5,
-   "also": []
-  },
-  {
-   "t": "IA sin control en las oficinas: 61% de trabajadores la usa y solo 10% de empresas la regula",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOejg2VXNEU256Nk9CeU1mVWFjdFNFMzRmQmUzYmdkcVMzTTJjdGRqQTBNT25QWGQyMTZWQkFsempxc04tWG9jVVp4eVlFMVhfR1Y5QUEzWkJ1REd0bDEzT1dQaXZycWpvaFlXejlZTHNlRFUzU29pbTI1NjN4Z1RMQTlqbjJoM0ZrczVDYVQyd1p3TGRZRTVMZ29CNHVRN2pQT3N4bXdNTXNIcnVjck94ZGQ2em9lbXFxaVRqSERsUU9SZlhBcTl5QjBiUDJtNXRFQm5JODA2NW85b1U3eHlZNlNzR2c2TngxYUU1eTJyekczdG5zZGtrdUJIc3MybFFZ?oc=5",
-   "d": "2026-11-20T08:00:00+00:00",
-   "s": "",
-   "f": "La República",
-   "axes": [
-    "empresas",
-    "regulacion",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "estudio",
-   "areas": [],
-   "id": "6c52231f6aed",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 5.5,
-   "also": []
-  },
-  {
    "t": "Japan's JERA enters talks with Anthropic, Meta to build data centres, Nikkei reports",
    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZTV4V1Uwcm12UjRESWc2c1RLT0lrS2p3d29wSW1SRWRDLUJySUV4eG9ZMW4zd3g0OEtCdkw5RkJkVUVVZFdUdDZmcGZXb0hEQVpTSE1XVHpOdzB3UnZVWVVYZUw5dHJuNkZkU2NKYlBtSXUyVnlWTEtxaUxEMmNPN2l3SWVpV1lOaUs5amZLU0VKZ0NOeHV4ajdlYzNRajExcWpyR01ORTFoaVpfWU5ablZnZWVsNVM3SHpKVF84cmdCUXU5a3NoUUFYRHU5dw?oc=5",
    "d": "2026-11-26T22:13:00+00:00",
@@ -675,6 +596,26 @@
    "tier": 2,
    "trust": "Agencia internacional",
    "score": 5.5,
+   "also": []
+  },
+  {
+   "t": "Los usuarios apenas distinguen las publicaciones políticas creadas por IA de las escritas por humanos",
+   "u": "https://elcomercio.pe/tecnologia/actualidad/los-usuarios-apenas-distinguen-las-publicaciones-politicas-creadas-por-ia-de-las-escritas-por-humanos-noticia/",
+   "d": "2026-11-28T23:33:00+00:00",
+   "s": "La IA generativa puede producir masivamente mensajes políticos que se asemejan a la sintaxis, el tono y el estilo afectivo humanos.",
+   "f": "El Comercio Tecnología",
+   "axes": [
+    "gobierno",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "id": "722a6f08e4aa",
+   "src": "elcomercio-tec",
+   "tier": 2,
+   "trust": "Prensa general",
+   "score": 5.47,
    "also": []
   },
   {
@@ -697,26 +638,6 @@
    "id": "dba879e1dfb4",
    "src": "infobae-tec",
    "tier": 1,
-   "trust": "Prensa general",
-   "score": 5.48,
-   "also": []
-  },
-  {
-   "t": "Los usuarios apenas distinguen las publicaciones políticas creadas por IA de las escritas por humanos",
-   "u": "https://elcomercio.pe/tecnologia/actualidad/los-usuarios-apenas-distinguen-las-publicaciones-politicas-creadas-por-ia-de-las-escritas-por-humanos-noticia/",
-   "d": "2026-11-28T23:33:00+00:00",
-   "s": "La IA generativa puede producir masivamente mensajes políticos que se asemejan a la sintaxis, el tono y el estilo afectivo humanos.",
-   "f": "El Comercio Tecnología",
-   "axes": [
-    "gobierno",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "722a6f08e4aa",
-   "src": "elcomercio-tec",
-   "tier": 2,
    "trust": "Prensa general",
    "score": 5.47,
    "also": []
@@ -802,27 +723,7 @@
    "id": "30330cd71e9c",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
-   "score": 5.3,
-   "also": []
-  },
-  {
-   "t": "Gartner Says Weak AI Governance Will Lead to Business-Critical Service Disruptions for 40% of I&O Organizations by 2028",
-   "u": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNVWtheXBWQ29td0JxUU9ySEJyTVpKdE5PUVdCZjN6b19SZWtnMnUyQUZGVXh5bDF2czEycnlaWDVyX2pJU05hRUdFSnZQM1BucnJmV0FsazJMUVFuZlVFck5DQ2R0UnNuX20yLXVfWENVRTlKQWlrQVNoZmJ2QWVzcGo3OXh5THBacDRjU3l2VXFGaGNnYnBvb1ptU2I2c1RYaFhQYXpFRUlfaWZUYzZaRUVTelEtcHU4MGVkZDdSeFFoVFlaQXFxNGE0ZTJLT1R6UExEZUYwRFMyQzFTRjZoSlY1Q3FYMERubGREWnFuTEM3MDRHVkRuek1Ta2tweVhPR3lPRVRQOUttbUU3SmozbjZwN1A4UVZ6bGN1bEl1cjVZbWY2ajJSZ2kwTXJKek9uQ0J1YWo1empjS2RnNDNFejQ1Rjg3T2hjLUZHcjRXMA?oc=5",
-   "d": "2026-11-16T08:00:00+00:00",
-   "s": "",
-   "f": "Gartner",
-   "axes": [
-    "empresas",
-    "gobierno"
-   ],
-   "region": "INT",
-   "type": "estudio",
-   "areas": [],
-   "id": "d108d3d01ba3",
-   "src": "gartner-ai",
-   "tier": 2,
-   "trust": "Análisis",
+   "trust": "Prensa",
    "score": 5.3,
    "also": []
   },
@@ -844,50 +745,6 @@
    "tier": 2,
    "trust": "Prensa general",
    "score": 5.21,
-   "also": []
-  },
-  {
-   "t": "El 94% de las empresas medianas y grandes en Perú ya utiliza IA en sus procesos de negocio",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUTdLSGdrcVhlVUFlNlFaSElqMi1PajRNVDN1bUlDajE5T25IYmR1VU8tWGtLZWFvU1pxdFhOYW9jNGkxbUtJSE1ZWjFPaUtHamhmNy1qcmZ1MlRHMXlXd3NwN0hzQjBtVWJ0LS1xWktycm55OFc1NDlRQXp4RWhlOHJXbVJEOU02dTkxUjd0WDNMaTJxdjdieEs4Vld0VzlxUHF2MXM4QmIwNkRiOEhmX1UxTXVUbzFvbnBOQg?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "Gan@Más",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "estudio",
-   "areas": [
-    "Administración"
-   ],
-   "id": "f20321247e64",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 5.2,
-   "also": []
-  },
-  {
-   "t": "Inteligencia artificial: seis recomendaciones para proteger los datos de las empresas",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONHlXbEx3T1hwY0N6Mk9wb1lFT0p6d1pHXzVtTngtcHhsX09CeFZOYXlVb2VRcG00b1pDVWZLVURwZHNjdmJMdDBGT2lBcTJPQXpPRXVIVWVwdGFOQzZmOGdhbFJfVmJjVDNEanduRTRaX1BzWlJtX2htMGFpVzVQbzZ3NklFQWw1MW55N2U4aUs3QkNjTlJiUGlHaTVVdnNLSkZUaS1yU2xHNW8yVnM2ZjB0TG44c0ZDUTBPZTRXam4wMllhNmhz0gHbAUFVX3lxTFBDai1oZ3Q1M3NSY0k4dTZwZVRVaU9VVGRYb2JLcUY0bTVjMVplc0ZpcXhMX0FsUnFZLWpCN0M5NjdWSC1XU29mdmI1SUlCaGxnVy1SRlZHdVlPWmUtS2U4bmpXVU9ET1ZSTHRjQ1RUT2tRYmVYc0VmZzU4RnU4bEFGWTdubk11ejhqTnJHNU40V1Fhbm9OMWVOZmtkbzV4bUN0S1BDOEFfYkJIUmxNVWRkNGF4c2k3X0hHLW1JX2d1cnRIak1FMmNMU2p6WlZ1T2tkNmtjTGRiTUI4UQ?oc=5",
-   "d": "2026-11-19T16:26:48+00:00",
-   "s": "",
-   "f": "Diario Correo",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "estudio",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "37611f3818d7",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 5.2,
    "also": []
   },
   {
@@ -932,7 +789,7 @@
    "src": "gobpe-ia",
    "tier": 2,
    "trust": "Oficial",
-   "score": 5.19,
+   "score": 5.18,
    "also": []
   },
   {
@@ -954,51 +811,8 @@
    "id": "3c765d33c4c4",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 5.17,
-   "also": []
-  },
-  {
-   "t": "Japón prepara multas para las empresas de IA, incluidas las extranjeras, que ignoren las órdenes del Gobierno",
-   "u": "https://www.infobae.com/tecno/2026/11/28/japon-prepara-multas-para-las-empresas-de-ia-incluidas-las-extranjeras-que-ignoren-las-ordenes-del-gobierno/",
-   "d": "2026-11-28T11:27:34+00:00",
-   "s": "El borrador exige bloquear respuestas que ayuden a ciberataques y avisar de daños graves; el tope de unos USD 627.000 figura en la prensa, no en el texto oficial",
-   "f": "Infobae Tecno",
-   "axes": [
-    "regulacion",
-    "gobierno",
-    "empresas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "84249b92df08",
-   "src": "infobae-tec",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 5.14,
-   "also": []
-  },
-  {
-   "t": "GM integra asistencia con IA a través de Gemini en sus vehículos",
-   "u": "https://dplnews.com/gm-integrara-asistencia-ia-gemini-vehiculos/",
-   "d": "2026-11-27T16:02:00+00:00",
-   "s": "Google Gemini llega a México como asistente de IA en vehículos Chevrolet, Buick, GMC y Cadillac modelo 2023 en adelante, en una apuesta de GM por la movilidad inteligente.",
-   "f": "DPL News",
-   "axes": [
-    "herramientas",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "caso",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "94c907c8711f",
-   "src": "dplnews",
-   "tier": 2,
-   "trust": "Especializada",
-   "score": 5.1,
    "also": []
   },
   {
@@ -1030,31 +844,26 @@
    ]
   },
   {
-   "t": "PODER JUDICIAL CAPACITA A PERIODISTAS PARA INFORMAR CON RIGOR SOBRE PROCESOS PENALES EN ERA DE LA IA",
-   "u": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNMW80RjEzX29NQmhNU2FqZnQ2R1hmY1FfUjlHMXEwN3hpeWhPbjhiNDlzLU5LclpjOXA5dTFpMDJYRXV3MVA3QnpUUm9HVHhPZDRSSG9OWXNYUmlXNFY3VTFnZ2xRd25RX1ZzX3NtNnA2QlZWa2dxNVVGeXFERGRueTAxVWJpaWRsMXlJSk9TaXB4aTJYMjVBNmp5TmRVcGRWNFlIRHpVV0pPb0lJQWpUcy0wanZrSGpPR1AwM05GdllhcGpFejFndjlKZ01fWlE2OEJrdTZoWWhOSUJETWludDM2UDVXM1g4Tjd2ZWRRNkdSeDhTbm9YaFg3SFphWVY3U3lOQ1JFdGhfdXNVZW9RcmdIRVRXdkpyMmdFLVlxSTJuM0doTDlSSkR3Q0FfQUk3NGtBZzFxcGdWaldXcGFlTVdaamR6ZVdCNEpoeFZNUlRSRmVjZHZscg?oc=5",
-   "d": "2026-11-19T14:39:45+00:00",
-   "s": "",
-   "f": "Plataforma del Estado Peruano — gob.pe",
+   "t": "GM integra asistencia con IA a través de Gemini en sus vehículos",
+   "u": "https://dplnews.com/gm-integrara-asistencia-ia-gemini-vehiculos/",
+   "d": "2026-11-27T16:02:00+00:00",
+   "s": "Google Gemini llega a México como asistente de IA en vehículos Chevrolet, Buick, GMC y Cadillac modelo 2023 en adelante, en una apuesta de GM por la movilidad inteligente.",
+   "f": "DPL News",
    "axes": [
-    "regulacion",
+    "herramientas",
     "latam"
    ],
-   "region": "PE",
-   "type": "noticia",
+   "region": "LATAM",
+   "type": "caso",
    "areas": [
-    "Administración"
+    "Tecnología"
    ],
-   "id": "0165b23bd6a9",
-   "src": "gobpe-ia",
+   "id": "94c907c8711f",
+   "src": "dplnews",
    "tier": 2,
-   "trust": "Oficial",
-   "score": 5.1,
-   "also": [
-    {
-     "f": "Plataforma del Estado Peruano",
-     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaFN1RmNjX0V4ZVZ2RW9HMXp5X0gzbzhwWFlBMFdtbE5yX3M5ai1rVWJUeE5pcUlPdTlUb3l6T2k0X2dHZ1Q5dHJKVmtqaFJZQ2Q0S2dyLTFGT1dQTWFXTmN5MFptT3hoakNRYklDZ0FncFRiWjd2UmZ2MEI0U2ZzWHAyaW5MeDRUSmI4Q2NLZWg2UTlXVGphNnp5NkpHRElraVdoRjF0Zmh0bXJpbzVkWEN3MjFac1RCQUZ0OHJ0SEZCaEk1RGRaX1pEc3FfUEdJMVI5elpHOEpTMERQOHB5a0NkN1NmQQ?oc=5"
-    }
-   ]
+   "trust": "Especializada",
+   "score": 5.09,
+   "also": []
   },
   {
    "t": "Backlash over AI power costs threatens $67bn NextEra-Dominion deal",
@@ -1076,26 +885,6 @@
    "also": []
   },
   {
-   "t": "Suplemento Jurídica: Inteligencia artificial en la justicia: ¿qué tareas puede realizar y cuáles corresponden",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWDljWUdnRU5lZTVlcmIzU3N0MXlxcGFDdmpOeWVJaEVveGt5aWN2SnRsLThYTklUSlhpVVlVSFhfVFoxTG9Ma21tLW9ENk91LThqcEpNOWwyTjJCcjVhalMyN3dUSWFsak1GMnNaYmdVVlg1X19jT1kxMzVmWFE3N0kzYVRfdElreUZhcXRzYzl4WmNVUlM2Tk03cmo3NE1hU0VFLXM2THVIOFlYVDFnYkFTWDJoMUNQc29rYTQ5UWF0N1U1QldiYVlpOUlSb011bzFCd2pkaUI0SkdxMVp3?oc=5",
-   "d": "2026-11-17T08:00:00+00:00",
-   "s": "",
-   "f": "El Peruano",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "b34ef97cc5db",
-   "src": "elperuano-ia",
-   "tier": 3,
-   "trust": "Oficial",
-   "score": 5.0,
-   "also": []
-  },
-  {
    "t": "Ocho de cada diez empresas ya usan IA y enfrentan nuevos riesgos",
    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUVuaTJKSzBhSW5TVlJ4VGdKWko1U3RTVzJLWlJKRUV2UEhNallEajFhYkVVaUZyNjZKdnc4R2VBdlp0YzE2V1hrck9BZnRsaFM5TWc2eTY5allPQ1FHeUJkNHZDUl9vSWl4WjNGU05TQmk1QzY1UTE3Z1hqVjVSQ3ctQVM3ZzZhTW04bE5rNGFlZmpOOXZZUjYxeVJiaTh6ckZkNnJMVQ?oc=5",
    "d": "2026-11-28T05:04:10+00:00",
@@ -1112,7 +901,7 @@
    "id": "97f4aa4edd39",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 4.96,
    "also": []
   },
@@ -1176,9 +965,36 @@
    "id": "09a5e6f5142f",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 4.82,
    "also": []
+  },
+  {
+   "t": "Los centros de datos irrumpen en la campaña electoral española: qué proponen los partidos sobre IA y redes sociales",
+   "u": "https://es.wired.com/articulos/elecciones-espana-centros-datos-inteligencia-artificial-redes-sociales",
+   "d": "2026-11-28T00:12:32+00:00",
+   "s": "Los centros de datos irrumpen en el debate electoral español, mientras los partidos exhiben sus diferencias sobre la regulación de la inteligencia artificial y las redes sociales.",
+   "f": "Wired en español",
+   "axes": [
+    "regulacion"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [
+    "Legal",
+    "Tecnología"
+   ],
+   "id": "1d94efd975ee",
+   "src": "wired-es",
+   "tier": 1,
+   "trust": "Especializada",
+   "score": 4.82,
+   "also": [
+    {
+     "f": "WIRED",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXpHWlhxa19qVG5ELUlWWDJZc3NYOXNZN1Z5MHVGMm5adkhQYlZoMU1hN3VIU1FEbjM2UERFMUtudklQbjFJTkw4SzB4S2tFalJYdGcyR3F6YVNVQlBydTl3eU1aRUtpSTkwT3c4a0xkLUdqbDQ0V2RObktudDhIV1UySnZxQ2wzamU5TkFWUWRUR253WEk3MjltUXdwWndyYnVN?oc=5"
+    }
+   ]
   },
   {
    "t": "CADE 2026: Víctor Laguna revela que solo el 33% de empresas peruanas ha implementado IA",
@@ -1196,30 +1012,8 @@
    "id": "48f539ac4f2c",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 4.74,
-   "also": []
-  },
-  {
-   "t": "Perú y Suecia exploran oportunidades de trabajo conjunto en investigación, innovación e inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRExQVm8tZWJDaG1kSWhDSXk5UlJTSGUyeHlEZkZEX2xZWGoxaUtOMm43U3FFYVNjS0g3Qk1UUFFxTGZLN1hlVXhKaDRISG9RSmd2bktCeUMzcFZfY0ZJV3JINHR1MmU2V3RpV2J5aTlNMG1rTFN5TXl6MzF6c1JqLWNfMGVaV1FVdzR2dk52THNXTTRzaHhpTDhreDdWcTB3NnF1U3BfcTdnbWhVLV83em5EcFpiS2tGcmpKTkNhdUMxLVo1cnZVdlItbU1kd2RGakR0NTBhZUJlbUE3eWJNTVVOLTFWVFZ6akc5TVUyQVJteWpWREE?oc=5",
-   "d": "2026-11-17T20:42:07+00:00",
-   "s": "",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [
-    "Administración"
-   ],
-   "id": "113ca7255aff",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 4.7,
    "also": []
   },
   {
@@ -1240,28 +1034,7 @@
    "id": "c20b5752cce3",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
-   "score": 4.7,
-   "also": []
-  },
-  {
-   "t": "French ECM software publisher with embedded AI seeks integrators and resellers in Benelux and Switzerland to build a certified practice on its platform | Enterprise Europe Network",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON3B3UjZNTEdiRVo5Wi1BamV5b2t5MHh6dGlBamwzNlktamJKcjVPSnJpaEVlYUtubXIyNmdzMFY0VGc2WEU4QVRQZ3B6SEpNZkhaTGlzck42NmFWbm51NVlxb04tSjZ1WHdZYnRDdVB2LV8zQ3dNUWVINjhaY3Z0bzJsSjFTejdTbG4wTTZMSHVJOHhIVXc3bDJUOVFpcUxENmJZYW5RRHNNYW1UdFhVcHdtTHVDZTFHYmR4YWJ2dlY?oc=5",
-   "d": "2026-11-20T15:36:13+00:00",
-   "s": "",
-   "f": "Enterprise Europe Network",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "caso",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "b5f5d83ceafd",
-   "src": "eu-ai-act",
-   "tier": 3,
-   "trust": "Oficial",
+   "trust": "Prensa",
    "score": 4.7,
    "also": []
   },
@@ -1326,7 +1099,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.66,
+   "score": 4.65,
    "also": []
   },
   {
@@ -1371,26 +1144,6 @@
    "also": []
   },
   {
-   "t": "La cadena de valor de la inteligencia artificial: tensiones geopolíticas y la carrera por la competitividad de América Latina y el Caribe en el mundo",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT2ZHdmpRYWhWRU1WMlZQT1NJWjRiZXFYMzhNVzNKMUgyaE00dmZnZmZDeEkwX1lfcDRYZnNHZ0xTTHJNSGZ1bGdhV3NaUUVITzI1eWtCS0gybDJta2VfUUZHMlJpcS1ERHpxdWx1RnZUbzZsT2VYbUJTVmZEQUN4TS1ZblZ6TjcyaW1JRTB6cXMxcnlfYzRyaVJ1MkVOUTlnUWJES0Q4ZXlaYkhJQTlIbmFmaWhNLXhTS0pDS2JVZVRyQQ?oc=5",
-   "d": "2026-11-16T20:35:39+00:00",
-   "s": "",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [],
-   "id": "a5470c866bbd",
-   "src": "cepal-ia",
-   "tier": 3,
-   "trust": "Organismo internacional",
-   "score": 4.6,
-   "also": []
-  },
-  {
    "t": "The most misunderstood graph in AI just got a major update",
    "u": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
    "d": "2026-11-20T18:15:15+00:00",
@@ -1429,25 +1182,6 @@
    "also": []
   },
   {
-   "t": "¡CAJAMARCA FORTALECE LA LUCHA CONTRA LA TUBERCULOSIS! RIS CAJAMARCA RECIBE MODERNO EQUlPO DE RADIOGRAFÍA DIGITAL CON INTELIGENCIA ARTIFICIAL",
-   "u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNZWVTblFySW1Sczc4T0pOaFhXLUJsSW9fRWZBZ2llbDVLQ2JoNVh5RFlLXzE3blRUMy1TYlJES3BPTE1rRktORm1NYmZvUFh0cVZrb2tST0tjZlZsc0locGNWOHZxSldwb2NqM2Z4YjI2RFVIRXpwczR4VUlnZktxWUxsanFpY09leHd5RUpWY1RiTTBydlZQM2k0eXRDdlJ6WV84UDFOX1NnOHZnbmlEaXdEX3JrTlphNmE5bWltVkdleUd3X0Fha0lsNU9pLVJ2WlBSMUs3LVB3VUJlVER2YXFUMmtqWGQzNWU1U2RnMTZJaXQzbUEwcjJ6NE90SThSSHJienZLWXBSUmVpZnJ0NGhsQmo2NkhHVk1fbnVMckFhdkhBSWc?oc=5",
-   "d": "2026-11-18T15:57:00+00:00",
-   "s": "",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "axes": [
-    "latam"
-   ],
-   "region": "PE",
-   "type": "estudio",
-   "areas": [],
-   "id": "6769af46536b",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 4.5,
-   "also": []
-  },
-  {
    "t": "Radiografía sobre el avance de la IA en las empresas de Perú 2026: un ranking revelador",
    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjVQVGdiYVZIZkJ5VmZROHlQc3NmaXl4bkJfeXhuc0VnZXpyWHhGZ2N2UmJ3TjlDZ2pzMjhfZFdJNXNKMEZicDItTlhBZ29nM01hU3FJZW42SDk2c3BQNVAzcmxGU3U5a3FKWEZEWUhMQUF3d3dXTUJEWllSNkIxRmhJV2QxdEx5Vjk0QWwtNGRnQnFYWkE1cEFack9TSGlIci1hMWEtZzB4VkJDZXpCTDNyVEFsd3BrTTA1ZlJPdVc4SmpQSGdZ?oc=5",
    "d": "2026-11-22T13:03:00+00:00",
@@ -1463,68 +1197,7 @@
    "id": "4f8350ccf1cd",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
-   "score": 4.5,
-   "also": []
-  },
-  {
-   "t": "Ciberseguridad empresarial en la era de la IA: cuáles son y cómo prevenirlos",
-   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNi1xeWpqekZwYThTS0VOcUVBc0RsdHJiazU5aXVVTnFGTjNRYzhpR1ZOZjRXeDAxNzJtcl81TEI0U3I0RFZ3cUQ4NTVJTDlBYkJVX09sV3pBNFp3QTI0RDZiVWlWNjlJYjNnUTE1VjR0MmNMUEFucnZ6QlZjNHlGQVFvMjA1c29SQWZpWTdGbGsxUFh6RFV5ai1wUTduQ2lsU2Y1RGtfYkE0a1o4LVZGTjRLdnlITzB3TmI2dXJ2aWotaVhXNTlWQVVZMlBfckJLRW4zSFhJREV0RGNiX0RSejF4czlaOWhnX00tQ0lfTQ?oc=5",
-   "d": "2026-11-20T20:46:13+00:00",
-   "s": "",
-   "f": "La República",
-   "axes": [
-    "gobierno",
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "dc9d887cd369",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 4.5,
-   "also": []
-  },
-  {
-   "t": "Gartner Survey Finds 91% of C-Level Executives Expect AI to Perform at Least 25% of CMO Responsibilities Within Two Years",
-   "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQWVllUnV1TUhCeDVZYmF0RW5malVkcjF6cElBYl9aanA1aS02aVhqdVBhcFRGRkYzaTJ2UjgxelZZb2k4ejV6ejRSZ1dYZUROMjMwTGlKdjYtTWpDeXZXcnhqeVIycmFrZUZRaW1OT2tWM1lKTG5BSUkwQTY2dEZtWWE3aXJpVV9XaXZ1eklIV3JLeGZBQ0dQZXh0NU96dUtJVXJQeVJtSnlpMEZINi1LLXdnWFpwMHJJZHJseWd3NGRDdXU3UzJYampXRlQ1ZVVHSXQ2Sm5fay1BbTBzbEV1UlZvWGNzbXlnVjhfbTJyTXBqNVNSRGxKNEg4ZnpFZlVCeWVIWUZwc2ZqS0ttNXRyZU5aQVFxUVdCSWl5REt2VklybUE0?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "Gartner",
-   "axes": [
-    "empresas"
-   ],
-   "region": "INT",
-   "type": "estudio",
-   "areas": [],
-   "id": "735861d0489b",
-   "src": "gartner-ai",
-   "tier": 2,
-   "trust": "Análisis",
-   "score": 4.5,
-   "also": []
-  },
-  {
-   "t": "Gartner Survey Reveals 27% of Australian Employees Fear AI Will Make Their Skills Obsolete",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd09uQWxjbHZjU3RTam5OOWRBMWJBakVBckMyanBYZHFBTjV5MHZORWdOVUNRdlJPalNkUzdPQXRac0p5STVfYTRwcnFqNWJZeV9HeW81cFlfb2xBRlVCaWZ2bDFia2pPNnVGUDZyN3hnSmoyU0dpRE5ZY1F1S2UtQnR4OUpsSXJsMVo3R2FoSmhjY09JMU8wNFV2REItaXJraGhVV3htbkt1V0xfYkpJSEwxbEhScUxoeDZLUWVyYmY5V3JXTGdjQVg5TVNPXzM1UmxLbkRyQndETDZKZDhRd3RxdGMtekhsWEFaSnllQ0s?oc=5",
-   "d": "2026-11-17T08:00:00+00:00",
-   "s": "",
-   "f": "Gartner",
-   "axes": [
-    "empresas"
-   ],
-   "region": "INT",
-   "type": "estudio",
-   "areas": [],
-   "id": "bdd63f8e8003",
-   "src": "gartner-ai",
-   "tier": 2,
-   "trust": "Análisis",
+   "trust": "Prensa de negocios",
    "score": 4.5,
    "also": []
   },
@@ -1566,7 +1239,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.48,
+   "score": 4.47,
    "also": []
   },
   {
@@ -1593,28 +1266,6 @@
    "also": []
   },
   {
-   "t": "Los centros de datos irrumpen en la campaña electoral española: qué proponen los partidos sobre IA y redes sociales",
-   "u": "https://es.wired.com/articulos/elecciones-espana-centros-datos-inteligencia-artificial-redes-sociales",
-   "d": "2026-11-28T00:12:32+00:00",
-   "s": "Los centros de datos irrumpen en el debate electoral español, mientras los partidos exhiben sus diferencias sobre la regulación de la inteligencia artificial y las redes sociales.",
-   "f": "Wired en español",
-   "axes": [
-    "regulacion"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [
-    "Legal",
-    "Tecnología"
-   ],
-   "id": "1d94efd975ee",
-   "src": "wired-es",
-   "tier": 1,
-   "trust": "Especializada",
-   "score": 4.42,
-   "also": []
-  },
-  {
    "t": "Así está el mercado laboral de tecnología: una de cada seis ofertas pide IA, solo uno de cada 60 programadores la pone en su currículum",
    "u": "https://elpais.com/tecnologia/2026-11-19/asi-esta-el-mercado-laboral-de-tecnologia-una-de-cada-seis-ofertas-pide-ia-solo-uno-de-cada-60-programadores-la-pone-en-su-curriculum.html",
    "d": "2026-11-19T06:00:00+00:00",
@@ -1635,56 +1286,6 @@
    "trust": "Prensa general",
    "score": 4.4,
    "also": []
-  },
-  {
-   "t": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
-   "u": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
-   "d": "2026-11-16T12:43:00+00:00",
-   "s": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake Anonymous (not verified) Mon, 11/16/2026 - 13:43 Nearly 1,000 high-level policymakers, start-ups, industry leaders and researchers will take part in the Apply AI Summit in Brussels tomorrow. They will discuss how artificial intelligence (AI)…",
-   "f": "Comisión Europea, estrategia digital",
-   "axes": [
-    "empresas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "9fa1e5930808",
-   "src": "eu-digital",
-   "tier": 3,
-   "trust": "Oficial",
-   "score": 4.4,
-   "also": [
-    {
-     "f": "Shaping Europe’s digital future",
-     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObWFoZFR4X2o4SUJNLU50OGtzSVRldEUyQURySlJaZ2d4MGpHT18zVE50aXYwMndEZkYzVFBCazZkTHkxZzl4RDRYbktHTmY4MDI5Z0ptTF8yeVBnRzEtcVhLRDdud0h2d29ubHhvMG43WjVDcjNnWVNFZEdWZTNHZGFlMm8zLVlBR29iSHB1aEsxWjVKQ2VmRlRrMTJaM18yRlZvdWtoX3E3aXZEamZydUVMSURMdHl2?oc=5"
-    }
-   ]
-  },
-  {
-   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
-   "d": "2026-11-26T18:03:03+00:00",
-   "s": "",
-   "f": "RPP Noticias",
-   "axes": [
-    "gobierno",
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "6fb613ae845f",
-   "src": "rpp-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 4.39,
-   "also": [
-    {
-     "f": "geniostv.pe",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemN1Ui0xM1JwMHRUS0k2UTZkbzBfdGhPS0JMSElXOHlxendXLXIyZE9fR3d2MkxSc0h3YV84UWlPTDdyY2l2MDFTSjNjT2dNTkl5LUJxRDYzQkJfRGJoOFozTnNjTGtTNXlYd3JnaDVwQnQ0WWlqY0NZV0pDbUtMSlpsTlVyOVM1WExOelJuX0hTVGpQemdoOFdpWW9QVU5NVWRRV1luZ1FHTEVxRVJDRDYwT0Zsank0ZHNzWDVRajV0cjA?oc=5"
-    }
-   ]
   },
   {
    "t": "Delaware’s dangerous plan for autonomous AI companies",
@@ -1724,7 +1325,7 @@
    "id": "8eb401e60da1",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 4.38,
    "also": []
   },
@@ -1768,73 +1369,6 @@
    "also": []
   },
   {
-   "t": "AI Readiness: el acceso a los datos estadísticos en la era de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDhFc2RoZkNVdmhtWjNTMGZZV0pzVlQzTm9NallQT0o3V3B0NkVSQmdKY3hxYjlGUV9kZFplSERKb3hMcVc1ZldhOU5MR1cxY1Z0WkJiWW9GX3AzVEgzdFI0LWQwdERYNXhiWUVhR0ZFOFkxREN2NHNJWkV5ZjRrcUM3WXRwRmJuRm5yMmRhdk9LdHZVTmRYX05leVM3WGY1VEU2TjJYUjZuTVRqR3oxbXZLRlprYnFjQ1E?oc=5",
-   "d": "2026-11-19T14:52:43+00:00",
-   "s": "",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "axes": [
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "6cfe198d204f",
-   "src": "cepal-ia",
-   "tier": 3,
-   "trust": "Organismo internacional",
-   "score": 4.3,
-   "also": []
-  },
-  {
-   "t": "México publica controles a la compra de empresas de IA y chips por inversionistas extranjeros",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWWxiOGhZUGdZMWRZaFMzWUtXMThtOUJoam55WVUteVFZdW5VeldTcFZrRlpYbDVCakRJbGdpRkxkS2xVSElpRjQyMW1qLU92LUdlSTJqV25MVWxGVklKd2tlM2gwLTh4WDVSS012QnV0WHFKaG9yb0szVUZSQVNTUV8yaVdNbzZ4R2FNSTg0OXlfamRLTUExNzFEaEdody15QVVxLWpMZEEtWWFFcTVwRnVaSW93U01HUm1R0gHAAUFVX3lxTE5sTTJpVlg5TXZNQjV6eVlIZm96QkhDenV4YjlxRGt1NEx1Nl8tRVFuVEtOVHloLUMyRHdwd0w2TlN6VWNKbVdtN3FWWXFVSTNyd3ZKNk9ET3pHUGpreERqOElhcEhVcnlHc2l4TVFpcmdXLWdXQ2QwT05ZSFh2TUZMQndNbjM0eC0weHJLNmgwZDBBUkQyenU1cTQ5bjVBcDJiNDNUOHNCeVVqX2hjRkJGMVpUY0JQQjgtRDR6b3B5WQ?oc=5",
-   "d": "2026-11-19T17:31:00+00:00",
-   "s": "",
-   "f": "CódigoQro",
-   "axes": [
-    "empresas",
-    "herramientas",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "caso",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "5bb5528c7db8",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 4.3,
-   "also": []
-  },
-  {
-   "t": "Regulación de la inteligencia artificial: lo que cambia en Estados Unidos, Europa y México y qué significa para el inversionista",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcU5vSWNuc2F3SFh4aEc2YjNSQy11dENKRmFsVXltWlplWlpQenRramRZUXNTRTJWVlkxdGlCWXlJZWNtdGpHb2lkM1hnZ19PbDdoYVZCNDQzZHh1V3hISTB2ZmdhR2EzMFZrOWlmdFp1NFAwQWVxVlkwVHhzbHdNdzNXNDU2Z2RhNjVDZF9JU2tHeWlkUFRiTE9aSE9QeF84OXdaT194UFpsd0VGNmpHX2NMeGZ0RjI4VV9oRjNBdy11YzJhS204QTgxRFFaWjZ5dzRTVXBmSjlsMWRVUXJZTnFBU09mSlY3Sk5Sb1BaWWZKY1BwM2Q2U0psdFBNNkdDdWcydmFtR2pGRXNGRnpvQw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "Mi bolsillo",
-   "axes": [
-    "regulacion",
-    "empresas",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [
-    "Legal"
-   ],
-   "id": "76d989506b5c",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 4.3,
-   "also": []
-  },
-  {
    "t": "AI agents are coming for big business",
    "u": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
    "d": "2026-11-28T08:25:11+00:00",
@@ -1871,37 +1405,8 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.21,
+   "score": 4.2,
    "also": []
-  },
-  {
-   "t": "Estados Unidos prohibió los juguetes con IA que hablan: qué reglas rigen en Argentina",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNalBGRTNveVFneXZnS215alEwOEZmdkJxR3MwZ0w2TFN6QjBIbVZ5dW5zSWF6TE5nYXdRdnR0dGZoNXlhc2VvR05IcTJKa2EyWWtlSkUyUURTWml1X0dLWmFBQ1ExbVBaYi1Tc1dGNDdMeUxEODBHSDhpck5MY1lHVU15dkZ6M0NDNTdaem9WSzM2V3FZd2oxOVlmOGZtZUgwalNINk93cGxOYnJTX09VZllXTFBGTVFGR0pWMVdoZFZFZ2s?oc=5",
-   "d": "2026-11-27T16:29:58+00:00",
-   "s": "",
-   "f": "Radio Mitre",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [],
-   "id": "665f015ebba2",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 4.21,
-   "also": [
-    {
-     "f": "TN",
-     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS2RQcXhIUnM5OUlzanpGbE1sUE42YzY0ODBnOUdwT1pLeWxvd3BuQTE5c0NyMTNhWmc3YnFTV0t0ems4UFdCME8xSnFEa1luMG44N18waUVyZ0g4RC11MWZ0LWlwM01aT2huWFlWdmo3QXdPaTkzTUhUeTJNc3QxQ20xRnFpU24xSXBOZU1JMC1PTFRTVFc0UGFQSm1qd2hnb1FjczRsWGx3MFJyc2dCenNHVHh6d1dNamV3V3lNRXU1MnhTWDJjNTFGNUF5bG5GV3pUZl9CRE9UTV9wUmdMNkYtNjFyZnRaOVB0dVBuWjR3Z9IBhgJBVV95cUxPTnFGc2E0VlZBaW16N2lINmJpZFRMWlZYckNLUzVRN1dBaUlqQkphQlN5WEdGa1NlYkRpRlI0S0tPZlU3czZKbWp4Yi16OEpRWC03WEVJblhyaXBmX0JJTm9aSkpQbnI4TTBZOE9TNkhPTEtIS3ZQQzFGQVNXTUdpWmhsS2tqd3FEcjFLT1JhZzVZdnM4S295YkRlckRobkZjengyc1VKUm45M2pKcmt4Nmk0S3FLODFyWDAwT0trUEpBUzNRMEJoUmxZY3BvY1hBeHJNd2poYk81TUJrTy0wYzlHT3hyeW5hUzhoeTJBelYxUHJ1S2o1NU1FdDR1MC12c2tNTWR3?oc=5"
-    },
-    {
-     "f": "Diario Río Negro",
-     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMTlDNDNMM0VnQTE0OEhmT1FRbUZyMm1EeHBSTFJvaWVCVE90QXljaXB3M19HaUdvVHpJWDlsZEtLaGVMZG9mQ0sydGVjRVJId1ptUWVrTUJSNGY4c3FlSlotYWZuSEFnUlpaeUM1cmNTWEpycmRmOWlBajhRSWdrYlVudVVXZGJQQ01yMHI5b0xQX2otbTBQYmQ3MUk2aTdWOFREWncyeWVRR3Z6YjRsSnhNYlpDbnlSMUFNREJ0eEZBdVZXc2FNbDlIVEJIdmlxTFI2OXNzOV9VazQ1WEUzTDQ2WUM5cWM4Xy1OdC1maDcyc0nSAfsBQVVfeXFMTWtfdXlLbUg5UENoSTR3N19xWU14MXZSZlNURjV6X2dueDVnV2N0aG0zWHFoa2xjMWY0WHN5Z2tmRDVtQzVTdy1XVkxIRE1pZFg1SmZXNklRUVh5eUJqZW52cUNWRDRTYXBqYTNDN1FMRkViNzNmR0VncnlWMHlzZHQtN1Y1TEdCblNyZTdhSkppSjRFcXBlcFhqUlh5b0lza0p4R1RRR3gySGZYWTE4ZU9ReG1SM2c4eWFYNUxxUkVQZGhCOWs1TkNIb2djeGxJamRrUUxuMkw5NWw4dmpJOWdmYlJwbmJYbzlEYUh0d1JnS092UkVXVFhjVE0?oc=5"
-    }
-   ]
   },
   {
    "t": "Clay helps sales teams win with Codex and ChatGPT",
@@ -2026,7 +1531,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.11,
+   "score": 4.1,
    "also": []
   },
   {
@@ -2048,7 +1553,7 @@
    "id": "7f70b72b487c",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 4.1,
    "also": []
   },
@@ -2091,6 +1596,25 @@
    "tier": 2,
    "trust": "Prensa de negocios",
    "score": 4.03,
+   "also": []
+  },
+  {
+   "t": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
+   "u": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
+   "d": "2026-11-16T12:43:00+00:00",
+   "s": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake Anonymous (not verified) Mon, 11/16/2026 - 13:43 Nearly 1,000 high-level policymakers, start-ups, industry leaders and researchers will take part in the Apply AI Summit in Brussels tomorrow. They will discuss how artificial intelligence (AI)…",
+   "f": "Comisión Europea, estrategia digital",
+   "axes": [
+    "empresas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "9fa1e5930808",
+   "src": "eu-digital",
+   "tier": 3,
+   "trust": "Oficial",
+   "score": 4.0,
    "also": []
   },
   {
@@ -2154,26 +1678,6 @@
    "also": []
   },
   {
-   "t": "Gobierno digital e inteligencia artificial, temas centrales de masterclass organizado por la Corte de Junín",
-   "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMVhKc1lrdl9DU214TnR4X3RtT3hMNmdsaFBoZXRxNnlRZE91OHZCVU9jUTNyREZuV050bGlxZm43enRaemE0QV92S2l6UFFYZjhBUTAwUEVxblVXbEFCRjJrUk8waVQxSlZGTVlWTTBFTno5VG1DTm5ENHBYR3hhRmZXenpCRVNGVXB0VllNZXZnQV81MURJV0lWbWF1Mm9KeVVKN0tJcV96czNZYXhaNFE0Z2pNUm5zNDlkcUpvakUwN3ZOX2E3N3UtRnNWZUlZLXl6MHVySWp0a01oVXdGT0p2aHl4Skx0V0lzbG1qbEFHdTVhVHc?oc=5",
-   "d": "2026-11-17T16:16:00+00:00",
-   "s": "",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "ed9246ffe084",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 4.0,
-   "also": []
-  },
-  {
    "t": "Presidente José Jerí destaca el uso de la inteligencia artificial para combatir a la delincuencia",
    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3owMmtja3I1aUZ3cTRCUlBILTVLbThjNUx2XzZiU1NKU2NxaV9yc3Q5MG5WajRwbm0xZlZoTC1BVUM3T0Z4OFlWQTN4TEYtbDdmSXBfc2U4Mk10UHp2YklMc3dXcmQ0WWozMHFoOVpXd0hGd1BYbnQyOS1tREZZVXpfWFB3ZjhMcmhDbEhPVnBqYmtSYmZyekpSMFpVZi1YVjJab0o2d0psN19IVTFFamRsa1pMaHNEam83ZklmZVA?oc=5",
    "d": "2026-11-25T23:13:00+00:00",
@@ -2194,19 +1698,19 @@
    "also": []
   },
   {
-   "t": "ueti-cpp congregó a más de 400 periodistas y comunicadores para fortalecer la cobertura de la justicia penal frente a los retos de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOLVM3alQ1V0xTTUtjemprejF2NUlzaEFmcDh0QnpITHVOMkVZYWRmaExNeE5rX1l0b0hIQUYyeU52UnZlYVg0QmhiZ2JmVk44cDlYYkUxWmJ4bnNMbUphVWhsMC1SV01aYVkxb0lOMW1rYmoxeU1CNEJuUUNnX2ZYX0VWdXBqZUhYZ1Fwc2RoWkpGRTZBTVdEQ2xWdDctRWQyWmZHSnNvUmhFRjdpTGJCVTN6TTIzMXdzSmFvNkQ1eEpOR2RkRTV6aHRkcExQSGNRd19SV2FzUW1uak5tLV85STFDQkc2TEhrUktyQjZtbnFSWDJERHRteTcwdXNUaHgxY3J1dlRHZHk2eUZQUzFaU00wd3duZlZld24yLWNqRTI2QW1TV1JkUjdfSjdHZDdMSjZDaVc5NmZpa0VsOWotNkdqUThXVzdFbDNDWmF3dzg5NXlX?oc=5",
-   "d": "2026-11-18T21:54:39+00:00",
+   "t": "Google revoluciona la educación digital con inteligencia artificial y aprendizaje personalizado",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNy1HOWV5WGd5TlpzaDNsX2psMWVBNUlJeE5oMExDT0ZFXzRDQ3RrWkNTOGdHZ3poUUxqU0c5UzB4bXJ4bWFZMkRRSlF4aGFwalR2TUxUa3ZxLVlpMTVtX1FHV2JtNXJMRC1KZXVJbVUwXzM0dXpRZ0xtdXFVa2JXb2RnRmhldWp1NmFmUmJaT0U2OEhkRnZmbkRqX3k2QU1ObEtZT0o3R2FuNE5CbWhTWWwtbGcydw?oc=5",
+   "d": "2026-11-18T14:55:30+00:00",
    "s": "",
-   "f": "Plataforma del Estado Peruano — gob.pe",
+   "f": "tvperu.gob.pe",
    "axes": [
-    "regulacion",
+    "empresas",
     "latam"
    ],
    "region": "PE",
    "type": "noticia",
    "areas": [],
-   "id": "319cba303d66",
+   "id": "253d500bbed9",
    "src": "gobpe-ia",
    "tier": 2,
    "trust": "Oficial",
@@ -2214,20 +1718,19 @@
    "also": []
   },
   {
-   "t": "Catálogo de Aplicaciones con Inteligencia Artificial en el Estado Peruano",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVFd2bWlfUjJiaHV0UDZOWms0Wk9OeUtINjBMZjZzdUY2VmwxR05VLW1ZR01uMWRYak5UZWtFX2VwTm5iczF0MUU1Mzk0LWJPUTB2TjFJVGNtaV9VVGVCYnNmaTZGckZjUFlqTVlTUXlXeDV0MkRNNGZvZVJDQktNbjY1cktubDBxeElMa3ZLY09jOHludEQxUGFqakNWUW1lQk5tc3pKVkZCaGJXanVxLXJGVjdnam9UUVJ2ZERScmsyQnZUeUlXMjdfRFpJbjVDeEk0eUtR?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
+   "t": "Ministerio de Transportes y Comunicaciones estrena presentadores con inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObXp0R0xQejR5NUZzYVhGRHlWSWJYZWE1SjQxOUt2dU9ERnpLdHBGbkZsVFI0N1dJYTlIdUJaN19FcElXdXhXZWZ3OUE0MXB3aERBY0tfYk5WOWZhNjg5NnctVGxiTmFxakU0QnBoeThJRi1MdVNlQzhtV2ktMXR4ZHNIdGNsTTdHY3pXWkZteUgxMF9NODVSSHFxMUFRMTRVM25ocjFhZXhWTlhPV1pEOWQweVc?oc=5",
+   "d": "2026-11-19T11:11:52+00:00",
    "s": "",
-   "f": "Plataforma del Estado Peruano",
+   "f": "tvperu.gob.pe",
    "axes": [
     "regulacion",
-    "herramientas",
     "latam"
    ],
    "region": "PE",
    "type": "noticia",
    "areas": [],
-   "id": "b1cd7afebeb3",
+   "id": "ac5a00976f75",
    "src": "gobpe-ia",
    "tier": 2,
    "trust": "Oficial",
@@ -2254,25 +1757,6 @@
    "also": []
   },
   {
-   "t": "Ramayana: Del doblaje tradicional a la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnhwVkh6Mk5tM1c1MFdDcHRyUGlKR2VBSlY0YncxMkR3SzNNVjZrTDk4bWNBVjNGaW9TaWtqTmU5d1FzNC1rbkpPbGgyV1JJbjBRNDVkV1AwSFhHQy1CaklCUnh2RV9URGc1YWR6RFIwY1lYbkFNSEdEZFE1ZjYwdUZBQjl3ZEU2SXB5U0t6VkV2c1JpblVuRm14el82dw?oc=5",
-   "d": "2026-11-16T08:00:00+00:00",
-   "s": "",
-   "f": "El Peruano",
-   "axes": [
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "320b78838e00",
-   "src": "elperuano-ia",
-   "tier": 3,
-   "trust": "Oficial",
-   "score": 4.0,
-   "also": []
-  },
-  {
    "t": "Canada’s National Artificial Intelligence Strategy: AI for All",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX2RIMTVOQnRpMW5fWHVpYVJIMG1EVnVxR25NUmc3c0xwN01XRk9TUk1oTW5jdDV3OFF4Vzd1Wk5McnotdkRBYnNnY3BZd3lDQTQ3WFF0cFVwMlZuMkFzUzh0dHdSOXlrS0FlblRkQ25pTXZYMWxVd3Y2eDcyeDNGTGFwdDJnR2txeE1CR0pFazVZRVZuQlFCRGZsUE9pT0RYdFJoX2VPekJ3Z1pxMnc?oc=5",
    "d": "2026-11-25T11:02:38+00:00",
@@ -2292,44 +1776,6 @@
    "also": []
   },
   {
-   "t": "AI Might Be Flooding State Court Houses, but Proving It Is Another Matter",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLWZod010eVZUamRiOEdzbTNSUFVCVkVtNjNRQ1hMMndnb3BEbEotRHlpZjkwVGlXdjBwVVYteC12OTlmVlJYWHc5TXRfbWhvOFdETXBrN0h5WlQ3U29iVG9oOUV1d3AwcFlWaHh0eTh4amtLNkQyd2c0R2tjeExjZEc0OUNfWGhRdUpNcHc1WlVHaFp0bU9aWVIwS2Z0V09XNHBzdQ?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "Stanford HAI",
-   "axes": [
-    "regulacion"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "618ab3e6c549",
-   "src": "stanford-hai",
-   "tier": 3,
-   "trust": "Académica",
-   "score": 4.0,
-   "also": []
-  },
-  {
-   "t": "AI requires rigorous safeguards and rules that keep pace with technological advances– experts tell the European Commission",
-   "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxOYTUxMFFuZ19pZlNyajhteWsxTElmdC1XSlpMTjJGWU00QVluN19DazVJNWlULUd2Qk1lMUVnRkxpb29zQ0FsSk9MLVo0dUltZnpqbFV1R2xWYmlSSzl5WTJLUF9LTGk2dDJ2blR5R2VvWDlLT2dtaEFpdlZTcWptckpQNC1xMzVJNTN2aDZiUzQ4VXY5Y3pycnFxZy1HUnBVbXdjZ3ZHRm8yX0Z0ZTJaamRvVk9DcVBuYnBaRC1SS2hnQk1vbVFocEFGUS1Tc2lrTG5LOU9rUjVfOUNENjhjTWZUbHpVM2NxUmdoeTNvQ1JWUUxmZFZuZXJYUHFOeGI5UmdNS1FmeW14em5BZ3EzSFFKY0FWcXoxTDJ3Nkx3?oc=5",
-   "d": "2026-11-16T08:00:00+00:00",
-   "s": "",
-   "f": "European Commission",
-   "axes": [
-    "regulacion"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "1c537764070a",
-   "src": "eu-ai-act",
-   "tier": 3,
-   "trust": "Oficial",
-   "score": 4.0,
-   "also": []
-  },
-  {
    "t": "Amazon: ¿trabajadores junior perderán su puesto por la IA?",
    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmU5VndxTjhQY1dvYkNXY0FjWXRYRWRrWkh6YUMzSHk0anM2ZXFBbHVuV19mb2dnWjhzdk1rd2RWeWdJZ1dXRHRic1RnTG1CQ1JtLXZ2T3p0X3kxUGdnYUFxbFl0SFNpQ1l6RllIZmt4azl4cGtRa1BQYXhvekpkLUdfcDlfMnM4MVpRajhhZzJTT2JWRnVGYg?oc=5",
    "d": "2026-11-27T23:06:37+00:00",
@@ -2345,8 +1791,29 @@
    "id": "7433f9cd0910",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa de negocios",
    "score": 3.99,
+   "also": []
+  },
+  {
+   "t": "Inteligencia artificial en las empresas: ¿qué riesgos enfrentan si no establecen reglas para su uso?",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1lMOVBQLUY2QkNoSnM0bHpaWXBfWTF0clktTGVfazhIX1c3R3ljZVNzQ3BIZE5ON3J3M3g2TDR4ZXBFa3ctb3pkSmtjM2Q2S3RPYVJXS081YjdlMHlDNHJ5Q29mekpKVmUxaXgwLS1KckwyM0pIZUFlck52NHRNRExNZ3N0QThPQWo5R01Hcm5zZy11ZGk3eG5FSjVjU3dad0o2NjA2dEJnbENydDVUQ2I1TXRFLTJVNXRieGVLMlVJRHM1eks0U3NKUFZacEJHUm1JNUxlUDdwVVhWWXFkWg?oc=5",
+   "d": "2026-11-26T18:03:03+00:00",
+   "s": "",
+   "f": "RPP Noticias",
+   "axes": [
+    "gobierno",
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "id": "6fb613ae845f",
+   "src": "rpp-ia",
+   "tier": 1,
+   "trust": "Prensa general",
+   "score": 3.98,
    "also": []
   },
   {
@@ -2421,9 +1888,34 @@
    "id": "e60670724aff",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 3.81,
    "also": []
+  },
+  {
+   "t": "Estados Unidos prohibió los juguetes con IA que hablan: qué reglas rigen en Argentina",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNalBGRTNveVFneXZnS215alEwOEZmdkJxR3MwZ0w2TFN6QjBIbVZ5dW5zSWF6TE5nYXdRdnR0dGZoNXlhc2VvR05IcTJKa2EyWWtlSkUyUURTWml1X0dLWmFBQ1ExbVBaYi1Tc1dGNDdMeUxEODBHSDhpck5MY1lHVU15dkZ6M0NDNTdaem9WSzM2V3FZd2oxOVlmOGZtZUgwalNINk93cGxOYnJTX09VZllXTFBGTVFGR0pWMVdoZFZFZ2s?oc=5",
+   "d": "2026-11-27T16:29:58+00:00",
+   "s": "",
+   "f": "Radio Mitre",
+   "axes": [
+    "regulacion",
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "noticia",
+   "areas": [],
+   "id": "665f015ebba2",
+   "src": "latam-regulacion-ia",
+   "tier": 1,
+   "trust": "Prensa",
+   "score": 3.81,
+   "also": [
+    {
+     "f": "TN",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS2RQcXhIUnM5OUlzanpGbE1sUE42YzY0ODBnOUdwT1pLeWxvd3BuQTE5c0NyMTNhWmc3YnFTV0t0ems4UFdCME8xSnFEa1luMG44N18waUVyZ0g4RC11MWZ0LWlwM01aT2huWFlWdmo3QXdPaTkzTUhUeTJNc3QxQ20xRnFpU24xSXBOZU1JMC1PTFRTVFc0UGFQSm1qd2hnb1FjczRsWGx3MFJyc2dCenNHVHh6d1dNamV3V3lNRXU1MnhTWDJjNTFGNUF5bG5GV3pUZl9CRE9UTV9wUmdMNkYtNjFyZnRaOVB0dVBuWjR3Z9IBhgJBVV95cUxPTnFGc2E0VlZBaW16N2lINmJpZFRMWlZYckNLUzVRN1dBaUlqQkphQlN5WEdGa1NlYkRpRlI0S0tPZlU3czZKbWp4Yi16OEpRWC03WEVJblhyaXBmX0JJTm9aSkpQbnI4TTBZOE9TNkhPTEtIS3ZQQzFGQVNXTUdpWmhsS2tqd3FEcjFLT1JhZzVZdnM4S295YkRlckRobkZjengyc1VKUm45M2pKcmt4Nmk0S3FLODFyWDAwT0trUEpBUzNRMEJoUmxZY3BvY1hBeHJNd2poYk81TUJrTy0wYzlHT3hyeW5hUzhoeTJBelYxUHJ1S2o1NU1FdDR1MC12c2tNTWR3?oc=5"
+    }
+   ]
   },
   {
    "t": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
@@ -2462,46 +1954,6 @@
    "src": "mit-tr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.8,
-   "also": []
-  },
-  {
-   "t": "Advierten sobre riesgos de la inteligencia artificial y plantea fortalecer la ciberdefensa del país",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMVk0a0FtQWsxV2JUVE4ta244V3RkYTNFdnRtN0YwZjFkSkVrQnIwMUdUUDZMSGZxdHJ3OGNyXzVidG1NM3BjbHF1bVQ3ekhLR20xSVBrVGxXaTFqb1YzTGJoQndnSmNaZ0V6LUFvY2lQWTlQdUpTZS1IeUVnZE1vTjV1RnlGcV9uQzN6d2ZsSVlwaGZTUEpmaFhiTEFrVjNuT2lBbnV6Y1J3N09kNTdUcjNqWjFKMzhfNGdmSlNxajI4VVBBUWVERHpkWXhQeUQ4TWR2aHp0UlJzVWJLdjJRbm1B?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "Congreso",
-   "axes": [
-    "gobierno",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "11afc13f879f",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 3.8,
-   "also": []
-  },
-  {
-   "t": "In Regulated Industries, AI Without Certainty Is Just Risk",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMUVDVjhRTWRzSnJkWENJRzF6ZDJYLVF1ZWhEVGxNa2d6LVZkQzVzZHBZZ1dNWk1Rd3p0TTg4WUJJU0trMW5kY01OSHZJZFBMSkV6WUJ0N2F3bHRaNmZHX1Y4aUhyY3hIUXdCaU9GNVNPTEVJMkpSSy1UZ2JNRGt5aHV2dl9SZzhWUi1oYWJBSE5UYUl6LUE?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "Harvard Business Review",
-   "axes": [
-    "regulacion",
-    "gobierno"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "f109bf000d01",
-   "src": "hbr-ai",
-   "tier": 2,
-   "trust": "Análisis",
    "score": 3.8,
    "also": []
   },
@@ -2584,26 +2036,6 @@
    "also": []
   },
   {
-   "t": "Perú | ¿Cómo proteger los negocios en la era de la Inteligencia Artificial?",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnRxYUNrem9IVnNMV09oTDdRYjcwM2Z1bGdqdmZGVGkxektURHNlekVmMFdsNlUxT3pxOUdjREJfa1BNWmoxUEZNdlZiYmdPbmh5NmJBbms5dk9vYWlmWm1sWlJ6SHpRUVhvQ3ZNbmhrRVp2SVVZSkh1ajZEdi1WMmdKcXFEdTd3ZTlBTG5OdmV6ZW1MZnNz?oc=5",
-   "d": "2026-11-27T13:28:51+00:00",
-   "s": "",
-   "f": "DPL News",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "8c03a35f0062",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.73,
-   "also": []
-  },
-  {
    "t": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand",
    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ1lkakFoSnF2VGJSOUxUR2NYTGVNaEZBYVFNU3N6RC0yOF9xODdILU9Lcm41Ujk0N1dHOXpOMW1OMGE0Q0V6UDYxR0dNalFVRWlabDZzQUZsemhRaGpnejk0UzdCRUIzOHBJamNCbVRSc050SHJLb0ZkbV84d2dlenhkeG83UjFyS1kxY25maVBZUFlfYlBfLUExLU9DMzBUaWxmOHZkbVZVZ1ZNQjlvQ0ZKWjhYTjI5OVlQWGRCb0NaSElwal9MMzktQQ?oc=5",
    "d": "2026-11-27T13:44:17+00:00",
@@ -2620,6 +2052,26 @@
    "tier": 2,
    "trust": "Agencia internacional",
    "score": 3.73,
+   "also": []
+  },
+  {
+   "t": "Perú | ¿Cómo proteger los negocios en la era de la Inteligencia Artificial?",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnRxYUNrem9IVnNMV09oTDdRYjcwM2Z1bGdqdmZGVGkxektURHNlekVmMFdsNlUxT3pxOUdjREJfa1BNWmoxUEZNdlZiYmdPbmh5NmJBbms5dk9vYWlmWm1sWlJ6SHpRUVhvQ3ZNbmhrRVp2SVVZSkh1ajZEdi1WMmdKcXFEdTd3ZTlBTG5OdmV6ZW1MZnNz?oc=5",
+   "d": "2026-11-27T13:28:51+00:00",
+   "s": "",
+   "f": "DPL News",
+   "axes": [
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "id": "8c03a35f0062",
+   "src": "peru-ia-general",
+   "tier": 1,
+   "trust": "Especializada",
+   "score": 3.72,
    "also": []
   },
   {
@@ -2640,7 +2092,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 3.72,
+   "score": 3.71,
    "also": []
   },
   {
@@ -2707,28 +2159,6 @@
    "also": []
   },
   {
-   "t": "Astra for Law leads in legal intelligence",
-   "u": "https://openai.com/index/astra-law-6-2",
-   "d": "2026-11-17T00:00:00+00:00",
-   "s": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-   "f": "OpenAI",
-   "axes": [
-    "regulacion",
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "caso",
-   "areas": [
-    "Legal"
-   ],
-   "id": "0604bc2b50fc",
-   "src": "openai",
-   "tier": 1,
-   "trust": "Empresa (fuente primaria)",
-   "score": 3.7,
-   "also": []
-  },
-  {
    "t": "EE. UU. busca bloquear el acceso de China a chips de inteligencia artificial a través de terceros países",
    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOWYyNDdMUFg5a2JHdmVDV3BhaXRNWHhobm9YYXFSam9mSlJaQ3lKRVFUY1lpRF8zN0lvQXJIdndkbzFKUGFHYnhXenNMN1ZpakJLN0JiZTZtZWlOM09OVU80WXAwRi1weEVFaDdwaFBXM0FZaXZocDFxem11enVzQUItTHotVWd3VDRvLXlWR2x2S19PaDFyMFVPWGRiZ0l6N3lNU2paUGZJanlaaGZWLWhodFJIdWNBakVjNXRBVUY?oc=5",
    "d": "2026-11-17T02:55:19+00:00",
@@ -2791,7 +2221,7 @@
    "id": "e20d2b08a239",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 3.7,
    "also": []
   },
@@ -2813,73 +2243,7 @@
    "id": "e9ba995c8ef6",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.7,
-   "also": []
-  },
-  {
-   "t": "El impacto de la inteligencia artificial en el primer empleo",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2d0LVNQWlh4Q09kOGtIQWkySGw3TXdseldSYS1nSjg5dy1RWlN6T3gtay1rUU82VnU5R0s5ZHJYNDdaUmk1X1RmVTA2dWxMS05lcDU0ZnQtRjg1bExpM3pXQXhKWW4zMEVRLWVZbFkyUUc2OUhfc054QldFMVl0VzZ1Z0NSY3VwdWRzaUttSUhPLXkxaHpJSkJqWHNGSmozTWxqaEhHU0hmaGFzYW4yczRB?oc=5",
-   "d": "2026-11-16T19:33:01+00:00",
-   "s": "",
-   "f": "Gestión",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [
-    "Administración"
-   ],
-   "id": "0968c448909f",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.7,
-   "also": []
-  },
-  {
-   "t": "Nuevas cámaras con IA llegan al mercado peruano",
-   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd0VtREdUaTlYSzRmTFdjTG9aVlFtdG05aVp6TEJJTjVxdXpBRFI2Y2VLUTg5YjdHQnM5Q2ZJS0hIaTFESFVvRXpYQjNzaTF5bzNlR0sxb19WZGZYTG55TENtRjRrZ3ZyMGRMQ2ZTa0ZCM3FRSjhCWkl6NVp2T29id0xrRkZ3WHRpNElVaExhdWxYVkFVZDh3OHdoY25vVXV3TzBkSkZaZV9SSkFqUTdaTkplY3MxbllyRXN2OVZPbGxvdHZqQVVRVmJlLU5yYTlnZ1Y4aWpNNnB1UlpBVXpucHN4VW0tZHRvU0Nfb3JyWGpPTWhQMm5TS2FJYnE?oc=5",
-   "d": "2026-11-18T16:59:59+00:00",
-   "s": "",
-   "f": "La República",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [
-    "Finanzas"
-   ],
-   "id": "c2796321e949",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.7,
-   "also": []
-  },
-  {
-   "t": "Trump rechaza una regulación globalista de la inteligencia artificial: “No permitiremos que eso suceda”",
-   "u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPd1RrZHRjQlVYejhQQmFhRTVWOXFDd194UnJVMGcyb3ZjM0xfYW9yOHphZHNnYVN2MDVwX1g5WElrX0RXUUlZcXRFYXQxaG40Wk9oaDdPVHFUclotbU91bl8wRGR4dFRtdUtiX0tnTV9pdDJWaVBZS0ZqT3NYdU9Takh5VUxnaXIwMTMxSWY4b2hORW9ORS1KMGZubXdmTzQ0R003SUl3VHpzckZrTHJkdVFsTTh1YWxpR3dNUGFZODV4eXVlRFo2VlNoNFFOYjh3aC1aYkxVM0Q2T1VSUVUycHBXSGxrTHJBZ29QUnB4TGhxQS1WTjRoT1JESXJfQm9YM09XM3Z5NEJZX3cxd2lNM2F4VEZreGxVb3VJQ001VnBya3ZuVlBmZC1ZblBWQXpWbHpYVHJOd9IBywJBVV95cUxQM0tPdnk3ZUZXR3lJVWZra0R5aGstV2lzVlpxZTVDOHZ6WVNWX1Y3VE1PQ2hCZDBEWmRWRktxU1BtQVo0Q2UtQ3VKVFNwOHF3ZThKRUgxSnJRWkpfVFZLRXJCNFI2OHptcVRLaWpOSGl3SnZiT1pMRUlmLWZIMUZsVGxZZDhQaDE3RzFuRU8zT3AzaDd4S3hUU0pXcmJzQTE3aTZHVlNIWDR2VTVyMUQyOW9TRTljN0Z3UHRQeTNaYjVNZ1plc1dlRm5rMDJ5d2JXOHBySl93SEpfRVZmdVJhVFlmVWpLWkl2Qkx4NjhjeU9QbFVFcHJUVjdJUjNpYUlPRWc5TUJ4eXE0NlZtNzdCUTluVFhKRW5CZ3NBUk9OME90SkQ1UzNiUk5wU3B4YzZSbHFmZmIwcUx2Q1hOM3ZZYWJxck95aHVNcVdZ?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "El Comercio Perú",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [
-    "Legal"
-   ],
-   "id": "aa3716fda35f",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 3.7,
    "also": []
   },
@@ -2944,6 +2308,28 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
+   "score": 3.7,
+   "also": []
+  },
+  {
+   "t": "Astra for Law leads in legal intelligence",
+   "u": "https://openai.com/index/astra-law-6-2",
+   "d": "2026-11-17T00:00:00+00:00",
+   "s": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+   "f": "OpenAI",
+   "axes": [
+    "regulacion",
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "caso",
+   "areas": [
+    "Legal"
+   ],
+   "id": "0604bc2b50fc",
+   "src": "openai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
    "score": 3.7,
    "also": []
   },
@@ -3209,27 +2595,6 @@
    "also": []
   },
   {
-   "t": "Logran acuerdo transversal para prohibir redes sociales a menores de 14 años y limitar algoritmos adictivos",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVHFtLXVyWVNYWTFyUlRaMllHSnFGSEpKeExIWDlxcEhjM0FrNWZ0Y2lwbzZWUmY4TmJ5cldiU1Q4VlNRNHQ5c2VCWC0zajBBaXlUWk9ZZE1FQ2RxNHJhOXc0RU8ycWR2aEZXRUtuaHk5RG9UTVB6enV5TDJmLXBkWHRrSXhad0p2RWFEdTM0aVBFS0VHa1BqQzhMUE1ucnpIbEk0ZDQtNThGcFlfRHpfT1NlMHdKYWdwaEZuY0h2UmtPczdyRVRxWQ?oc=5",
-   "d": "2026-11-17T08:00:00+00:00",
-   "s": "",
-   "f": "El Observatodo",
-   "axes": [
-    "regulacion",
-    "gobierno",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [],
-   "id": "72688bfa8bf9",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.4,
-   "also": []
-  },
-  {
    "t": "Ley de IA de California: claves para juristas",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NcHY4VmpxZmVIYUFXWFBkc1NtYndDR1o3R1E1X3ZxcXpWNjRkUDY2UkZleDhNRHJfOF9ocWN6ME1vTTdMaDE3NTJEd21hT2tTSml5UHI3NktOeGZPOXBYSkVnYTZJemUtOHRvVW42bEFLVURvc1E?oc=5",
    "d": "2026-11-27T10:48:34+00:00",
@@ -3247,7 +2612,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "score": 3.35,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "also": []
   },
   {
@@ -3266,8 +2631,8 @@
    "id": "5cf904f8be49",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.33,
+   "trust": "Prensa",
+   "score": 3.32,
    "also": []
   },
   {
@@ -3288,7 +2653,7 @@
    "id": "0838f28272f3",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 3.3,
    "also": []
   },
@@ -3310,95 +2675,7 @@
    "id": "4deeab82af7f",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.3,
-   "also": []
-  },
-  {
-   "t": "Paris Hilton pide al Congreso de EE. UU. una ley para combatir las imágenes sexuales falsas creadas con IA",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSlZQaEpsaUhqM3VhbTdmLS1UY3Z0bm92czF5bFZLQ2pQM2RIRXJLWXZqMWtMSk9BaDZnYjFVVUdHOWxuc2ZveHNaclVKT2J6SU1kN3hCVjByR01mT2MwTWxNeHgwRmV2THgxQVgyT0luRVNMV2V6NVZwbUM1cllMc19Pc1lVX0F1NWJUOVpMRnFzd05YRXpKR3FCUzgyblNWcGFsSkZSc1ItcVR2S3NEY1ZGdjhxQnhSQ2FSSnRNRmp6bFBR?oc=5",
-   "d": "2026-11-18T08:00:00+00:00",
-   "s": "",
-   "f": "RTVC Noticias",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [
-    "Legal"
-   ],
-   "id": "e78e8a6b082d",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.3,
-   "also": []
-  },
-  {
-   "t": "Los evangélicos piden reglas para la IA que Milei quiere sin regulación",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZFdWdTJyb3I4UXFadkRMTTRGeVdmUHZHT3lqd2Q3T005djJnMFV3YUlqbmpLVEtsaWlfell4YldSSS0wT0xUbXlXRFRvRkE5NVdaZ2hqaG84U1l5NXc2MEVCaEJ5LVFvOE5sVGlDVUlxZm84blFGM1lWTXBVQURNMDVvcEF3RThlM2FsLXU3R3k3RG92NUp2bUdsTTBLSHRid05KNE9mMG85V1NLZlFsVHF1c2p0Tmwxb2JkMlVnTmZLLTRXTWtCY1dQOA?oc=5",
-   "d": "2026-11-19T01:36:05+00:00",
-   "s": "",
-   "f": "El Argentino Diario",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [
-    "Legal"
-   ],
-   "id": "25d336581ac2",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.3,
-   "also": []
-  },
-  {
-   "t": "Abogados exigen cambios en Colombia: piden autonomía disciplinaria y regulación de la IA",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX2ttbnBlQ29EUk5EV0FJSDNNZlpYRUFqT20yOUFNM0xKdkdCR1Z6dWZEVldiMkNZSWowdlYybm5rckxiRmdhVHRvVHFwemk4TDZ3YXhwU3poM0dCNEhGcV9wRkFEQ0pMZW5ZUi1vcVhuRWFwejRpRzRMSl9JTm9BRjlSYk0zRHUyQUdhcTA3Q3BabURzNWxIRW9VRTZzNGdnVi1YdVVvenlZVVVOOEZsLWFfdXo?oc=5",
-   "d": "2026-11-20T17:51:39+00:00",
-   "s": "",
-   "f": "Focus Noticias",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [
-    "Legal"
-   ],
-   "id": "c3f2e2ad1b27",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.3,
-   "also": []
-  },
-  {
-   "t": "¿Qué ley de IA necesita México?",
-   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE94dWlIaDFkOVRDemJtd3NYeVMzVk53QmhlaEtWZUpuNTJKWUxheDlpaGhxRlA4ZGZDTEJEdFJFb3RaaXQtMDZKWGdSUTdZZkxsSnRtOEpRYWZjYjF1WUhacTVIWmExMlN4NlBRMjBtQnVLd9IBd0FVX3lxTE1PX200Z2VNTlZPMXpYdWlDUk9wejR3UXFZbUhIYzBOUndYS3lzNUhZdnJxYjJxbEg2ckJiZ2haTkVOWG1qZ2JOQWJqeVl4YnVCWUY0WnhLRUItcFB4Y3lvYkZsVkpLTEdGSkVZZVVJXy1iWDI5WFR3?oc=5",
-   "d": "2026-11-18T08:00:00+00:00",
-   "s": "",
-   "f": "Excélsior",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [
-    "Legal"
-   ],
-   "id": "0e29d362ec6e",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 3.3,
    "also": []
   },
@@ -3418,7 +2695,7 @@
    "id": "04ec028c2ffb",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 3.25,
    "also": []
   },
@@ -3442,31 +2719,6 @@
    "trust": "Especializada",
    "score": 3.2,
    "also": []
-  },
-  {
-   "t": "Nueva York prohíbe por cinco años los juguetes con chatbots de IA tras hallazgos de contenido inapropiado para niños",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcVJyZGhjRVEzYlJBSnY1TE1lNXUzNlJpWWZvTzg2RC1jbmdidnZZbXZPUF9qTVphaEpvMlJaOWdyeWRBcHpIeUxOdFM3SFpYRDZOeEl5ZWF3aG9hTXVPRmRhVkp4Uzd2YThWSm1zcTZTOUFpbFRSTEhBM0F3TlpSdEw4WW1UMjFUaWhjUDJ1X2hKblRQS29idW1LUEtMbVAyMnlQU0Y2ZEY4M2xLRkszWmt0SkxINVBGMEFSUTV6UTAyLWZIekMzc1VLZGdLU09EZ1R1NlRtUDIzTnVaRjFFRDRKTTNERmVQS1FYR0ZaWGwxaG1zZEpWV2dpNNIBlgJBVV95cUxNTVZyRlZiMTJsSU9GN2YzTGIzdGRWSERhMVpkUDJ5bVZkbi1TU2JMMm1aeFR5clJlUTVzb1pXTmVRR0dRY3UyaF94V1BaYnhyRUw1SHctN2k2SDVSNGF1UWI4cHd5SHdWSzVrdy1yZVRNeFJCZUxGRy1qS0lKOXI5QTI1MzBSZ05laDBwQlo5RHdGczJjbGcyVzIzX3FjUmRDWmVtYWw0cXZsLUNmWHR0OVcxb243aDBCMlNGV0NhNkJKb3dVQVA1ZGg1Q2M0OUV0OWRXQVdOVGdmelFVY2dPTmFQZklJMU5wLUtiY1l2VG1Bb3lTdDZwODQ4b3liV09uZnY3bWlEZ0liRkRCMzcwQUFJVEFqQQ?oc=5",
-   "d": "2026-11-24T21:50:00+00:00",
-   "s": "",
-   "f": "Infobae",
-   "axes": [
-    "regulacion",
-    "gobierno"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "a4ab9dc14001",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.2,
-   "also": [
-    {
-     "f": "El Zonda",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTkF0SDM4eHZTYU5CcWVMSWdfdmZoVVp3UXh5NVBVX2M1TTlSc3lrcHRyTFhiLUxub2pYRDRFRWJROTJCZ3p2MXc3OU51UTd2aWRCMWtlR3NWRklyamZkWVNTWHZESDhId0g0VC1QMGhOa2pseGFnYmlCMHB5b0pEeFRWM09nZHUwbUV4dUhjcEZRS1VxMXpCT1FMTnE5NTlHM1BfeVk3YXRlUDNwR1NKTWNTTDA4ZTJHZ2JBZQ?oc=5"
-    }
-   ]
   },
   {
    "t": "Do I need an AI art adviser?",
@@ -3505,7 +2757,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 3.16,
+   "score": 3.15,
    "also": []
   },
   {
@@ -3524,7 +2776,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 3.16,
+   "score": 3.15,
    "also": []
   },
   {
@@ -3543,7 +2795,7 @@
    "id": "e167b230ba86",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa de negocios",
    "score": 3.15,
    "also": []
   },
@@ -3583,7 +2835,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 3.05,
+   "score": 3.04,
    "also": []
   },
   {
@@ -3841,82 +3093,6 @@
    "also": []
   },
   {
-   "t": "Más de 30 periodistas de Chimbote se actualizan en Inteligencia Artificial para fortalecer su labor informativa",
-   "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbTVTeG1jUUFISXRnX0JuRnIzS1Jrc3pBMlZEMlRLblZFdi1sRnJGZHNoMjFIWjFOanVIWEx0ZnVmMVZiVmJ4NlZJc2ZfQ0R0d0lPU0hjVFVtMk9qMDNlOTA0QjZpTUpVWGZYOVExNDR3WnpvU3FpN2pKQXdQaEJSMkJTUnNFd1ludHVUbHZWajNjLXp5STkyZldFeVBDdUs3aGZIc1ZCWTktVkZ5aWRPOVFSUHUzcGFfbElFejV1dVpNMDJCMFIxOUZpQkVSdDYtYmFvNXZqMkFpZ2M4VVFTa3UtQnAwZ2VQQmgtNlhyQkhhV2xaQngtblZMcTItdlk?oc=5",
-   "d": "2026-11-19T15:10:00+00:00",
-   "s": "",
-   "f": "Plataforma del Estado Peruano",
-   "axes": [
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "e94132f56deb",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "Curso MOOC: Inteligencia Artificial para Servidores Públicos",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1pFS2h2TmQtVnZUdG9LZkVDQTVNRl9zVXZQTnA3SG8xWEFFMDdUaVNnTzRTUVRJTXhBOFdHeUxjU2ZLS3FINXp6b2dyS0h4dEhpS3dFZE5iZ2JWemthSlA2RXc0Y21XbXgyLXlKbUx3R0hycm5QSEVQOG0zQkZsQ2VHNjI0d01rSTBvSkxMS293UDdyWjQ5WG9ZVUtrVm9VYXcxNlhnLXl1MVhaUjJwX3E1bFpYUVk?oc=5",
-   "d": "2026-11-18T08:00:00+00:00",
-   "s": "",
-   "f": "Plataforma del Estado Peruano",
-   "axes": [
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "c464294fa609",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "MIMP premia propuestas de inteligencia artificial para prevenir la violencia contra las mujeres",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSmh4QUZRTVJqMXJxQjNxVDlhYlFzbFhrMVl5WlNoOFREUzZ0SVF1anpWdG92N001SXFaZEdJTk1uMktoOHp3d2tUaFR1MC1Vc1pPZG5qNFB2MUxvak4zS2RSTlI2eE1kZE83c0xQdmYyTE81UXNLOU01eFdsTDltT2Q1X3luSEdlQjNkZmV4RzBDZ1ZBNnRLT1FCdzNlUFhicjNNRnVUb2N2WnRYanFuVEY4YWpjbUdjb21tdFo3dm1FMHNqb1RmSE5FN0pCeTdETUozVk56dTBRc0Z5NDRzcVlR?oc=5",
-   "d": "2026-11-20T21:03:48+00:00",
-   "s": "",
-   "f": "Plataforma del Estado Peruano — gob.pe",
-   "axes": [
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "11c98208df9f",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "ENCUENTRO NACIONAL DE JEFES DE ODANC Y JUECES DE CONTROL ABORDARÁ EL CONTROL PREVENTIVO, EL RÉGIMEN DISCIPLINARIO Y LA INTELIGENCIA ARTIFICIAL",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBacnF3ZWNLeDQ0d3FVTmEzMThZbDBsZUItYzNTckpsLUFtbTZpdTdpRkVXOW1aNm94d3RGVWVIY09SaDNqcU1rM2ZpYXBPNE91YTNyRVh3T0VQUFFuY0E?oc=5",
-   "d": "2026-11-16T22:08:12+00:00",
-   "s": "",
-   "f": "Autoridad Nacional de Control",
-   "axes": [
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "6699b3280ab2",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 3.0,
-   "also": []
-  },
-  {
    "t": "Precio del dólar cerró en S/3,48, su mayor nivel en casi siete meses: la inteligencia artificial y el cobre están detrás, ¿por qué?",
    "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTzBoYXpURUNvZWE3OFQxblNmdHVPb1FuT2xVUy1CaEJZQ2NkejN4OHZ2Nkt6dDk5SFVmN05ObGtkRXJYQzJJeWp5X2pFdFhDOVdCbndUMjNySzRiMTFzWWdqemZNczFwSTliR3JpanVhZU14ZHpfdWJwR0lKTFVDTGRxZkxvcWVKS3F4cU05VWRTbzUyb1lPOUlFTVhuU0RoR1RrRk42dHdwbU9YZXJZLUE2Z3k5dlBRTGhJWVk2NXllc1A2YTZqZjBscVkyQkhNQlNReVVTc0RFcm83c2hoTGNqTFFwZmZrY3cwUnR0aWROMTB4VmVzVnhwUjEyZmZ6aDlMdA?oc=5",
    "d": "2026-11-24T21:38:23+00:00",
@@ -3931,46 +3107,6 @@
    "areas": [],
    "id": "367fed8489b3",
    "src": "rpp-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "¿Debe el Perú regular la notificación de incidentes graves de inteligencia artificial?",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWdKX2hQdmMyVEtnQnZaTGhXUF9JVk15Z1NHYkI4X3h5REM3MGIxZ0tYcHV6R2QwdE9XQTVLMmdBc1lLZGQ5U2tqbU9JOEowNUZpZHViN3lHYTRwS0kxYTJXZmMyWnUyQWM1MzZReWo0bVZnQ0F2R2FXdlFrMkhUaTNvR3N2OGtQbGNLVXU4ZVA2SnRjUURCandkN3FfU2w5eXNSa3hOOEhvZw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "LP | Pasión por el Derecho",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "dbc6c029860e",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "Inteligencia artificial en el Poder Judicial: ¿cómo se utiliza en Perú?",
-   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNUIyT0p6cURRdGo2a1ROQ1N0ZFo4WWhSOGFUcjJLazVWb3VkOVJCZTBGUUpPRXljR25vc0ZFbVlaR0x1ZHFYTVkxWXNSeXphUXR2X25ONkFCR3RGWGJwd3BqZ253SzhKZDZTMU5LOGZLZElBWGlTZ0tNTkJIekdGdjRYZzVJaFVuMUo0c3ZvcWlfcWRPUlIwYXlCTEJtY3NLWWVveEVVZVZxdkNoM2VQNk9JMGZoaEd2b1ZkSnJiZi1rYVZRNnNWN3E5bFI1bHBuV3lXalljMlRBMDNRekEzNEdjQUMzNFlMWW05bDFmaw?oc=5",
-   "d": "2026-11-18T20:45:36+00:00",
-   "s": "",
-   "f": "La República",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "c2b1e290236f",
-   "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa general",
    "score": 3.0,
@@ -3992,7 +3128,7 @@
    "id": "49fd3ec00026",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 3.0,
    "also": []
   },
@@ -4016,18 +3152,18 @@
    "also": []
   },
   {
-   "t": "Artificial intelligence and work organisation",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeEdFMnFlVF9TdU5YUFVYU0YyRW1CdldUeTNTSXlnQ1RkVUxoX2VGcmVNNmc5RE5ySDk2SmdyUFh2Um9KM3VWTXNXN3lSdV93c01LdWVVZy1fbzhVemU0WXFLaW91eEhxak04U1RZX05zUTAyLVZuN0lNRnIybzdTSXg3M1NWb1ptMVlUQXU1VmJqOTRod0tBOVBRYnpDQVdC?oc=5",
-   "d": "2026-11-17T08:00:00+00:00",
+   "t": "Whole-of-Government AI Advisory Group (AIAG) (Subnational: Canberra)",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmZjWDRsTTlXc1B3aFIwV2U5RGRjUGFrMlI5c1RGYjE4dVM5UGFWZnVPc1dFajV0akV4M3JTMy1xZXNKZl9vaG9Wbmg0QnkyanNyMzRydWtZRTRjSHFyYzlkN0swcFpNckgxZmg5b3BRRHItRElreHZyRWdfMUJScW9acHNDMXRBcUxmQ0hiN2wwUExaYklnb3g4d0NObUVmSXNyQzdKR1F0bEcySzBscFlR?oc=5",
+   "d": "2026-11-25T08:00:00+00:00",
    "s": "",
-   "f": "OECD",
+   "f": "OECD AI Policy Observatory",
    "axes": [
     "herramientas"
    ],
    "region": "INT",
    "type": "noticia",
    "areas": [],
-   "id": "8857eebffad6",
+   "id": "03b82a86636d",
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
@@ -4035,97 +3171,21 @@
    "also": []
   },
   {
-   "t": "Taller virtual «Profe, ¡sumérgete en la IA! Una experiencia práctica",
-   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWmJPOXZwYTlRS3BlUTczQndkM09KNk9Icl8wWTFPSURxWkRBU1BxaWdOWjY3Y0I3XzBXV3FFQk15aDQ1Q29lUzI5N3d2WFl0aXhjRVFVS0xXSFZJZEtrRTJyX3lnRkVnbmxuS1MxWjhyLTY1NXBIcklPSmhFTmNpUHB1czFTRkNzeE54VzRSV3MxYW9qSTI5M0liRDlhLVgwSDhsYmZiN21hdlNmYmd4bFk0Um12Z3dldGMyOHl2RURRbC1zNnMxMFBVdEc?oc=5",
-   "d": "2026-11-19T15:00:00+00:00",
+   "t": "AI Centre of Excellence under the Ministry of Digital Transformation of Ukraine",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNzlOMXd3enByYmtuaHJmVFVBcUwwdWtLQld6Zm96czlNT2hsVXptOHBUdVlmeW5kdkFmOEhtRWZNVkQ1VVdGb3J6b2lxcDU0d2NJTWM3ckZzR3FveGVEeUFEVnNDOHpNazZLd3l3Y3o2RmVtbm8yU0huNEgwalNFNlcwdFQxZmR3ckVMMEpBbUI5NGwzUjFPT2hxaTBFNnRVUmNVemRqZ3dLT1gxOVF2Q09fZkxMUFBZdGZVSElpbk5meEw0MHVZ?oc=5",
+   "d": "2026-11-26T08:00:00+00:00",
    "s": "",
-   "f": "UNESCO",
+   "f": "OECD AI Policy Observatory",
    "axes": [
     "herramientas"
    ],
    "region": "INT",
    "type": "noticia",
    "areas": [],
-   "id": "56bc93a867fb",
-   "src": "unesco-ia",
+   "id": "0a5783c686e6",
+   "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "Preparación de una Recomendación sobre los jóvenes y los entornos digitales en la era de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FNmZ4QlVoSTdoLWJLNG9YajZ6emhzSndSaG5DeWVuZ25qcXBNdmR0TVhqNHFBeU9nT2pvQzZFRDZydUx5TlVSYVc2ZnJxdw?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "UNESCO",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "fd5aab7af818",
-   "src": "unesco-ia",
-   "tier": 3,
-   "trust": "Organismo internacional",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "AI-Enabled Video System Monitors ICU Patients for Early Signs of Delirium",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0lCYWc2Q3YxdFVFQUgwT3B6RnZwZm9xOE4ya3lTQUN2NXh5ZWoxZlRXa1ZEX1RROVJLVXJuQ3poSGNxMUptTXRqV1JwZW0yaG1QdjJFZEVHcTZfVUJrbkFTdDhDbUVLbU45MENPVnc4NUszR2M2RkxkUXlReWxtMnc1M2RNdUFWLW1PQy1Od1ZpTVprSWFyQ3BVLUE2ZkplV2REMXhR?oc=5",
-   "d": "2026-11-20T08:00:00+00:00",
-   "s": "",
-   "f": "Stanford HAI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "7d9efbee353d",
-   "src": "stanford-hai",
-   "tier": 3,
-   "trust": "Académica",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "Stanford HAI Backs Ambitious AI Projects with 2026 Hoffman-Yee Grants",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0NEOWg1c29zY2prWEJkQno4TnRCMEk0ZnJuSmxBSFBOV0NrTWxockcyUUN2cENhY0pFSTVKb1hBVWJ0UU45QlAtVmRHZFV2VDFDbDFPNFlHYTBCZk5mcHIweVg2UWM5S1B3TFhkSm1vUW9leHFVenJCTVZEamxzQmRUazN4VENLTjMwMEdwUzdGZVhacFNTTW9nSWFxYV9F?oc=5",
-   "d": "2026-11-16T08:00:00+00:00",
-   "s": "",
-   "f": "Stanford HAI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "c5125fc10387",
-   "src": "stanford-hai",
-   "tier": 3,
-   "trust": "Académica",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "AI100 | AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUdLdEwzUUxqZjM4eEJJRHRwX0h1UnFsZnVxNlFxMF9qSjI0SVlSOHpra2h0ZjZVN0pNV2g4OUtjQjVBa3ptSk9pWTZNYU1oTVVtc1BHVGpKcWNsQWJBLU54SzJIR3hxa2Z0SURCd1hQbElmSnBrTXA5YjdDNkM2dlp0djFibzVBLTFBdw?oc=5",
-   "d": "2026-11-18T08:00:00+00:00",
-   "s": "",
-   "f": "Stanford HAI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "c6624538d9e1",
-   "src": "stanford-hai",
-   "tier": 3,
-   "trust": "Académica",
    "score": 3.0,
    "also": []
   },
@@ -4207,63 +3267,6 @@
    "also": []
   },
   {
-   "t": "EXCLUSIVE: Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1RsTFBlMWZGejNqWjVvdVlYX2lRTGpZZXhoYXFXN2RuV3lHZ09ra0ctdnZqc3hiVENXSlc2ZTBIbDRyTmpTS1Nhdk1kdU5HLW5FNGdNRTNoeXVBeEc5cDl5VGx3c3dUSzNDYkVVTHVfenVQbHFUQ0hQS2NfalhuNDczWFdUS0FWQS1iZ1ZhVnNYMy1FOHVSUmlBMmI3NTdVTGY1X0JxTFRmYnptV3huQQ?oc=5",
-   "d": "2026-11-22T11:03:00+00:00",
-   "s": "",
-   "f": "Reuters",
-   "axes": [
-    "empresas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "1e5cbe2ba3ad",
-   "src": "reuters-ai",
-   "tier": 2,
-   "trust": "Agencia internacional",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "New AI rule marks a first for US federal appeals courts",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFpmUkVHc2JjTWYtenpNaDMtVUhVNHBRS1ExTFhJRnFMNU9vWHYwSFlvZmoxcmZXUXhieGl0UGRqdzdJXy1pUGY1Ul90QW93OTBET21hWkRDd1pOWUlhTWQtcGdwZE9fOTAtTmVjYU11VWZTOGpMQXhiUlg4bzh6bEtVOHhBWEFFZGJxLVdveUd3MEdMOU1RU2JjTktnSU1UYTNTVzlCTkJBdUVGUF8tblk0RQ?oc=5",
-   "d": "2026-11-23T23:57:13+00:00",
-   "s": "",
-   "f": "Reuters",
-   "axes": [
-    "regulacion"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "df22cfee1953",
-   "src": "reuters-ai",
-   "tier": 2,
-   "trust": "Agencia internacional",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "Anthropic shares tumble below $83 IPO price, on track to lose nearly $200 billion in value",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHBNOVY5RDc1NmxUUjNnZkNhLWROQkhUOFZpVmQ0SEI0UG9aSUpTTjhpV3EydTNkdW8xYm1KOWF6OXg2Z3BMaUJCWTE3WnFCM0hCZGNuQ3ZKUklsYUROVWQzdExOamNKVlJLRTgwYWpoYVdOUjlDY0pxTmxZajlvckJ4cHc0TG1hbW1ZUkszaDZ2M2Rvd3RqTWRFaVRENXVWT0pr?oc=5",
-   "d": "2026-11-24T20:47:56+00:00",
-   "s": "",
-   "f": "Reuters",
-   "axes": [
-    "empresas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "9c84f8a2b15c",
-   "src": "reuters-ai",
-   "tier": 2,
-   "trust": "Agencia internacional",
-   "score": 3.0,
-   "also": []
-  },
-  {
    "t": "When Your Employees Resist AI",
    "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZOUdEWXdmYkdHVGxpdnBMOTdRM0xiZUNrSkJ3a0RzdElaVmVpYTV5LTEtUTlsZU0ycDF0N19HT3E1QkR6MVNXY1o1elU?oc=5",
    "d": "2026-11-25T21:11:08+00:00",
@@ -4317,6 +3320,44 @@
    "src": "eu-ai-act",
    "tier": 3,
    "trust": "Oficial",
+   "score": 3.0,
+   "also": []
+  },
+  {
+   "t": "New AI rule marks a first for US federal appeals courts",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFpmUkVHc2JjTWYtenpNaDMtVUhVNHBRS1ExTFhJRnFMNU9vWHYwSFlvZmoxcmZXUXhieGl0UGRqdzdJXy1pUGY1Ul90QW93OTBET21hWkRDd1pOWUlhTWQtcGdwZE9fOTAtTmVjYU11VWZTOGpMQXhiUlg4bzh6bEtVOHhBWEFFZGJxLVdveUd3MEdMOU1RU2JjTktnSU1UYTNTVzlCTkJBdUVGUF8tblk0RQ?oc=5",
+   "d": "2026-11-23T23:57:13+00:00",
+   "s": "",
+   "f": "Reuters",
+   "axes": [
+    "regulacion"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "df22cfee1953",
+   "src": "reuters-ai",
+   "tier": 2,
+   "trust": "Agencia internacional",
+   "score": 3.0,
+   "also": []
+  },
+  {
+   "t": "Anthropic shares tumble below $83 IPO price, on track to lose nearly $200 billion in value",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHBNOVY5RDc1NmxUUjNnZkNhLWROQkhUOFZpVmQ0SEI0UG9aSUpTTjhpV3EydTNkdW8xYm1KOWF6OXg2Z3BMaUJCWTE3WnFCM0hCZGNuQ3ZKUklsYUROVWQzdExOamNKVlJLRTgwYWpoYVdOUjlDY0pxTmxZajlvckJ4cHc0TG1hbW1ZUkszaDZ2M2Rvd3RqTWRFaVRENXVWT0pr?oc=5",
+   "d": "2026-11-24T20:47:56+00:00",
+   "s": "",
+   "f": "Reuters",
+   "axes": [
+    "empresas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "9c84f8a2b15c",
+   "src": "reuters-ai",
+   "tier": 2,
+   "trust": "Agencia internacional",
    "score": 3.0,
    "also": []
   },
@@ -4378,41 +3419,24 @@
    "also": []
   },
   {
-   "t": "Slovak partner for Erasmus+ KA220-ADU / KA210-ADU 2027: AI-ready ad...",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1o5Snh1ZW05U3NGN1UxcUx6LWJXeVJVdklHYkVGZk1OOG1CMGVpME5UbFgxSlRIQzVsT0RMRHRBZUE5TjdHRTJuWEdyTEJhNG9BS1FEUjgwdW54d1psakNxSkJXU3VWNFNOMndNLTYzbU5GU1NTck1rSGFQamJXU3FVZkhobUNaYmRvZkZld3pzQUVuSW1HTXAxVkhCWjBTTE5mRnRlOTFiem9rUzVzb2ZHUHlrRV93YmVibEdrR0V4NDg?oc=5",
-   "d": "2026-11-18T08:00:00+00:00",
+   "t": "Hochul firmó una ley que frenará la fabricación y venta de juguetes con IA en Nueva York por 5 años: ¿desde cuándo y qué productos estarán prohibidos?",
+   "u": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQRFJ2aG5tTFpwdlJjRnpSRGhSay01aWw4M05RcFZEakZ4WGdBeGxwaXp1LWJKdzRWT0hydmRfa3Z4UU80NWlvNE9PdEJ1cHhTdkN0RlhPc284WjdIakdTNWRhNFZGek5UbG5rWXdhRnA1RlB6a1hhdWl6RTE0dDBCVGNZUFRPRTRvRzl6cVhXX0JWRndycEtJWERhaWdzc1lraFduX2JkaGl6aFRoTFZQMmF3b1l1UXFJS1lTeHZ2NnVqbjUwaDN1VmNWQkt6Yzh6czRhWERjWGlJekJnRUN3am00cEsySzVtT3NhTVVsTkgybXdRQlJJYTFCSzRRcUUwOHVsNDN0YzIyZS1UOF85UHpSNGtYRFlvZTZDWDBUaDktQ0QzNHlKZW80SDFxUk8zSk9wckpybnRNT1ZTMzR4NnFHbldQYlJCU1Z5TWxGQXVJM005S1B4X3l3?oc=5",
+   "d": "2026-11-26T18:38:06+00:00",
    "s": "",
-   "f": "EPALE | Electronic Platform for Adult Learning in Europe",
+   "f": "Gestión",
    "axes": [
-    "herramientas"
+    "regulacion"
    ],
    "region": "INT",
    "type": "noticia",
-   "areas": [],
-   "id": "f81d6cd9427c",
-   "src": "eu-ai-act",
-   "tier": 3,
-   "trust": "Oficial",
-   "score": 3.0,
-   "also": []
-  },
-  {
-   "t": "The next phase of artificial intelligence",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPODlMU0NONDctaHFPTGlUTk1ENU5jaVJLdGFsbUduQVg2WU5SWjNyZHB6SUl2c3Y0UWtORm9jdjJXZVprcjRQNG5GZkxpX2hoc2JjeUdmMi1SbWhRQkNEVlBFeE5vZTA3LTMwd28xQ0VFbURodmhsZmlaSEk2eHllU1pveHpLX0wzSDc4N0l1YnRKbmVLYTJnaG1QQmFkdDhFMzBxdDE4WVM?oc=5",
-   "d": "2026-11-16T08:00:00+00:00",
-   "s": "",
-   "f": "Publications Office of the EU",
-   "axes": [
-    "herramientas"
+   "areas": [
+    "Legal"
    ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "4c93c2059bf6",
-   "src": "eu-ai-act",
-   "tier": 3,
-   "trust": "Oficial",
-   "score": 3.0,
+   "id": "322d458df2cc",
+   "src": "latam-regulacion-ia",
+   "tier": 1,
+   "trust": "Prensa de negocios",
+   "score": 2.9,
    "also": []
   },
   {
@@ -4433,7 +3457,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 2.91,
+   "score": 2.9,
    "also": []
   },
   {
@@ -4496,6 +3520,46 @@
    "also": []
   },
   {
+   "t": "Apple pulls MiniMax AI chatbot from App Store over child safety concerns",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU9tZmh6STA3Ui1FY1FQaE9LMDgzQjJjV2xoZ3Q1Znlvbk5wdll2OXoyOUdxUHp2WEYteFpvTFBhVDZYbFozTXp5T0RpaE4zUUhBaDhiVDAxUkY2RURGQWFFaE1BRTVmdmdXTDh3UEdReDM5N0pjSjBzUXB3UEpPa05ma2ZoWDZhTzhJbTNFeDBfQllEWS02eHhST1FPRWI0VlRMOEhHanpvUjZpWkNPWEJLS1BlSllaZ25XeTRGUXF3bUZEcE5n?oc=5",
+   "d": "2026-11-26T05:13:00+00:00",
+   "s": "",
+   "f": "Reuters",
+   "axes": [
+    "gobierno",
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "b6a76496982b",
+   "src": "reuters-ai",
+   "tier": 2,
+   "trust": "Agencia internacional",
+   "score": 2.8,
+   "also": []
+  },
+  {
+   "t": "Nueva York prohíbe por cinco años los juguetes con chatbots de IA tras hallazgos de contenido inapropiado para niños",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcVJyZGhjRVEzYlJBSnY1TE1lNXUzNlJpWWZvTzg2RC1jbmdidnZZbXZPUF9qTVphaEpvMlJaOWdyeWRBcHpIeUxOdFM3SFpYRDZOeEl5ZWF3aG9hTXVPRmRhVkp4Uzd2YThWSm1zcTZTOUFpbFRSTEhBM0F3TlpSdEw4WW1UMjFUaWhjUDJ1X2hKblRQS29idW1LUEtMbVAyMnlQU0Y2ZEY4M2xLRkszWmt0SkxINVBGMEFSUTV6UTAyLWZIekMzc1VLZGdLU09EZ1R1NlRtUDIzTnVaRjFFRDRKTTNERmVQS1FYR0ZaWGwxaG1zZEpWV2dpNNIBlgJBVV95cUxNTVZyRlZiMTJsSU9GN2YzTGIzdGRWSERhMVpkUDJ5bVZkbi1TU2JMMm1aeFR5clJlUTVzb1pXTmVRR0dRY3UyaF94V1BaYnhyRUw1SHctN2k2SDVSNGF1UWI4cHd5SHdWSzVrdy1yZVRNeFJCZUxGRy1qS0lKOXI5QTI1MzBSZ05laDBwQlo5RHdGczJjbGcyVzIzX3FjUmRDWmVtYWw0cXZsLUNmWHR0OVcxb243aDBCMlNGV0NhNkJKb3dVQVA1ZGg1Q2M0OUV0OWRXQVdOVGdmelFVY2dPTmFQZklJMU5wLUtiY1l2VG1Bb3lTdDZwODQ4b3liV09uZnY3bWlEZ0liRkRCMzcwQUFJVEFqQQ?oc=5",
+   "d": "2026-11-24T21:50:00+00:00",
+   "s": "",
+   "f": "Infobae",
+   "axes": [
+    "regulacion",
+    "gobierno"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "a4ab9dc14001",
+   "src": "latam-regulacion-ia",
+   "tier": 1,
+   "trust": "Prensa",
+   "score": 2.8,
+   "also": []
+  },
+  {
    "t": "How Revolut raises ambition without lowering the bar",
    "u": "https://openai.com/business/customer-stories/revolut",
    "d": "2026-11-16T09:30:00+00:00",
@@ -4532,26 +3596,6 @@
    "src": "openai",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
-   "score": 2.8,
-   "also": []
-  },
-  {
-   "t": "Apple pulls MiniMax AI chatbot from App Store over child safety concerns",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU9tZmh6STA3Ui1FY1FQaE9LMDgzQjJjV2xoZ3Q1Znlvbk5wdll2OXoyOUdxUHp2WEYteFpvTFBhVDZYbFozTXp5T0RpaE4zUUhBaDhiVDAxUkY2RURGQWFFaE1BRTVmdmdXTDh3UEdReDM5N0pjSjBzUXB3UEpPa05ma2ZoWDZhTzhJbTNFeDBfQllEWS02eHhST1FPRWI0VlRMOEhHanpvUjZpWkNPWEJLS1BlSllaZ25XeTRGUXF3bUZEcE5n?oc=5",
-   "d": "2026-11-26T05:13:00+00:00",
-   "s": "",
-   "f": "Reuters",
-   "axes": [
-    "gobierno",
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "b6a76496982b",
-   "src": "reuters-ai",
-   "tier": 2,
-   "trust": "Agencia internacional",
    "score": 2.8,
    "also": []
   },
@@ -4802,28 +3846,7 @@
    "id": "7b0fb6248e4a",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
-   "score": 2.7,
-   "also": []
-  },
-  {
-   "t": "Sin multas para el Estado: España busca eximir a las instituciones públicas de las sanciones de la Ley de IA europea",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONFhzb3VVcjc1NkdjZkRtWlVROGhqaDcwUU1rUDBaOGJIdVR3LS1DNUdadTB3XzllbHUwU2E1MDFxLWI2X3dIdVRFVzV3QXpjVGVqM2IxRXJBam9LSWQyenhQVjRqNHR2MFNBM25MR0pDbzhMRTg4NEJSN1VjczRfLWh5N2hZbFZxTHZJdU5QMG4zZmpNQ0psN3NxN0xsdTZkcTVTMGx6amRQXzBVY0djZ0xiU3lUWG5SbEFmdzZZV0FVcUpnamdfSDBnUHZhZUhLdHhual9MM01QN2lQWWVJ?oc=5",
-   "d": "2026-11-20T08:00:00+00:00",
-   "s": "",
-   "f": "WIRED",
-   "axes": [
-    "regulacion"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [
-    "Legal"
-   ],
-   "id": "255e0bf6945a",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 2.7,
    "also": []
   },
@@ -4842,27 +3865,6 @@
     "Tecnología"
    ],
    "id": "75529b48bd64",
-   "src": "reuters-ai",
-   "tier": 2,
-   "trust": "Agencia internacional",
-   "score": 2.7,
-   "also": []
-  },
-  {
-   "t": "US to curb China's access to AI chips as Trump heads to Asia",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOFRscFU2Tnd4dkpNWURqN2NDcEg1eHBNUW9VTTd5YkRBNlA2eVJkV0xsWHpqNExCek4xTUY0VlU5TjJYM1ZJaWE3YkVNZndhUE5CamYyZlh3WGhRUHhUVzhDRW1IUkVTXzBBQ1hXMTkzM0tiNF9DZGpZcUlTb0xQOFBsVEM1VDhnV0taSlpYYTNsQUpyMnlKQzNSenU3alBia0ZJR1QyQ2hSX3g5bG1yX3d3dTBublY1?oc=5",
-   "d": "2026-11-17T08:00:00+00:00",
-   "s": "",
-   "f": "Reuters",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "28a1fab313cf",
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
@@ -4944,27 +3946,7 @@
    "id": "6e994dba93a3",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
-   "score": 2.6,
-   "also": []
-  },
-  {
-   "t": "Inteligencia artificial: Google actúa en México y Anthropic va a bolsa",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSkM4Y0JTUkcwcGlNR2g3aEZqMHpJSVd6WTFGOVotaWZoUU9BeWs3dnVlaXp2Um1rRWc4ajZlbjBYQ29HVHlRc2hKYVlja1FwS1pXaVVlWHV2bnBEaUhKekdDQ0tBTVR4OTlTS0I1Y3RwazByS0JXczA1SVlPa1NkWTF6SmJWUQ?oc=5",
-   "d": "2026-11-19T01:26:31+00:00",
-   "s": "",
-   "f": "La Revista del Sureste Mx",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [],
-   "id": "f7acec833beb",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 2.6,
    "also": []
   },
@@ -5003,26 +3985,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.55,
-   "also": []
-  },
-  {
-   "t": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOW1ZT25rWmU5YkRYRnRfWWsycFpOU0xXcnFMYUtJeGFxOHJPRElLTmx3VERYNUNOT0dRVXAzN3J4VkVEVFRwQXVfUHRCZ3Q0bWc3a2ZJWkZCcWlKSUJLRzZWWVBPT01VSmxmakNNaFN3eHNwVzgteWM4UlJBclg3YzF6cVItQzR3bThEbTJCTUNFcTAweG1RbnZRbnM1SE9HYVhDdWtGSmEtYjE4b0FkT3Y5RlNqaW5PSnVB?oc=5",
-   "d": "2026-11-27T07:03:00+00:00",
-   "s": "",
-   "f": "Reuters",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "e14cba0f5d37",
-   "src": "reuters-ai",
-   "tier": 2,
-   "trust": "Agencia internacional",
-   "score": 2.55,
+   "score": 2.54,
    "also": []
   },
   {
@@ -5041,6 +4004,25 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
+   "score": 2.54,
+   "also": []
+  },
+  {
+   "t": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOW1ZT25rWmU5YkRYRnRfWWsycFpOU0xXcnFMYUtJeGFxOHJPRElLTmx3VERYNUNOT0dRVXAzN3J4VkVEVFRwQXVfUHRCZ3Q0bWc3a2ZJWkZCcWlKSUJLRzZWWVBPT01VSmxmakNNaFN3eHNwVzgteWM4UlJBclg3YzF6cVItQzR3bThEbTJCTUNFcTAweG1RbnZRbnM1SE9HYVhDdWtGSmEtYjE4b0FkT3Y5RlNqaW5PSnVB?oc=5",
+   "d": "2026-11-27T07:03:00+00:00",
+   "s": "",
+   "f": "Reuters",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "e14cba0f5d37",
+   "src": "reuters-ai",
+   "tier": 2,
+   "trust": "Agencia internacional",
    "score": 2.54,
    "also": []
   },
@@ -5201,26 +4183,6 @@
    "also": []
   },
   {
-   "t": "¿Un androide en casa? Especialistas U. de Chile abordan las promesas y riesgos de los robots con inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVGZCZGVzZzlwODBqbmV6VFJnOWdRN0FrNlVtWmRjcVFWZUVJZGxMNFdRUlNGd2dycl8xcHZURTd4NVFUVXJfTmpxeXl2UUt1TnBTaTJfSGVpUjhLRTlRakhpSVpLQTJsUThObTlTYUhNX1czTmZ6R25pOXRfUTlUUndwS1BhSkRVVHdaRVhRRW1DNi1KR1ktd0FKWjBTNmNBSExPZndwcw?oc=5",
-   "d": "2026-11-17T08:00:00+00:00",
-   "s": "",
-   "f": "Universidad de Chile",
-   "axes": [
-    "gobierno",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [],
-   "id": "e860bab1cc13",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 2.4,
-   "also": []
-  },
-  {
    "t": "GPTZero y Pangram se pelean por ser el mejor detector de textos hechos con IA. Los he probado y basta cambiar unas frases para engañarlos",
    "u": "https://www.xataka.com/robotica-e-ia/gptzero-pangram-se-pelean-ser-mejor-detector-textos-hechos-ia-he-probado-basta-cambiar-unas-frases-para-enganarlos",
    "d": "2026-11-27T12:00:22+00:00",
@@ -5261,27 +4223,6 @@
    "also": []
   },
   {
-   "t": "Qué firmó Lincolao con OpenAI: acuerdo abre dudas por datos sensibles y diputados exigen explicaciones",
-   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRS1tNlh4M0NvanQ1ZXZCbFdibjhZdWZHZjlncG1mSTl1cUJ5bXpGNy15WXNsTXZ3Q3FOcFpld25OOVRjLVZZTlRwRHlDRWVILUJZenVIYXg3bU9lNW1qei03OFNaZ3JOZ2pfOUJ2OFdwY0pLVFBXOFBDN3FLeGdEOFNWa2pUaHJGOTZ3X19aUmg3Y0ltMmxNQjZST2I5RldPUzd3b01RRG1Mam9qMjkxZTFFUlF3UWgtcmRDeTJUajFsczlHSnBnTTR6SlF6UkxwSUc2UThMRW54Y21uOTdkRUVZOHpMMndJNE1WWU9lM1c5YkExaG1tTUNuaFI?oc=5",
-   "d": "2026-11-17T08:00:00+00:00",
-   "s": "",
-   "f": "BioBioChile",
-   "axes": [
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "6d277c3dded4",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 2.3,
-   "also": []
-  },
-  {
    "t": "El miedo del gobierno a la IA y a las plataformas digitales, escribe Javier Tejado Dondé",
    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTXB1eVAzaThpVFFKdnVSdGxMWmZZWk1qQlpqRTVscnE2Q090ZWJrR1R0UHJnOERrNzhNT0JjMXZENEc2emdzM0dseE9DUEwtSUhIRVJLM05QNTRDN1c1Z3N1dFJhZGIwS1oyemhZRG1JaDF4emtFci16M05DR3M5WXdVUm1zWFdCcUJDOUVVUHU4WDVod0NBRGtQM1Zoc0NXZGRTUDg4dk90Mm1TYi1lQi05SmtPZ1N3T2NJ?oc=5",
    "d": "2026-11-24T09:45:17+00:00",
@@ -5299,7 +4240,7 @@
    "id": "ec81dda10ccb",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 2.3,
    "also": []
   },
@@ -5318,7 +4259,7 @@
    "id": "1b1728cad6d0",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 2.29,
    "also": []
   },
@@ -5556,44 +4497,6 @@
    "also": []
   },
   {
-   "t": "Strengthening the fight against online child sexual abuse with new tools and support",
-   "u": "https://openai.com/index/strengthening-online-child-safety",
-   "d": "2026-11-16T17:00:00+00:00",
-   "s": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
-   "f": "OpenAI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "caso",
-   "areas": [],
-   "id": "b1c71d07875a",
-   "src": "openai",
-   "tier": 1,
-   "trust": "Empresa (fuente primaria)",
-   "score": 2.0,
-   "also": []
-  },
-  {
-   "t": "LVMH’s Media Division announces strategic partnership with OpenAI",
-   "u": "https://openai.com/index/lvmh-media-division-partnership",
-   "d": "2026-11-16T09:00:00+00:00",
-   "s": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-   "f": "OpenAI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "caso",
-   "areas": [],
-   "id": "91e58e2ea930",
-   "src": "openai",
-   "tier": 1,
-   "trust": "Empresa (fuente primaria)",
-   "score": 2.0,
-   "also": []
-  },
-  {
    "t": "How Gemini is changing the game for Golden State's organization and fans.",
    "u": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
    "d": "2026-11-24T16:00:00+00:00",
@@ -5614,6 +4517,25 @@
    "also": []
   },
   {
+   "t": "Últimas noticias de Inteligencia artificial hoy Sábado 28 noviembre",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xcFh6MjNkTHpWcElkZ19FanBJQ2xsS0cwSzVoa0xEY2tpTGdRY2pXX3JuaC03WDVOVEJ1cEMzaWVYSjFBVmQ0VWNjdHcxaEhQVFpaOU5JRVVQS1E?oc=5",
+   "d": "2026-11-26T07:35:21+00:00",
+   "s": "",
+   "f": "RPP Noticias",
+   "axes": [
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "id": "5d053028a0ae",
+   "src": "rpp-ia",
+   "tier": 1,
+   "trust": "Prensa general",
+   "score": 2.0,
+   "also": []
+  },
+  {
    "t": "«Si la IA sigue avanzando como ahora, no será posible defenderse»",
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZVR4eUtyUXdCVEhab2I5dUk1Z01YNGF2UWJrenJOZkdZQXFqcDFqdGVBYmpILTF6RUkxS2s2R2Q0eXVJWHFtdXZkSjZXbkVyZndObGlmUGlMYWJOZktTMy16dlJoRWZkTDlPclZnaG1JeUdRT0tJMVJNSHlfcDFaNi12VGZHQnJNS3VCRzFhNWVPV01VSWFDY2ZEWDNnWlJNSHlSR1JMTHZMd2RXT1N2VjZTclhSbzAwdC1SbGJrMA?oc=5",
    "d": "2026-11-25T14:04:08+00:00",
@@ -5628,26 +4550,26 @@
    "id": "8ebb7a6b0d90",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 2.0,
    "also": []
   },
   {
-   "t": "Inteligencia artificial: no todos están igual de expuestos",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXN5bi1wUHY5YXZUZkVMdzFJMTNfY0w4d0pYazlvb2dlcnY1Q1JFTENMUl9GeWl6NWJDTVNjeW1SdWUzaVBrNGtXTTFFaExxV0ZXOE9NLWNHLTEyOFkwS1NNZ2hTYXZmTlJfWWRDNXE4bXplNkpNS3Y1MUZEa2lOSnM2c3dKNU04NVQxQ0V6S3VlYlB2aUdNZA?oc=5",
-   "d": "2026-11-16T08:00:00+00:00",
+   "t": "Grow Analytics: “Queremos ser el principal referente de inteligencia artificial en el Perú”",
+   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa2JPbnFVajNxNWNjSEpzRHppdEhZS0ZzOVVHQUxIOHBjamJIV3hSaDhaTldBSHQ0amVBZG9sMkRzUGxoRHRzaVpWaTdKdnFyZFZNZnE4N2ZXXzkzWEppSFhOLWMtY0psZ3FfalZZMUZjY0dzWTBQWk53eUtTSUk2bUVTZGIwckI1bHBvdzlzbTlUSVM1dmlKUWZucmtuZGFxWWs4eWRORkN2VGdEeTlOT0VoRWNsanZLRW1nRloxbzZ0WndiWlBBNWlwQ0xSSUlSSzJ1OHhMazZReVlabkpqVmx2N1VncjkyUW5oMy1Iamo2OEnSAYcCQVVfeXFMUENqallNWGZCcFJzVmlsX3pXM3hCM2NoanlMb2Q3MUtRemdKZHIzT2dEWlVWeFhiYXhQSmQ0SjM2SGN4RzFWUVZTQ1otZWs2UkxQWVdRQTN3WkNFdnlLaUt1ek9zaXJCRUNkajVkZjJmbTdXQUtRcWhVeUpfaDFCb3NtVlhkb1F0MlY5czVtSzVjVDByVkNid1dBaGpOMEhMQVVrRXFTaUNQT0tEbGRpcHJhT2tOZTRZLVZrTzJuU1B3YXZSSHhHXy1EcVdSeWtQSXh2WjN2Ny0tNGs3amtOd0tfZUVnSmhXcGF3eVhlRno1VlBZd1A2MUNsbDctYkhvREk2RjF0YWs?oc=5",
+   "d": "2026-11-24T23:36:45+00:00",
    "s": "",
-   "f": "Gestión",
+   "f": "El Comercio Perú",
    "axes": [
     "latam"
    ],
    "region": "PE",
    "type": "noticia",
    "areas": [],
-   "id": "4c467f3aab4a",
+   "id": "992e6d6dc777",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 2.0,
    "also": []
   },
@@ -5666,45 +4588,7 @@
    "id": "193c5f021bdd",
    "src": "peru-ia-general",
    "tier": 1,
-   "trust": "Prensa general",
-   "score": 2.0,
-   "also": []
-  },
-  {
-   "t": "La IA ya puede hacer tareas sin intervención humana: así funciona",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSENqVUVFdXNGNmhqUlpiQjVSMjJpdU9yR2NxN2txSk82MlBWOTFrWk9EYkd6ZmNnMEJZbFVGVE9Udk5uVEliQ3l3ZW9RblhqSEdya21WdGUyWnR0WG1ObnlUbDhpY1dhZjZzOWVNdWppSXkxMEoxN0FIdXVDX25EV1lVT3ZpWXRVYnRFSEc3dDNuWTRNaVdXY0xWM1lQSmx0TXNoZjdSQ3hMbXZSVlZLMVRsaHBxaDhVVzJuU2psa3JSQmY5QlpMVm5qbmdRcWN2OEZoeVNYZThDRUhBdmpv?oc=5",
-   "d": "2026-11-24T19:56:15+00:00",
-   "s": "",
-   "f": "La República",
-   "axes": [
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "2ee48dcd96ae",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 2.0,
-   "also": []
-  },
-  {
-   "t": "5 especializaciones para destacar profesionalmente en la era de la IA",
-   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSkpXT20xMTQtU0lGcnQ3NDJhYUJPSGdaWDE0Nk8yTFkxdFR3QzVuNERDTENQY0Z0NHRzRVcyeUk3ZlNySGpHSmxrUm5ZTENaNlpHemEzV0pDV1AxaDZ3US01U3ZjT2steEdQZ0lwX0hLT2M3T3JiajEtTFdEQ2JFLVRtMklIcXNoZHdXZGVqTnFrZ0o5VEMzbnNPMmtzYllzQ0M2bW1PaWpPMjVOOHpfWnBvQjlFWEpZQVplcEhKMmxPdWJrcnBlX2puUlRUQXRSRnhaakZ5MDZIZFR3MVh0RnJ2TE5Qc3pCeHhkQjhTWQ?oc=5",
-   "d": "2026-11-17T08:00:00+00:00",
-   "s": "",
-   "f": "La República",
-   "axes": [
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "ff305660f225",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 2.0,
    "also": []
   },
@@ -5785,21 +4669,78 @@
    "also": []
   },
   {
-   "t": "Two US Justice Department lawyers face misconduct inquiries over AI use",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0E2NGZXc2ZpOUpmUVgwcDNydEh4UW5OQXQzWElaWk4yN2ZvclFVMzA4dXdBcml0dTBBR25DSjNoYU1YeFJpRzlydnNFYlRNRkQwM0U1cnB4OExQeXQ1bGVuT01oS1pmNDhmTGQ3UHdqWC1hYy1Qdmk1enJES3VYbnFSOEJvb2prRFprWURKUm9sT1NCcll0dFpGT2hocGkwSjFKYnFwTEF6eVBKbE1GUUpRTVVicnlkRGVkalF5Z3BPdw?oc=5",
-   "d": "2026-11-18T08:00:00+00:00",
+   "t": "What the Volatility of the AI Trade Means for Your Company",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3czOG1TS2xtVnBCOC1xdWhqbjk3UGhRV2w1ZVRraWU4SlUyaG5jbjR3b0ZFOEd4cGYxVDlsZHdPempoTjNSRzF5WUlpR2pCYmRPRnZGVldJRzRwcERoT0NIMXBheVQ2ODBnZE1XUUpSaF9WZHN1bzhrbkQ4UG02MzVwa1BIa3RoUVE?oc=5",
+   "d": "2026-11-23T21:16:02+00:00",
    "s": "",
-   "f": "Reuters",
+   "f": "Harvard Business Review",
    "axes": [
     "herramientas"
    ],
    "region": "INT",
    "type": "noticia",
    "areas": [],
-   "id": "a7f99e6921f0",
-   "src": "reuters-ai",
+   "id": "1fc7bb9549b9",
+   "src": "hbr-ai",
    "tier": 2,
-   "trust": "Agencia internacional",
+   "trust": "Análisis",
+   "score": 2.0,
+   "also": []
+  },
+  {
+   "t": "Strengthening the fight against online child sexual abuse with new tools and support",
+   "u": "https://openai.com/index/strengthening-online-child-safety",
+   "d": "2026-11-16T17:00:00+00:00",
+   "s": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
+   "f": "OpenAI",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "caso",
+   "areas": [],
+   "id": "b1c71d07875a",
+   "src": "openai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 2.0,
+   "also": []
+  },
+  {
+   "t": "LVMH’s Media Division announces strategic partnership with OpenAI",
+   "u": "https://openai.com/index/lvmh-media-division-partnership",
+   "d": "2026-11-16T09:00:00+00:00",
+   "s": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
+   "f": "OpenAI",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "caso",
+   "areas": [],
+   "id": "91e58e2ea930",
+   "src": "openai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 2.0,
+   "also": []
+  },
+  {
+   "t": "La IA ya puede hacer tareas sin intervención humana: así funciona",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSENqVUVFdXNGNmhqUlpiQjVSMjJpdU9yR2NxN2txSk82MlBWOTFrWk9EYkd6ZmNnMEJZbFVGVE9Udk5uVEliQ3l3ZW9RblhqSEdya21WdGUyWnR0WG1ObnlUbDhpY1dhZjZzOWVNdWppSXkxMEoxN0FIdXVDX25EV1lVT3ZpWXRVYnRFSEc3dDNuWTRNaVdXY0xWM1lQSmx0TXNoZjdSQ3hMbXZSVlZLMVRsaHBxaDhVVzJuU2psa3JSQmY5QlpMVm5qbmdRcWN2OEZoeVNYZThDRUhBdmpv?oc=5",
+   "d": "2026-11-24T19:56:15+00:00",
+   "s": "",
+   "f": "La República",
+   "axes": [
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "id": "2ee48dcd96ae",
+   "src": "peru-ia-general",
+   "tier": 1,
+   "trust": "Prensa de negocios",
    "score": 2.0,
    "also": []
   },
@@ -5858,63 +4799,6 @@
    "tier": 2,
    "trust": "Agencia internacional",
    "score": 2.0,
-   "also": []
-  },
-  {
-   "t": "What the Volatility of the AI Trade Means for Your Company",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3czOG1TS2xtVnBCOC1xdWhqbjk3UGhRV2w1ZVRraWU4SlUyaG5jbjR3b0ZFOEd4cGYxVDlsZHdPempoTjNSRzF5WUlpR2pCYmRPRnZGVldJRzRwcERoT0NIMXBheVQ2ODBnZE1XUUpSaF9WZHN1bzhrbkQ4UG02MzVwa1BIa3RoUVE?oc=5",
-   "d": "2026-11-23T21:16:02+00:00",
-   "s": "",
-   "f": "Harvard Business Review",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "1fc7bb9549b9",
-   "src": "hbr-ai",
-   "tier": 2,
-   "trust": "Análisis",
-   "score": 2.0,
-   "also": []
-  },
-  {
-   "t": "The Case for “Small AI”",
-   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zcFR1cldjQ2dVS3J3LVljVUV3eWx4T3FFb2JjQUhGdWI4YkhZdWtkWE45aFNPVklTRkJnQUkzY1VVY0s0TlBTaXpVcmd6cXQtaGgxTzV0dDI?oc=5",
-   "d": "2026-11-20T08:00:00+00:00",
-   "s": "",
-   "f": "Harvard Business Review",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "936f63e64625",
-   "src": "hbr-ai",
-   "tier": 2,
-   "trust": "Análisis",
-   "score": 2.0,
-   "also": []
-  },
-  {
-   "t": "Últimas noticias de Inteligencia artificial hoy Sábado 28 noviembre",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xcFh6MjNkTHpWcElkZ19FanBJQ2xsS0cwSzVoa0xEY2tpTGdRY2pXX3JuaC03WDVOVEJ1cEMzaWVYSjFBVmQ0VWNjdHcxaEhQVFpaOU5JRVVQS1E?oc=5",
-   "d": "2026-11-26T07:35:21+00:00",
-   "s": "",
-   "f": "RPP Noticias",
-   "axes": [
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "5d053028a0ae",
-   "src": "rpp-ia",
-   "tier": 1,
-   "score": 2.0,
-   "trust": "Prensa general",
    "also": []
   },
   {
@@ -6010,7 +4894,7 @@
    "id": "f5f20adbf646",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 1.88,
    "also": []
   },
@@ -6126,7 +5010,7 @@
    "id": "e7f136b280c8",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 1.8,
    "also": []
   },
@@ -6145,7 +5029,7 @@
    "id": "0ddd8c4704a0",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 1.76,
    "also": []
   },
@@ -6186,7 +5070,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.72,
+   "score": 1.71,
    "also": []
   },
   {
@@ -6295,25 +5179,6 @@
    "also": []
   },
   {
-   "t": "Jordán por acuerdo con OpenAI: decisión de Lincolao de “celebrar este convenio va al descampado”",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRllpcUVmQ2hMNDBEbndkbDBFZ0c4YU92N2g0RFhySkdvLV9icEVTdzJ6REx5OFh4VHZIMDZPZHVxclNpRW10bTNDZnhVQ3hPUlctbmF4R1NETFhyREdZaXNrT2Q4SGlJcmwwY0htSkJMTHRPWllITnRrTmJUdDJ3LWQ0c2VLOHVWb01CTTl1WVpIdTdOLWhtZFFaQWNuazlLN0dMWlFpM0d1WnRYR0tMQm1UY3l4NGZWOUZQQURNSHg3dWdWVFB5VFNJSHp0WXdnbWVfNmVFVFhxRUNIWHdZ?oc=5",
-   "d": "2026-11-19T08:00:00+00:00",
-   "s": "",
-   "f": "El Mostrador",
-   "axes": [
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [],
-   "id": "56d19cc31783",
-   "src": "latam-regulacion-ia",
-   "tier": 1,
-   "trust": "Prensa general",
-   "score": 1.6,
-   "also": []
-  },
-  {
    "t": "Responsabilidad penal por daños de inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTVZ4czUzcE9jMXAyWW96d294dG1vN2ZlMGt1aTVCdWttMDZKX2lKdkdSTFhZSGtkZGpGLVF1VXNCS1FsUXZybFJpQW9wajBfTjNMeS1DN2FTMDU5OVk1aEhLOXpyb19TbFQ3Ti1uZ0dqYU8ySWhPQjRKU0U4VkJ2NVJhemdDdzh6dzNPbFRpZ19OVlI3WUxZN3QxUGp2MEhSdDJZV3FZUjFPN0NxdUhqenFsNVZMb2FyVzZNbWM5bnU4VC1idWJiUXdxYjZhQW1XeU95ZXlHeU9Jc25fd19MVWFGcE9oVllEQ1ZiSGkyYU54bTQ?oc=5",
    "d": "2026-11-25T09:06:19+00:00",
@@ -6328,7 +5193,7 @@
    "id": "c6bf191884ff",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 1.6,
    "also": []
   },
@@ -6347,7 +5212,7 @@
    "id": "70b21cf554da",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "trust": "Prensa general",
+   "trust": "Prensa",
    "score": 1.6,
    "also": []
   },
@@ -6827,6 +5692,120 @@
    "also": []
   },
   {
+   "t": "A more tailored Google Search that’s uniquely yours",
+   "u": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+   "d": "2026-11-23T17:00:00+00:00",
+   "s": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
+   "f": "Google AI",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "c5903c8754bb",
+   "src": "google-ai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0,
+   "also": []
+  },
+  {
+   "t": "Introducing Tool Retrieval in the Gemini API",
+   "u": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+   "d": "2026-11-19T18:00:00+00:00",
+   "s": "Gemini spark on a space background",
+   "f": "Google AI",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "57728669e048",
+   "src": "google-ai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0,
+   "also": []
+  },
+  {
+   "t": "Walter Isaacson on curiosity and creativity in the AI age.",
+   "u": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+   "d": "2026-11-19T17:00:00+00:00",
+   "s": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
+   "f": "Google AI",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "c3e7758a2373",
+   "src": "google-ai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0,
+   "also": []
+  },
+  {
+   "t": "The Gemini app is now available on lower-memory Android devices.",
+   "u": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+   "d": "2026-11-18T17:00:00+00:00",
+   "s": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+   "f": "Google AI",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "03ca256a4adf",
+   "src": "google-ai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0,
+   "also": []
+  },
+  {
+   "t": "Put Gemini to work for you",
+   "u": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+   "d": "2026-11-17T17:00:00+00:00",
+   "s": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
+   "f": "Google AI",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "357d085ae06f",
+   "src": "google-ai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0,
+   "also": []
+  },
+  {
+   "t": "New Ask Maps features to help with holiday travel and prep",
+   "u": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+   "d": "2026-11-16T14:00:00+00:00",
+   "s": "tbd",
+   "f": "Google AI",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "717626b76ea0",
+   "src": "google-ai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0,
+   "also": []
+  },
+  {
    "t": "How OpenAI’s Performance Factory keeps ChatGPT fast",
    "u": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
    "d": "2026-11-19T08:00:00+00:00",
@@ -6992,120 +5971,6 @@
    "areas": [],
    "id": "4b0fc5b701ff",
    "src": "openai",
-   "tier": 1,
-   "trust": "Empresa (fuente primaria)",
-   "score": 1.0,
-   "also": []
-  },
-  {
-   "t": "A more tailored Google Search that’s uniquely yours",
-   "u": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "d": "2026-11-23T17:00:00+00:00",
-   "s": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-   "f": "Google AI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "c5903c8754bb",
-   "src": "google-ai",
-   "tier": 1,
-   "trust": "Empresa (fuente primaria)",
-   "score": 1.0,
-   "also": []
-  },
-  {
-   "t": "Introducing Tool Retrieval in the Gemini API",
-   "u": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-   "d": "2026-11-19T18:00:00+00:00",
-   "s": "Gemini spark on a space background",
-   "f": "Google AI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "57728669e048",
-   "src": "google-ai",
-   "tier": 1,
-   "trust": "Empresa (fuente primaria)",
-   "score": 1.0,
-   "also": []
-  },
-  {
-   "t": "Walter Isaacson on curiosity and creativity in the AI age.",
-   "u": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-   "d": "2026-11-19T17:00:00+00:00",
-   "s": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-   "f": "Google AI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "c3e7758a2373",
-   "src": "google-ai",
-   "tier": 1,
-   "trust": "Empresa (fuente primaria)",
-   "score": 1.0,
-   "also": []
-  },
-  {
-   "t": "The Gemini app is now available on lower-memory Android devices.",
-   "u": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-   "d": "2026-11-18T17:00:00+00:00",
-   "s": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-   "f": "Google AI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "03ca256a4adf",
-   "src": "google-ai",
-   "tier": 1,
-   "trust": "Empresa (fuente primaria)",
-   "score": 1.0,
-   "also": []
-  },
-  {
-   "t": "Put Gemini to work for you",
-   "u": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-   "d": "2026-11-17T17:00:00+00:00",
-   "s": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
-   "f": "Google AI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "357d085ae06f",
-   "src": "google-ai",
-   "tier": 1,
-   "trust": "Empresa (fuente primaria)",
-   "score": 1.0,
-   "also": []
-  },
-  {
-   "t": "New Ask Maps features to help with holiday travel and prep",
-   "u": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-   "d": "2026-11-16T14:00:00+00:00",
-   "s": "tbd",
-   "f": "Google AI",
-   "axes": [
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [],
-   "id": "717626b76ea0",
-   "src": "google-ai",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
    "score": 1.0,
