@@ -12,6 +12,10 @@ Creado por **Roberth Matos Escobar**, cofundador y vicepresidente de Gestión Co
 - La recolección y las guías de revisión funcionan sin claves de IA ni llamadas a modelos de pago. Cada nota conserva su fuente. Si falta el extracto original, la ficha lo indica.
 - La cobertura prioriza Perú y la gestión corporativa en este orden: Legal, Finanzas, Administración y Tecnología. Se filtran la cobertura partidaria o electoral y las menciones promocionales, con espacio para comparaciones editoriales.
 
+## Dashboard y herramientas
+
+La portada calcula sus indicadores con la última edición. El briefing selecciona hasta diez notas de la fecha en Lima, el boletín conserva hasta 30 ediciones en `boletin.xml` y el archivo permite buscar fuentes y extractos. Los planes, beneficios y tarifas muestran su fuente y fecha de revisión. Las preferencias y favoritos pueden transferirse por archivo JSON desde Personalización.
+
 ## Publicación y alertas
 
 En GitHub, selecciona **Settings → Pages → Source → GitHub Actions**. El flujo `Actualizar observatorio` recoge las fuentes, guarda los datos, publica el sitio estático y envía alertas cuando la edición ya responde en GitHub Pages. Puedes iniciar una edición manual desde Actions, en `main`.
