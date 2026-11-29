@@ -45,7 +45,7 @@
     clearTimeout(toast._t); toast._t = setTimeout(() => { t.hidden = true; }, 2400);
   }
   async function getJSON(path) {
-    const r = await fetch(path + '?v=' + Math.floor(Date.now() / 6e5), { cache: 'no-cache' });
+    const r = await fetch(path + '?v=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error(path + ' ' + r.status);
     return r.json();
   }
