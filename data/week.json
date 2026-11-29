@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:00:30.405659-05:00",
+ "updated": "2026-11-29T05:10:55.025418-05:00",
  "from": "2026-11-22",
  "to": "2026-11-29",
  "items": [
@@ -22,7 +22,7 @@
    "id": "8abc3d4dc841",
    "src": "elperuano-ia",
    "tier": 3,
-   "score": 7.25,
+   "score": 7.24,
    "also": []
   },
   {
@@ -50,21 +50,23 @@
    "also": []
   },
   {
-   "t": "La historia del estudiante de San Marcos que hoy se prepara para investigación sobre la inteligencia artificial en la Universidad de Michigan",
-   "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNanJGZ2pEQ1FHWXVXQTlha3hPcV90NDlaWmxPcTVJQ2tlSk1yVFF3WjJqSldXTUZJYXRTajQ1cEduOHZDWFRpbGZTbnotV2QweFBBODFiSmw5X1ZRajAwaldtTUV1OGdtaWRWQzB5RFNReU1NMHJRcTJuWTBoaFhkcVFPOTlDbUpOR2hpN0Q1cXFCN2FKdndtbW1fZ1ZWZFoxLVVKS3dXMHFHNGJxZW5hT2t6WklJX0ZxbmNRN0hQbTJFejBiWlB2UGlRdTZTS1pGb3g4cUE3eHpxSUxCR2l0UDNTYmVWVkhlaFdUeGpYZS1neWN0ajJoNHZoaVRXVXBQa1pVc28tNHdKSFk3d0pweGpueDZvT3VjTHo4X9IBsAJBVV95cUxQN1lmSXA5c3M4ZXNYV2Ixb3BZekxzVHJRQm9iZWtmZVB6UWg5X3I4TVNCWlZWbGZaeU56UVlpc3dMS3FvNEVZeTJKdnNWbXVxQzFxUmlMeHVxcWt0SzFuZVd5aUtpSUNCa29kdDV1bk0xMWI3b3Z5LWRLdHNfRjRxWmswM19UR2Nwb1pCRl9yUzBfZXVHaXRjVVVpeldtRmJVY0NZVVBBMXVodG9zNzM2SVI2MUZzd3I0cWpUdDBCMXBWRkhldkpydmhZanFyNi0xOFI4WEhnZ3ZGVlhLYnhaS2VkR3Vfai1iUEFpdGlPR0dNRi1heHJBWFN6QWxvWjd2T0RRR1pLNm42cWd2T25IUWJldEJXZnJUSHk0eVlQc0NHTVVfN0NJenFZVHp0c2t0?oc=5",
-   "d": "2026-11-28T16:59:54+00:00",
+   "t": "Ocho de cada diez empresas ya usan IA y enfrentan nuevos riesgos",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUVuaTJKSzBhSW5TVlJ4VGdKWko1U3RTVzJLWlJKRUV2UEhNallEajFhYkVVaUZyNjZKdnc4R2VBdlp0YzE2V1hrck9BZnRsaFM5TWc2eTY5allPQ1FHeUJkNHZDUl9vSWl4WjNGU05TQmk1QzY1UTE3Z1hqVjVSQ3ctQVM3ZzZhTW04bE5rNGFlZmpOOXZZUjYxeVJiaTh6ckZkNnJMVQ?oc=5",
+   "d": "2026-11-28T05:04:10+00:00",
    "s": "",
-   "f": "El Comercio Perú",
+   "f": "Business Empresarial",
    "axes": [
+    "gobierno",
+    "empresas",
     "latam"
    ],
    "region": "PE",
-   "type": "estudio",
+   "type": "noticia",
    "areas": [],
-   "id": "2896a24411bb",
-   "src": "elcomercio-ia",
-   "tier": 2,
-   "score": 6.03,
+   "id": "97f4aa4edd39",
+   "src": "peru-ia-general",
+   "tier": 1,
+   "score": 4.99,
    "also": []
   }
  ]

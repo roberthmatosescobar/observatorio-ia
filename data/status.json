@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T05:00:30.405659-05:00",
- "sources_ok": 29,
+ "updated": "2026-11-29T05:10:55.025418-05:00",
+ "sources_ok": 27,
  "sources_total": 30,
  "why_generated": 0,
  "model_log": [
-  "respuesta no JSON 200 text/plain OK\r\n"
+  "desactivado: no hay ANTHROPIC_API_KEY"
  ],
  "sources": [
   {
@@ -12,20 +12,20 @@
    "name": "El Peruano · Normas legales",
    "ok": true,
    "items": 0,
-   "secs": 0.7
+   "secs": 4.8
   },
   {
    "id": "gobpe-ia",
    "name": "gob.pe",
    "ok": true,
-   "items": 7,
-   "secs": 0.5
+   "items": 19,
+   "secs": 0.4
   },
   {
    "id": "elperuano-ia",
    "name": "El Peruano",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "secs": 0.3
   },
   {
@@ -47,42 +47,42 @@
    "name": "Gestión · Tecnología",
    "ok": true,
    "items": 0,
-   "secs": 0.2
+   "secs": 0.6
   },
   {
    "id": "gestion-ia",
    "name": "Gestión",
    "ok": true,
    "items": 11,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "elcomercio-ia",
    "name": "El Comercio",
    "ok": true,
    "items": 17,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "semanaeconomica-ia",
    "name": "Semana Económica",
    "ok": true,
    "items": 1,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "rpp-ia",
    "name": "RPP",
    "ok": true,
-   "items": 6,
+   "items": 8,
    "secs": 0.4
   },
   {
    "id": "infobae-pe-ia",
    "name": "Infobae Perú",
    "ok": true,
-   "items": 25,
-   "secs": 0.6
+   "items": 27,
+   "secs": 0.5
   },
   {
    "id": "peru-ia-general",
@@ -94,23 +94,22 @@
   {
    "id": "cepal-ia",
    "name": "CEPAL",
-   "ok": true,
-   "items": 6,
-   "secs": 0.2
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22inteligencia+artificial%22+site%3Acepal.org+when%3A14d&hl=es-419&gl=PE&ceid"
   },
   {
    "id": "bid-ia",
    "name": "BID",
    "ok": true,
    "items": 1,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "bloomberglinea-ia",
    "name": "Bloomberg Línea",
    "ok": true,
    "items": 17,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "dplnews-ia",
@@ -131,28 +130,27 @@
    "name": "El País América",
    "ok": true,
    "items": 8,
-   "secs": 0.4
+   "secs": 0.6
   },
   {
    "id": "latam-regulacion-ia",
    "name": "Prensa latinoamericana",
    "ok": true,
-   "items": 22,
-   "secs": 0.4
+   "items": 33,
+   "secs": 0.5
   },
   {
    "id": "oecd-ai",
    "name": "OCDE",
    "ok": true,
-   "items": 5,
-   "secs": 0.3
+   "items": 6,
+   "secs": 0.6
   },
   {
    "id": "unesco-ia",
    "name": "UNESCO",
-   "ok": true,
-   "items": 6,
-   "secs": 0.3
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22inteligencia+artificial%22+site%3Aunesco.org+when%3A14d&hl=es-419&gl=PE&cei"
   },
   {
    "id": "nist-ai",
@@ -166,7 +164,7 @@
    "name": "Comisión Europea",
    "ok": true,
    "items": 31,
-   "secs": 0.3
+   "secs": 0.5
   },
   {
    "id": "stanford-hai",
@@ -180,21 +178,20 @@
    "name": "MIT Technology Review",
    "ok": true,
    "items": 9,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "reuters-ai",
    "name": "Reuters",
    "ok": true,
-   "items": 23,
-   "secs": 0.4
+   "items": 33,
+   "secs": 0.6
   },
   {
    "id": "ft-ai",
    "name": "Financial Times",
-   "ok": true,
-   "items": 35,
-   "secs": 0.6
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22artificial+intelligence%22+site%3Aft.com+when%3A14d&hl=en-US&gl=US&ceid=US%"
   },
   {
    "id": "mckinsey-ai",
@@ -213,8 +210,9 @@
   {
    "id": "hbr-ai",
    "name": "Harvard Business Review",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22AI%22+site%3Ahbr.org+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen"
+   "ok": true,
+   "items": 5,
+   "secs": 0.3
   }
  ]
 }
