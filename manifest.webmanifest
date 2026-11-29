@@ -1,0 +1,16 @@
+{
+  "name": "Observatorio de IA · Roberth Matos Escobar",
+  "short_name": "Observatorio IA",
+  "description": "La IA que importa a quien dirige: Perú, Latinoamérica y el mundo.",
+  "start_url": "./#/hoy",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F2EA",
+  "theme_color": "#13294B",
+  "lang": "es-PE",
+  "icons": [
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}

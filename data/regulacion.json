@@ -1,0 +1,47 @@
+{
+  "_nota": "Hitos verificados manualmente contra fuentes oficiales o estudios jurídicos. Solo se agregan hitos con fuente enlazada.",
+  "revisado": "2026-11-29",
+  "peru": [
+    {
+      "fecha": "2023-07-05",
+      "titulo": "Ley N.° 31814",
+      "detalle": "Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y social del país.",
+      "tipo": "Ley",
+      "fuente": "Congreso de la República",
+      "url": "https://www3.congreso.gob.pe/didp/procedimientos-parlamentarios/leyes-reglamentadas-2023"
+    },
+    {
+      "fecha": "2025-09-09",
+      "titulo": "Reglamento de la Ley 31814 (D. S. N.° 115-2025-PCM)",
+      "detalle": "Aprueba el reglamento: 6 títulos, 36 artículos y 6 disposiciones complementarias finales, con cronogramas escalonados por sector y tamaño de empresa.",
+      "tipo": "Decreto supremo",
+      "fuente": "gob.pe · PCM",
+      "url": "https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-pcm"
+    },
+    {
+      "fecha": "2026-01-22",
+      "titulo": "Entrada en vigencia del reglamento",
+      "detalle": "Desde esta fecha corren los plazos graduales de adecuación para entidades públicas, empresas privadas y mypes.",
+      "tipo": "Plazo",
+      "fuente": "Cuatrecasas",
+      "url": "https://www.cuatrecasas.com/es/spain/tecnologia-medios-digitales/art/que-establece-el-reglamento-de-la-ley-de-inteligencia-artificial"
+    },
+    {
+      "fecha": "2026-05-01",
+      "titulo": "Estrategia Nacional de IA 2026-2030 (R. M. N.° 152-2026-PCM)",
+      "detalle": "Obligatoria para entidades públicas y empresas estatales; referencial para el sector privado. Crea el Catálogo IA Perú.",
+      "tipo": "Resolución ministerial",
+      "fuente": "El Peruano",
+      "url": "https://busquedas.elperuano.pe/dispositivo/NL/2511535-1"
+    },
+    {
+      "fecha": "2026-10-01",
+      "fecha_aprox": true,
+      "titulo": "Directiva sobre el Oficial de Inteligencia Artificial",
+      "detalle": "Define el rol del Oficial de IA en las entidades del Estado, en el marco de la ENIA 2026-2030.",
+      "tipo": "Directiva",
+      "fuente": "El Peruano",
+      "url": "https://elperuano.pe/noticia/307294-peru-define-el-rol-del-oficial-de-ia-para-una-transformacion-digital-responsable-del-estado"
+    }
+  ]
+}

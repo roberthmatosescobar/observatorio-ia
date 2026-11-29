@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Observatorio de IA · Roberth Matos Escobar</title>
+<meta name="description" content="La inteligencia artificial que importa a quien dirige una organización: regulación, gobierno, casos y estudios del Perú, Latinoamérica y el mundo. Por Roberth Matos Escobar.">
+<meta name="theme-color" content="#13294B">
+<meta property="og:title" content="Observatorio de IA · Roberth Matos Escobar">
+<meta property="og:description" content="La IA que importa a quien dirige: Perú, Latinoamérica y el mundo, con su fuente.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script>try{var t=localStorage.getItem('obs:theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="masthead">
+  <div class="wrap masthead__row">
+    <a class="brand" href="#/hoy" aria-label="Observatorio de IA, inicio">
+      <span class="brand__mark" aria-hidden="true">RM</span>
+      <span class="brand__text">
+        <span class="brand__title">Observatorio de IA</span>
+        <span class="brand__by">Roberth Matos Escobar · Gestión corporativa con IA</span>
+      </span>
+    </a>
+    <div class="masthead__tools">
+      <button class="iconbtn" id="btnSearch" aria-label="Buscar (Ctrl+K)" title="Buscar (Ctrl+K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="iconbtn" id="btnTheme" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+    </div>
+  </div>
+  <div class="edition">
+    <div class="wrap edition__row">
+      <span id="editionDate">—</span>
+      <span class="edition__sep" aria-hidden="true">·</span>
+      <span id="editionMeta">Cargando…</span>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Secciones">
+    <div class="wrap tabs__row" role="tablist">
+      <a href="#/hoy" data-route="hoy">Hoy</a>
+      <a href="#/noticias" data-route="noticias">Noticias</a>
+      <a href="#/regulacion" data-route="regulacion">Regulación</a>
+      <a href="#/semana" data-route="semana">La semana</a>
+      <a href="#/archivo" data-route="archivo">Archivo</a>
+      <a href="#/ideas" data-route="ideas">Mis ideas <span class="badge" id="ideasCount" hidden></span></a>
+    </div>
+  </nav>
+</header>
+
+<main id="main" class="wrap" tabindex="-1">
+  <div class="loading" id="loading">Preparando la edición de hoy…</div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__row">
+    <p>Observatorio de IA de <a href="https://www.linkedin.com/in/roberthmatosescobar/" rel="noopener">Roberth Matos Escobar</a>. Reúne titulares y extractos breves; el contenido pertenece a cada medio y cada nota enlaza a su fuente original. Las síntesis automáticas se marcan como tales.</p>
+    <p id="footerStatus"></p>
+  </div>
+</footer>
+
+<div class="search" id="search" hidden>
+  <div class="search__panel" role="dialog" aria-modal="true" aria-label="Buscar en el observatorio">
+    <div class="search__bar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Buscar: ley 31814, bancos, agentes, Chile…" autocomplete="off" aria-label="Buscar">
+      <kbd>Esc</kbd>
+    </div>
+    <div class="search__results" id="searchResults" aria-live="polite"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
