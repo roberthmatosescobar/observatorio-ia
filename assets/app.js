@@ -438,7 +438,7 @@
     if (tab === 'mundo') {
       return head + `<div class="tracker">${intel.paises.map((p) => `<article class="card country">
           <header><h3>${esc(p.pais)}</h3><span class="status status--${p.nivel}">${esc(p.estado)}</span></header>
-          <div class="meter" aria-label="Madurez regulatoria ${p.nivel} de 5">${[1, 2, 3, 4, 5].map((n) => `<i class="${n <= p.nivel ? 'on' : ''}"></i>`).join('')}</div>
+          <div class="meter" role="img" aria-label="Madurez regulatoria ${p.nivel} de 5">${[1, 2, 3, 4, 5].map((n) => `<i class="${n <= p.nivel ? 'on' : ''}"></i>`).join('')}</div>
           <p><b>Marco:</b> ${esc(p.marco)}</p><p>${esc(p.situacion)}</p>
           <p class="next"><b>Próximo hito:</b> ${esc(p.proximo)}</p>
           <a class="card__link" href="${esc(p.url)}" target="_blank" rel="noopener">Fuente: ${esc(p.fuente)} →</a>
