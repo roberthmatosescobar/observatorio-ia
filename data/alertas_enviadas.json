@@ -1,3 +1,17 @@
 {
- "ids": []
+ "ids": [],
+ "temas": {
+  "modelos": {
+   "ids": []
+  },
+  "empresa": {
+   "ids": []
+  },
+  "regulacion": {
+   "ids": []
+  },
+  "riesgos": {
+   "ids": []
+  }
+ }
 }
