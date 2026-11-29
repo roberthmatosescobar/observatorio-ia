@@ -1,11 +1,11 @@
 /* La red tiene prioridad. Sin conexión, conserva la portada y la última edición consultada. */
 const PREFIX = 'obs-ia-';
-const CACHE = PREFIX + 'consola-v6';
+const CACHE = PREFIX + 'consola-v7';
 const INDEX = new URL('index.html', self.registration.scope).href;
 const ASSETS = [
   './index.html', './assets/styles.css', './assets/app.js?v=6',
-  './assets/dashboard.css?v=6', './assets/dashboard.js?v=6',
-  './assets/observatorio.js?v=6', './assets/icon.svg', './manifest.webmanifest'
+  './assets/dashboard.css?v=7', './assets/dashboard.js?v=6',
+  './assets/observatorio.js?v=7', './assets/icon.svg', './manifest.webmanifest'
 ];
 
 self.addEventListener('install', event => {

@@ -179,8 +179,13 @@
   }
 
   function more(d) {
-    const links=[['Radar global','radar'],['Calendario regulatorio de IA en Perú','regulacion?tab=fechas'],['El libro de la semana','libros'],['Podcasts y YouTube','podcasts'],['Mi lectura para LinkedIn','ideas'],['Alertas y suscripción','alertas'],['Método y fuentes','metodo'],['Mercado','mercado'],['Tendencias','tendencias'],['Investigación','estudios'],['Archivo','archivo'],['Comparador','comparador'],['Informes','informe'],['Boletín','boletin'],['Personalización','preferencias']];
-    return page('Más','Recursos para investigar, seguir y aplicar IA')+`<div class="module-grid">${links.map(([label,path])=>`<article class="dash-card"><h2><a href="#/${path}">${label}</a></h2></article>`).join('')}</div>`;
+    const groups=[
+      ['Seguir la actualidad',[['Radar global','radar'],['Regulación','regulacion'],['Plazos de IA en Perú','regulacion?tab=fechas'],['Alertas en el celular','alertas'],['Boletín','boletin']]],
+      ['Investigar y decidir',[['El libro de la semana','libros'],['Podcasts y YouTube','podcasts'],['Mi lectura para LinkedIn','ideas'],['Investigación','estudios'],['Mercado','mercado'],['Tendencias','tendencias'],['Archivo','archivo'],['Comparador','comparador'],['Informes','informe']]],
+      ['Aplicar IA',[['CAENE Intelligence','caene'],['Automatización','automatizacion'],['Beneficios educativos','beneficios'],['Personalización','preferencias'],['Método y fuentes','metodo']]]
+    ];
+    return page('Más','Recursos para seguir, investigar y aplicar IA.')+
+      `<div class="module-grid stage-more">${groups.map(([title,links])=>`<section class="dash-card"><h2>${title}</h2><ul>${links.map(([label,path])=>`<li><a href="#/${path}">${label}</a></li>`).join('')}</ul></section>`).join('')}</div>`;
   }
 
   function home(d, coverage, icon) {
@@ -207,19 +212,19 @@
     const updated=state.latest.updated?`Actualizado ${esc(d.fmtDay(d.dayKey(state.latest.updated)))} · ${esc(d.fmtTime(state.latest.updated))} (Lima)`:'Primera edición en preparación';
     return `<div class="console-home">
       <header class="console-heading"><div><h1>Panorama ejecutivo</h1><p>${updated}</p></div><div class="console-heading__actions">${action('Desde mi última visita','#/noticias-clave?vista=visita')}${action('Radar global','#/radar')}</div></header>
-      <section class="dash-kpis console-kpis" aria-label="Indicadores de la última edición">${stats.map(([label,value,glyph,color])=>`<div class="dash-kpi" style="--kpi-color:var(--intel-${color})"><span class="dash-kpi__icon">${icon(glyph)}</span><span>${label}</span><b>${value}</b></div>`).join('')}</section>
       ${warning?`<aside class="stage-warning"><strong>Calendario regulatorio</strong><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(warning))}">${esc(warning.titulo)}</a> · ${esc(d.fmtDay(warning.fecha))}</p></aside>`:''}
       <div class="console-grid">
         <section class="dash-card console-news"><h2>${icon('news')} Noticias clave</h2><p class="dash-sub">Prioridades de las últimas 24 horas</p>
           ${latest.length?`<ol class="console-news__list">${latest.map(item=>`<li><div><p class="stage-meta">${esc(regions[zone(item,d)])} · ${esc(item.f)}</p><a href="${noteLink(item,d)}">${esc(primary(d,item))}</a>${hint(d,item)?`<p class="console-news__impact">${esc(hint(d,item))}</p>`:''}</div></li>`).join('')}</ol>`:empty('Sin novedades en las últimas 24 horas. Consulta la semana.')}
           <a class="card__link" href="#/noticias-clave">Todas las noticias clave →</a></section>
-        <section class="dash-card console-distribution"><h2>${icon('chart')} Distribución de cobertura</h2><p class="dash-sub">Notas de la edición por eje principal</p>${coverage.distribution}</section>
         <div class="console-priorities">
           <section class="dash-card"><h2>${icon('tool')} Nuevos modelos y herramientas</h2>
           ${detected.length?`<ul class="dash-lines">${detected.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${esc(i.t)}</a><p>${esc(i.f)}</p></li>`).join('')}</ul>`:manual.length?`<p>${esc(manual[0].name)} · ${esc(d.fmtDay(manual[0].date))}</p>`:empty('Sin novedades identificadas.')}
           <a class="card__link" href="#/herramientas">Explorar lanzamientos →</a></section>
           <section class="dash-card"><h2>${icon('case')} IA aplicada a la empresa</h2><p>Casos de Legal, Finanzas, Administración y Tecnología.</p><a class="card__link" href="#/ia-aplicada">Ver casos prácticos →</a></section>
         </div>
+        <section class="dash-kpis console-kpis" aria-label="Indicadores de la última edición">${stats.map(([label,value,glyph,color])=>`<div class="dash-kpi" style="--kpi-color:var(--intel-${color})"><span class="dash-kpi__icon">${icon(glyph)}</span><span>${label}</span><b>${value}</b></div>`).join('')}</section>
+        <section class="dash-card console-distribution"><h2>${icon('chart')} Distribución de cobertura</h2><p class="dash-sub">Notas de la edición por eje principal</p>${coverage.distribution}</section>
         <section class="dash-card console-radar"><h2>${icon('trend')} Radar global</h2><p class="dash-sub">Notas identificadas en los últimos siete días</p>
           <ul class="console-region-list">${regional.map(([id,label,count])=>`<li><a href="#/noticias-clave?vista=semana&amp;region=${id}"><span>${label}</span><b>${count}</b><i aria-hidden="true" style="--region-fill:${count/greatest*100}%"></i></a></li>`).join('')}</ul><a class="card__link" href="#/radar">Abrir Radar global →</a></section>
         ${coverage.activity}
