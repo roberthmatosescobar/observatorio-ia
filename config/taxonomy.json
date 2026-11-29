@@ -162,7 +162,13 @@
         "politica*",
         "oversight",
         "supervisor*",
-        "crackdown"
+        "crackdown",
+        "obligacion*",
+        "legal*",
+        "empleador*",
+        "sunafil",
+        "laboral*",
+        "contrato*"
       ]
     },
     "gobierno": {
@@ -430,7 +436,6 @@
       "report",
       "survey",
       "index",
-      "research",
       "investigacion de",
       "segun un",
       "segun una",
@@ -439,7 +444,10 @@
       "radiografia",
       "barometro",
       "datos de",
-      "cifras"
+      "cifras",
+      "research finds",
+      "study",
+      "studies"
     ],
     "caso": [
       "implementa*",
