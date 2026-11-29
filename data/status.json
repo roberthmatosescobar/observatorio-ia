@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-29T06:27:46.559250-05:00",
- "sources_ok": 44,
- "sources_total": 44,
+ "updated": "2026-11-29T06:31:59.602939-05:00",
+ "sources_ok": 48,
+ "sources_total": 48,
  "why_generated": 0,
  "calidad": {
-  "con_extracto_pct": 60,
+  "con_extracto_pct": 55,
   "eje_principal_pct": {
-   "regulacion": 13,
-   "gobierno": 13,
-   "empresas": 33,
-   "herramientas": 35,
-   "latam": 5
+   "regulacion": 14,
+   "gobierno": 12,
+   "empresas": 35,
+   "herramientas": 32,
+   "latam": 8
   },
-  "con_tipo_pct": 21,
-  "agrupadas": 6,
-  "enlace_directo_pct": 60,
+  "con_tipo_pct": 20,
+  "agrupadas": 9,
+  "enlace_directo_pct": 55,
   "extractos_consultados": 0
  },
  "model_log": [
@@ -26,35 +26,35 @@
    "name": "El Peruano · Normas legales",
    "ok": true,
    "items": 0,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "id": "andina",
    "name": "Andina",
    "ok": true,
    "items": 0,
-   "secs": 0.9
+   "secs": 0.8
   },
   {
    "id": "elcomercio",
    "name": "El Comercio",
    "ok": true,
    "items": 0,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "id": "elcomercio-tec",
    "name": "El Comercio Tecnología",
    "ok": true,
    "items": 2,
-   "secs": 0.3
+   "secs": 0.6
   },
   {
    "id": "gestion",
    "name": "Gestión",
    "ok": true,
    "items": 0,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "id": "gestion-economia",
@@ -75,7 +75,7 @@
    "name": "Infobae Tecno",
    "ok": true,
    "items": 8,
-   "secs": 0.3
+   "secs": 0.7
   },
   {
    "id": "bloomberglinea",
@@ -89,7 +89,7 @@
    "name": "DPL News",
    "ok": true,
    "items": 2,
-   "secs": 0.5
+   "secs": 0.2
   },
   {
    "id": "elpais-america",
@@ -110,7 +110,7 @@
    "name": "Xataka",
    "ok": true,
    "items": 10,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "id": "wired-es",
@@ -124,21 +124,21 @@
    "name": "Enfoque Derecho",
    "ok": true,
    "items": 1,
-   "secs": 0.4
+   "secs": 0.7
   },
   {
    "id": "camara-lima",
    "name": "Cámara de Comercio de Lima",
    "ok": true,
    "items": 2,
-   "secs": 1.3
+   "secs": 1.4
   },
   {
    "id": "eu-digital",
    "name": "Comisión Europea, estrategia digital",
    "ok": true,
    "items": 1,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "nist",
@@ -159,28 +159,28 @@
    "name": "Financial Times",
    "ok": true,
    "items": 24,
-   "secs": 0.4
+   "secs": 0.6
   },
   {
    "id": "economist-tech",
    "name": "The Economist",
    "ok": true,
    "items": 2,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "id": "mckinsey",
    "name": "McKinsey",
    "ok": true,
    "items": 9,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "mit-sloan",
    "name": "MIT Sloan Management Review",
    "ok": true,
    "items": 0,
-   "secs": 0.3
+   "secs": 0.1
   },
   {
    "id": "techcrunch-ai",
@@ -201,7 +201,7 @@
    "name": "Ars Technica",
    "ok": true,
    "items": 20,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "id": "openai",
@@ -215,7 +215,7 @@
    "name": "Google AI",
    "ok": true,
    "items": 7,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "gobpe-ia",
@@ -228,8 +228,36 @@
    "id": "elperuano-ia",
    "name": "El Peruano",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "secs": 0.2
+  },
+  {
+   "id": "peru-empresas-ia",
+   "name": "Empresas peruanas e IA",
+   "ok": true,
+   "items": 16,
+   "secs": 0.4
+  },
+  {
+   "id": "larepublica-ia",
+   "name": "La República",
+   "ok": true,
+   "items": 4,
+   "secs": 0.3
+  },
+  {
+   "id": "elcomercio-ia",
+   "name": "El Comercio",
+   "ok": true,
+   "items": 14,
+   "secs": 0.5
+  },
+  {
+   "id": "gestion-ia",
+   "name": "Gestión",
+   "ok": true,
+   "items": 8,
+   "secs": 0.4
   },
   {
    "id": "semanaeconomica-ia",
@@ -242,7 +270,7 @@
    "id": "rpp-ia",
    "name": "RPP",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "secs": 0.3
   },
   {
@@ -271,13 +299,13 @@
    "name": "América Economía",
    "ok": true,
    "items": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "id": "latam-regulacion-ia",
    "name": "Prensa latinoamericana",
    "ok": true,
-   "items": 11,
+   "items": 10,
    "secs": 0.4
   },
   {
@@ -285,14 +313,14 @@
    "name": "OCDE",
    "ok": true,
    "items": 4,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "unesco-ia",
    "name": "UNESCO",
    "ok": true,
    "items": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "stanford-hai",
@@ -327,7 +355,7 @@
    "name": "Comisión Europea",
    "ok": true,
    "items": 7,
-   "secs": 0.4
+   "secs": 0.3
   }
  ]
 }
