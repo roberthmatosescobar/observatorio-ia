@@ -145,13 +145,35 @@
     return day.toISOString().slice(0,10);
   }
 
+  function bookCover([title,author,,,,cover], d, featured = false) {
+    return `<span class="book-cover"><span class="book-cover__fallback" aria-hidden="true"><b>${d.esc(title)}</b><span>${d.esc(author)}</span></span>
+      ${safeUrl(cover)?`<img src="${d.esc(cover)}" alt="" loading="${featured?'eager':'lazy'}" decoding="async">`:''}</span>`;
+  }
+
   function books(d) {
     const now=monday(new Date().toISOString(),d), lists=d.stage.books||[];
     const chosen=lists.find(item=>item.week===d.query.semana&&item.week<=now) || lists.find(item=>item.week===now) ||
       [...lists].reverse().find(item=>item.week<=now);
-    if(!chosen) return page('El libro de la semana')+empty('La primera selección está en preparación.');
-    return page('El libro de la semana',chosen.week===now?`Semana del ${d.esc(d.fmtDay(chosen.week))}`:`Selección del ${d.esc(d.fmtDay(chosen.week))}`)+
-      `<div class="stage-filter">${lists.filter(i=>i.week<=now).map(i=>`<a aria-current="${i.week===chosen.week?'page':'false'}" href="#/libros?semana=${i.week}">${d.esc(d.fmtDay(i.week,{day:'numeric',month:'short'}))}</a>`).join('')}</div><div class="module-grid">${chosen.titles.map(([title,author,description,application,url],index)=>`<article class="dash-card ${index===0?'stage-featured':''}"><p class="stage-meta">${index===0?'Libro destacado':'Lectura complementaria'}</p><h2>${d.esc(title)}</h2><p>${d.esc(author)}</p><p>${d.esc(description)}</p><p><strong>Para aplicar</strong> ${d.esc(application)}</p><p><a href="${d.esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">Consultar el libro ↗</a></p>${saveButton('libro',title,url,d)}</article>`).join('')}</div>`;
+    if(!chosen?.titles?.length) return page('El libro de la semana')+empty('La primera selección está en preparación.');
+    const [featured,...others]=chosen.titles;
+    const [title,author,description,,url]=featured;
+    const {esc}=d;
+    const resource=link=>safeUrl(link)?`<a href="${esc(link)}" target="_blank" rel="noopener noreferrer">Consultar el libro ↗</a>`:'';
+    return page('El libro de la semana',chosen.week===now?`Semana del ${esc(d.fmtDay(chosen.week))}`:`Selección del ${esc(d.fmtDay(chosen.week))}`)+
+      `<div class="stage-filter">${lists.filter(i=>i.week<=now).map(i=>`<a aria-current="${i.week===chosen.week?'page':'false'}" href="#/libros?semana=${i.week}">${esc(d.fmtDay(i.week,{day:'numeric',month:'short'}))}</a>`).join('')}</div>
+      <article class="dash-card book-featured">
+        ${bookCover(featured,d,true)}
+        <div><h2>${esc(title)}</h2><p class="stage-meta">${esc(author)}</p><p>${esc(description)}</p>
+        <div class="book-actions">${resource(url)}${saveButton('libro',title,url,d)}</div></div>
+      </article>
+      ${others.length?`<section class="book-library"><h2>Otras lecturas de la semana</h2>
+        <div class="book-shelf">${others.map(book=>{
+          const [name,writer,summary,application,link]=book;
+          return `<details class="book-entry"><summary aria-label="Ver ficha de ${esc(name)}">${bookCover(book,d)}</summary>
+            <div class="book-entry__details"><h3>${esc(name)}</h3><p class="stage-meta">${esc(writer)}</p><p>${esc(summary)}</p>
+            <p><strong>Para aplicar</strong> ${esc(application)}</p><div class="book-actions">${resource(link)}${saveButton('libro',name,link,d)}</div></div>
+          </details>`;
+        }).join('')}</div></section>`:''}`;
   }
 
   function podcasts(d) {
@@ -241,6 +263,9 @@
   }
 
   function bind(host) {
+    host.addEventListener('error', event => {
+      if (event.target.matches?.('.book-cover img')) event.target.hidden = true;
+    }, true);
     host.addEventListener('click',event=>{
       const follow=event.target.closest('[data-stage-follow]');
       if(follow){

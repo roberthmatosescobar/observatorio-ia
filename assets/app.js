@@ -165,12 +165,22 @@
     } catch { return {}; }
   }
 
-  function readingLinks(it) {
+  function readingLinks(it, showOriginal = false) {
     const { notice, open } = readingAccess(it);
     if (!notice && !open) return '';
+    const sources = lazy.lectura?.fuentes_publicas || [];
+    const publicCoverage = (it.also || []).filter(row => {
+      try {
+        const url = new URL(row.u);
+        const host = url.hostname.replace(/^www\./, '');
+        return url.protocol === 'https:' && sources.some(domain => host === domain || host.endsWith('.' + domain));
+      } catch { return false; }
+    }).slice(0, 2);
     return `<div class="reading-access">
       ${open ? `<a class="btn" href="${esc(open.url)}" target="_blank" rel="noopener noreferrer">${esc(open.nombre)}</a>` : ''}
-      ${notice ? `<span class="stage-meta">${esc(it.f)} · ${notice}</span>` : ''}
+      ${publicCoverage.map(row => `<a class="btn btn--ghost" href="${esc(row.u)}" target="_blank" rel="noopener noreferrer">Cobertura relacionada en ${esc(row.f)}</a>`).join('')}
+      ${showOriginal ? `<a class="btn btn--ghost" href="${esc(it.u)}" target="_blank" rel="noopener noreferrer">${ICON.out} Leer en ${esc(it.f)}${notice ? ` · ${notice}` : ''}</a>` :
+        notice ? `<span class="stage-meta">${esc(it.f)} · ${notice}</span>` : ''}
     </div>`;
   }
 
@@ -275,14 +285,14 @@
       <p class="axis" style="--axis-color:var(--ax-${axis})">${AXIS_ICON[axis]}${esc(AXES[axis])}</p>
       <h2 class="sheet__title" id="fichaTitle">${esc(editorial?.title || it.t)}</h2>
       <p class="story__meta"><strong>${esc(it.f)}</strong>${it.trust ? `<span class="sep">·</span><span class="trust${/Oficial|Organismo/.test(it.trust) ? ' trust--official' : ''}">${esc(it.trust)}</span>` : ''}<span class="sep">·</span>${esc(fmtDate(it.d, { day: 'numeric', month: 'long', year: 'numeric' }))}<span class="sep">·</span>${esc(TYPES[it.type] || 'Noticia')}<span class="sep">·</span>${esc(REGIONS[it.region] || 'Mundo')}</p>
-      ${readingLinks(it)}
+      ${readingLinks(it,true)}
       ${editorial && dashboard ? dashboard.readingBody(it, {...dashboardHelpers, editorial:lazy.editorial}) :
         `<section class="part"><h3>Qué pasó</h3>${it.s ? `<p>${esc(it.s)}</p><p class="note">Extracto publicado por ${esc(it.f)}.</p>` : `<p class="note">${esc(it.f)} no publica un resumen en su canal. Abre la nota original para leerla completa.</p>`}</section>
         <section class="part"><h3>Qué revisar en tu organización</h3><ul class="checks">${guide(it).map((g) => `<li>${esc(g)}</li>`).join('')}</ul><p class="note">Guía de revisión por tema.</p></section>`}
       <section class="part"><h3><span>3</span>Quién más lo cubre</h3>${others.length ? `<ul class="plain">${others.slice(0, 8).map((a) => `<li><a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.f)}</a></li>`).join('')}</ul>` : '<p class="note">Por ahora, solo este medio entre las fuentes del observatorio.</p>'}</section>
       <section class="part"><h3><span>4</span>Contexto</h3>${tagLinks(it) ? `<div class="tags">${tagLinks(it)}</div>` : ''}${rel.length ? `<div class="list list--compact">${rel.map((r) => story(r, 'compact')).join('')}</div>` : '<p class="note">Sin notas relacionadas en los últimos 14 días.</p>'}</section>
       <div class="sheet__actions">
-        <a class="btn" href="${esc(it.u)}" target="_blank" rel="noopener">${ICON.out} Leer en ${esc(it.f)}${readingAccess(it).notice ? ` · ${readingAccess(it).notice}` : ''}</a>
+        ${readingAccess(it).notice || readingAccess(it).open ? '' : `<a class="btn" href="${esc(it.u)}" target="_blank" rel="noopener">${ICON.out} Leer en ${esc(it.f)}</a>`}
         <button class="btn btn--ghost" data-ficha-act="idea">${ICON.idea} ${saved[it.id] ? 'En Mis ideas' : 'Guardar idea'}</button>
         <button class="btn btn--ghost" data-ficha-act="draft">${ICON.copy} Copiar borrador</button>
         <a class="btn btn--ghost" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(it.u)}" target="_blank" rel="noopener">${ICON.share} Compartir en LinkedIn</a>
