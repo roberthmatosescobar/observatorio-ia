@@ -1,12 +1,37 @@
 {
- "updated": "2026-11-29T06:13:59.454369-05:00",
+ "updated": "2026-11-29T06:18:01.828955-05:00",
  "from": "2026-11-22",
  "to": "2026-11-29",
  "items": [
   {
-   "t": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdGppNkJGQjZZSVV1VEhwX0pySk5PMWU2UE94blBRanl0a3NTU0txcnczR3VLaEZzbElfeGFyXy0xVFpyNEhTSV9mN3ZFU21teFpuZkU1Qk93LVpnQkxDcTR6c3p6LTJ0NFRZc2ZmMEVMZlQ3RnB0LUJ1XzNqTHZjNlcwWTJvdXpCMVZyQkNLRjFFSFdLdm9VNlZyMk5JUk8ySHUtZmpybDNwY2NGS0R0V3JZT2pLSjc4dFhhOVMyZEt4R0NTTElWTlBVbnh6SEU?oc=5",
-   "d": "2026-11-27T16:29:00+00:00",
+   "t": "¿Está realmente preparada la legislación penal peruana para combatir la estafa mediante inteligencia artificial? Análisis de la Ley N.º 32314",
+   "u": "https://enfoquederecho.com/esta-realmente-preparada-la-legislacion-penal-peruana-para-combatir-la-estafa-mediante-inteligencia-artificial-analisis-de-la-ley-n-o-32314/",
+   "d": "2026-11-23T18:28:09+00:00",
+   "s": "\"La Ley N.º 32314 representa un avance significativo en la legislación penal peruana al reconocer expresamente el empleo de inteligencia artificial como medio para la comisión de determinadas conductas delictivas, sin embargo, la incorporación del numeral 7 al artículo 196-A del Código Penal no garantiza una respuesta…",
+   "f": "Enfoque Derecho",
+   "axes": [
+    "regulacion",
+    "gobierno",
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "norma",
+   "areas": [
+    "Legal",
+    "Administración"
+   ],
+   "id": "fe52151e7c13",
+   "src": "enfoque-derecho",
+   "tier": 2,
+   "trust": "Análisis",
+   "score": 9.2,
+   "also": []
+  },
+  {
+   "t": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFRTN00ycTI2VFQ0UUVaU2dlc21rUGo1d1BlVzZINXh4U0dzNXBDMzJ6Q2xMLTlNeEpob0twWWhvUDEyR21VQ1BFdVE2YTI5aldLNGR5QUUzT1pjQm5hTHd3Ykx3aFJoRVdkdUxpS3NLUlRJM3JQM1JZbnI5NlpvSWlJWVJXejB1enFBNEZjbDd3Y2NKY21hNzhQYWpkSkdOTi1wWW5zVC1IUEJqd3FtaDdKdGlMMkVhNVF3T2NuZUtjXzF1SW5oU1UwOTQyYzRvbmc?oc=5",
+   "d": "2026-11-25T18:35:00+00:00",
    "s": "",
    "f": "El Peruano",
    "axes": [
@@ -14,47 +39,24 @@
     "latam"
    ],
    "region": "PE",
-   "type": "noticia",
+   "type": "caso",
    "areas": [
     "Legal",
-    "Administración"
+    "Finanzas"
    ],
-   "id": "8abc3d4dc841",
+   "id": "852d015c5d92",
    "src": "elperuano-ia",
    "tier": 3,
-   "score": 7.21,
+   "trust": "Oficial",
+   "score": 7.4,
    "also": []
   },
   {
-   "t": "Colombia | Regulación de IA y concesiones flexibles para atraer inversión a centros de datos: Indra",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT0NNaTN6Z2g1LVdhRXBnMm5wZGgyUXVLT0RjVUxYSURFaG9xMkgwSGdkYnVkSkNBck5WenRIa3F0QWJSQ1VsWjFQVkhvZGE5MXh3WGZ3ZGFSRHVGei1ObEJRS1IzeERlN0stN181TGJ0UWxjYW9HLWVPVlEyXzNLckgxYVlLbWhvME11Mkg3dDlpU1RRX2ZGVnY1eUZRMk9YYmlGZlFLNHNSUjM3WGNlRWE2ZmVUekh0?oc=5",
-   "d": "2026-11-27T15:41:00+00:00",
-   "s": "",
-   "f": "DPL News",
-   "axes": [
-    "regulacion",
-    "empresas",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "noticia",
-   "areas": [
-    "Legal",
-    "Finanzas",
-    "Tecnología"
-   ],
-   "id": "c59361d7bf55",
-   "src": "dplnews-ia",
-   "tier": 2,
-   "score": 6.79,
-   "also": []
-  },
-  {
-   "t": "Ocho de cada diez empresas ya usan IA y enfrentan nuevos riesgos",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUVuaTJKSzBhSW5TVlJ4VGdKWko1U3RTVzJLWlJKRUV2UEhNallEajFhYkVVaUZyNjZKdnc4R2VBdlp0YzE2V1hrck9BZnRsaFM5TWc2eTY5allPQ1FHeUJkNHZDUl9vSWl4WjNGU05TQmk1QzY1UTE3Z1hqVjVSQ3ctQVM3ZzZhTW04bE5rNGFlZmpOOXZZUjYxeVJiaTh6ckZkNnJMVQ?oc=5",
-   "d": "2026-11-28T05:04:10+00:00",
-   "s": "",
-   "f": "Business Empresarial",
+   "t": "Ciberataques: ¿quién asume las pérdidas económicas de las empresas?",
+   "u": "https://gestion.pe/economia/empresas/ciberataques-quien-asume-las-perdidas-economicas-de-las-empresas-noticia/",
+   "d": "2026-11-28T02:05:18+00:00",
+   "s": "Los ciberataques y los riesgos asociados con la inteligencia artificial (IA) se perfilan como una amenaza creciente para las empresas.",
+   "f": "Gestión Economía",
    "axes": [
     "gobierno",
     "empresas",
@@ -63,10 +65,11 @@
    "region": "PE",
    "type": "noticia",
    "areas": [],
-   "id": "97f4aa4edd39",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "score": 4.96,
+   "id": "d6bd83a494c6",
+   "src": "gestion-economia",
+   "tier": 2,
+   "trust": "Prensa de negocios",
+   "score": 5.88,
    "also": []
   }
  ]
