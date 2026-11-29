@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-29T06:18:01.828955-05:00",
- "sources_ok": 47,
- "sources_total": 47,
+ "updated": "2026-11-29T06:22:44.973076-05:00",
+ "sources_ok": 44,
+ "sources_total": 44,
  "why_generated": 0,
  "calidad": {
-  "con_extracto_pct": 44,
+  "con_extracto_pct": 50,
   "eje_principal_pct": {
    "regulacion": 16,
    "gobierno": 12,
    "empresas": 32,
-   "herramientas": 32,
-   "latam": 8
+   "herramientas": 33,
+   "latam": 7
   },
-  "con_tipo_pct": 20,
-  "agrupadas": 12,
-  "enlace_directo_pct": 44,
-  "extractos_consultados": 2
+  "con_tipo_pct": 21,
+  "agrupadas": 8,
+  "enlace_directo_pct": 51,
+  "extractos_consultados": 0
  },
  "model_log": [
   "desactivado: no hay ANTHROPIC_API_KEY"
@@ -26,42 +26,42 @@
    "name": "El Peruano · Normas legales",
    "ok": true,
    "items": 0,
-   "secs": 0.9
+   "secs": 0.8
   },
   {
    "id": "andina",
    "name": "Andina",
    "ok": true,
    "items": 0,
-   "secs": 1.4
+   "secs": 0.9
   },
   {
    "id": "elcomercio",
    "name": "El Comercio",
    "ok": true,
    "items": 0,
-   "secs": 1.2
+   "secs": 0.8
   },
   {
    "id": "elcomercio-tec",
    "name": "El Comercio Tecnología",
    "ok": true,
    "items": 2,
-   "secs": 0.1
+   "secs": 0.4
   },
   {
    "id": "gestion",
    "name": "Gestión",
    "ok": true,
    "items": 0,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "gestion-economia",
    "name": "Gestión Economía",
    "ok": true,
    "items": 1,
-   "secs": 0.3
+   "secs": 0.5
   },
   {
    "id": "infobae-peru",
@@ -75,7 +75,7 @@
    "name": "Infobae Tecno",
    "ok": true,
    "items": 8,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "id": "bloomberglinea",
@@ -89,14 +89,14 @@
    "name": "DPL News",
    "ok": true,
    "items": 2,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "elpais-america",
    "name": "El País América",
    "ok": true,
    "items": 2,
-   "secs": 0.3
+   "secs": 1.5
   },
   {
    "id": "elpais-tec",
@@ -110,28 +110,28 @@
    "name": "Xataka",
    "ok": true,
    "items": 10,
-   "secs": 0.6
+   "secs": 0.3
   },
   {
    "id": "wired-es",
    "name": "Wired en español",
    "ok": true,
    "items": 10,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "id": "enfoque-derecho",
    "name": "Enfoque Derecho",
    "ok": true,
    "items": 1,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "id": "camara-lima",
    "name": "Cámara de Comercio de Lima",
    "ok": true,
    "items": 2,
-   "secs": 1.3
+   "secs": 1.1
   },
   {
    "id": "eu-digital",
@@ -152,21 +152,21 @@
    "name": "MIT Technology Review",
    "ok": true,
    "items": 8,
-   "secs": 0.3
+   "secs": 0.1
   },
   {
    "id": "ft-ai",
    "name": "Financial Times",
    "ok": true,
    "items": 24,
-   "secs": 0.6
+   "secs": 0.3
   },
   {
    "id": "economist-tech",
    "name": "The Economist",
    "ok": true,
    "items": 2,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "mckinsey",
@@ -243,14 +243,14 @@
    "name": "RPP",
    "ok": true,
    "items": 5,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "peru-ia-general",
    "name": "Prensa peruana",
    "ok": true,
-   "items": 23,
-   "secs": 0.3
+   "items": 41,
+   "secs": 0.5
   },
   {
    "id": "cepal-ia",
@@ -277,8 +277,8 @@
    "id": "latam-regulacion-ia",
    "name": "Prensa latinoamericana",
    "ok": true,
-   "items": 22,
-   "secs": 0.4
+   "items": 32,
+   "secs": 0.5
   },
   {
    "id": "oecd-ai",
@@ -326,29 +326,8 @@
    "id": "eu-ai-act",
    "name": "Comisión Europea",
    "ok": true,
-   "items": 20,
+   "items": 19,
    "secs": 0.3
-  },
-  {
-   "id": "gestion-ia",
-   "name": "Gestión",
-   "ok": true,
-   "items": 10,
-   "secs": 0.4
-  },
-  {
-   "id": "elcomercio-ia",
-   "name": "El Comercio",
-   "ok": true,
-   "items": 17,
-   "secs": 0.5
-  },
-  {
-   "id": "andina-ia",
-   "name": "Andina",
-   "ok": true,
-   "items": 2,
-   "secs": 0.4
   }
  ]
 }

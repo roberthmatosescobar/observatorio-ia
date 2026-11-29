@@ -3341,6 +3341,26 @@
    "score": 2.0
   },
   {
+   "t": "Software stocks spared in tech rout as AI narrative shifts",
+   "u": "https://www.ft.com/content/90b82a64-4f58-45d7-8a6a-4c2730545b65?syn-25a6b1a6=1",
+   "d": "2026-11-26T05:00:29+00:00",
+   "s": "Semiconductor and software shares now neck-and-neck in 2026 as investors think again about the technology’s winners and losers",
+   "f": "Financial Times",
+   "axes": [
+    "empresas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [
+    "Tecnología"
+   ],
+   "id": "0769f64cce62",
+   "src": "ft-ai",
+   "tier": 2,
+   "trust": "Prensa de negocios",
+   "score": 3.7
+  },
+  {
    "t": "Wall Street se sacude por dudas sobre la rentabilidad del auge de la inteligencia artificial",
    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd0tOX2xpd0htOGdUTGZ1eTAxaFdZa0xLLWd1TUJEazIzX0lpMnpnSFdCdW5VdHFLbDNjRC1hZE5JRnozakRqaC1KRXRwdjNfS0I5WEsxVmlseDNXb0JJWU1sdFVtcjc4TFhwalJZeW5TTDBZWU1zTnRfY2NEcUd5MklUUVpxQnNlb05FTGZlQmkxY0JONnVYcG5abzdmRTJjZWlrX19OYVFLMFB6M2c2eEwxZTNPb3liNnVzOFlsVjN0VkRNTjhOLWhoQzlId9IB4gFBVV95cUxOQ2hFR2t2V1B4dlB3c1JKRTdPQlBKMGR1QWxZNURORC1CLU1Kc2ZaeU5URlh4czJHYm1UUzhVQ3o1ZWRPWmFTZmhjTU51SGNfT2RFZ0ZHQWgxQU5tdjZqRWlvdkxFNU9JYjh0Q1hHelJxQnRDbkhjSnBvMnZvVDRDbjJHTi1HUjlXa0lsMTRJVS1TdE15UWkza1ROTFItTGRZMG8yam41RDlFOEdzZGJDR2xrbUNaR1RfazdpOFpxWF82X3EzdUpJR0dJci1kMlkyOUpzNHhwN3JtWVg5aVhkQ3dB?oc=5",
    "d": "2026-11-26T04:12:28+00:00",
@@ -9427,6 +9447,24 @@
    "score": 1.0
   },
   {
+   "t": "Put Gemini to work for you",
+   "u": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+   "d": "2026-11-17T17:00:00+00:00",
+   "s": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
+   "f": "Google AI",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "357d085ae06f",
+   "src": "google-ai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0
+  },
+  {
    "t": "Google makes it easier to use Gemini without training AI on your data",
    "u": "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/",
    "d": "2026-11-17T16:50:10+00:00",
@@ -9963,6 +10001,24 @@
    "src": "bid-ia",
    "tier": 3,
    "score": 4.4
+  },
+  {
+   "t": "New Ask Maps features to help with holiday travel and prep",
+   "u": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+   "d": "2026-11-16T14:00:00+00:00",
+   "s": "tbd",
+   "f": "Google AI",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "717626b76ea0",
+   "src": "google-ai",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0
   },
   {
    "t": "Building AI that can work across the enterprise",
