@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T12:47:48.891707-05:00",
- "count": 302,
+ "updated": "2026-11-29T12:51:15.891369-05:00",
+ "count": 303,
  "items": [
   {
    "t": "¿Está realmente preparada la legislación penal peruana para combatir la estafa mediante inteligencia artificial? Análisis de la Ley N.º 32314",
@@ -139,7 +139,7 @@
    "src": "elperuano-ia",
    "tier": 3,
    "trust": "Oficial",
-   "score": 7.35,
+   "score": 7.34,
    "also": [],
    "temas": [],
    "ent": []
@@ -330,12 +330,34 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 6.35,
+   "score": 6.34,
    "also": [],
    "temas": [
     "regulacion-ia",
     "mercados"
    ],
+   "ent": []
+  },
+  {
+   "t": "De conectar a transformar: apropiación de valor en la era de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSmNZSmhleHl6aVgxYWU3LUVXNVlwaHVtYTF0S2JxaXI4RENvaVRvb2Z3NjRHbHJ4M1NjUVZINnIza1RmdXBmSVIyU01aU29rWm84Sy1RaDIwZVEtT1h1bWtlaHlPckxxdGZiY29KckZUUEZEd01GdllPOEdxYWZOVGphd2hJQm8taTRaWGZBM1NObjVPMmd3akx3N2NEWGtnMGJxaThBTDVWbWtIazI3ZjRfbHlpTENV?oc=5",
+   "d": "2026-11-27T20:13:59+00:00",
+   "s": "",
+   "f": "Comisión Económica para América Latina y el Caribe",
+   "axes": [
+    "empresas",
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "caso",
+   "areas": [],
+   "id": "99b02408a65a",
+   "src": "cepal-ia",
+   "tier": 3,
+   "trust": "Organismo internacional",
+   "score": 6.33,
+   "also": [],
+   "temas": [],
    "ent": []
   },
   {
@@ -357,28 +379,6 @@
    "src": "elcomercio-ia",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 6.34,
-   "also": [],
-   "temas": [],
-   "ent": []
-  },
-  {
-   "t": "De conectar a transformar: apropiación de valor en la era de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSmNZSmhleHl6aVgxYWU3LUVXNVlwaHVtYTF0S2JxaXI4RENvaVRvb2Z3NjRHbHJ4M1NjUVZINnIza1RmdXBmSVIyU01aU29rWm84Sy1RaDIwZVEtT1h1bWtlaHlPckxxdGZiY29KckZUUEZEd01GdllPOEdxYWZOVGphd2hJQm8taTRaWGZBM1NObjVPMmd3akx3N2NEWGtnMGJxaThBTDVWbWtIazI3ZjRfbHlpTENV?oc=5",
-   "d": "2026-11-27T20:13:59+00:00",
-   "s": "",
-   "f": "Comisión Económica para América Latina y el Caribe",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "LATAM",
-   "type": "caso",
-   "areas": [],
-   "id": "99b02408a65a",
-   "src": "cepal-ia",
-   "tier": 3,
-   "trust": "Organismo internacional",
    "score": 6.33,
    "also": [],
    "temas": [],
@@ -505,7 +505,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.83,
+   "score": 5.82,
    "also": [],
    "temas": [
     "regulacion-ia",
@@ -615,7 +615,7 @@
    "src": "camara-lima",
    "tier": 2,
    "trust": "Gremio empresarial",
-   "score": 5.46,
+   "score": 5.45,
    "also": [],
    "temas": [],
    "ent": []
@@ -747,7 +747,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.37,
+   "score": 5.36,
    "temas": [
     "salud"
    ],
@@ -1031,7 +1031,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.21,
+   "score": 5.2,
    "also": [],
    "temas": [
     "agentes",
@@ -1087,7 +1087,7 @@
    "src": "dplnews",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.19,
+   "score": 5.18,
    "also": [],
    "temas": [
     "mercados"
@@ -1337,7 +1337,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.72,
+   "score": 4.71,
    "temas": [
     "banca"
    ],
@@ -1386,15 +1386,15 @@
     "Tecnología"
    ],
    "id": "c20b5752cce3",
-   "src": "peru-empresas-ia",
+   "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
    "score": 4.7,
+   "also": [],
    "temas": [
     "mineria"
    ],
-   "ent": [],
-   "also": []
+   "ent": []
   },
   {
    "t": "Wall Street cierra en terreno mixto con nuevas caídas de Anthropic y Nvidia l mercados",
@@ -1447,7 +1447,6 @@
    "tier": 3,
    "trust": "Organismo internacional",
    "score": 4.7,
-   "also": [],
    "temas": [
     "chips",
     "mercados"
@@ -1455,7 +1454,8 @@
    "ent": [
     "nvidia",
     "china"
-   ]
+   ],
+   "also": []
   },
   {
    "t": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
@@ -1479,6 +1479,28 @@
    "ent": [
     "google"
    ]
+  },
+  {
+   "t": "Perú solo supera a Venezuela en adopción de IA en Latinoamérica: ¿qué explica este rezago?",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHh1bGhsR3pOaTJzRl9VNk9SRDVINXZkbWpNWDVCaXJTZUVrNXBzLXFmSjJHVDd4bU95VWtLVzZwa1ZFcmplNmdWX3A5T2Q1MEpVcTU4NFd4V3pBcWtjZE15YXRzSUUxWmlMeGJ4QUNrRFpRMFZXdW5xNGlLWDFKcU9vRVRCNUhrRFFuQU4ycDdvVlpQVzFodEdqXzVzQ29yUm42YkRIbXdRbFFDZ3V3UHlRMnRVdm1ubklaN0lzWQ?oc=5",
+   "d": "2026-11-29T03:46:25+00:00",
+   "s": "",
+   "f": "Perú Retail",
+   "axes": [
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "id": "49fd3ec00026",
+   "src": "peru-ia-general",
+   "tier": 1,
+   "trust": "Prensa",
+   "score": 4.61,
+   "also": [],
+   "temas": [],
+   "ent": []
   },
   {
    "t": "Ministros de América Latina y el Caribe se reunirán en São Paulo para definir una nueva agenda digital en la era de la inteligencia artificial",
@@ -1645,33 +1667,6 @@
    ]
   },
   {
-   "t": "Perú solo supera a Venezuela en la región sobre adopción digital y uso de la IA, ¿por qué?",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzEzclMwTUZlQ2FWaUx0Wl9iYkt2dmJSdGlzdDhvSnpwVU9nMTV2R1Q3YmpRS3phSXFPTkVyd0xlX281RlVzQnpGNGRrR2s4TUdtOWlCZzdRcmx3WWs2Q1ZZazRMNnZCVFh2M3lya0tzTGk4SWs2a2xGalZGZnpvZWw5SGtLRTNEQ3BCSTF5ZXJCa0JHYlpUVXVPVVYydThkZ1h0SzlDajVjQV90YjNYQjZPOHpfUE55ekF2THcta25QUQ?oc=5",
-   "d": "2026-11-25T02:45:00+00:00",
-   "s": "",
-   "f": "Gestión",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "f982be866983",
-   "src": "gestion-ia",
-   "tier": 2,
-   "trust": "Prensa de negocios",
-   "score": 4.4,
-   "also": [
-    {
-     "f": "Perú Retail",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHh1bGhsR3pOaTJzRl9VNk9SRDVINXZkbWpNWDVCaXJTZUVrNXBzLXFmSjJHVDd4bU95VWtLVzZwa1ZFcmplNmdWX3A5T2Q1MEpVcTU4NFd4V3pBcWtjZE15YXRzSUUxWmlMeGJ4QUNrRFpRMFZXdW5xNGlLWDFKcU9vRVRCNUhrRFFuQU4ycDdvVlpQVzFodEdqXzVzQ29yUm42YkRIbXdRbFFDZ3V3UHlRMnRVdm1ubklaN0lzWQ?oc=5"
-    }
-   ],
-   "temas": [],
-   "ent": []
-  },
-  {
    "t": "Infraestructura digital para la era de la inteligencia artificial. Computación de alto rendimiento en América Latina: estado del arte, perspectivas y oportunidades de cooperación",
    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlBQNTRPM2ZBMml4SmR1RlBQb2pGYTY5eHZCV1A4YldRRHhLQ2Jwbzh0eHRsbFhfdE1NMDAyTGZEa1praDVjTUVJOFk3ckVZbDAxUnJNRDlkV2VSQV95LTRZWm41TWNoNl9iOEVLSTlfQ3ljQW9QZ0FaRFFJYjNpR25mS2lOTlN3WXpIaEstVmI4QVh1TmtqQjc5azhoOHlnNTlpZExiM215SUtNaTBrS1R0cFZzbkp6UnNz?oc=5",
    "d": "2026-11-27T19:27:46+00:00",
@@ -1788,7 +1783,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.22,
+   "score": 4.21,
    "also": [],
    "temas": [],
    "ent": [
@@ -2173,9 +2168,9 @@
    "tier": 3,
    "trust": "Organismo internacional",
    "score": 4.0,
+   "also": [],
    "temas": [],
-   "ent": [],
-   "also": []
+   "ent": []
   },
   {
    "t": "European approach to artificial intelligence",
@@ -2366,6 +2361,28 @@
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
+   "score": 4.0,
+   "also": [],
+   "temas": [],
+   "ent": []
+  },
+  {
+   "t": "Perú solo supera a Venezuela en la región sobre adopción digital y uso de la IA, ¿por qué?",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzEzclMwTUZlQ2FWaUx0Wl9iYkt2dmJSdGlzdDhvSnpwVU9nMTV2R1Q3YmpRS3phSXFPTkVyd0xlX281RlVzQnpGNGRrR2s4TUdtOWlCZzdRcmx3WWs2Q1ZZazRMNnZCVFh2M3lya0tzTGk4SWs2a2xGalZGZnpvZWw5SGtLRTNEQ3BCSTF5ZXJCa0JHYlpUVXVPVVYydThkZ1h0SzlDajVjQV90YjNYQjZPOHpfUE55ekF2THcta25QUQ?oc=5",
+   "d": "2026-11-25T02:45:00+00:00",
+   "s": "",
+   "f": "Gestión",
+   "axes": [
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "id": "f982be866983",
+   "src": "gestion-ia",
+   "tier": 2,
+   "trust": "Prensa de negocios",
    "score": 4.0,
    "also": [],
    "temas": [],
@@ -3392,9 +3409,9 @@
    "tier": 1,
    "trust": "Prensa",
    "score": 3.63,
-   "also": [],
    "temas": [],
-   "ent": []
+   "ent": [],
+   "also": []
   },
   {
    "t": "Estados Unidos prohibió los juguetes con IA que hablan: qué reglas rigen en Argentina",
@@ -3875,7 +3892,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 3.08,
+   "score": 3.07,
    "temas": [],
    "ent": [],
    "also": []
@@ -4694,7 +4711,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.83,
+   "score": 2.82,
    "temas": [],
    "ent": [],
    "also": []
@@ -5124,7 +5141,7 @@
    "src": "larepublica-ia",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.65,
+   "score": 2.64,
    "also": [],
    "temas": [],
    "ent": []
@@ -5238,7 +5255,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.44,
+   "score": 2.43,
    "temas": [],
    "ent": [
     "anthropic"
@@ -5351,7 +5368,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.21,
+   "score": 2.2,
    "also": [],
    "temas": [],
    "ent": []
@@ -5398,9 +5415,9 @@
    "tier": 1,
    "trust": "Prensa",
    "score": 2.11,
-   "also": [],
    "temas": [],
-   "ent": []
+   "ent": [],
+   "also": []
   },
   {
    "t": "El revuelo con T3 Code y programar con IA, explicado: un software open source que usa telemetría para identificar al usuario",
@@ -5695,9 +5712,9 @@
    "tier": 1,
    "trust": "Prensa",
    "score": 2.0,
+   "also": [],
    "temas": [],
-   "ent": [],
-   "also": []
+   "ent": []
   },
   {
    "t": "Has vibe coding made open source the new normal for synths?",

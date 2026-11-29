@@ -90,7 +90,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.27,
+   "score": 4.26,
    "temas": [
     "agentes"
    ],
@@ -549,7 +549,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.3,
+   "score": 5.29,
    "temas": [
     "empleo"
    ],
@@ -739,7 +739,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.96,
+   "score": 4.95,
    "temas": [
     "ciberseguridad"
    ],
@@ -1027,7 +1027,7 @@
    "src": "gestion-economia",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.7,
+   "score": 5.69,
    "temas": [
     "ciberseguridad"
    ],
@@ -1110,7 +1110,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 2.87,
+   "score": 2.86,
    "temas": [],
    "ent": [
     "china"
@@ -1497,7 +1497,7 @@
    "id": "e8e790855da7",
    "src": "elperuano-ia",
    "tier": 3,
-   "score": 7.35,
+   "score": 7.34,
    "temas": [],
    "ent": []
   },
@@ -1579,7 +1579,7 @@
    "id": "4d4ee0b3837c",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 6.34,
+   "score": 6.33,
    "temas": [],
    "ent": []
   },
@@ -2099,7 +2099,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.21,
+   "score": 2.2,
    "temas": [],
    "ent": []
   },
@@ -2206,7 +2206,7 @@
    "src": "futurepedia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.4,
+   "score": 1.39,
    "temas": [],
    "ent": []
   },
@@ -2901,7 +2901,7 @@
    "id": "0afe727be105",
    "src": "gobpe-ia",
    "tier": 3,
-   "score": 5.01,
+   "score": 5.0,
    "temas": [
     "educacion"
    ],
