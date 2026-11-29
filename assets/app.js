@@ -246,14 +246,16 @@
     const axis = mainAxis(it);
     const rel = related(it, state.latest.items);
     const others = it.also || [];
+    const editorial = lazy.editorial?.[id];
     const el = $('#ficha');
     el.innerHTML = `<div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="fichaTitle" data-id="${esc(it.id)}">
       <button class="iconbtn sheet__close" data-close-ficha aria-label="Cerrar">${ICON.close}</button>
       <p class="axis" style="--axis-color:var(--ax-${axis})">${AXIS_ICON[axis]}${esc(AXES[axis])}</p>
-      <h2 class="sheet__title" id="fichaTitle">${esc(it.t)}</h2>
+      <h2 class="sheet__title" id="fichaTitle">${esc(editorial?.title || it.t)}</h2>
       <p class="story__meta"><strong>${esc(it.f)}</strong>${it.trust ? `<span class="sep">·</span><span class="trust${/Oficial|Organismo/.test(it.trust) ? ' trust--official' : ''}">${esc(it.trust)}</span>` : ''}<span class="sep">·</span>${esc(fmtDate(it.d, { day: 'numeric', month: 'long', year: 'numeric' }))}<span class="sep">·</span>${esc(TYPES[it.type] || 'Noticia')}<span class="sep">·</span>${esc(REGIONS[it.region] || 'Mundo')}</p>
-      <section class="part"><h3><span>1</span>Qué pasó</h3>${it.s ? `<p>${esc(it.s)}</p><p class="note">Extracto publicado por ${esc(it.f)}.</p>` : `<p class="note">${esc(it.f)} no publica un resumen en su canal. Abre la nota original para leerla completa.</p>`}</section>
-      <section class="part"><h3><span>2</span>Qué revisar en tu organización</h3><ul class="checks">${guide(it).map((g) => `<li>${esc(g)}</li>`).join('')}</ul><p class="note">Guía del observatorio según el tipo de nota; no resume ni interpreta su contenido.</p></section>
+      ${editorial && dashboard ? dashboard.readingBody(it, {...dashboardHelpers, editorial:lazy.editorial}) :
+        `<section class="part"><h3>Qué pasó</h3>${it.s ? `<p>${esc(it.s)}</p><p class="note">Extracto publicado por ${esc(it.f)}.</p>` : `<p class="note">${esc(it.f)} no publica un resumen en su canal. Abre la nota original para leerla completa.</p>`}</section>
+        <section class="part"><h3>Qué revisar en tu organización</h3><ul class="checks">${guide(it).map((g) => `<li>${esc(g)}</li>`).join('')}</ul><p class="note">Guía de revisión por tema.</p></section>`}
       <section class="part"><h3><span>3</span>Quién más lo cubre</h3>${others.length ? `<ul class="plain">${others.slice(0, 8).map((a) => `<li><a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.f)}</a></li>`).join('')}</ul>` : '<p class="note">Por ahora, solo este medio entre las fuentes del observatorio.</p>'}</section>
       <section class="part"><h3><span>4</span>Contexto</h3>${tagLinks(it) ? `<div class="tags">${tagLinks(it)}</div>` : ''}${rel.length ? `<div class="list list--compact">${rel.map((r) => story(r, 'compact')).join('')}</div>` : '<p class="note">Sin notas relacionadas en los últimos 14 días.</p>'}</section>
       <div class="sheet__actions">
@@ -910,6 +912,7 @@
       items: visible(state.latest.items),
       defs: lazy.temas || {},
       trends: lazy.trends,
+      editorial: lazy.editorial,
       deadlines: lazy.intel?.fechas || []
     });
   }
@@ -1124,7 +1127,7 @@
     } catch (e) {
       state.latest = { items: [], updated: null };
     }
-    await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], paises: [], indicadores: [] }), need('trends', 'data/trends.json', null), need('temas', 'config/temas.json', { temas: [], entidades: [] })]);
+    await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], paises: [], indicadores: [] }), need('trends', 'data/trends.json', null), need('temas', 'config/temas.json', { temas: [], entidades: [] }), need('editorial', 'data/briefing-editorial.json', {})]);
     $('#editionDate').textContent = cap(new Date().toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: TZ }));
     if (state.latest.updated) {
       const s = state.status;

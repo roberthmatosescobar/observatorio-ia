@@ -2,8 +2,9 @@
 (function dashboardModule() {
   'use strict';
   const groups = [
-    ['Inteligencia', [['hoy','Inicio','grid'],['noticias','Actualidad','news'],['herramientas','Herramientas','tool'],['regulacion','Regulación','legal'],['mercado','Mercado','chart'],['tendencias','Tendencias','trend'],['estudios','Investigación','book'],['caene','CAENE','case'],['archivo','Archivo','archive']]],
-    ['Aplicación', [['briefing','Briefing','news'],['comparador','Comparador','chart'],['automatizacion','Automatización','grid'],['beneficios','Beneficios','case'],['asistente','Consultar el archivo','book'],['preferencias','Personalización','tool'],['boletin','Boletín','news'],['informe','Informes','archive'],['mas','Más secciones','grid']]]
+    ['Seguimiento diario', [['hoy','Inicio','grid'],['briefing','Briefing','news'],['regulacion','Regulación','legal'],['noticias','Actualidad','news'],['mercado','Mercado','chart'],['tendencias','Tendencias','trend']]],
+    ['Investigar y decidir', [['estudios','Investigación','book'],['archivo','Archivo','archive'],['asistente','Consultar el archivo','book'],['herramientas','Herramientas','tool'],['comparador','Comparador','chart'],['informe','Informes','archive']]],
+    ['Aplicación', [['caene','CAENE','case'],['automatizacion','Automatización','grid'],['beneficios','Beneficios','case'],['preferencias','Personalización','tool'],['boletin','Boletín','news'],['mas','Más secciones','grid']]]
   ];
   const paths = {
     grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
@@ -69,8 +70,46 @@
     viewport.addEventListener('change', event => { host.querySelector('details').open = event.matches; });
   }
 
+  function editorialReading(item, d) {
+    const curated = d.editorial?.[item.id];
+    if (curated) return curated;
+    const extract = (item.s || '').trim();
+    const first = extract.split(/(?<=[.!?])\s+/u)[0];
+    const spanish = extract && /\b(de|del|las|los|una|para|según|que)\b/iu.test(extract) && !d.isEnglish(extract);
+    const passage = extract ? extract.split(/\s+/).slice(0,18).join(' ') : '';
+    const direct = item.u && !/^https?:\/\/news\.google\.com\//i.test(item.u);
+    return {
+      title: item.t,
+      summary: spanish && first.length <= 280 ? first : '',
+      impact: d.guide(item)[0] || '',
+      evidence: [{label:item.f,url:item.u,passage:direct?passage:'',direct}],
+      fallback: true
+    };
+  }
+
+  function evidenceList(reading, esc) {
+    return `<ul class="brief-evidence">${reading.evidence.map(entry=>{
+      if(!/^https?:\/\//i.test(entry.url||'')) return '';
+      const url = entry.passage ? entry.url.split('#')[0]+'#:~:text='+encodeURIComponent(entry.passage).replace(/-/g,'%2D') : entry.url;
+      const label=entry.passage?`Ver pasaje en ${entry.label}`:`Abrir publicación en ${entry.label}`;
+      return `<li><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a></li>`;
+    }).join('')}</ul>`;
+  }
+
+  function readingBody(item,d) {
+    const {esc}=d;
+    const reading=editorialReading(item,d);
+    return `<div class="brief-reading">
+      <div><h3>${reading.fallback?'Extracto en español':'Síntesis en español'}</h3>
+        <p class="brief-extract">${reading.summary?esc(reading.summary):'La ficha aún no cuenta con una síntesis en español verificada.'}</p></div>
+      ${reading.impact?`<div><h3>${reading.fallback?'Qué revisar en Perú · guía por tema':'Impacto para empresas en Perú'}</h3><p>${esc(reading.impact)}</p></div>`:''}
+      <div><h3>Evidencia</h3>${evidenceList(reading,esc)}</div>
+    </div>`;
+  }
+
   function selectBrief(items, editionDay, d) {
-    const dayItems = items.filter(item=>item.d && d.dayKey(item.d)===editionDay);
+    const dayItems = items.filter(item=>item.d && d.dayKey(item.d)===editionDay &&
+      !/\b(navidad|regal[oa]s?|romantic[oa]s?|pareja|p[aá]nico por la ia)\b/iu.test(item.t));
     const peruvianRule = item=>Number(item.region==='PE' && item.type==='norma');
     return dayItems.sort((a,b)=>peruvianRule(b)-peruvianRule(a)||Number(d.isMine(b))-Number(d.isMine(a))||(b.score||0)-(a.score||0)||Date.parse(b.d)-Date.parse(a.d)).slice(0,10);
   }
@@ -123,20 +162,21 @@
       ['Entidades',defs.entidades?.length??'—','case','amber']
     ];
     const stamp = state.latest.updated ? `${esc(d.fmtDay(editionDay))} · ${esc(d.fmtTime(state.latest.updated))}` : 'Primera edición en preparación';
-    return heading('Panorama ejecutivo','Observatorio de IA 2.0 · Executive Intelligence',stamp)+
+    return heading('Panorama ejecutivo','',stamp)+
+      `<div class="dash-quick" aria-label="Accesos rápidos"><a class="btn dash-primary" href="#/briefing">Leer briefing</a><a class="btn btn--ghost" href="#/regulacion?tab=fechas">Ver plazos en Perú</a><a class="btn btn--ghost" href="#/ideas">Mis ideas</a></div>`+
       `<section class="dash-kpis" aria-label="Indicadores de la última edición">${kpis.map(([label,val,glyph,color])=>`<div class="dash-kpi" style="--kpi-color:var(--intel-${color})"><span class="dash-kpi__icon">${icon(glyph)}</span><span>${label}</span><b>${val}</b></div>`).join('')}</section>
       <div class="dash-grid">
+      <div class="dash-column">
+        <section class="dash-card dash-brief"><h2>${icon('news')} Briefing ejecutivo</h2><p class="dash-sub">Noticias prioritarias de la edición · ${brief.length} seleccionadas</p>
+          ${brief.length?`<ul class="dash-lines">${brief.slice(0,3).map(item=>{const reading=editorialReading(item,d);return `<li><a href="${esc(d.storyLink(item))}">${esc(reading.title)}</a><p>${esc(reading.summary||item.f)}</p></li>`;}).join('')}</ul>`:'<p>Aún no hay notas para esta edición.</p>'}
+          <a class="card__link" href="#/briefing">Abrir briefing →</a></section>
+        <div class="dash-side"><section class="dash-card"><h2>${icon('legal')} Próximo plazo en Perú</h2>${pending?`<p class="dash-tag">${esc(d.fmtDay(pending.fecha))}</p><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(pending))}">${esc(pending.titulo)}</a></p><p>${esc(pending.revision||pending.detalle)}</p>`:'<p>Consulta el calendario regulatorio.</p>'}<a class="card__link" href="#/regulacion?tab=fechas">Ver fechas clave →</a></section>
+        <section class="dash-card"><h2>${icon('book')} Preparar contenido</h2><ul class="dash-actions"><li><a href="#/estudios">Estudios para el jueves</a></li><li><a href="#/semana">Comentario del viernes</a></li><li><a href="#/ideas">Banco de ideas</a></li></ul><a class="card__link" href="#/edicion">Ver la edición completa →</a></section></div>
+      </div>
       <div class="dash-column">
         <section class="dash-card dash-coverage-panel"><h2>${icon('chart')} Distribución de cobertura</h2><p class="dash-sub">${whole(total)} notas clasificadas por eje principal.</p>
           ${coveragePanel(counts,total)}</section>
         ${activityPanel(d)}
-      </div>
-      <div class="dash-column">
-        <section class="dash-card dash-brief"><h2>${icon('news')} Briefing ejecutivo</h2><p class="dash-sub">Noticias prioritarias de la edición · ${brief.length} seleccionadas</p>
-          ${brief.length?`<ul class="dash-lines">${brief.slice(0,3).map(item=>`<li><a href="${esc(d.storyLink(item))}">${esc(item.t)}</a><p>${esc(d.guide(item)[0]||item.f)}</p></li>`).join('')}</ul>`:'<p>Aún no hay notas para esta edición.</p>'}
-          <a class="card__link" href="#/briefing">Abrir briefing →</a></section>
-        <div class="dash-side"><section class="dash-card"><h2>${icon('legal')} Próximo plazo en Perú</h2>${pending?`<p class="dash-tag">${esc(d.fmtDay(pending.fecha))}</p><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(pending))}">${esc(pending.titulo)}</a></p><p>${esc(pending.revision||pending.detalle)}</p>`:'<p>Consulta el calendario regulatorio.</p>'}<a class="card__link" href="#/regulacion?tab=fechas">Ver fechas clave →</a></section>
-        <section class="dash-card"><h2>${icon('book')} Preparar contenido</h2><ul class="dash-actions"><li><a href="#/estudios">Estudios para el jueves</a></li><li><a href="#/semana">Comentario del viernes</a></li><li><a href="#/ideas">Banco de ideas</a></li></ul><a class="card__link" href="#/edicion">Ver la edición completa →</a></section></div>
       </div>
       </div>`;
   }
@@ -145,13 +185,12 @@
     const {esc, state}=d;
     const day=state.latest.updated?d.dayKey(state.latest.updated):d.today();
     const items=selectBrief(d.items,day,d);
-    const list=items.map(item=>`<li><article class="dash-card"><header><span>${esc(item.f)}</span><time datetime="${esc(item.d)}">${esc(d.fmtTime(item.d))}</time></header><h2><a href="${esc(d.storyLink(item))}">${esc(item.t)}</a></h2>
-      <p><b>Qué pasó</b> <span class="brief-extract">${item.s?esc(item.s):'La fuente no ofrece un extracto en el canal.'}</span></p>
-      ${window.Translator && d.isEnglish(item.t+' '+(item.s||'')) ? '<button type="button" class="btn btn--ghost btn--sm" data-dash-translate>Traducir al español</button><p class="dash-translation" role="status" hidden></p>' : ''}
-      <p><b>Qué revisar</b> ${esc(d.guide(item)[0]||'Consulta la publicación y verifica cómo se relaciona con tus operaciones.')}</p>
-      <p class="story__meta"><a href="${esc(item.u)}" target="_blank" rel="noopener noreferrer">Leer en ${esc(item.f)} ↗</a></p></article></li>`).join('');
+    const list=items.map(item=>{const reading=editorialReading(item,d);return `<li><article class="dash-card"><header><span>${esc(item.f)}</span><time datetime="${esc(item.d)}">${esc(d.fmtTime(item.d))}</time>${!reading.fallback?'<span class="brief-reviewed">Revisada</span>':''}</header><h2><a href="${esc(d.storyLink(item))}">${esc(reading.title)}</a></h2>
+      ${readingBody(item,d)}
+      ${reading.fallback && window.Translator && d.isEnglish(item.t+' '+(item.s||'')) ? `<button type="button" class="btn btn--ghost btn--sm" data-dash-translate data-original="${esc(item.s||'')}">Traducir texto de la fuente</button><p class="dash-translation" role="status" hidden></p>` : ''}
+      </article></li>`;}).join('');
     return heading(bulletin?'Boletín diario':'Briefing ejecutivo',`${esc(d.fmtDay(day))} · ${items.length} ${items.length===1?'noticia prioritaria':'noticias prioritarias'}`)+
-      (bulletin?'<div class="module-tools"><a class="btn" href="boletin.xml" target="_blank" rel="noopener">Suscribirse por RSS</a><a class="btn btn--ghost" href="feed.xml" target="_blank" rel="noopener">RSS de todas las noticias</a></div>':'<p class="count">El titular y el extracto conservan el idioma de la fuente. La revisión sugerida se presenta en español. El botón de traducción aparece en navegadores de escritorio compatibles.</p>')+
+      (bulletin?'<div class="module-tools"><a class="btn" href="boletin.xml" target="_blank" rel="noopener">Suscribirse por RSS</a><a class="btn btn--ghost" href="feed.xml" target="_blank" rel="noopener">RSS de todas las noticias</a></div>':'')+
       (list?`<ol class="brief-items">${list}</ol>`:'<div class="empty">La edición aún no tiene noticias seleccionadas.</div>');
   }
 
@@ -241,7 +280,7 @@
       if(translate){
         const card=translate.closest('article');
         const output=card.querySelector('.dash-translation');
-        const extract=card.querySelector('.brief-extract').textContent;
+        const extract=translate.dataset.original;
         translate.disabled=true;
         output.hidden=false;
         output.textContent='Preparando traducción…';
@@ -267,5 +306,5 @@
     });
   }
 
-  window.ObservatorioDashboard = {mount,render,bind};
+  window.ObservatorioDashboard = {mount,render,bind,readingBody};
 })();
