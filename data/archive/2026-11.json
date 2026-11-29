@@ -3304,6 +3304,24 @@
    "score": 3.0
   },
   {
+   "t": "Australian Ex-Deputy Mayor Charged for AI-Generated Child Abuse Material",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Fc1JhaGtTU25JRnNqSWxWQy1nRUhUcXE2R2VlLVBOWVJacHRncURYbEw2NEhOcWU5cFE0Y1RvMHVYZGpfNHNRQU1acDRRUmhoTXk0S1kzSQ?oc=5",
+   "d": "2026-11-26T08:00:00+00:00",
+   "s": "",
+   "f": "OECD AI Policy Observatory",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "id": "2f6d14095071",
+   "src": "oecd-ai",
+   "tier": 3,
+   "trust": "Organismo internacional",
+   "score": 3.0
+  },
+  {
    "t": "Últimas noticias de Inteligencia artificial hoy Sábado 28 noviembre",
    "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xcFh6MjNkTHpWcElkZ19FanBJQ2xsS0cwSzVoa0xEY2tpTGdRY2pXX3JuaC03WDVOVEJ1cEMzaWVYSjFBVmQ0VWNjdHcxaEhQVFpaOU5JRVVQS1E?oc=5",
    "d": "2026-11-26T07:35:21+00:00",
@@ -6154,6 +6172,28 @@
    "score": 3.0
   },
   {
+   "t": "Deepfakes en campaña: qué dice la ley en Ecuador y qué puede hacer el público",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTdBdzNBNWptSmlCYVZBTmFUOXFnRGlWZGdXQjMwSk5rS2tZLTRvNXkzMFNsSTBBWWFiQkFkRTN2RktJYmhKMUY3a01RbHQwdkc4LURDNHVvYXF1YUdEb0t1TFBWZy10c1NnbjNmeWQ0OXpxb3BkODJFQmtCRklFZmVNQmQ0cEpnX3E5bmpfRjFYaWRoT3gzZ0xOTTJEY0pSMzBRZE5iYw?oc=5",
+   "d": "2026-11-24T08:00:00+00:00",
+   "s": "",
+   "f": "Ecuador Chequea",
+   "axes": [
+    "regulacion",
+    "gobierno",
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "noticia",
+   "areas": [
+    "Legal"
+   ],
+   "id": "f30fd06c2ec2",
+   "src": "latam-regulacion-ia",
+   "tier": 1,
+   "trust": "Prensa",
+   "score": 4.1
+  },
+  {
    "t": "China sanciona a autores de bulos creados con IA sobre desastres, epidemias y alimentos",
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGxhcWpPQnhkTGNNcHNjakRGMU9jRGVJeFAtLUZnYVN0MnYwVXh4YkZsbklHWVlSMlJkSUo0R0tWYWkzRm8wWlN0N09Md2RENDdTQmhNNnlIdExRRVlWOEVoQ0ZsdFFDNmpUTFhUQ2RGTkRDanY2cGVON3B0czUyRVAtNTRYbGwzTk9jdGpGcFlXay16bEhJUjhzOUxVYU1lX1pwZ3BLZkljNDl6TEtpVy12bWVFWmNyeTl2cTRhZw?oc=5",
    "d": "2026-11-24T01:55:00+00:00",
@@ -6750,6 +6790,24 @@
    "score": 1.0
   },
   {
+   "t": "Abuso en línea impulsado por la IA: cómo la IA amplifica la violencia contra las mujeres y qué puede detenerla",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVFpzR3c0cWdlWW1wbWNPVUs0a3VWV2RzV21DbWpUcEJMZEE4ekFnc2JLWVNMbjRuRlZJRTBhaVM0alFreWpiQmNkcDFUYW9NY1hFV21pZHExdXNiaVpoV1FrMEtaR25ENlpyT09NQ0NmNmtxUVVpNEpiVGlqV3ltdW5TTUxmQkZDTDJOUmkxdXU2N3U3dlZGWFpFcFJadHg5Y0haZ2NnNV92d3JKZlRvZGwxS0QtQ1djcWwwamoyRjJmV3o2WTZ0eThWTzBNRk1WcHdWWDh0M2tkZllyT2FCRF8xV09uSHN1ZVZweEFMcVd6cG81QnNNR0RVWQ?oc=5",
+   "d": "2026-11-23T12:00:00+00:00",
+   "s": "",
+   "f": "UN Women",
+   "axes": [
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "noticia",
+   "areas": [],
+   "id": "8fd156193576",
+   "src": "latam-regulacion-ia",
+   "tier": 1,
+   "trust": "Prensa",
+   "score": 1.6
+  },
+  {
    "t": "AI tools help brands curb Black Friday deals, from clothes to skincare",
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalEtTjcxRkpZeXFjX1k3Zkd2YXV6RE5IMGtGblV4ZzM0cURnSXdFcVFHcG9vRVBXaUdsRllSQnU5LWVCNW9MU3k3VDFUSjFBQXJkd3FvZjZMSll5MUtVX1F1RUc4SGpVR2c0X01oeXRXaGJmWUc4MXVMWFR4cUMwSWpNNGFyQ0xxaldmakNfR1BIaXV1X1NLZkNDNGtrZmx6WlpMcUJ3UjF0bVhZSFZlWDlUSFV0OVYxcS1NbTVKYw?oc=5",
    "d": "2026-11-23T11:39:49+00:00",
@@ -6854,6 +6912,27 @@
    "src": "elpais-america-ia",
    "tier": 2,
    "score": 2.8
+  },
+  {
+   "t": "US Investigates Illegal Transfer of Nvidia AI Chips to China",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03bXpjYk5BTkRzVVZwb2tmZUphWHRVV0Q0dTZoa0hQYnhQUGJ3WDhfTHBJZklLdnJmdDRteTJOT1Fyb1FOUFhXUnBxSllTZ2RhdmJ3MXo4Zw?oc=5",
+   "d": "2026-11-23T08:08:19+00:00",
+   "s": "",
+   "f": "OECD AI Policy Observatory",
+   "axes": [
+    "empresas",
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [
+    "Tecnología"
+   ],
+   "id": "e43b5ff49733",
+   "src": "oecd-ai",
+   "tier": 3,
+   "trust": "Organismo internacional",
+   "score": 4.7
   },
   {
    "t": "Beyond the demo: Open-source AI from QuantumBlack Labs",
