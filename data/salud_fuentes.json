@@ -1,0 +1,242 @@
+{
+ "elperuano-normas": {
+  "fallos_seguidos": 0,
+  "nombre": "El Peruano · Normas legales",
+  "ultimo_error": ""
+ },
+ "andina": {
+  "fallos_seguidos": 0,
+  "nombre": "Andina",
+  "ultimo_error": ""
+ },
+ "elcomercio": {
+  "fallos_seguidos": 0,
+  "nombre": "El Comercio",
+  "ultimo_error": ""
+ },
+ "elcomercio-tec": {
+  "fallos_seguidos": 0,
+  "nombre": "El Comercio Tecnología",
+  "ultimo_error": ""
+ },
+ "gestion": {
+  "fallos_seguidos": 0,
+  "nombre": "Gestión",
+  "ultimo_error": ""
+ },
+ "gestion-economia": {
+  "fallos_seguidos": 0,
+  "nombre": "Gestión Economía",
+  "ultimo_error": ""
+ },
+ "infobae-peru": {
+  "fallos_seguidos": 0,
+  "nombre": "Infobae Perú",
+  "ultimo_error": ""
+ },
+ "infobae-tec": {
+  "fallos_seguidos": 0,
+  "nombre": "Infobae Tecno",
+  "ultimo_error": ""
+ },
+ "bloomberglinea": {
+  "fallos_seguidos": 0,
+  "nombre": "Bloomberg Línea",
+  "ultimo_error": ""
+ },
+ "dplnews": {
+  "fallos_seguidos": 0,
+  "nombre": "DPL News",
+  "ultimo_error": ""
+ },
+ "elpais-america": {
+  "fallos_seguidos": 0,
+  "nombre": "El País América",
+  "ultimo_error": ""
+ },
+ "elpais-tec": {
+  "fallos_seguidos": 0,
+  "nombre": "El País Tecnología",
+  "ultimo_error": ""
+ },
+ "xataka-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "Xataka",
+  "ultimo_error": ""
+ },
+ "wired-es": {
+  "fallos_seguidos": 0,
+  "nombre": "Wired en español",
+  "ultimo_error": ""
+ },
+ "enfoque-derecho": {
+  "fallos_seguidos": 0,
+  "nombre": "Enfoque Derecho",
+  "ultimo_error": ""
+ },
+ "camara-lima": {
+  "fallos_seguidos": 0,
+  "nombre": "Cámara de Comercio de Lima",
+  "ultimo_error": ""
+ },
+ "eu-digital": {
+  "fallos_seguidos": 0,
+  "nombre": "Comisión Europea, estrategia digital",
+  "ultimo_error": ""
+ },
+ "nist": {
+  "fallos_seguidos": 0,
+  "nombre": "NIST",
+  "ultimo_error": ""
+ },
+ "mit-tr-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "MIT Technology Review",
+  "ultimo_error": ""
+ },
+ "ft-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Financial Times",
+  "ultimo_error": ""
+ },
+ "economist-tech": {
+  "fallos_seguidos": 0,
+  "nombre": "The Economist",
+  "ultimo_error": ""
+ },
+ "mckinsey": {
+  "fallos_seguidos": 0,
+  "nombre": "McKinsey",
+  "ultimo_error": ""
+ },
+ "mit-sloan": {
+  "fallos_seguidos": 0,
+  "nombre": "MIT Sloan Management Review",
+  "ultimo_error": ""
+ },
+ "techcrunch-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "TechCrunch",
+  "ultimo_error": ""
+ },
+ "theverge-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "The Verge",
+  "ultimo_error": ""
+ },
+ "arstechnica-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Ars Technica",
+  "ultimo_error": ""
+ },
+ "openai": {
+  "fallos_seguidos": 0,
+  "nombre": "OpenAI",
+  "ultimo_error": ""
+ },
+ "google-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Google AI",
+  "ultimo_error": ""
+ },
+ "gobpe-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "gob.pe",
+  "ultimo_error": ""
+ },
+ "elperuano-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "El Peruano",
+  "ultimo_error": ""
+ },
+ "peru-empresas-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "Empresas peruanas e IA",
+  "ultimo_error": ""
+ },
+ "larepublica-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "La República",
+  "ultimo_error": ""
+ },
+ "elcomercio-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "El Comercio",
+  "ultimo_error": ""
+ },
+ "gestion-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "Gestión",
+  "ultimo_error": ""
+ },
+ "semanaeconomica-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "Semana Económica",
+  "ultimo_error": ""
+ },
+ "rpp-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "RPP",
+  "ultimo_error": ""
+ },
+ "peru-ia-general": {
+  "fallos_seguidos": 0,
+  "nombre": "Prensa peruana",
+  "ultimo_error": ""
+ },
+ "cepal-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "CEPAL",
+  "ultimo_error": ""
+ },
+ "bid-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "BID",
+  "ultimo_error": ""
+ },
+ "americaeconomia-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "América Economía",
+  "ultimo_error": ""
+ },
+ "latam-regulacion-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "Prensa latinoamericana",
+  "ultimo_error": ""
+ },
+ "oecd-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "OCDE",
+  "ultimo_error": ""
+ },
+ "unesco-ia": {
+  "fallos_seguidos": 0,
+  "nombre": "UNESCO",
+  "ultimo_error": ""
+ },
+ "stanford-hai": {
+  "fallos_seguidos": 0,
+  "nombre": "Stanford HAI",
+  "ultimo_error": ""
+ },
+ "reuters-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Reuters",
+  "ultimo_error": ""
+ },
+ "gartner-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Gartner",
+  "ultimo_error": ""
+ },
+ "hbr-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Harvard Business Review",
+  "ultimo_error": ""
+ },
+ "eu-ai-act": {
+  "fallos_seguidos": 0,
+  "nombre": "Comisión Europea",
+  "ultimo_error": ""
+ }
+}

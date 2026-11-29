@@ -1,0 +1,66 @@
+{
+  "legal": {
+    "nombre": "Legal",
+    "icono": "legal",
+    "intro": "Cumplimiento, contratos, datos personales y responsabilidad por el uso de IA.",
+    "vigilar": [
+      "Plazos del Reglamento de la Ley 31814 según el sector de tu empresa.",
+      "Cláusulas de IA en contratos con proveedores: datos, confidencialidad y responsabilidad.",
+      "Tratamiento de datos personales en herramientas de IA (Ley 29733).",
+      "Propiedad intelectual de lo que se produce con IA."
+    ],
+    "preguntas": [
+      "¿Tenemos un inventario de los sistemas de IA que usamos y su nivel de riesgo?",
+      "¿Qué decisiones sobre personas se apoyan en IA y quién las supervisa?",
+      "¿Nuestros contratos con proveedores de IA cubren el uso de nuestros datos?"
+    ]
+  },
+  "finanzas": {
+    "nombre": "Finanzas",
+    "icono": "finanzas",
+    "intro": "Inversión, retorno, riesgo de mercado y uso de IA en procesos financieros.",
+    "vigilar": [
+      "Volatilidad de las acciones ligadas a la IA y su efecto en carteras y valorizaciones.",
+      "Uso de IA en crédito, cobranza y prevención de fraude, con sus obligaciones de transparencia.",
+      "Costo total de los proyectos de IA frente al retorno esperado.",
+      "Automatización de procesos contables y tributarios."
+    ],
+    "preguntas": [
+      "¿Cómo medimos el retorno de cada iniciativa de IA?",
+      "¿Qué controles tenemos frente a fraudes con deepfakes o suplantación?",
+      "¿Qué procesos financieros ya pueden automatizarse con agentes de IA?"
+    ]
+  },
+  "administracion": {
+    "nombre": "Administración",
+    "icono": "administracion",
+    "intro": "Personas, procesos, productividad y gestión del cambio con IA.",
+    "vigilar": [
+      "Uso de IA en selección, evaluación y gestión de personal, que el Reglamento considera sensible.",
+      "Productividad y rediseño de procesos con copilotos y agentes.",
+      "Capacitación y política interna de uso aceptable de IA.",
+      "Shadow AI: herramientas que el equipo usa sin autorización."
+    ],
+    "preguntas": [
+      "¿Tenemos una política de uso de IA que todo el personal conozca?",
+      "¿Qué procesos repetitivos tienen hoy el mayor potencial de automatización?",
+      "¿Cómo estamos formando a los equipos para trabajar con IA?"
+    ]
+  },
+  "tecnologia": {
+    "nombre": "Tecnología",
+    "icono": "tecnologia",
+    "intro": "Plataformas, proveedores, seguridad e infraestructura para la IA.",
+    "vigilar": [
+      "Lanzamientos de modelos y herramientas que cambian costos y capacidades.",
+      "Ciberseguridad: ataques que usan IA y vulnerabilidades de los propios sistemas de IA.",
+      "Dependencia de proveedores y portabilidad de datos.",
+      "Infraestructura: nube, centros de datos y costos de cómputo."
+    ],
+    "preguntas": [
+      "¿Qué datos de la empresa salen hacia herramientas de IA externas?",
+      "¿Tenemos una arquitectura que nos permita cambiar de proveedor de IA?",
+      "¿Quién aprueba la incorporación de nuevas herramientas de IA?"
+    ]
+  }
+}

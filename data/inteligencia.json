@@ -1,0 +1,172 @@
+{
+  "revisado": "2026-11-29",
+  "fechas": [
+    {
+      "fecha": "2026-09-10",
+      "titulo": "Vence el primer plazo del Reglamento de la Ley 31814",
+      "detalle": "Desarrolladores e implementadores privados de IA en salud, educación, justicia, seguridad, economía y finanzas.",
+      "jur": "Perú",
+      "fuente": "CMS Grau",
+      "url": "https://cms.law/en/per/publication/inteligencia-artificial-el-10-de-setiembre-vence-el-primer-plazo-de-adecuacion-a-la-ley-n.-31814-para-los-sectores-de-salud-educacion-justicia"
+    },
+    {
+      "fecha": "2027-09-10",
+      "titulo": "Plazo de adecuación: transporte, comercio y trabajo",
+      "detalle": "Segundo tramo del cronograma del Reglamento de la Ley 31814 para el sector privado (2 años).",
+      "jur": "Perú",
+      "fuente": "Payet, Rey, Cauvi, Pérez Abogados",
+      "url": "https://prcp-r2-prd.postedin.com/Client-Memo-Se-publica-el-reglamento-de-la-ley-que-promueve-el-uso-de-inteligencia-artificial-2.pdf"
+    },
+    {
+      "fecha": "2027-12-02",
+      "titulo": "UE: obligaciones para sistemas de IA de alto riesgo (Anexo III)",
+      "detalle": "Nueva fecha fijada por el Ómnibus Digital sobre IA, que pospuso el 2 de agosto de 2026.",
+      "jur": "Unión Europea",
+      "fuente": "Delegación de la UE en Chile",
+      "url": "https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en"
+    },
+    {
+      "fecha": "2028-08-02",
+      "titulo": "UE: alto riesgo en productos regulados (Anexo I)",
+      "detalle": "Sistemas de IA integrados en productos cubiertos por la legislación sectorial de la UE.",
+      "jur": "Unión Europea",
+      "fuente": "Delegación de la UE en Chile",
+      "url": "https://eeas.europa.eu/delegations/chile/artificial-intelligence-council-gives-final-green-light-simplify-and-streamline-rules_en"
+    },
+    {
+      "fecha": "2028-09-10",
+      "titulo": "Plazo de adecuación: producción, agricultura, energía y minería",
+      "detalle": "Tercer tramo del cronograma del Reglamento de la Ley 31814 (3 años).",
+      "jur": "Perú",
+      "fuente": "Payet, Rey, Cauvi, Pérez Abogados",
+      "url": "https://prcp-r2-prd.postedin.com/Client-Memo-Se-publica-el-reglamento-de-la-ley-que-promueve-el-uso-de-inteligencia-artificial-2.pdf"
+    },
+    {
+      "fecha": "2029-09-10",
+      "titulo": "Plazo de adecuación: resto de sectores",
+      "detalle": "Último tramo del cronograma del Reglamento de la Ley 31814 para el sector privado.",
+      "jur": "Perú",
+      "fuente": "EY Perú",
+      "url": "https://www.ey.com/es_pe/technical/tax-alert/reglamento-ley-promueve-uso-inteligencia-artificial"
+    }
+  ],
+  "paises": [
+    {
+      "id": "pe",
+      "pais": "Perú",
+      "estado": "En implementación",
+      "nivel": 4,
+      "marco": "Ley 31814 (2023) y su Reglamento, DS 115-2025-PCM, vigente desde el 22 de enero de 2026.",
+      "situacion": "Primer país de América Latina con un reglamento general de IA. Las obligaciones del sector privado entran por tramos: el primero venció el 10 de setiembre de 2026.",
+      "proximo": "10 de setiembre de 2027: transporte, comercio y trabajo.",
+      "fuente": "CMS Grau",
+      "url": "https://cms.law/es/per/publication/se-aprueba-el-reglamento-de-la-ley-que-promueve-el-uso-de-la-inteligencia-artificial-ia"
+    },
+    {
+      "id": "cl",
+      "pais": "Chile",
+      "estado": "Proyecto en el Senado",
+      "nivel": 2,
+      "marco": "Proyecto que regula los sistemas de IA (boletines 15.869-19 y 16.821-19).",
+      "situacion": "La Cámara lo despachó en octubre de 2025. El 26 de octubre de 2026 la comisión del Senado lo aprobó en general; el articulado sigue en discusión.",
+      "proximo": "Discusión en particular en el Senado.",
+      "fuente": "Diario Constitucional",
+      "url": "https://www.diarioconstitucional.cl/opinion/ley-de-ia-en-chile-el-riesgo-de-llegar-tarde-a-regular-el-futuro"
+    },
+    {
+      "id": "br",
+      "pais": "Brasil",
+      "estado": "Proyecto en la Cámara",
+      "nivel": 2,
+      "marco": "PL 2338/2023, Marco Legal de la IA.",
+      "situacion": "Aprobado por el Senado en diciembre de 2024; en análisis en una comisión especial de la Cámara de Diputados, con votaciones aplazadas en 2026.",
+      "proximo": "Votación en la Cámara, sin fecha confirmada.",
+      "fuente": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/en/node/1698507"
+    },
+    {
+      "id": "co",
+      "pais": "Colombia",
+      "estado": "Proyectos en trámite",
+      "nivel": 1,
+      "marco": "Proyectos de ley 043/2025 Senado y 025/2026 Cámara, entre otros.",
+      "situacion": "Colombia no tiene ley específica de IA. En 2026 hay ponencias para primer debate.",
+      "proximo": "Primer debate en comisión.",
+      "fuente": "Gaceta del Congreso 1445 de 2026",
+      "url": "https://www.redjurista.com/Compilaciones2018/gacetasCongreso/2026/gc_1445_2026.pdf"
+    },
+    {
+      "id": "mx",
+      "pais": "México",
+      "estado": "Iniciativas pendientes",
+      "nivel": 1,
+      "marco": "Varias iniciativas de ley general en el Senado y la Cámara de Diputados.",
+      "situacion": "A mediados de 2026 no existe una ley general de IA aprobada; las reglas avanzan por sectores.",
+      "proximo": "Dictamen en comisiones, sin fecha.",
+      "fuente": "IT Sitio",
+      "url": "https://www.itsitio.com/mx/inteligencia-artificial/regulacion-de-ia-en-mexico-todavia-no-hay-una-ley-general-pero-las-reglas-ya-avanzan-por-sectores/"
+    },
+    {
+      "id": "ar",
+      "pais": "Argentina",
+      "estado": "Sin ley general",
+      "nivel": 1,
+      "marco": "Decenas de proyectos presentados en el Congreso.",
+      "situacion": "Argentina no tiene ley nacional de IA; ninguno de los proyectos de 2026 se convirtió en ley.",
+      "proximo": "Sin fecha.",
+      "fuente": "Ecosistema Startup",
+      "url": "https://ecosistemastartup.com/?p=111693"
+    },
+    {
+      "id": "ue",
+      "pais": "Unión Europea",
+      "estado": "Vigente, con calendario ajustado",
+      "nivel": 5,
+      "marco": "Reglamento (UE) 2024/1689, AI Act, modificado por el Ómnibus Digital sobre IA (2026).",
+      "situacion": "Prohibiciones y reglas para modelos de uso general ya aplican. El alto riesgo se pospuso al 2 de diciembre de 2027 y al 2 de agosto de 2028.",
+      "proximo": "2 de diciembre de 2027: alto riesgo (Anexo III).",
+      "fuente": "Orrick",
+      "url": "https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes"
+    },
+    {
+      "id": "us",
+      "pais": "Estados Unidos",
+      "estado": "Sin ley federal; leyes estatales",
+      "nivel": 2,
+      "marco": "Orden ejecutiva de diciembre de 2025 contra las leyes estatales de IA; leyes en Colorado, California y otros estados.",
+      "situacion": "No hay ley federal de IA. El Gobierno busca un estándar nacional y cuestiona leyes estatales como la de Colorado, cuya entrada en vigor se ha reformado y postergado.",
+      "proximo": "Litigios federales contra leyes estatales.",
+      "fuente": "Holland & Knight",
+      "url": "https://www.hklaw.com/en/insights/publications/2025/12/what-to-watch-as-white-house-moves-to-federalize-ai-regulation"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Índice Latinoamericano de IA (ILIA) 2026",
+      "valor": "52,7",
+      "unidad": "puntos de 100",
+      "detalle": "Perú, puesto 7 de 20 países. Chile lidera con 71,4.",
+      "fuente": "CEPAL y CENIA, vía Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com/tecnologia/los-paises-de-america-latina-mas-preparados-para-la-inteligencia-artificial-segun-ranking-de-cepal/",
+      "fecha": "2026-10-20"
+    },
+    {
+      "nombre": "ILIA 2025",
+      "valor": "51,93",
+      "unidad": "puntos de 100",
+      "detalle": "Perú subió del puesto 8 (2024) al 7 de 19 países.",
+      "fuente": "El Peruano",
+      "url": "https://elperuano.pe/noticia/292915-peru-avanza-en-adoptar-la-inteligencia-artificial",
+      "fecha": "2026-03-16"
+    },
+    {
+      "nombre": "Preparación gubernamental para la IA 2025",
+      "valor": "60",
+      "unidad": "puesto mundial",
+      "detalle": "Oxford Insights; Perú es quinto en la región.",
+      "fuente": "Cámara de Comercio de Lima",
+      "url": "https://lacamara.pe/?p=91354",
+      "fecha": "2026-01-01"
+    }
+  ]
+}

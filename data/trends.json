@@ -1,0 +1,412 @@
+{
+ "updated": "2026-11-29T12:50:41.752570+00:00",
+ "desde": "2026-11-15",
+ "semanas": [
+  "2026-10-05",
+  "2026-10-12",
+  "2026-10-19",
+  "2026-10-26",
+  "2026-11-02",
+  "2026-11-09",
+  "2026-11-16",
+  "2026-11-23"
+ ],
+ "total": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  8,
+  186,
+  359
+ ],
+ "ejes": {
+  "regulacion": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   32,
+   71
+  ],
+  "gobierno": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   29,
+   52
+  ],
+  "empresas": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   57,
+   159
+  ],
+  "herramientas": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   68,
+   129
+  ],
+  "latam": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   89,
+   161
+  ]
+ },
+ "temas_suben": [
+  {
+   "id": "mercados",
+   "nombre": "Mercados e inversión",
+   "actual": 37,
+   "anterior": 10,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    37
+   ]
+  },
+  {
+   "id": "chips",
+   "nombre": "Chips y centros de datos",
+   "actual": 33,
+   "anterior": 12,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    12,
+    33
+   ]
+  },
+  {
+   "id": "regulacion-ia",
+   "nombre": "Leyes y regulación de IA",
+   "actual": 25,
+   "anterior": 13,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    13,
+    25
+   ]
+  },
+  {
+   "id": "agentes",
+   "nombre": "Agentes de IA",
+   "actual": 18,
+   "anterior": 10,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    10,
+    18
+   ]
+  },
+  {
+   "id": "banca",
+   "nombre": "Banca, finanzas y seguros",
+   "actual": 13,
+   "anterior": 5,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    13
+   ]
+  },
+  {
+   "id": "mineria",
+   "nombre": "Minería e industria",
+   "actual": 10,
+   "anterior": 2,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    10
+   ]
+  },
+  {
+   "id": "educacion",
+   "nombre": "Educación",
+   "actual": 10,
+   "anterior": 4,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    10
+   ]
+  },
+  {
+   "id": "ciberseguridad",
+   "nombre": "Ciberseguridad y fraude",
+   "actual": 14,
+   "anterior": 10,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    14
+   ]
+  }
+ ],
+ "entidades_suben": [
+  {
+   "id": "nvidia",
+   "nombre": "Nvidia",
+   "actual": 31,
+   "anterior": 3,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    31
+   ]
+  },
+  {
+   "id": "anthropic",
+   "nombre": "Anthropic",
+   "actual": 21,
+   "anterior": 8,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    21
+   ]
+  },
+  {
+   "id": "china",
+   "nombre": "China",
+   "actual": 14,
+   "anterior": 5,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    14
+   ]
+  },
+  {
+   "id": "amazon",
+   "nombre": "Amazon",
+   "actual": 6,
+   "anterior": 1,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    6
+   ]
+  },
+  {
+   "id": "meta",
+   "nombre": "Meta",
+   "actual": 7,
+   "anterior": 3,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    7
+   ]
+  },
+  {
+   "id": "apple",
+   "nombre": "Apple",
+   "actual": 3,
+   "anterior": 0,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ]
+  },
+  {
+   "id": "google",
+   "nombre": "Google",
+   "actual": 14,
+   "anterior": 12,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    14
+   ]
+  },
+  {
+   "id": "openai",
+   "nombre": "OpenAI",
+   "actual": 21,
+   "anterior": 20,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    20,
+    21
+   ]
+  }
+ ],
+ "punto_ciego": [
+  {
+   "id": "energia",
+   "nombre": "Energía y agua",
+   "mundo": 4,
+   "peru": 0
+  },
+  {
+   "id": "agentes",
+   "nombre": "Agentes de IA",
+   "mundo": 23,
+   "peru": 4
+  },
+  {
+   "id": "chips",
+   "nombre": "Chips y centros de datos",
+   "mundo": 32,
+   "peru": 6
+  },
+  {
+   "id": "regulacion-ia",
+   "nombre": "Leyes y regulación de IA",
+   "mundo": 18,
+   "peru": 6
+  },
+  {
+   "id": "banca",
+   "nombre": "Banca, finanzas y seguros",
+   "mundo": 11,
+   "peru": 4
+  },
+  {
+   "id": "salud",
+   "nombre": "Salud",
+   "mundo": 5,
+   "peru": 2
+  }
+ ],
+ "conteo_temas": {
+  "agentes": 29,
+  "regulacion-ia": 38,
+  "empleo": 19,
+  "banca": 19,
+  "chips": 46,
+  "ciberseguridad": 24,
+  "mercados": 47,
+  "salud": 8,
+  "educacion": 14,
+  "datos-personales": 4,
+  "derechos-autor": 0,
+  "sector-publico": 5,
+  "energia": 6,
+  "mineria": 12
+ },
+ "conteo_entidades": {
+  "openai": 43,
+  "anthropic": 29,
+  "google": 26,
+  "microsoft": 3,
+  "nvidia": 34,
+  "meta": 10,
+  "amazon": 7,
+  "apple": 3,
+  "ue": 7,
+  "china": 19,
+  "pcm": 1,
+  "indecopi": 0,
+  "sunat": 1,
+  "sbs": 0,
+  "bcp": 1,
+  "interbank": 0,
+  "bbva": 0,
+  "scotiabank": 0,
+  "cepal": 0,
+  "bid": 1
+ }
+}

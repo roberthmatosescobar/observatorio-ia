@@ -1,0 +1,357 @@
+{
+  "temas": [
+    {
+      "id": "agentes",
+      "nombre": "Agentes de IA",
+      "terms": [
+        "agente*",
+        "agent*",
+        "agentic*"
+      ]
+    },
+    {
+      "id": "regulacion-ia",
+      "nombre": "Leyes y regulación de IA",
+      "terms": [
+        "ley*",
+        "regula*",
+        "ai act",
+        "reglamento",
+        "bill",
+        "law"
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Empleo y talento",
+      "terms": [
+        "empleo*",
+        "trabaj*",
+        "jobs",
+        "workforce",
+        "despido*",
+        "layoff*",
+        "talento",
+        "skills",
+        "habilidades"
+      ]
+    },
+    {
+      "id": "banca",
+      "nombre": "Banca, finanzas y seguros",
+      "terms": [
+        "banc*",
+        "bank*",
+        "financier*",
+        "fintech",
+        "seguro*",
+        "insur*",
+        "credito*",
+        "pagos",
+        "payments"
+      ]
+    },
+    {
+      "id": "chips",
+      "nombre": "Chips y centros de datos",
+      "terms": [
+        "chip*",
+        "gpu*",
+        "nvidia",
+        "semiconduct*",
+        "data center*",
+        "centro* de datos",
+        "neocloud*"
+      ]
+    },
+    {
+      "id": "ciberseguridad",
+      "nombre": "Ciberseguridad y fraude",
+      "terms": [
+        "ciber*",
+        "cyber*",
+        "hacker*",
+        "fraude*",
+        "fraud*",
+        "estafa*",
+        "deepfake*",
+        "phishing"
+      ]
+    },
+    {
+      "id": "mercados",
+      "nombre": "Mercados e inversión",
+      "terms": [
+        "acciones",
+        "stock*",
+        "bolsa",
+        "wall street",
+        "inversion*",
+        "invest*",
+        "valuation",
+        "burbuja",
+        "bubble"
+      ]
+    },
+    {
+      "id": "salud",
+      "nombre": "Salud",
+      "terms": [
+        "salud",
+        "health*",
+        "hospital*",
+        "medic*",
+        "clinic*"
+      ]
+    },
+    {
+      "id": "educacion",
+      "nombre": "Educación",
+      "terms": [
+        "educa*",
+        "escuela*",
+        "school*",
+        "universidad*",
+        "universit*",
+        "estudiante*",
+        "student*"
+      ]
+    },
+    {
+      "id": "datos-personales",
+      "nombre": "Datos personales y privacidad",
+      "terms": [
+        "datos personales",
+        "privacidad",
+        "privacy",
+        "proteccion de datos",
+        "gdpr"
+      ]
+    },
+    {
+      "id": "derechos-autor",
+      "nombre": "Propiedad intelectual",
+      "terms": [
+        "derechos de autor",
+        "copyright",
+        "propiedad intelectual",
+        "plagio",
+        "licencia*"
+      ]
+    },
+    {
+      "id": "sector-publico",
+      "nombre": "IA en el Estado",
+      "terms": [
+        "gobierno digital",
+        "sector publico",
+        "public sector",
+        "estado peruano",
+        "pcm",
+        "municipal*",
+        "ministerio*",
+        "ministry"
+      ]
+    },
+    {
+      "id": "energia",
+      "nombre": "Energía y agua",
+      "terms": [
+        "energia",
+        "energy",
+        "electric*",
+        "agua",
+        "water",
+        "nuclear"
+      ]
+    },
+    {
+      "id": "mineria",
+      "nombre": "Minería e industria",
+      "terms": [
+        "mineria",
+        "minera*",
+        "mining",
+        "industria*",
+        "manufactur*",
+        "cobre",
+        "copper"
+      ]
+    }
+  ],
+  "entidades": [
+    {
+      "id": "openai",
+      "nombre": "OpenAI",
+      "terms": [
+        "openai",
+        "chatgpt",
+        "sam altman"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "nombre": "Anthropic",
+      "terms": [
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "id": "google",
+      "nombre": "Google",
+      "terms": [
+        "google",
+        "gemini",
+        "deepmind",
+        "alphabet"
+      ]
+    },
+    {
+      "id": "microsoft",
+      "nombre": "Microsoft",
+      "terms": [
+        "microsoft",
+        "copilot"
+      ]
+    },
+    {
+      "id": "nvidia",
+      "nombre": "Nvidia",
+      "terms": [
+        "nvidia",
+        "jensen huang",
+        "huang"
+      ]
+    },
+    {
+      "id": "meta",
+      "nombre": "Meta",
+      "terms": [
+        "meta",
+        "llama",
+        "zuckerberg"
+      ]
+    },
+    {
+      "id": "amazon",
+      "nombre": "Amazon",
+      "terms": [
+        "amazon",
+        "aws"
+      ]
+    },
+    {
+      "id": "apple",
+      "nombre": "Apple",
+      "terms": [
+        "apple"
+      ]
+    },
+    {
+      "id": "ue",
+      "nombre": "Unión Europea",
+      "terms": [
+        "union europea",
+        "european union",
+        "comision europea",
+        "european commission",
+        "ai act",
+        "bruselas",
+        "brussels"
+      ]
+    },
+    {
+      "id": "china",
+      "nombre": "China",
+      "terms": [
+        "china",
+        "chino*",
+        "chinese",
+        "deepseek",
+        "huawei",
+        "alibaba"
+      ]
+    },
+    {
+      "id": "pcm",
+      "nombre": "PCM y Gobierno Digital",
+      "terms": [
+        "pcm",
+        "presidencia del consejo de ministros",
+        "gobierno digital",
+        "sgtd"
+      ]
+    },
+    {
+      "id": "indecopi",
+      "nombre": "Indecopi",
+      "terms": [
+        "indecopi"
+      ]
+    },
+    {
+      "id": "sunat",
+      "nombre": "SUNAT",
+      "terms": [
+        "sunat"
+      ]
+    },
+    {
+      "id": "sbs",
+      "nombre": "SBS",
+      "terms": [
+        "sbs",
+        "superintendencia de banca"
+      ]
+    },
+    {
+      "id": "bcp",
+      "nombre": "BCP y Credicorp",
+      "terms": [
+        "bcp",
+        "credicorp",
+        "banco de credito"
+      ]
+    },
+    {
+      "id": "interbank",
+      "nombre": "Interbank",
+      "terms": [
+        "interbank",
+        "intercorp"
+      ]
+    },
+    {
+      "id": "bbva",
+      "nombre": "BBVA",
+      "terms": [
+        "bbva"
+      ]
+    },
+    {
+      "id": "scotiabank",
+      "nombre": "Scotiabank",
+      "terms": [
+        "scotiabank"
+      ]
+    },
+    {
+      "id": "cepal",
+      "nombre": "CEPAL",
+      "terms": [
+        "cepal",
+        "eclac"
+      ]
+    },
+    {
+      "id": "bid",
+      "nombre": "BID",
+      "terms": [
+        "bid",
+        "iadb",
+        "banco interamericano"
+      ]
+    }
+  ]
+}

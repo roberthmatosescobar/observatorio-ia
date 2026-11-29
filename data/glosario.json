@@ -1,0 +1,114 @@
+[
+  {
+    "termino": "Agente de IA",
+    "definicion": "Sistema que no solo responde, sino que ejecuta tareas en varios pasos usando herramientas (correo, ERP, navegador) con cierta autonomía. Exige definir permisos, límites y supervisión humana."
+  },
+  {
+    "termino": "AI Act",
+    "definicion": "Reglamento europeo de IA (UE 2024/1689). Clasifica los sistemas por nivel de riesgo y fija obligaciones según ese nivel. Aplica a quien ofrezca IA en el mercado europeo."
+  },
+  {
+    "termino": "Ajuste fino",
+    "definicion": "Entrenamiento adicional de un modelo con datos propios para especializarlo. Más costoso que RAG y no siempre necesario."
+  },
+  {
+    "termino": "Alto riesgo",
+    "definicion": "Categoría regulatoria para usos de IA que pueden afectar derechos: selección de personal, crédito, salud, educación, justicia. Implica evaluaciones, registros y supervisión humana."
+  },
+  {
+    "termino": "Alucinación",
+    "definicion": "Respuesta falsa que un modelo presenta con seguridad. Es la razón por la que toda salida de IA en decisiones legales o financieras debe verificarse."
+  },
+  {
+    "termino": "Centro de datos",
+    "definicion": "Instalación con los servidores y chips que entrenan y ejecutan la IA. Su expansión explica buena parte de la inversión y del consumo energético del sector."
+  },
+  {
+    "termino": "Copiloto",
+    "definicion": "Asistente de IA integrado en una herramienta de trabajo (ofimática, código, CRM) que sugiere y redacta, pero deja la decisión a la persona."
+  },
+  {
+    "termino": "Datos de entrenamiento",
+    "definicion": "Información con la que se construye un modelo. Su origen determina riesgos de sesgo, privacidad y propiedad intelectual."
+  },
+  {
+    "termino": "Deepfake",
+    "definicion": "Audio, imagen o video sintético que suplanta a una persona real. Hoy es una de las principales vías de fraude corporativo (por ejemplo, falsas órdenes de pago)."
+  },
+  {
+    "termino": "Evaluación de impacto",
+    "definicion": "Análisis previo de los riesgos que un sistema de IA puede causar a personas o a la organización, con medidas para mitigarlos."
+  },
+  {
+    "termino": "Gobernanza de IA",
+    "definicion": "Conjunto de políticas, roles, inventarios y controles con los que una organización decide qué IA usa, para qué y bajo qué responsabilidad."
+  },
+  {
+    "termino": "GPU",
+    "definicion": "Chip especializado (Nvidia es el principal fabricante) que hace posible entrenar y ejecutar modelos de IA. Su escasez y las restricciones de exportación son tema geopolítico."
+  },
+  {
+    "termino": "IA generativa",
+    "definicion": "IA que crea contenido nuevo (texto, imagen, código, audio) a partir de instrucciones. ChatGPT, Gemini y Claude son ejemplos."
+  },
+  {
+    "termino": "Implementador",
+    "definicion": "En la regulación, quien usa un sistema de IA en su organización aunque no lo haya desarrollado. Tiene obligaciones propias, distintas de las del proveedor."
+  },
+  {
+    "termino": "Inventario de IA",
+    "definicion": "Registro de todos los sistemas de IA que usa la organización, con su finalidad, datos, proveedor, responsable y nivel de riesgo. Es el primer paso de cualquier programa de cumplimiento."
+  },
+  {
+    "termino": "Ley 31814",
+    "definicion": "Ley peruana de 2023 que promueve el uso de la IA en favor del desarrollo económico y social. Su reglamento, el DS 115-2025-PCM, está vigente desde enero de 2026."
+  },
+  {
+    "termino": "LLM",
+    "definicion": "Modelo de lenguaje de gran escala: el motor detrás de los asistentes conversacionales. Predice texto a partir de enormes volúmenes de datos."
+  },
+  {
+    "termino": "Modelo de uso general",
+    "definicion": "Modelo de IA que sirve para muchas tareas (GPT, Gemini, Claude, Llama). La regulación europea le impone obligaciones de transparencia específicas."
+  },
+  {
+    "termino": "Prompt",
+    "definicion": "Instrucción que se da a un modelo de IA. Su calidad influye directamente en la calidad del resultado."
+  },
+  {
+    "termino": "RAG",
+    "definicion": "Técnica que conecta un modelo con documentos propios de la empresa para que responda con información verificable y actual, en lugar de solo con lo que aprendió."
+  },
+  {
+    "termino": "Retorno de la IA",
+    "definicion": "Valor medible que genera un proyecto de IA frente a su costo total (licencias, datos, integración, gestión del cambio). La gran pregunta de los directorios en 2026."
+  },
+  {
+    "termino": "Sandbox regulatorio",
+    "definicion": "Entorno supervisado donde una autoridad permite probar innovaciones con reglas flexibles por un tiempo limitado."
+  },
+  {
+    "termino": "Sesgo algorítmico",
+    "definicion": "Resultado sistemáticamente injusto contra un grupo, heredado de los datos o del diseño. En crédito o selección de personal genera riesgo legal y reputacional."
+  },
+  {
+    "termino": "Shadow AI",
+    "definicion": "Uso de herramientas de IA por parte del personal sin autorización ni control de la organización. Riesgo frecuente de fuga de información confidencial."
+  },
+  {
+    "termino": "Supervisión humana",
+    "definicion": "Exigencia de que una persona pueda revisar, corregir o detener una decisión tomada con IA. El Reglamento peruano la pide en sectores sensibles."
+  },
+  {
+    "termino": "Token",
+    "definicion": "Unidad de texto que procesan los modelos y con la que se cobra su uso. Sirve para estimar costos de un proyecto de IA."
+  },
+  {
+    "termino": "Transparencia algorítmica",
+    "definicion": "Obligación de informar que se usa IA y explicar, en términos comprensibles, cómo influye en una decisión que afecta a una persona."
+  },
+  {
+    "termino": "Ventana de contexto",
+    "definicion": "Cantidad de información que un modelo puede considerar a la vez. Define si puede analizar un contrato completo o solo fragmentos."
+  }
+]

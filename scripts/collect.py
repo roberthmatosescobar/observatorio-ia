@@ -199,7 +199,10 @@ def classify(item, src, tax):
     typ = src.get("type")
     if not typ:
         typ = "noticia"
-        if any_in(n, tax["types"]["norma"]) and hits["regulacion"]:
+        official = src.get("trust") == "Oficial" or src.get("tier") == 3
+        starts_legal = re.match(r"(aprueba|decreto|resoluci|ley n|promulga|publican|modifican|disponen|executive order|council adopts|parliament adopts)", norm(item["t"]))
+        title_n = norm(item["t"])
+        if starts_legal or (official and hits["regulacion"] and any_in(title_n, tax["types"]["norma"])):
             typ = "norma"
         elif any_in(n, tax["types"]["estudio"]) or PCT.search(item["t"]):
             typ = "estudio"

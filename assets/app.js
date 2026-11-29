@@ -12,10 +12,14 @@
   const AXES_HOY = ['regulacion', 'empresas', 'gobierno', 'latam', 'herramientas'];
   const REGIONS = { PE: 'Perú', LATAM: 'Latinoamérica', INT: 'Mundo' };
   const TYPES = { norma: 'Norma', estudio: 'Estudio', caso: 'Caso', noticia: 'Noticia' };
+  const AREAS = { legal: 'Legal', finanzas: 'Finanzas', administracion: 'Administración', tecnologia: 'Tecnología' };
+  const LAUNCH = '2026-11-28';
+  const SITE = 'https://roberthmatosescobar.github.io/observatorio-ia/';
   const $ = (s, el = document) => el.querySelector(s);
   const main = $('#main');
 
-  const state = { latest: null, week: null, reg: null, status: null, months: [], archive: {}, filters: { axis: '', region: '', type: '' } };
+  const state = { latest: null, week: null, reg: null, status: null, months: [], archive: {}, filters: { axis: '', region: '', type: '', mine: '' } };
+  const lazy = {};
 
   // ---------- almacenamiento local (seguro) ----------
   const store = {
@@ -24,9 +28,9 @@
   };
   let saved = store.get('ideas', {});
   let read = new Set(store.get('read', []));
-  let prefs = store.get('prefs', { view: 'detalle', hoyRegion: '' });
+  let prefs = Object.assign({ view: 'detalle', hoyRegion: '', follow: [], mute: [], muteWords: [] }, store.get('prefs', {}));
+  const savePrefs = () => store.set('prefs', prefs);
 
-  // Última visita: se conserva la de la sesión anterior para marcar lo nuevo
   let lastVisit = null;
   try {
     lastVisit = sessionStorage.getItem('obs:prevVisit');
@@ -42,8 +46,10 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const TZ = 'America/Lima';
   const fmtDate = (iso, opts) => iso ? new Date(iso).toLocaleDateString('es-PE', { timeZone: TZ, ...(opts || { day: 'numeric', month: 'short', year: 'numeric' }) }) : '';
+  const fmtDay = (ymd, opts) => fmtDate(ymd + 'T12:00:00-05:00', opts || { day: 'numeric', month: 'long', year: 'numeric' });
   const fmtTime = (iso) => new Date(iso).toLocaleTimeString('es-PE', { hour: '2-digit', minute: '2-digit', timeZone: TZ });
   const cap = (s) => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+  const todayYMD = () => new Date().toLocaleDateString('en-CA', { timeZone: TZ });
   function ago(iso) {
     if (!iso) return '';
     const h = (Date.now() - new Date(iso).getTime()) / 36e5;
@@ -55,39 +61,101 @@
   const dayKey = (iso) => iso ? new Date(iso).toLocaleDateString('en-CA', { timeZone: TZ }) : 'sin-fecha';
   function dayLabel(key) {
     if (key === 'sin-fecha') return 'Sin fecha';
-    const today = dayKey(new Date().toISOString());
+    const today = todayYMD();
     const yest = dayKey(new Date(Date.now() - 864e5).toISOString());
     if (key === today) return 'Hoy';
     if (key === yest) return 'Ayer';
-    return cap(new Date(key + 'T12:00:00-05:00').toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', timeZone: TZ }));
+    return cap(fmtDay(key, { weekday: 'long', day: 'numeric', month: 'long' }));
   }
-  function daysFrom(dateStr) {
-    return Math.round((Date.now() - new Date(dateStr + 'T12:00:00-05:00').getTime()) / 864e5);
-  }
+  const daysFrom = (ymd) => Math.round((Date.now() - new Date(ymd + 'T12:00:00-05:00').getTime()) / 864e5);
   const isEnglish = (t) => /\b(the|and|with|for|of|to|in|on|is|are|how|why|what|new|its)\b/i.test(t) && !/[áéíóúñ¿¡]/i.test(t);
+  const fold = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const mainAxis = (it) => (it.axes || []).find((a) => a !== 'latam') || it.axes?.[0] || 'empresas';
   function toast(msg) {
     const t = $('#toast'); t.textContent = msg; t.hidden = false;
-    clearTimeout(toast._t); toast._t = setTimeout(() => { t.hidden = true; }, 2400);
+    clearTimeout(toast._t); toast._t = setTimeout(() => { t.hidden = true; }, 2600);
   }
   async function getJSON(path) {
     const r = await fetch(path + '?v=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error(path + ' ' + r.status);
     return r.json();
   }
+  async function need(key, path, fallback) {
+    if (!(key in lazy)) { try { lazy[key] = await getJSON(path); } catch (e) { lazy[key] = fallback; } }
+    return lazy[key];
+  }
+  async function loadMonth(m) {
+    if (m && !state.archive[m]) { try { state.archive[m] = await getJSON(`data/archive/${m}.json`); } catch (e) { state.archive[m] = { items: [] }; } }
+    return state.archive[m] || { items: [] };
+  }
+  async function allItems() {
+    await Promise.all(state.months.map(loadMonth));
+    const map = new Map();
+    Object.values(state.archive).forEach((a) => (a.items || []).forEach((i) => map.set(i.id, i)));
+    (state.latest?.items || []).forEach((i) => map.set(i.id, i));
+    return [...map.values()].sort((a, b) => (b.d || '').localeCompare(a.d || ''));
+  }
+  function download(name, text, type) {
+    const blob = new Blob([text], { type });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+  function toCSV(items) {
+    const cols = ['fecha', 'titulo', 'medio', 'tipo_de_fuente', 'eje', 'region', 'tipo', 'areas', 'enlace'];
+    const q = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+    const rows = items.map((i) => [dayKey(i.d), i.t, i.f, i.trust || '', AXES[mainAxis(i)], REGIONS[i.region] || '', TYPES[i.type] || '', (i.areas || []).join(' / '), i.u].map(q).join(';'));
+    return '﻿' + cols.join(';') + '\n' + rows.join('\n');
+  }
+
+  // ---------- preferencias: seguir y silenciar ----------
+  function isMuted(it) {
+    if (prefs.mute.length && [...(it.temas || []), ...(it.ent || [])].some((x) => prefs.mute.includes(x))) return true;
+    if (prefs.muteWords.length) { const n = fold(it.t + ' ' + (it.s || '')); if (prefs.muteWords.some((w) => w && n.includes(fold(w)))) return true; }
+    return false;
+  }
+  const isMine = (it) => prefs.follow.length && [...(it.temas || []), ...(it.ent || [])].some((x) => prefs.follow.includes(x));
+  const visible = (items) => items.filter((i) => !isMuted(i));
+
+  // ---------- íconos ----------
+  const P = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
   const ICON = {
-    idea: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2h5c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3Z"/></svg>',
-    read: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>',
-    out: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
-    copy: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg>',
-    list: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>',
-    cards: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="6" rx="1.5"/><rect x="4" y="14" width="16" height="6" rx="1.5"/></svg>',
-    up: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>'
+    idea: P('<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2h5c.1-.8.5-1.5 1.1-2A6 6 0 0 0 12 3Z"/>'),
+    read: P('<path d="m5 12 4.5 4.5L19 7"/>'),
+    out: P('<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
+    copy: P('<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/>'),
+    list: P('<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>'),
+    cards: P('<rect x="4" y="4" width="16" height="6" rx="1.5"/><rect x="4" y="14" width="16" height="6" rx="1.5"/>'),
+    play: P('<path d="M8 5v14l11-7z"/>'),
+    stop: P('<rect x="7" y="7" width="10" height="10" rx="1.5"/>'),
+    cal: P('<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'),
+    print: P('<path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z"/>'),
+    down: P('<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>'),
+    share: P('<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/>'),
+    present: P('<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8"/>'),
+    close: P('<path d="M6 6l12 12M18 6 6 18"/>'),
+    left: P('<path d="m15 6-6 6 6 6"/>'),
+    right: P('<path d="m9 6 6 6-6 6"/>'),
+    rss: P('<path d="M5 19h.01M5 12a7 7 0 0 1 7 7M5 5a14 14 0 0 1 14 14"/>'),
+    bell: P('<path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15zM10 20h4"/>'),
+    plus: P('<path d="M12 5v14M5 12h14"/>'),
+    mute: P('<path d="M4 4l16 16M9 9H5v6h4l5 4V14M14 5v3"/>')
+  };
+  const AXIS_ICON = {
+    regulacion: P('<path d="M12 4v16M7 20h10M5 8h14M7 8l-2.5 6h5zM17 8l-2.5 6h5z"/>'),
+    gobierno: P('<path d="M12 3l7 3v6c0 4.2-2.9 7.3-7 9-4.1-1.7-7-4.8-7-9V6z"/><path d="m9 12 2 2 4-4"/>'),
+    empresas: P('<rect x="4" y="8" width="16" height="12" rx="1.5"/><path d="M9 8V5h6v3M4 13h16"/>'),
+    herramientas: P('<rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>'),
+    latam: P('<path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>')
+  };
+  const AREA_ICON = {
+    legal: AXIS_ICON.regulacion, finanzas: P('<path d="M4 19h16M6 16V10M10 16V6M14 16v-4M18 16V8"/>'),
+    administracion: P('<circle cx="9" cy="8" r="3"/><path d="M3 19a6 6 0 0 1 12 0M16 11a3 3 0 1 0 0-6M21 19a5 5 0 0 0-4-4.9"/>'),
+    tecnologia: AXIS_ICON.herramientas
   };
 
   // ---------- tarjeta de noticia ----------
-  // size: 'lead' | 'normal' | 'compact'
   function story(it, size = 'normal') {
-    const axis = (it.axes || []).find((a) => a !== 'latam') || it.axes?.[0] || 'empresas';
+    const axis = mainAxis(it);
     const isSaved = !!saved[it.id];
     const isRead = read.has(it.id);
     const others = (it.also || []);
@@ -105,11 +173,12 @@
           <button class="act" data-act="read" aria-pressed="${isRead}" title="Marcar como leído" aria-label="Marcar como leído">${ICON.read}</button>
           <a class="act" href="${esc(it.u)}" target="_blank" rel="noopener" title="Abrir en ${esc(it.f)}" aria-label="Abrir en ${esc(it.f)}">${ICON.out}</a>
         </span>`;
+    const title = `<a href="${esc(it.u)}" target="_blank" rel="noopener" data-open="${esc(it.id)}" title="Ver la ficha de la nota">${esc(it.t)}</a>`;
     if (size === 'compact') {
       return `<article class="story story--compact${isRead ? ' is-read' : ''}" data-id="${esc(it.id)}">
         <span class="dot" style="--axis-color:var(--ax-${axis})" title="${esc(AXES[axis])}"></span>
         <div class="story__body">
-          <h3 class="story__title">${isNew(it) ? '<span class="new">Nuevo</span>' : ''}<a href="${esc(it.u)}" target="_blank" rel="noopener" data-open="${esc(it.id)}">${esc(it.t)}</a></h3>
+          <h3 class="story__title">${isNew(it) ? '<span class="new">Nuevo</span>' : ''}${title}</h3>
           <div class="story__meta">${meta.slice(0, 2).join('<span class="sep">·</span>')}${others.length ? `<span class="sep">·</span><span>+${others.length} medios</span>` : ''}</div>
         </div>
         ${actions}
@@ -117,10 +186,9 @@
     }
     const areas = (it.areas || []).length ? `<p class="affects">Afecta a: ${it.areas.map(esc).join(' · ')}</p>` : '';
     return `<article class="story story--${size}${isRead ? ' is-read' : ''}" data-id="${esc(it.id)}">
-      <p class="axis" style="--axis-color:var(--ax-${axis})">${esc(AXES[axis] || axis)}${isNew(it) ? '<span class="new">Nuevo</span>' : ''}</p>
-      <h3 class="story__title"><a href="${esc(it.u)}" target="_blank" rel="noopener" data-open="${esc(it.id)}">${esc(it.t)}</a></h3>
-      ${it.s && size !== 'mini' ? `<p class="story__extract">${esc(it.s)}</p>` : ''}
-      ${it.why ? `<div class="why"><b>Por qué importa</b>${esc(it.why)}<small>Síntesis automática a partir del titular y el extracto. Verifica en la fuente.</small></div>` : ''}
+      <p class="axis" style="--axis-color:var(--ax-${axis})">${AXIS_ICON[axis]}${esc(AXES[axis] || axis)}${isNew(it) ? '<span class="new">Nuevo</span>' : ''}</p>
+      <h3 class="story__title">${title}</h3>
+      ${it.s ? `<p class="story__extract">${esc(it.s)}</p>` : ''}
       ${areas}
       <div class="story__foot">
         <div class="story__meta">${meta.join('<span class="sep">·</span>')}</div>
@@ -136,14 +204,83 @@
     return saved[id] || null;
   }
 
+  // ---------- ficha de la nota (formato en 4 partes) ----------
+  function nextPeruDate() {
+    const f = (lazy.intel?.fechas || []).filter((x) => x.jur === 'Perú' && x.fecha >= todayYMD());
+    return f[0];
+  }
+  function guide(it) {
+    const g = [];
+    const ax = it.axes || [];
+    if (ax.includes('regulacion') && it.region === 'PE') {
+      const n = nextPeruDate();
+      g.push(n ? `Confirma si tu empresa usa IA en un sector con plazo del Reglamento de la Ley 31814. El próximo vence el ${fmtDay(n.fecha)} (${n.titulo.replace('Plazo de adecuación: ', '')}).` : 'Confirma con Legal si esta norma cambia las obligaciones de tu empresa.');
+    } else if (ax.includes('regulacion')) g.push('Si operas, vendes o tienes proveedores en ese mercado, pide a Legal revisar si esta norma te alcanza.');
+    if (ax.includes('gobierno')) g.push('Revisa si tus controles cubren este riesgo: política de uso de IA, supervisión humana y respuesta a incidentes.');
+    if (ax.includes('empresas')) g.push('Contrástala con tu hoja de ruta de IA: ¿hay un caso, una cifra o un competidor que sirva de referencia?');
+    if (ax.includes('herramientas')) g.push('Evalúa si cambia el costo o la capacidad de las herramientas que ya usan tus equipos antes de sumar otra.');
+    if (it.type === 'estudio') g.push('Antes de citar la cifra, revisa en la fuente la metodología, la muestra y el país del estudio.');
+    (it.areas || []).slice(0, 2).forEach((a) => g.push(`Compártela con el responsable de ${a}.`));
+    return g.slice(0, 4);
+  }
+  function related(it, pool) {
+    const keys = new Set([...(it.temas || []), ...(it.ent || [])]);
+    if (!keys.size) return [];
+    return pool.filter((x) => x.id !== it.id && [...(x.temas || []), ...(x.ent || [])].some((k) => keys.has(k)))
+      .map((x) => [x, [...(x.temas || []), ...(x.ent || [])].filter((k) => keys.has(k)).length + (x.score || 0) / 20])
+      .sort((a, b) => b[1] - a[1]).slice(0, 4).map((x) => x[0]);
+  }
+  function tagLinks(it) {
+    const defs = lazy.temas || { temas: [], entidades: [] };
+    const t = (it.temas || []).map((id) => defs.temas.find((x) => x.id === id)).filter(Boolean).map((x) => `<a class="tag" href="#/tema/${x.id}">${esc(x.nombre)}</a>`);
+    const e = (it.ent || []).map((id) => defs.entidades.find((x) => x.id === id)).filter(Boolean).map((x) => `<a class="tag tag--ent" href="#/tema/${x.id}">${esc(x.nombre)}</a>`);
+    return [...t, ...e].join('');
+  }
+  async function openFicha(id) {
+    const it = byId(id); if (!it) return;
+    await Promise.all([need('intel', 'data/inteligencia.json', {}), need('temas', 'config/temas.json', { temas: [], entidades: [] })]);
+    read.add(id); store.set('read', [...read].slice(-800));
+    document.querySelectorAll(`.story[data-id="${CSS.escape(id)}"]`).forEach((c) => c.classList.add('is-read'));
+    const axis = mainAxis(it);
+    const rel = related(it, state.latest.items);
+    const others = it.also || [];
+    const el = $('#ficha');
+    el.innerHTML = `<div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="fichaTitle" data-id="${esc(it.id)}">
+      <button class="iconbtn sheet__close" data-close-ficha aria-label="Cerrar">${ICON.close}</button>
+      <p class="axis" style="--axis-color:var(--ax-${axis})">${AXIS_ICON[axis]}${esc(AXES[axis])}</p>
+      <h2 class="sheet__title" id="fichaTitle">${esc(it.t)}</h2>
+      <p class="story__meta"><strong>${esc(it.f)}</strong>${it.trust ? `<span class="sep">·</span><span class="trust${/Oficial|Organismo/.test(it.trust) ? ' trust--official' : ''}">${esc(it.trust)}</span>` : ''}<span class="sep">·</span>${esc(fmtDate(it.d, { day: 'numeric', month: 'long', year: 'numeric' }))}<span class="sep">·</span>${esc(TYPES[it.type] || 'Noticia')}<span class="sep">·</span>${esc(REGIONS[it.region] || 'Mundo')}</p>
+      <section class="part"><h3><span>1</span>Qué pasó</h3>${it.s ? `<p>${esc(it.s)}</p><p class="note">Extracto publicado por ${esc(it.f)}.</p>` : `<p class="note">${esc(it.f)} no publica un resumen en su canal. Abre la nota original para leerla completa.</p>`}</section>
+      <section class="part"><h3><span>2</span>Qué revisar en tu organización</h3><ul class="checks">${guide(it).map((g) => `<li>${esc(g)}</li>`).join('')}</ul><p class="note">Guía del observatorio según el tipo de nota; no resume ni interpreta su contenido.</p></section>
+      <section class="part"><h3><span>3</span>Quién más lo cubre</h3>${others.length ? `<ul class="plain">${others.slice(0, 8).map((a) => `<li><a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.f)}</a></li>`).join('')}</ul>` : '<p class="note">Por ahora, solo este medio entre las fuentes del observatorio.</p>'}</section>
+      <section class="part"><h3><span>4</span>Contexto</h3>${tagLinks(it) ? `<div class="tags">${tagLinks(it)}</div>` : ''}${rel.length ? `<div class="list list--compact">${rel.map((r) => story(r, 'compact')).join('')}</div>` : '<p class="note">Sin notas relacionadas en los últimos 14 días.</p>'}</section>
+      <div class="sheet__actions">
+        <a class="btn" href="${esc(it.u)}" target="_blank" rel="noopener">${ICON.out} Leer en ${esc(it.f)}</a>
+        <button class="btn btn--ghost" data-ficha-act="idea">${ICON.idea} ${saved[it.id] ? 'En Mis ideas' : 'Guardar idea'}</button>
+        <button class="btn btn--ghost" data-ficha-act="draft">${ICON.copy} Copiar borrador</button>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(it.u)}" target="_blank" rel="noopener">${ICON.share} Compartir en LinkedIn</a>
+      </div>
+    </div>`;
+    el.hidden = false; document.body.classList.add('noscroll');
+    setTimeout(() => $('.sheet__close', el)?.focus(), 20);
+  }
+  function closeFicha() { const el = $('#ficha'); if (!el.hidden) { el.hidden = true; el.innerHTML = ''; document.body.classList.remove('noscroll'); } }
+  const postDraft = (it) => `${it.t}\n\nMi lectura: [tu mirada en una o dos líneas]\n\nFuente: ${it.f} (enlace en el primer comentario)\n${it.u}`;
+
   // ---------- vistas ----------
   function regionSwitch(current, route) {
     const opts = [['', 'Todo'], ['PE', 'Perú'], ['LATAM', 'Latam'], ['INT', 'Mundo']];
     return `<div class="seg" role="radiogroup" aria-label="Región">${opts.map(([k, v]) => `<button role="radio" aria-checked="${current === k}" data-seg="${route}" data-v="${k}">${v}</button>`).join('')}</div>`;
   }
+  function edition() {
+    const n = Math.max(1, Math.floor((new Date(todayYMD()) - new Date(LAUNCH)) / 864e5) + 1);
+    const h = state.latest?.updated ? Number(new Date(state.latest.updated).toLocaleString('en-US', { hour: 'numeric', hour12: false, timeZone: TZ })) : 8;
+    const slot = h < 10 ? 'de la mañana' : h < 14 ? 'del mediodía' : h < 19 ? 'de la tarde' : 'de la noche';
+    return `Edición ${slot} · N.º ${n}`;
+  }
 
   function viewHoy() {
-    const all = state.latest.items;
+    const all = visible(state.latest.items);
     if (!all.length) return emptyState();
     const reg = prefs.hoyRegion || '';
     const items = reg ? all.filter((i) => i.region === reg) : all;
@@ -154,54 +291,68 @@
     const lead = top[0];
     const last24 = all.filter((i) => i.d && (Date.now() - new Date(i.d)) < 864e5).length;
     const nuevos = all.filter(isNew).length;
-    const normas = all.filter((i) => i.type === 'norma' && i.d && (Date.now() - new Date(i.d)) < 7 * 864e5).length;
+    const normas = all.filter((i) => i.axes?.includes('regulacion') && i.d && (Date.now() - new Date(i.d)) < 7 * 864e5).length;
+    const mine = prefs.follow.length ? items.filter((i) => !used.has(i.id) && isMine(i)).slice(0, 4) : [];
+    mine.forEach((i) => used.add(i.id));
     const sections = AXES_HOY.map((ax) => {
-      const list = items.filter((i) => !used.has(i.id) && ((i.axes || []).find((a) => a !== 'latam') === ax)).slice(0, 4);
+      const list = items.filter((i) => !used.has(i.id) && mainAxis(i) === ax).slice(0, 4);
       list.forEach((i) => used.add(i.id));
       if (!list.length) return '';
       return `<section class="axis-block" aria-labelledby="ax-${ax}">
-        <header class="axis-block__head" style="--axis-color:var(--ax-${ax})"><h2 id="ax-${ax}">${AXES[ax]}</h2><a href="#/noticias?axis=${ax}${reg ? '&region=' + reg : ''}">Ver todo →</a></header>
+        <header class="axis-block__head" style="--axis-color:var(--ax-${ax})"><h2 id="ax-${ax}">${AXIS_ICON[ax]}${AXES[ax]}</h2><a href="#/noticias?axis=${ax}${reg ? '&region=' + reg : ''}">Ver todo →</a></header>
         <div class="axis-block__list">${list.map((i) => story(i, 'compact')).join('')}</div>
       </section>`;
     }).join('');
-    const hitos = (state.reg?.peru || []).slice().reverse().slice(0, 4);
-    const counts = Object.keys(AXES).map((k) => [k, all.filter((i) => i.axes?.includes(k)).length]);
-    const max = Math.max(1, ...counts.map((c) => c[1]));
+    const fechas = (lazy.intel?.fechas || []).filter((f) => f.fecha >= todayYMD()).slice(0, 3);
+    const sube = (lazy.trends?.temas_suben || []).filter((t) => t.actual > t.anterior).slice(0, 4);
+    const muted = state.latest.items.length - all.length;
     return `<div class="brief">
         <div class="brief__stats">
           <div><b>${last24}</b><span>notas en 24 horas</span></div>
           ${lastVisit ? `<div><b>${nuevos}</b><span>nuevas desde tu última visita</span></div>` : `<div><b>${new Set(all.map((i) => i.f)).size}</b><span>medios distintos</span></div>`}
-          <div><b>${normas}</b><span>normas en 7 días</span></div>
+          <div><b>${normas}</b><span>sobre regulación en 7 días</span></div>
         </div>
-        ${regionSwitch(reg, 'hoy')}
+        <div class="brief__tools">
+          ${'speechSynthesis' in window ? `<button class="btn btn--ghost btn--sm" id="listen" aria-pressed="false">${ICON.play}<span>Escuchar lo esencial</span></button>` : ''}
+          ${regionSwitch(reg, 'hoy')}
+        </div>
       </div>
       <div class="today">
         <section aria-labelledby="hoy-title">
           <p class="kicker" id="hoy-title">Lo esencial de hoy</p>
           <div class="lead">${lead ? story(lead, 'lead') : ''}</div>
           <div class="grid2">${top.slice(1).map((i) => story(i, 'normal')).join('')}</div>
+          ${mine.length ? `<section class="axis-block axis-block--mine"><header class="axis-block__head"><h2>${ICON.bell}Tus temas</h2><a href="#/noticias?mine=1">Ver todo →</a></header><div class="axis-block__list">${mine.map((i) => story(i, 'compact')).join('')}</div></section>` : ''}
           ${sections}
           <p class="more"><a class="btn btn--ghost" href="#/noticias${reg ? '?region=' + reg : ''}">Ver todas las noticias</a></p>
+          ${muted ? `<p class="count">${muted} notas ocultas por tus temas silenciados. <a href="#/temas">Ajustar</a></p>` : ''}
         </section>
         <aside class="rail" aria-label="Panorama">
+          ${fechas.length ? `<div class="card">
+            <h3>Fechas clave</h3>
+            <p class="sub">Plazos regulatorios verificados, con su fuente.</p>
+            <ul class="timeline">${fechas.map((f) => `<li><div class="date">${esc(fmtDay(f.fecha, { day: 'numeric', month: 'short', year: 'numeric' }))} · ${esc(f.jur)}</div><div class="ttl">${esc(f.titulo)}</div><div class="ago">en ${-daysFrom(f.fecha)} días</div></li>`).join('')}</ul>
+            <a class="card__link" href="#/regulacion?tab=fechas">Ver todas y añadir a tu calendario →</a>
+          </div>` : ''}
+          ${sube.length ? `<div class="card">
+            <h3>Lo que más sube</h3>
+            <p class="sub">Temas con más notas que la semana anterior.</p>
+            <ul class="movers">${sube.map((t) => `<li><a href="#/tema/${t.id}">${esc(t.nombre)}</a><span class="delta">+${t.actual - t.anterior}</span></li>`).join('')}</ul>
+            <a class="card__link" href="#/tendencias">Ver tendencias →</a>
+          </div>` : ''}
           <div class="card">
             <h3>Ley 31814 y su marco</h3>
             <p class="sub">Hitos verificados de la regulación peruana de IA.</p>
-            <ul class="timeline">${hitos.map(hitoMini).join('')}</ul>
+            <ul class="timeline">${(state.reg?.peru || []).slice().reverse().slice(0, 3).map(hitoMini).join('')}</ul>
             <a class="card__link" href="#/regulacion">Ver la línea completa →</a>
-          </div>
-          <div class="card">
-            <h3>Panorama de la quincena</h3>
-            <p class="sub">${all.length} notas de los últimos 14 días, por eje.</p>
-            <div class="bars">${counts.map(([k, n]) => `<a class="bar__row" href="#/noticias?axis=${k}" style="--axis-color:var(--ax-${k})"><span>${AXES[k]}</span><span class="bar__n">${n}</span><span class="bar__track"><span class="bar__fill" style="width:${Math.round(n / max * 100)}%"></span></span></a>`).join('')}</div>
           </div>
           <div class="card card--quiet">
             <h3>Cómo leer este observatorio</h3>
             <ul class="howto">
-              <li><b>Lo esencial</b>: las cinco notas con mayor relevancia para la gestión.</li>
+              <li>Toca un <b>titular</b> para ver su ficha: qué pasó, qué revisar y contexto.</li>
               <li><b>Nuevo</b>: publicado después de tu última visita.</li>
-              <li><b>+N medios</b>: la misma noticia cubierta por varias fuentes.</li>
               <li>La <b>bombilla</b> guarda la nota en Mis ideas para tus posts.</li>
+              <li>En <a href="#/temas">Temas</a> eliges qué seguir y qué silenciar.</li>
             </ul>
           </div>
         </aside>
@@ -210,7 +361,7 @@
 
   function hitoMini(h) {
     const d = daysFrom(h.fecha);
-    const when = h.fecha_aprox ? fmtDate(h.fecha + 'T12:00:00-05:00', { month: 'short', year: 'numeric' }) : fmtDate(h.fecha + 'T12:00:00-05:00');
+    const when = h.fecha_aprox ? fmtDay(h.fecha, { month: 'short', year: 'numeric' }) : fmtDay(h.fecha, { day: 'numeric', month: 'short', year: 'numeric' });
     const rel = d < 0 ? `en ${-d} días` : (h.fecha_aprox ? '' : `hace ${d} días`);
     return `<li><div class="date">${esc(when)}</div><div class="ttl">${esc(h.titulo)}</div>${rel ? `<div class="ago">${esc(rel)}</div>` : ''}</li>`;
   }
@@ -239,29 +390,36 @@
     </div>`;
   }
 
+  function filteredNoticias() {
+    const q = parseQuery();
+    const f = state.filters;
+    f.axis = q.axis || ''; f.region = q.region || ''; f.type = q.type || ''; f.mine = q.mine || '';
+    const items = visible(state.latest.items).filter((i) =>
+      (!f.axis || i.axes?.includes(f.axis)) && (!f.region || i.region === f.region) && (!f.type || i.type === f.type) && (!f.mine || isMine(i)));
+    return q.sort === 'fecha' ? items.slice().sort((a, b) => (b.d || '').localeCompare(a.d || '')) : items;
+  }
   function viewNoticias() {
     const q = parseQuery();
     const f = state.filters;
-    f.axis = q.axis || ''; f.region = q.region || ''; f.type = q.type || '';
-    const items = state.latest.items.filter((i) =>
-      (!f.axis || i.axes?.includes(f.axis)) && (!f.region || i.region === f.region) && (!f.type || i.type === f.type));
+    const sorted = filteredNoticias();
     const byDate = q.sort === 'fecha';
-    const sorted = byDate ? items.slice().sort((a, b) => (b.d || '').localeCompare(a.d || '')) : items;
     const size = prefs.view === 'compacta' ? 'compact' : 'normal';
     const chips = (key, dict) => `<button class="chip" data-f="${key}" data-v="" aria-pressed="${!f[key]}">Todos</button>` +
       Object.entries(dict).map(([k, v]) => `<button class="chip" data-f="${key}" data-v="${k}" aria-pressed="${f[key] === k}">${v}</button>`).join('');
-    const active = [f.axis && AXES[f.axis], f.region && REGIONS[f.region], f.type && TYPES[f.type]].filter(Boolean);
+    const active = [f.mine && 'Mis temas', f.axis && AXES[f.axis], f.region && REGIONS[f.region], f.type && TYPES[f.type]].filter(Boolean);
     return `<p class="kicker">Noticias</p>
       <h1 class="section-title">Todo lo relevante, en un solo lugar</h1>
       <p class="section-sub">Ordenado por relevancia para quien dirige. Cambia a "Más recientes" para leerlo por día.</p>
       <details class="filters" ${active.length ? 'open' : ''}>
         <summary>Filtros${active.length ? `: <b>${active.map(esc).join(' · ')}</b>` : ''}</summary>
+        ${prefs.follow.length ? `<div class="filters__row"><span class="filters__label">Mis temas</span><button class="chip" data-f="mine" data-v="" aria-pressed="${!f.mine}">Todo</button><button class="chip" data-f="mine" data-v="1" aria-pressed="${!!f.mine}">Solo lo que sigo</button></div>` : ''}
         <div class="filters__row"><span class="filters__label">Eje</span>${chips('axis', AXES)}</div>
         <div class="filters__row"><span class="filters__label">Región</span>${chips('region', REGIONS)}</div>
         <div class="filters__row"><span class="filters__label">Tipo</span>${chips('type', TYPES)}</div>
       </details>
       <div class="toolbar">
         <p class="count">${sorted.length} notas</p>
+        <button class="btn btn--ghost btn--sm" id="csvNews" title="Descargar esta lista para Excel">${ICON.down}<span>Excel (CSV)</span></button>
         <select id="sortSel" aria-label="Ordenar"><option value="">Por relevancia</option><option value="fecha" ${byDate ? 'selected' : ''}>Más recientes</option></select>
         ${viewToggle()}
       </div>
@@ -269,19 +427,40 @@
       <p class="more">¿Buscas algo de hace más de 14 días? <a href="#/archivo">Abre el archivo →</a></p>`;
   }
 
-  function viewRegulacion() {
-    const hitos = state.reg?.peru || [];
-    const regItems = state.latest.items.filter((i) => i.axes?.includes('regulacion')).slice(0, 25);
-    return `<p class="kicker">Regulación</p>
+  async function viewRegulacion() {
+    const intel = await need('intel', 'data/inteligencia.json', { fechas: [], paises: [] });
+    const tab = parseQuery().tab || 'peru';
+    const tabs = [['peru', 'Perú'], ['mundo', 'Comparativo por país'], ['fechas', 'Fechas clave']];
+    const head = `<p class="kicker">Regulación</p>
       <h1 class="section-title">El marco de la IA en el Perú y el mundo</h1>
-      <p class="section-sub">A la izquierda, los hitos verificados de la regulación peruana, cada uno con su fuente. A la derecha, lo último en normas y regulación de IA.</p>
-      <div class="reg">
+      <p class="section-sub">Hitos, estado por país y plazos, cada dato con su fuente. Revisado al ${esc(fmtDay(intel.revisado || state.reg?.revisado || todayYMD()))}.</p>
+      <div class="seg seg--tabs" role="tablist">${tabs.map(([k, v]) => `<a role="tab" href="#/regulacion?tab=${k}" aria-selected="${tab === k}">${v}</a>`).join('')}</div>`;
+    if (tab === 'mundo') {
+      return head + `<div class="tracker">${intel.paises.map((p) => `<article class="card country">
+          <header><h3>${esc(p.pais)}</h3><span class="status status--${p.nivel}">${esc(p.estado)}</span></header>
+          <div class="meter" aria-label="Madurez regulatoria ${p.nivel} de 5">${[1, 2, 3, 4, 5].map((n) => `<i class="${n <= p.nivel ? 'on' : ''}"></i>`).join('')}</div>
+          <p><b>Marco:</b> ${esc(p.marco)}</p><p>${esc(p.situacion)}</p>
+          <p class="next"><b>Próximo hito:</b> ${esc(p.proximo)}</p>
+          <a class="card__link" href="${esc(p.url)}" target="_blank" rel="noopener">Fuente: ${esc(p.fuente)} →</a>
+        </article>`).join('')}</div>
+        <p class="count">La barra resume, de 1 a 5, cuánto avanzó cada marco: 1 proyectos sin aprobar, 5 ley vigente y aplicándose. Es una lectura del observatorio, no un índice oficial.</p>`;
+    }
+    if (tab === 'fechas') {
+      const fut = intel.fechas.filter((f) => f.fecha >= todayYMD());
+      const past = intel.fechas.filter((f) => f.fecha < todayYMD());
+      const row = (f, done) => `<li class="${done ? 'done' : ''}"><div class="date">${esc(fmtDay(f.fecha))} · ${esc(f.jur)}${done ? ' · vencido' : ` · en ${-daysFrom(f.fecha)} días`}</div><div class="ttl">${esc(f.titulo)}</div><p>${esc(f.detalle)}</p><span class="row-actions"><a href="${esc(f.url)}" target="_blank" rel="noopener">Fuente: ${esc(f.fuente)} →</a>${done ? '' : `<button class="linkbtn" data-ics="${esc(f.fecha)}">${ICON.cal} Añadir a mi calendario</button>`}</span></li>`;
+      return head + `<div class="toolbar"><button class="btn" data-ics="all">${ICON.cal} Añadir todas a mi calendario</button></div>
+        <ul class="timeline timeline--big">${fut.map((f) => row(f, false)).join('')}${past.map((f) => row(f, true)).join('')}</ul>
+        <p class="count">El archivo de calendario (.ics) funciona con Outlook, Google Calendar y Apple Calendar.</p>`;
+    }
+    const hitos = state.reg?.peru || [];
+    const regItems = visible(state.latest.items).filter((i) => i.axes?.includes('regulacion')).slice(0, 25);
+    return head + `<div class="reg">
         <section aria-label="Hitos del Perú">
           <ul class="timeline timeline--big">${hitos.map((h) => {
-            const when = h.fecha_aprox ? fmtDate(h.fecha + 'T12:00:00-05:00', { month: 'long', year: 'numeric' }) : fmtDate(h.fecha + 'T12:00:00-05:00', { day: 'numeric', month: 'long', year: 'numeric' });
+            const when = h.fecha_aprox ? fmtDay(h.fecha, { month: 'long', year: 'numeric' }) : fmtDay(h.fecha);
             return `<li><div class="date">${esc(when)} · ${esc(h.tipo)}</div><div class="ttl">${esc(h.titulo)}</div><p>${esc(h.detalle)}</p><a href="${esc(h.url)}" target="_blank" rel="noopener">Fuente: ${esc(h.fuente)} →</a></li>`;
           }).join('')}</ul>
-          <p class="count">Hitos revisados al ${esc(fmtDate((state.reg?.revisado || '') + 'T12:00:00-05:00', { day: 'numeric', month: 'long', year: 'numeric' }))}.</p>
         </section>
         <section aria-label="Últimas noticias regulatorias">
           <h2 class="block-title">Lo último en regulación</h2>
@@ -290,36 +469,253 @@
       </div>`;
   }
 
+  function icsFor(list) {
+    const stamp = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+    const ev = list.map((f) => {
+      const d = f.fecha.replace(/-/g, '');
+      const next = new Date(f.fecha + 'T12:00:00Z'); next.setUTCDate(next.getUTCDate() + 1);
+      const fold75 = (s) => s.replace(/[,;]/g, (m) => '\\' + m).replace(/\n/g, '\\n');
+      return ['BEGIN:VEVENT', `UID:${d}-${fold(f.titulo).replace(/[^a-z0-9]/g, '').slice(0, 30)}@observatorio-ia`, `DTSTAMP:${stamp}`,
+        `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${next.toISOString().slice(0, 10).replace(/-/g, '')}`,
+        `SUMMARY:${fold75(f.jur + ': ' + f.titulo)}`, `DESCRIPTION:${fold75(f.detalle + ' Fuente: ' + f.fuente + ' ' + f.url)}`,
+        'BEGIN:VALARM', 'TRIGGER:-P14D', 'ACTION:DISPLAY', `DESCRIPTION:${fold75(f.titulo)}`, 'END:VALARM', 'END:VEVENT'].join('\r\n');
+    });
+    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Observatorio de IA//Roberth Matos Escobar//ES', 'CALSCALE:GREGORIAN', ...ev, 'END:VCALENDAR'].join('\r\n');
+  }
+
+  // ---------- tendencias ----------
+  function spark(vals, w = 90, h = 26) {
+    const max = Math.max(1, ...vals); const step = w / Math.max(1, vals.length - 1);
+    const pts = vals.map((v, i) => `${(i * step).toFixed(1)},${(h - 2 - (v / max) * (h - 4)).toFixed(1)}`).join(' ');
+    return `<svg class="spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><polyline points="${pts}"/></svg>`;
+  }
+  async function viewTendencias() {
+    const [tr, intel] = await Promise.all([need('trends', 'data/trends.json', null), need('intel', 'data/inteligencia.json', { indicadores: [] })]);
+    if (!tr) return emptyState();
+    const firstIdx = tr.semanas.findIndex((w, i) => tr.total[i] > 0);
+    const weeks = tr.semanas.slice(Math.max(0, firstIdx));
+    const off = tr.semanas.length - weeks.length;
+    const reliable = new Date(tr.desde + 'T12:00:00-05:00'); reliable.setDate(reliable.getDate() + 21);
+    const young = Date.now() < reliable.getTime();
+    const wlabel = (w) => fmtDay(w, { day: 'numeric', month: 'short' });
+    const axesRows = Object.keys(AXES).map((a) => {
+      const s = tr.ejes[a]; const cur = s[s.length - 1]; const prev = s[s.length - 2];
+      return { a, cur, prev };
+    });
+    const maxA = Math.max(1, ...axesRows.flatMap((r) => [r.cur, r.prev]));
+    const maxT = Math.max(1, ...tr.total);
+    const ents = Object.entries(tr.conteo_entidades).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]).slice(0, 10);
+    const defs = await need('temas', 'config/temas.json', { temas: [], entidades: [] });
+    const eName = (id) => defs.entidades.find((e) => e.id === id)?.nombre || id;
+    const maxE = Math.max(1, ...ents.map((e) => e[1]));
+    return `<p class="kicker">Tendencias</p>
+      <h1 class="section-title">Hacia dónde se mueve la conversación</h1>
+      <p class="section-sub">Cuántas notas publica cada semana el conjunto de fuentes del observatorio, por eje, tema y protagonista.</p>
+      ${young ? `<p class="notice">El observatorio reúne datos desde el ${esc(fmtDay(tr.desde))}. Las comparaciones semanales serán plenamente comparables desde el ${esc(fmtDate(reliable.toISOString(), { day: 'numeric', month: 'long' }))}; antes de esa fecha, parte del aumento refleja la incorporación de fuentes.</p>` : ''}
+      <div class="trend-grid">
+        <section class="card">
+          <h3>Notas por semana</h3><p class="sub">Semanas de lunes a domingo, hora de Lima.</p>
+          <div class="cols">${weeks.map((w, i) => { const v = tr.total[i + off]; return `<div class="col"><span class="col__n">${v}</span><span class="col__bar" style="height:${Math.round(v / maxT * 100)}%"></span><span class="col__l">${esc(wlabel(w))}</span></div>`; }).join('')}</div>
+        </section>
+        <section class="card">
+          <h3>Esta semana frente a la anterior</h3><p class="sub">Por eje temático. Barra clara: semana anterior.</p>
+          <div class="pairs">${axesRows.map((r) => `<div class="pair" style="--axis-color:var(--ax-${r.a})"><span class="pair__l">${AXIS_ICON[r.a]}${esc(AXES[r.a])}</span><span class="pair__bars"><i class="prev" style="width:${r.prev / maxA * 100}%"></i><i class="cur" style="width:${r.cur / maxA * 100}%"></i></span><span class="pair__n">${r.cur} <small>(${r.prev})</small></span></div>`).join('')}</div>
+        </section>
+        <section class="card">
+          <h3>Temas que suben</h3><p class="sub">Notas esta semana, cambio frente a la anterior y evolución.</p>
+          <ul class="movers movers--big">${tr.temas_suben.map((t) => `<li><a href="#/tema/${t.id}">${esc(t.nombre)}</a>${spark(t.serie.slice(off))}<span class="delta ${t.actual < t.anterior ? 'down' : ''}">${t.actual - t.anterior >= 0 ? '+' : ''}${t.actual - t.anterior}</span><span class="pair__n">${t.actual}</span></li>`).join('')}</ul>
+        </section>
+        <section class="card">
+          <h3>Quiénes protagonizan</h3><p class="sub">Empresas, gobiernos y organismos más mencionados en todo el archivo.</p>
+          <div class="bars">${ents.map(([id, n]) => `<a class="bar__row" href="#/tema/${id}"><span>${esc(eName(id))}</span><span class="bar__n">${n}</span><span class="bar__track"><span class="bar__fill" style="width:${Math.round(n / maxE * 100)}%"></span></span></a>`).join('')}</div>
+        </section>
+        <section class="card card--wide">
+          <h3>Punto ciego: lo que el mundo discute y el Perú casi no</h3><p class="sub">Últimos 30 días. Notas internacionales frente a notas sobre el Perú en cada tema. Una brecha grande es una oportunidad para tu contenido o una alerta para tu gestión.</p>
+          <div class="blind">${tr.punto_ciego.map((b) => { const m = Math.max(b.mundo, 1); return `<a class="blind__row" href="#/tema/${b.id}"><span class="blind__l">${esc(b.nombre)}</span><span class="blind__bars"><i class="w" style="width:100%"></i><i class="p" style="width:${Math.round(b.peru / m * 100)}%"></i></span><span class="blind__n">${b.mundo} mundo · ${b.peru} Perú</span></a>`; }).join('')}</div>
+        </section>
+        <section class="card card--wide">
+          <h3>Indicadores oficiales</h3><p class="sub">Mediciones publicadas por organismos y centros de estudio, con su fuente.</p>
+          <div class="kpis">${(intel.indicadores || []).map((k) => `<div class="kpi"><b>${esc(k.valor)}</b><span class="kpi__u">${esc(k.unidad)}</span><span class="kpi__n">${esc(k.nombre)}</span><span class="kpi__d">${esc(k.detalle)}</span><a href="${esc(k.url)}" target="_blank" rel="noopener">${esc(k.fuente)} →</a></div>`).join('')}</div>
+        </section>
+      </div>`;
+  }
+
+  // ---------- temas y entidades ----------
+  async function viewTemas() {
+    const [defs, tr] = await Promise.all([need('temas', 'config/temas.json', { temas: [], entidades: [] }), need('trends', 'data/trends.json', { conteo_temas: {}, conteo_entidades: {} })]);
+    const card = (x, n) => {
+      const f = prefs.follow.includes(x.id); const m = prefs.mute.includes(x.id);
+      return `<div class="topic${f ? ' is-follow' : ''}${m ? ' is-mute' : ''}"><a href="#/tema/${x.id}"><b>${esc(x.nombre)}</b><span>${n || 0} notas</span></a>
+        <span class="topic__acts"><button class="chip chip--sm" data-follow="${x.id}" aria-pressed="${f}">${f ? 'Siguiendo' : 'Seguir'}</button><button class="chip chip--sm chip--quiet" data-mute="${x.id}" aria-pressed="${m}" title="Ocultar estas notas">${m ? 'Silenciado' : 'Silenciar'}</button></span></div>`;
+    };
+    return `<p class="kicker">Temas</p>
+      <h1 class="section-title">Sigue lo que te importa, silencia lo que no</h1>
+      <p class="section-sub">Lo que sigas aparece primero en Hoy y como filtro en Noticias. Lo que silencies se oculta. Se guarda solo en este navegador.</p>
+      <h2 class="block-title">Temas</h2>
+      <div class="topics">${defs.temas.map((t) => card(t, tr.conteo_temas?.[t.id])).join('')}</div>
+      <h2 class="block-title">Empresas, gobiernos y organismos</h2>
+      <div class="topics">${defs.entidades.map((e) => card(e, tr.conteo_entidades?.[e.id])).join('')}</div>
+      <h2 class="block-title">Palabras silenciadas</h2>
+      <p class="count">Oculta notas que contengan estas palabras, separadas por coma. Ejemplo: fútbol, criptomonedas.</p>
+      <div class="toolbar"><input class="input" id="muteWords" value="${esc(prefs.muteWords.join(', '))}" placeholder="palabra, otra palabra" aria-label="Palabras silenciadas"><button class="btn" id="saveMute">Guardar</button></div>`;
+  }
+  async function viewTema(id) {
+    const defs = await need('temas', 'config/temas.json', { temas: [], entidades: [] });
+    const x = defs.temas.find((t) => t.id === id) || defs.entidades.find((t) => t.id === id);
+    if (!x) return '<div class="empty"><b>Tema no encontrado</b><a href="#/temas">Ver todos los temas</a></div>';
+    const isEnt = !!defs.entidades.find((t) => t.id === id);
+    const items = (await allItems()).filter((i) => (i.temas || []).includes(id) || (i.ent || []).includes(id));
+    const f = prefs.follow.includes(id);
+    const regs = { PE: 0, LATAM: 0, INT: 0 }; items.forEach((i) => { regs[i.region] = (regs[i.region] || 0) + 1; });
+    return `<p class="kicker"><a href="#/temas">Temas</a> · ${isEnt ? 'Protagonista' : 'Tema'}</p>
+      <h1 class="section-title">${esc(x.nombre)}</h1>
+      <p class="section-sub">${items.length} notas en el archivo · ${regs.PE} sobre Perú · ${regs.LATAM} sobre Latinoamérica · ${regs.INT} del mundo.</p>
+      <div class="toolbar"><button class="btn${f ? '' : ' btn--ghost'}" data-follow="${id}" aria-pressed="${f}">${ICON.bell}${f ? 'Siguiendo' : 'Seguir este tema'}</button>
+      <button class="btn btn--ghost" id="csvTema" data-tema="${id}">${ICON.down}<span>Excel (CSV)</span></button></div>
+      ${groupedList(items.slice(0, 150), 'compact')}`;
+  }
+
+  // ---------- tu área ----------
+  async function viewArea(id) {
+    const areas = await need('areas', 'data/areas.json', {});
+    id = AREAS[id] ? id : 'legal';
+    const a = areas[id]; const name = AREAS[id];
+    const items = visible(state.latest.items).filter((i) => (i.areas || []).includes(name));
+    const studies = (await allItems()).filter((i) => i.type === 'estudio' && (i.areas || []).includes(name)).slice(0, 6);
+    return `<p class="kicker">IA para tu área</p>
+      <div class="seg seg--tabs" role="tablist">${Object.entries(AREAS).map(([k, v]) => `<a role="tab" href="#/area/${k}" aria-selected="${k === id}">${AREA_ICON[k]}${v}</a>`).join('')}</div>
+      <h1 class="section-title">${esc(name)}</h1>
+      <p class="section-sub">${esc(a?.intro || '')}</p>
+      <div class="area-grid">
+        <section class="card"><h3>Qué vigilar</h3><ul class="checks">${(a?.vigilar || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>
+        <section class="card"><h3>Preguntas para tu comité</h3><ol class="qs">${(a?.preguntas || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ol></section>
+      </div>
+      <p class="count">Guía del observatorio para orientar la lectura. No sustituye la asesoría profesional.</p>
+      <h2 class="block-title">Lo último para ${esc(name)} <span class="count">${items.length} notas en 14 días</span></h2>
+      <div class="list list--normal">${items.slice(0, 12).map((i) => story(i, 'normal')).join('') || '<div class="empty">Sin notas en los últimos 14 días.</div>'}</div>
+      ${studies.length ? `<h2 class="block-title">Estudios y cifras</h2><div class="list list--compact">${studies.map((i) => story(i, 'compact')).join('')}</div><p class="more"><a href="#/estudios?area=${id}">Ver todos los estudios →</a></p>` : ''}`;
+  }
+  async function viewEstudios() {
+    const q = parseQuery(); const area = AREAS[q.area] || '';
+    const items = (await allItems()).filter((i) => i.type === 'estudio' && (!area || (i.areas || []).includes(area)));
+    return `<p class="kicker">Biblioteca</p>
+      <h1 class="section-title">Estudios, encuestas e índices sobre IA</h1>
+      <p class="section-sub">Toda nota que presenta una cifra, un informe o un ranking queda aquí, con su fuente. Útil para tus posts de los jueves.</p>
+      <div class="filters__row"><a class="chip" href="#/estudios" aria-pressed="${!area}">Todas las áreas</a>${Object.entries(AREAS).map(([k, v]) => `<a class="chip" href="#/estudios?area=${k}" aria-pressed="${area === v}">${v}</a>`).join('')}</div>
+      <p class="count">${items.length} estudios</p>
+      ${groupedList(items.slice(0, 200), 'compact')}`;
+  }
+  async function viewGlosario() {
+    const g = await need('glos', 'data/glosario.json', []);
+    return `<p class="kicker">Glosario ejecutivo</p>
+      <h1 class="section-title">La IA explicada para quien decide</h1>
+      <p class="section-sub">${g.length} términos, en lenguaje de directorio y con su implicancia práctica.</p>
+      <div class="toolbar"><input class="input" id="glosQ" type="search" placeholder="Buscar un término" aria-label="Buscar en el glosario"></div>
+      <dl class="glossary">${g.map((x) => `<div data-g="${esc(fold(x.termino + ' ' + x.definicion))}"><dt>${esc(x.termino)}</dt><dd>${esc(x.definicion)}</dd></div>`).join('')}</dl>`;
+  }
+
+  // ---------- la semana y modo presentación ----------
   function viewSemana() {
     const w = state.week;
     if (!w || !w.items.length) return emptyState();
     return `<p class="kicker">La semana en IA</p>
       <h1 class="section-title">Las tres noticias que un directivo debe conocer</h1>
-      <p class="section-sub">Del ${esc(fmtDate(w.from + 'T12:00:00-05:00', { day: 'numeric', month: 'long' }))} al ${esc(fmtDate(w.to + 'T12:00:00-05:00', { day: 'numeric', month: 'long' }))}. Base para tu post de los viernes: agrega tu mirada en una línea por noticia.</p>
-      <div class="toolbar"><button class="btn" id="copyWeek">${ICON.copy} Copiar borrador para LinkedIn</button></div>
+      <p class="section-sub">Del ${esc(fmtDay(w.from, { day: 'numeric', month: 'long' }))} al ${esc(fmtDay(w.to, { day: 'numeric', month: 'long' }))}. Base para tu post de los viernes: agrega tu mirada en una línea por noticia.</p>
+      <div class="toolbar"><button class="btn" id="copyWeek">${ICON.copy} Copiar borrador para LinkedIn</button><button class="btn btn--ghost" id="presentBtn">${ICON.present} Presentar en reunión</button></div>
       <div class="week">${w.items.map((i) => story(i, 'normal')).join('')}</div>`;
   }
-
   function weekDraft() {
     const w = state.week;
     const lines = ['La semana en IA, lo que un directivo debería saber:', ''];
     w.items.forEach((i, n) => { lines.push(`${n + 1}. ${i.t} (${i.f})`); lines.push('   Mi lectura: [escribe aquí tu mirada en una línea]'); lines.push(''); });
     lines.push('¿Cuál de las tres crees que impacta más en tu organización?');
-    lines.push('');
-    lines.push('Enlaces para el primer comentario:');
+    lines.push(''); lines.push('Enlaces para el primer comentario:');
     w.items.forEach((i, n) => lines.push(`${n + 1}. ${i.u}`));
     return lines.join('\n');
+  }
+  let slideIdx = 0; let slides = [];
+  function openPresent(items, title, sub) {
+    slides = [
+      `<div class="slide slide--cover"><span class="brand__mark">RM</span><p class="kicker">${esc(title)}</p><h2>${esc(sub)}</h2><p>Roberth Matos Escobar · Observatorio de IA</p></div>`,
+      ...items.map((i, n) => { const a = mainAxis(i); return `<div class="slide"><p class="axis" style="--axis-color:var(--ax-${a})">${AXIS_ICON[a]}${esc(AXES[a])}</p><span class="slide__n">${n + 1}/${items.length}</span><h2>${esc(i.t)}</h2>${i.s ? `<p class="slide__s">${esc(i.s)}</p>` : ''}<p class="slide__f">${esc(i.f)} · ${esc(fmtDate(i.d, { day: 'numeric', month: 'long' }))}</p></div>`; }),
+      `<div class="slide slide--cover"><p class="kicker">Para conversar</p><h2>¿Cuál de estas noticias impacta más en nuestra organización y qué haremos al respecto?</h2><p>${esc(SITE.replace('https://', ''))}</p></div>`
+    ];
+    slideIdx = 0; renderSlide();
+    const el = $('#present'); el.hidden = false; document.body.classList.add('noscroll');
+    try { el.requestFullscreen?.(); } catch (e) { /* opcional */ }
+  }
+  function renderSlide() {
+    const el = $('#presentStage');
+    $('#presentStage').innerHTML = slides[slideIdx];
+    $('#presentCount').textContent = `${slideIdx + 1} / ${slides.length}`;
+    el.focus();
+  }
+  function closePresent() {
+    const el = $('#present'); if (el.hidden) return;
+    el.hidden = true; document.body.classList.remove('noscroll');
+    if (document.fullscreenElement) document.exitFullscreen?.();
+  }
+
+  // ---------- informe mensual para directorio ----------
+  async function viewInforme() {
+    const q = parseQuery();
+    const month = q.m || state.months[0] || todayYMD().slice(0, 7);
+    const arch = await loadMonth(month);
+    const map = new Map(); (arch.items || []).forEach((i) => map.set(i.id, i));
+    (state.latest?.items || []).filter((i) => (i.d || '').slice(0, 7) === month).forEach((i) => map.set(i.id, i));
+    const items = [...map.values()];
+    const [intel, defs] = await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], indicadores: [] }), need('temas', 'config/temas.json', { temas: [], entidades: [] })]);
+    const monthName = (m) => cap(new Date(m + '-15T12:00:00-05:00').toLocaleDateString('es-PE', { month: 'long', year: 'numeric' }));
+    const count = (fn) => items.filter(fn).length;
+    const axes = Object.keys(AXES).map((a) => [a, count((i) => mainAxis(i) === a)]);
+    const maxA = Math.max(1, ...axes.map((x) => x[1]));
+    const top = items.slice().sort((a, b) => (b.score || 0) - (a.score || 0));
+    const seen = new Set(); const topD = [];
+    for (const i of top) { const a = mainAxis(i); if ((seen.has(a) && topD.length < 5) || topD.length >= 8) continue; seen.add(a); topD.push(i); }
+    for (const i of top) { if (topD.length >= 8) break; if (!topD.includes(i)) topD.push(i); }
+    const temas = defs.temas.map((t) => [t.nombre, count((i) => (i.temas || []).includes(t.id))]).filter((x) => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const normasPE = items.filter((i) => i.type === 'norma' && i.region === 'PE');
+    const fechas = intel.fechas.filter((f) => f.fecha >= todayYMD()).slice(0, 4);
+    return `<div class="noprint">
+        <p class="kicker">Informe mensual</p>
+        <div class="toolbar">
+          <select id="infMonth" aria-label="Mes">${(state.months.length ? state.months : [month]).map((m) => `<option value="${m}" ${m === month ? 'selected' : ''}>${monthName(m)}</option>`).join('')}</select>
+          <button class="btn" id="printBtn">${ICON.print} Imprimir o guardar PDF</button>
+          <button class="btn btn--ghost" id="csvMonth" data-m="${month}">${ICON.down}<span>Datos del mes (CSV)</span></button>
+        </div>
+        <p class="count">Formato listo para enviar al directorio o al comité de gestión. Al imprimir, elige "Guardar como PDF".</p>
+      </div>
+      <article class="report">
+        <header class="report__head"><span class="brand__mark">RM</span><div><p class="kicker">Informe para directorio · Inteligencia artificial</p><h1>${esc(monthName(month))}</h1><p>Preparado por Roberth Matos Escobar · Observatorio de IA · Emitido el ${esc(fmtDay(todayYMD()))}</p></div></header>
+        <section class="report__kpis">
+          <div><b>${items.length}</b><span>notas analizadas</span></div>
+          <div><b>${new Set(items.map((i) => i.f)).size}</b><span>medios y fuentes</span></div>
+          <div><b>${count((i) => i.region === 'PE')}</b><span>sobre el Perú</span></div>
+          <div><b>${normasPE.length}</b><span>normas peruanas</span></div>
+          <div><b>${count((i) => i.type === 'estudio')}</b><span>estudios y cifras</span></div>
+        </section>
+        <section><h2>1. Lo más relevante del mes</h2><ol class="report__list">${topD.map((i) => `<li><b>${esc(i.t)}</b><span>${esc(AXES[mainAxis(i)])} · ${esc(i.f)} · ${esc(fmtDate(i.d, { day: 'numeric', month: 'short' }))}</span>${i.s ? `<p>${esc(i.s)}</p>` : ''}</li>`).join('')}</ol></section>
+        <section class="report__two">
+          <div><h2>2. Dónde estuvo la conversación</h2><div class="bars">${axes.map(([a, n]) => `<div class="bar__row" style="--axis-color:var(--ax-${a})"><span>${esc(AXES[a])}</span><span class="bar__n">${n}</span><span class="bar__track"><span class="bar__fill" style="width:${Math.round(n / maxA * 100)}%"></span></span></div>`).join('')}</div></div>
+          <div><h2>3. Temas más presentes</h2><ul class="report__tags">${temas.map(([t, n]) => `<li>${esc(t)} <b>${n}</b></li>`).join('')}</ul></div>
+        </section>
+        <section><h2>4. Normas peruanas del mes</h2>${normasPE.length ? `<ul class="report__list report__list--plain">${normasPE.slice(0, 8).map((i) => `<li><b>${esc(i.t)}</b><span>${esc(i.f)} · ${esc(fmtDate(i.d, { day: 'numeric', month: 'short' }))}</span></li>`).join('')}</ul>` : '<p>No se registraron normas peruanas sobre IA en el período.</p>'}</section>
+        <section class="report__two">
+          <div><h2>5. Próximas fechas clave</h2><ul class="report__list report__list--plain">${fechas.map((f) => `<li><b>${esc(fmtDay(f.fecha))} · ${esc(f.jur)}</b><span>${esc(f.titulo)}</span></li>`).join('')}</ul></div>
+          <div><h2>6. Indicadores</h2><ul class="report__list report__list--plain">${(intel.indicadores || []).map((k) => `<li><b>${esc(k.valor)} ${esc(k.unidad)}</b><span>${esc(k.nombre)}. ${esc(k.detalle)} Fuente: ${esc(k.fuente)}.</span></li>`).join('')}</ul></div>
+        </section>
+        <section><h2>7. Preguntas para el directorio</h2><ol class="qs"><li>¿Qué sistemas de IA usa hoy la organización y quién responde por cada uno?</li><li>¿En qué tramo del Reglamento de la Ley 31814 está nuestro sector y qué falta para cumplir?</li><li>¿Qué iniciativa de IA debería pasar de piloto a escala este trimestre, y con qué indicador de retorno?</li></ol></section>
+        <footer class="report__foot">Fuentes: ${new Set(items.map((i) => i.f)).size} medios, organismos y entidades oficiales reunidos automáticamente. Cada nota conserva el enlace a su fuente en el observatorio: ${esc(SITE)}</footer>
+      </article>`;
   }
 
   async function viewArchivo() {
     const q = parseQuery();
     const month = q.m || state.months[0];
-    if (month && !state.archive[month]) {
-      try { state.archive[month] = await getJSON(`data/archive/${month}.json`); } catch (e) { state.archive[month] = { items: [] }; }
-    }
-    const items = month ? state.archive[month].items : [];
-    const term = (q.q || '').toLowerCase();
-    const filtered = term ? items.filter((i) => (i.t + ' ' + (i.s || '') + ' ' + i.f).toLowerCase().includes(term)) : items;
+    const arch = month ? await loadMonth(month) : { items: [] };
+    const items = visible(arch.items || []);
+    const term = fold(q.q || '');
+    const filtered = term ? items.filter((i) => fold(i.t + ' ' + (i.s || '') + ' ' + i.f).includes(term)) : items;
     const monthName = (m) => cap(new Date(m + '-15T12:00:00-05:00').toLocaleDateString('es-PE', { month: 'long', year: 'numeric' }));
     const shown = filtered.slice(0, 200);
     return `<p class="kicker">Archivo</p>
@@ -345,28 +741,118 @@
       <div class="list list--normal">${list.length ? list.map((i) => story(i, 'normal')).join('') : '<div class="empty"><b>Aún no hay ideas guardadas</b>Toca la bombilla en cualquier noticia para guardarla aquí.</div>'}</div>`;
   }
 
+  async function viewMetodo() {
+    const [srcCfg, alert] = await Promise.all([need('sources', 'config/sources.json', { sources: [] }), need('alertas', 'config/alertas.json', {})]);
+    const st = state.status || { sources: [] };
+    const okMap = Object.fromEntries((st.sources || []).map((s) => [s.id, s]));
+    const q = st.calidad || {};
+    const trustOf = (s) => s.trust || 'Según el medio';
+    return `<p class="kicker">Cómo funciona</p>
+      <h1 class="section-title">Método, fuentes y calidad</h1>
+      <p class="section-sub">Transparencia total sobre de dónde sale cada nota y cómo se ordena.</p>
+      <div class="area-grid">
+        <section class="card"><h3>El método</h3><ul class="checks">
+          <li>Seis ediciones al día (6, 9, 12, 15, 18 y 21 h de Lima) reúnen notas de ${(srcCfg.sources || []).length} fuentes: canales oficiales, organismos, prensa de negocios y análisis.</li>
+          <li>Solo entran notas cuyo titular o extracto trata de inteligencia artificial. Se descartan avisos, convocatorias y temas ajenos.</li>
+          <li>Cada nota se clasifica por eje, región, tipo (norma, estudio, caso, noticia) y área de gestión afectada.</li>
+          <li>La relevancia combina tipo de fuente, tipo de nota, cercanía al Perú, áreas afectadas y antigüedad. Las notas repetidas en varios medios se agrupan.</li>
+          <li>Los plazos, el comparativo por país y los indicadores se verifican a mano, cada uno con su fuente.</li>
+        </ul></section>
+        <section class="card"><h3>Calidad de la última edición</h3>
+          <div class="kpis kpis--small">
+            <div class="kpi"><b>${st.sources_ok ?? '—'}/${st.sources_total ?? '—'}</b><span class="kpi__n">fuentes respondiendo</span></div>
+            <div class="kpi"><b>${q.con_extracto_pct ?? '—'}%</b><span class="kpi__n">notas con extracto</span></div>
+            <div class="kpi"><b>${q.enlace_directo_pct ?? '—'}%</b><span class="kpi__n">con enlace directo al medio</span></div>
+            <div class="kpi"><b>${q.con_tipo_pct ?? '—'}%</b><span class="kpi__n">normas, estudios o casos</span></div>
+          </div>
+          <p class="note">Límite conocido: algunas fuentes solo se consultan a través de búsquedas de Google News, que no entregan extracto ni enlace directo. Esas notas muestran titular, medio y fecha, y enlazan a la nota.</p>
+        </section>
+        <section class="card"><h3>Recíbelo sin entrar</h3>
+          <p><b>Canal RSS propio.</b> Agrégalo a Feedly, Outlook o tu lector favorito.</p>
+          <p><a class="btn btn--ghost btn--sm" href="feed.xml" target="_blank" rel="noopener">${ICON.rss}<span>feed.xml</span></a> <button class="btn btn--ghost btn--sm" id="copyFeed">${ICON.copy}<span>Copiar enlace</span></button></p>
+          ${alert.ntfy_topic ? `<p><b>Alertas en el celular, gratis.</b> Instala la app ntfy (Android o iPhone), toca "Suscribirse a un tema" y escribe <code>${esc(alert.ntfy_topic)}</code>. Recibirás solo normas peruanas sobre IA y las notas de máxima relevancia, como máximo tres por edición.</p>
+          <p><a class="btn btn--ghost btn--sm" href="https://ntfy.sh/${esc(alert.ntfy_topic)}" target="_blank" rel="noopener">${ICON.bell}<span>Ver alertas en la web</span></a></p>` : ''}
+        </section>
+        <section class="card"><h3>Uso responsable</h3><ul class="checks">
+          <li>El observatorio muestra titulares y extractos breves; el contenido pertenece a cada medio y cada nota enlaza a su fuente.</li>
+          <li>Las guías de "Qué revisar" y por área orientan la lectura; no son asesoría legal ni financiera.</li>
+          <li>Tus temas, ideas y lecturas se guardan solo en tu navegador. No hay cuentas ni rastreo.</li>
+        </ul></section>
+      </div>
+      <h2 class="block-title">Las fuentes</h2>
+      <div class="table-wrap"><table class="table"><thead><tr><th>Fuente</th><th>Tipo</th><th>Región</th><th>Canal</th><th>Estado</th></tr></thead><tbody>
+        ${(srcCfg.sources || []).map((s) => { const o = okMap[s.id]; return `<tr><td>${esc(s.name)}</td><td>${esc(trustOf(s))}</td><td>${esc(REGIONS[s.region] || s.region)}</td><td>${s.kind === 'rss' ? 'Directo' : s.kind === 'gn' ? 'Búsqueda' : 'Oficial'}</td><td>${o ? (o.ok ? '<span class="ok">Responde</span>' : '<span class="ko">Sin respuesta</span>') : '—'}</td></tr>`; }).join('')}
+      </tbody></table></div>`;
+  }
+
+  function viewMas() {
+    const n = Object.keys(saved).length;
+    const c = (href, ic, t, d) => `<a class="card hub" href="${href}">${ic}<b>${t}</b><span>${d}</span></a>`;
+    return `<p class="kicker">Más</p>
+      <h1 class="section-title">Todo el observatorio</h1>
+      <div class="hubs">
+        ${c('#/temas', ICON.bell, 'Temas', 'Sigue o silencia temas y empresas')}
+        ${c('#/area/legal', AREA_ICON.legal, 'Tu área', 'Legal, Finanzas, Administración y Tecnología')}
+        ${c('#/estudios', AREA_ICON.finanzas, 'Estudios', 'Cifras, encuestas e índices con su fuente')}
+        ${c('#/glosario', ICON.list, 'Glosario ejecutivo', 'La IA en lenguaje de directorio')}
+        ${c('#/informe', ICON.print, 'Informe mensual', 'Listo para imprimir o enviar en PDF')}
+        ${c('#/ideas', ICON.idea, `Mis ideas${n ? ` (${n})` : ''}`, 'Tu banco de temas para LinkedIn')}
+        ${c('#/archivo', ICON.cards, 'Archivo', 'Todo lo publicado, mes a mes')}
+        ${c('#/metodo', ICON.read, 'Cómo funciona', 'Método, fuentes, RSS y alertas')}
+      </div>`;
+  }
+
   function emptyState() {
     return `<div class="empty"><b>La primera edición se está preparando</b>El observatorio se actualiza seis veces al día. Vuelve en unos minutos.</div>`;
   }
 
   // ---------- enrutador ----------
-  const ROUTES = { hoy: viewHoy, noticias: viewNoticias, regulacion: viewRegulacion, semana: viewSemana, archivo: viewArchivo, ideas: viewIdeas };
-  const TITLES = { hoy: '', noticias: 'Noticias', regulacion: 'Regulación', semana: 'La semana', archivo: 'Archivo', ideas: 'Mis ideas' };
+  const ROUTES = {
+    hoy: viewHoy, noticias: viewNoticias, regulacion: viewRegulacion, tendencias: viewTendencias, semana: viewSemana,
+    archivo: viewArchivo, ideas: viewIdeas, temas: viewTemas, tema: viewTema, area: viewArea, estudios: viewEstudios,
+    glosario: viewGlosario, informe: viewInforme, metodo: viewMetodo, mas: viewMas
+  };
+  const TITLES = { hoy: '', noticias: 'Noticias', regulacion: 'Regulación', tendencias: 'Tendencias', semana: 'La semana', archivo: 'Archivo', ideas: 'Mis ideas', temas: 'Temas', tema: 'Tema', area: 'Tu área', estudios: 'Estudios', glosario: 'Glosario', informe: 'Informe mensual', metodo: 'Cómo funciona', mas: 'Más' };
+  const NAV_OF = { tema: 'temas', estudios: 'mas', glosario: 'mas', archivo: 'mas', ideas: 'mas', metodo: 'mas' };
   async function render() {
-    const route = (location.hash.replace(/^#\//, '').split('?')[0]) || 'hoy';
+    const path = location.hash.replace(/^#\//, '').split('?')[0] || 'hoy';
+    const [route, arg] = path.split('/');
     const fn = ROUTES[route] || viewHoy;
-    document.querySelectorAll('[data-route]').forEach((a) => a.setAttribute('aria-current', a.dataset.route === route ? 'page' : 'false'));
-    main.innerHTML = await fn();
+    stopListening();
+    const nav = NAV_OF[route] || route;
+    document.querySelectorAll('[data-route]').forEach((a) => a.setAttribute('aria-current', a.dataset.route === nav || a.dataset.route === route ? 'page' : 'false'));
+    main.innerHTML = await fn(arg ? decodeURIComponent(arg) : undefined);
     document.title = (TITLES[route] ? TITLES[route] + ' · ' : '') + 'Observatorio de IA · Roberth Matos Escobar';
     updateIdeasBadge();
   }
-
   function updateIdeasBadge() {
     const n = Object.keys(saved).length;
     document.querySelectorAll('[data-ideas-count]').forEach((b) => { b.hidden = !n; b.textContent = n; });
   }
 
+  // ---------- escuchar lo esencial ----------
+  let speaking = false;
+  function stopListening() { if (speaking && 'speechSynthesis' in window) { speechSynthesis.cancel(); } speaking = false; }
+  function listen(btn) {
+    if (speaking) { stopListening(); btn.setAttribute('aria-pressed', 'false'); btn.innerHTML = `${ICON.play}<span>Escuchar lo esencial</span>`; return; }
+    const reg = prefs.hoyRegion || '';
+    const items = visible(state.latest.items).filter((i) => !reg || i.region === reg).slice(0, 5);
+    const parts = [`Observatorio de IA. ${edition().replace('N.º', 'número')}. Lo esencial de hoy.`];
+    items.forEach((i, n) => { parts.push(`${n + 1}. ${i.t}. Fuente: ${i.f}.${i.s && !isEnglish(i.t) ? ' ' + i.s : ''}`); });
+    parts.push('Eso es todo por ahora.');
+    const voices = speechSynthesis.getVoices();
+    const v = voices.find((x) => /es[-_](PE|419|MX|US)/i.test(x.lang)) || voices.find((x) => /^es/i.test(x.lang));
+    speechSynthesis.cancel();
+    parts.forEach((p, k) => {
+      const u = new SpeechSynthesisUtterance(p); u.lang = v?.lang || 'es-PE'; if (v) u.voice = v; u.rate = 1;
+      if (k === parts.length - 1) u.onend = () => { speaking = false; btn.setAttribute('aria-pressed', 'false'); btn.innerHTML = `${ICON.play}<span>Escuchar lo esencial</span>`; };
+      speechSynthesis.speak(u);
+    });
+    speaking = true; btn.setAttribute('aria-pressed', 'true'); btn.innerHTML = `${ICON.stop}<span>Detener</span>`;
+  }
+
   // ---------- eventos ----------
+  function toggleIn(arr, id) { const k = arr.indexOf(id); if (k >= 0) arr.splice(k, 1); else arr.push(id); }
   document.addEventListener('click', async (e) => {
     const act = e.target.closest('[data-act]');
     if (act) {
@@ -383,8 +869,23 @@
       return;
     }
     const open = e.target.closest('[data-open]');
-    if (open) { read.add(open.dataset.open); store.set('read', [...read].slice(-800)); open.closest('.story')?.classList.add('is-read'); }
-    const chip = e.target.closest('.chip');
+    if (open) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button === 1) { read.add(open.dataset.open); store.set('read', [...read].slice(-800)); return; }
+      e.preventDefault(); closeFicha(); openFicha(open.dataset.open); return;
+    }
+    if (e.target.closest('[data-close-ficha]') || e.target.id === 'ficha') { closeFicha(); return; }
+    const fa = e.target.closest('[data-ficha-act]');
+    if (fa) {
+      const it = byId(fa.closest('[data-id]').dataset.id);
+      if (fa.dataset.fichaAct === 'idea') {
+        if (saved[it.id]) delete saved[it.id]; else saved[it.id] = { ...it, _savedAt: Date.now() };
+        store.set('ideas', saved); updateIdeasBadge(); fa.innerHTML = `${ICON.idea} ${saved[it.id] ? 'En Mis ideas' : 'Guardar idea'}`;
+        toast(saved[it.id] ? 'Guardada en Mis ideas' : 'Quitada de tus ideas');
+      }
+      if (fa.dataset.fichaAct === 'draft') copy(postDraft(it), 'Borrador copiado');
+      return;
+    }
+    const chip = e.target.closest('button.chip[data-f]');
     if (chip) {
       state.filters[chip.dataset.f] = chip.dataset.v;
       const q = parseQuery(); const p = new URLSearchParams();
@@ -392,11 +893,31 @@
       const target = '#/noticias' + (p.toString() ? '?' + p : '');
       if (location.hash === target) render(); else location.hash = target;
     }
+    const fol = e.target.closest('[data-follow]');
+    if (fol) { const id = fol.dataset.follow; toggleIn(prefs.follow, id); prefs.mute = prefs.mute.filter((x) => x !== id); savePrefs(); toast(prefs.follow.includes(id) ? 'Siguiendo: aparecerá primero en Hoy' : 'Dejaste de seguirlo'); render(); return; }
+    const mut = e.target.closest('[data-mute]');
+    if (mut) { const id = mut.dataset.mute; toggleIn(prefs.mute, id); prefs.follow = prefs.follow.filter((x) => x !== id); savePrefs(); toast(prefs.mute.includes(id) ? 'Silenciado: esas notas se ocultarán' : 'Ya no está silenciado'); render(); return; }
+    if (e.target.closest('#saveMute')) { prefs.muteWords = $('#muteWords').value.split(',').map((s) => s.trim()).filter(Boolean); savePrefs(); toast('Palabras guardadas'); }
     const seg = e.target.closest('[data-seg]');
-    if (seg && seg.dataset.seg === 'hoy') { prefs.hoyRegion = seg.dataset.v; store.set('prefs', prefs); render(); }
+    if (seg && seg.dataset.seg === 'hoy') { prefs.hoyRegion = seg.dataset.v; savePrefs(); render(); }
     const vt = e.target.closest('[data-view]');
-    if (vt) { prefs.view = vt.dataset.view; store.set('prefs', prefs); render(); }
-    if (e.target.closest('#copyWeek')) { copy(weekDraft(), 'Borrador copiado'); }
+    if (vt) { prefs.view = vt.dataset.view; savePrefs(); render(); }
+    const ics = e.target.closest('[data-ics]');
+    if (ics) {
+      const f = (lazy.intel?.fechas || []).filter((x) => x.fecha >= todayYMD() && (ics.dataset.ics === 'all' || x.fecha === ics.dataset.ics));
+      download(ics.dataset.ics === 'all' ? 'fechas-clave-ia.ics' : `plazo-ia-${ics.dataset.ics}.ics`, icsFor(f), 'text/calendar;charset=utf-8');
+      toast('Abre el archivo para añadirlo a tu calendario');
+    }
+    if (e.target.closest('#listen')) listen(e.target.closest('#listen'));
+    if (e.target.closest('#copyWeek')) copy(weekDraft(), 'Borrador copiado');
+    if (e.target.closest("#presentBtn") && state.week) openPresent(state.week.items, 'La semana en IA', `Del ${fmtDay(state.week.from, { day: 'numeric', month: 'long' })} al ${fmtDay(state.week.to, { day: 'numeric', month: 'long' })}`);
+    if (e.target.closest('[data-slide]')) { const d = Number(e.target.closest('[data-slide]').dataset.slide); slideIdx = Math.min(slides.length - 1, Math.max(0, slideIdx + d)); renderSlide(); }
+    if (e.target.closest('[data-close-present]')) closePresent();
+    if (e.target.closest('#printBtn')) window.print();
+    if (e.target.closest('#csvNews')) download(`observatorio-ia-noticias-${todayYMD()}.csv`, toCSV(filteredNoticias()), 'text/csv;charset=utf-8');
+    if (e.target.closest('#csvMonth')) { const m = e.target.closest('#csvMonth').dataset.m; const a = await loadMonth(m); download(`observatorio-ia-${m}.csv`, toCSV(a.items || []), 'text/csv;charset=utf-8'); }
+    if (e.target.closest('#csvTema')) { const id = e.target.closest('#csvTema').dataset.tema; const it = (await allItems()).filter((i) => (i.temas || []).includes(id) || (i.ent || []).includes(id)); download(`observatorio-ia-${id}.csv`, toCSV(it), 'text/csv;charset=utf-8'); }
+    if (e.target.closest('#copyFeed')) copy(new URL('feed.xml', location.href).href, 'Enlace del RSS copiado');
     if (e.target.closest('#copyIdeas')) {
       const txt = Object.values(saved).map((i, n) => `${n + 1}. ${i.t} (${i.f}, ${fmtDate(i.d)})\n   ${i.u}`).join('\n');
       copy('Ideas para LinkedIn\n\n' + txt, 'Lista copiada');
@@ -410,11 +931,13 @@
       location.hash = '#/noticias' + (p.toString() ? '?' + p : '');
     }
     if (e.target.id === 'monthSel') location.hash = '#/archivo?m=' + e.target.value;
+    if (e.target.id === 'infMonth') location.hash = '#/informe?m=' + e.target.value;
   });
   let archT;
   document.addEventListener('input', (e) => {
     if (e.target.id === 'archQ') { clearTimeout(archT); archT = setTimeout(() => { const q = parseQuery(); q.q = e.target.value; location.hash = '#/archivo?' + new URLSearchParams(Object.entries(q).filter(([, v]) => v)); }, 450); }
     if (e.target.id === 'searchInput') runSearch(e.target.value);
+    if (e.target.id === 'glosQ') { const t = fold(e.target.value); document.querySelectorAll('.glossary [data-g]').forEach((d) => { d.hidden = !!t && !d.dataset.g.includes(t); }); }
   });
   async function copy(text, msg) {
     try { await navigator.clipboard.writeText(text); toast(msg); }
@@ -423,23 +946,34 @@
 
   // ---------- búsqueda ----------
   const search = $('#search'); const sInput = $('#searchInput');
-  function openSearch() { search.hidden = false; sInput.value = ''; $('#searchResults').innerHTML = '<p class="count" style="padding-top:12px">Escribe al menos 3 letras. Busca en los últimos 14 días y en el mes abierto del archivo.</p>'; setTimeout(() => sInput.focus(), 10); }
+  function openSearch() { search.hidden = false; sInput.value = ''; $('#searchResults').innerHTML = '<p class="count" style="padding-top:12px">Escribe al menos 3 letras. Busca en las noticias, el archivo y el glosario.</p>'; setTimeout(() => sInput.focus(), 10); allItems(); need('glos', 'data/glosario.json', []); }
   function closeSearch() { search.hidden = true; }
   function runSearch(q) {
-    q = q.trim().toLowerCase(); const out = $('#searchResults');
+    q = fold(q.trim()); const out = $('#searchResults');
     if (q.length < 3) return;
     const pool = [...(state.latest?.items || []), ...Object.values(state.archive).flatMap((a) => a.items || [])];
     const seen = new Set(); const res = [];
-    for (const i of pool) { if (seen.has(i.id)) continue; seen.add(i.id); if ((i.t + ' ' + (i.s || '') + ' ' + i.f).toLowerCase().includes(q)) res.push(i); if (res.length >= 30) break; }
-    out.innerHTML = res.length ? `<div class="list list--compact">${res.map((i) => story(i, 'compact')).join('')}</div>` : '<div class="empty"><b>Sin resultados</b>Prueba con otra palabra.</div>';
+    for (const i of pool) { if (seen.has(i.id)) continue; seen.add(i.id); if (fold(i.t + ' ' + (i.s || '') + ' ' + i.f).includes(q)) res.push(i); if (res.length >= 30) break; }
+    const g = (lazy.glos || []).filter((x) => fold(x.termino).includes(q)).slice(0, 3);
+    out.innerHTML = (g.length ? `<dl class="glossary glossary--mini">${g.map((x) => `<div><dt>${esc(x.termino)}</dt><dd>${esc(x.definicion)}</dd></div>`).join('')}</dl>` : '') +
+      (res.length ? `<div class="list list--compact">${res.map((i) => story(i, 'compact')).join('')}</div>` : (g.length ? '' : '<div class="empty"><b>Sin resultados</b>Prueba con otra palabra.</div>'));
   }
   document.querySelectorAll('[data-search]').forEach((b) => b.addEventListener('click', openSearch));
-  search.addEventListener('click', (e) => { if (e.target === search) closeSearch(); });
+  search.addEventListener('click', (e) => { if (e.target === search) closeSearch(); if (e.target.closest('[data-open]')) closeSearch(); });
   document.addEventListener('keydown', (e) => {
+    const pres = !$('#present').hidden;
+    if (pres) {
+      if (['ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); slideIdx = Math.min(slides.length - 1, slideIdx + 1); renderSlide(); }
+      else if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); slideIdx = Math.max(0, slideIdx - 1); renderSlide(); }
+      else if (e.key === 'Escape') closePresent();
+      return;
+    }
+    if (e.key === 'Escape' && !$('#ficha').hidden) { closeFicha(); return; }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearch(); }
     else if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); }
     else if (e.key === 'Escape' && !search.hidden) closeSearch();
   });
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && !$('#present').hidden) closePresent(); });
 
   // ---------- volver arriba ----------
   const toTop = $('#toTop');
@@ -463,16 +997,17 @@
     } catch (e) {
       state.latest = { items: [], updated: null };
     }
+    await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], paises: [], indicadores: [] }), need('trends', 'data/trends.json', null), need('temas', 'config/temas.json', { temas: [], entidades: [] })]);
     $('#editionDate').textContent = cap(new Date().toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: TZ }));
     if (state.latest.updated) {
       const s = state.status;
-      $('#editionMeta').textContent = `Actualizado a las ${fmtTime(state.latest.updated)} · ${state.latest.count} notas${s ? ` de ${s.sources_ok} fuentes` : ''}`;
+      $('#editionMeta').textContent = `${edition()} · Actualizado a las ${fmtTime(state.latest.updated)} · ${state.latest.count} notas${s ? ` de ${s.sources_ok} fuentes` : ''}`;
       if (s) $('#footerStatus').textContent = `Última actualización: ${fmtDate(s.updated)}, ${fmtTime(s.updated)} · Fuentes respondiendo: ${s.sources_ok} de ${s.sources_total}. Se actualiza a las 6, 9, 12, 15, 18 y 21 h (hora de Lima).`;
     } else {
       $('#editionMeta').textContent = 'Primera edición en preparación';
     }
     await render();
-    window.addEventListener('hashchange', () => { render(); window.scrollTo({ top: 0 }); });
+    window.addEventListener('hashchange', () => { closeFicha(); render(); window.scrollTo({ top: 0 }); });
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   }
   boot();
