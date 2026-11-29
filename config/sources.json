@@ -86,7 +86,8 @@
       "tier": 1,
       "trust": "Prensa general",
       "ai_only": false,
-      "lang": "es"
+      "lang": "es",
+      "max": 8
     },
     {
       "id": "bloomberglinea",
@@ -141,7 +142,8 @@
       "tier": 1,
       "trust": "Especializada",
       "ai_only": true,
-      "lang": "es"
+      "lang": "es",
+      "max": 8
     },
     {
       "id": "wired-es",
@@ -152,7 +154,8 @@
       "tier": 1,
       "trust": "Especializada",
       "ai_only": false,
-      "lang": "es"
+      "lang": "es",
+      "max": 8
     },
     {
       "id": "enfoque-derecho",
@@ -262,7 +265,8 @@
       "tier": 1,
       "trust": "Especializada",
       "ai_only": true,
-      "lang": "en"
+      "lang": "en",
+      "max": 8
     },
     {
       "id": "theverge-ai",
@@ -273,7 +277,8 @@
       "tier": 1,
       "trust": "Especializada",
       "ai_only": true,
-      "lang": "en"
+      "lang": "en",
+      "max": 8
     },
     {
       "id": "arstechnica-ai",
@@ -284,7 +289,8 @@
       "tier": 1,
       "trust": "Especializada",
       "ai_only": true,
-      "lang": "en"
+      "lang": "en",
+      "max": 8
     },
     {
       "id": "openai",
