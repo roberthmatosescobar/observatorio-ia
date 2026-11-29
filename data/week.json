@@ -1,0 +1,65 @@
+{
+ "updated": "2026-11-29T04:53:10.556748-05:00",
+ "from": "2026-11-22",
+ "to": "2026-11-29",
+ "items": [
+  {
+   "t": "Resolución de Gerencia General N.° D000205-2026-SUTRAN-GG",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTkpEWWNXZlY0QmtFelpCY1QzcEhLMmhBRlhmc3hLSGhnSDlxU0JsRTBXaGg2aS1zTk44VFI0MG9BZnltTHpBY2VwZl9OU2ZzMVVuR3ByaEJvellPbEQwQXpJMjktWXJQQ1FBMGhUUVZNcXFpWm1mTDc0NzZiMkxMMHY5aGxUOHhlYWZz?oc=5",
+   "d": "2026-11-27T22:14:35+00:00",
+   "s": "",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "axes": [
+    "regulacion",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "norma",
+   "areas": [],
+   "id": "bea8846355bf",
+   "src": "gobpe-ia",
+   "tier": 3,
+   "score": 8.01,
+   "also": []
+  },
+  {
+   "t": "La historia del estudiante de San Marcos que hoy se prepara para investigación sobre la inteligencia artificial en la Universidad de Michigan",
+   "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNanJGZ2pEQ1FHWXVXQTlha3hPcV90NDlaWmxPcTVJQ2tlSk1yVFF3WjJqSldXTUZJYXRTajQ1cEduOHZDWFRpbGZTbnotV2QweFBBODFiSmw5X1ZRajAwaldtTUV1OGdtaWRWQzB5RFNReU1NMHJRcTJuWTBoaFhkcVFPOTlDbUpOR2hpN0Q1cXFCN2FKdndtbW1fZ1ZWZFoxLVVKS3dXMHFHNGJxZW5hT2t6WklJX0ZxbmNRN0hQbTJFejBiWlB2UGlRdTZTS1pGb3g4cUE3eHpxSUxCR2l0UDNTYmVWVkhlaFdUeGpYZS1neWN0ajJoNHZoaVRXVXBQa1pVc28tNHdKSFk3d0pweGpueDZvT3VjTHo4X9IBsAJBVV95cUxQN1lmSXA5c3M4ZXNYV2Ixb3BZekxzVHJRQm9iZWtmZVB6UWg5X3I4TVNCWlZWbGZaeU56UVlpc3dMS3FvNEVZeTJKdnNWbXVxQzFxUmlMeHVxcWt0SzFuZVd5aUtpSUNCa29kdDV1bk0xMWI3b3Z5LWRLdHNfRjRxWmswM19UR2Nwb1pCRl9yUzBfZXVHaXRjVVVpeldtRmJVY0NZVVBBMXVodG9zNzM2SVI2MUZzd3I0cWpUdDBCMXBWRkhldkpydmhZanFyNi0xOFI4WEhnZ3ZGVlhLYnhaS2VkR3Vfai1iUEFpdGlPR0dNRi1heHJBWFN6QWxvWjd2T0RRR1pLNm42cWd2T25IUWJldEJXZnJUSHk0eVlQc0NHTVVfN0NJenFZVHp0c2t0?oc=5",
+   "d": "2026-11-28T16:59:54+00:00",
+   "s": "",
+   "f": "El Comercio Perú",
+   "axes": [
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "estudio",
+   "areas": [
+    "Finanzas"
+   ],
+   "id": "2896a24411bb",
+   "src": "elcomercio-ia",
+   "tier": 2,
+   "score": 7.13,
+   "also": []
+  },
+  {
+   "t": "JNJ recibe ocho informes orales en procedimientos disciplinarios contra jueces, fiscales y exjefe de la ONPE",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeU4xWGExcFlpQ2ludlM2N0I5S0ZUVVVjZEtVcGgtUzFMTkVzaXdiT1k0TlFFdTVpTnpmYmxlelk0eW9XR2pqWEVwMUZ0YXZNVXM2Z19vZGZVTDVMOXRoREV1a2ZLa2MyNjB5bWh0a3JPVmp0LTJsd1k3Y2hoRXV0VFlaa0JLX2JaTjNRY2pnZnpBWm9fVTVUSDE5YVBicEd4YzZvaXNRYnFyLWFOSGRPUGNmNVZtVDlfTXRwOWJqSDluWGJ2dDBsN0tMd0E1aHcxdVhYeXdoT1ZwUFU?oc=5",
+   "d": "2026-11-27T21:36:00+00:00",
+   "s": "",
+   "f": "El Peruano",
+   "axes": [
+    "latam"
+   ],
+   "region": "PE",
+   "type": "estudio",
+   "areas": [],
+   "id": "308cf8f3a5f4",
+   "src": "elperuano-ia",
+   "tier": 3,
+   "score": 6.99,
+   "also": []
+  }
+ ]
+}

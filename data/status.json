@@ -1,0 +1,218 @@
+{
+ "updated": "2026-11-29T04:53:10.556748-05:00",
+ "sources_ok": 30,
+ "sources_total": 30,
+ "why_generated": 0,
+ "sources": [
+  {
+   "id": "elperuano-normas",
+   "name": "El Peruano · Normas legales",
+   "ok": true,
+   "items": 0,
+   "secs": 0.6
+  },
+  {
+   "id": "gobpe-ia",
+   "name": "gob.pe",
+   "ok": true,
+   "items": 60,
+   "secs": 0.5
+  },
+  {
+   "id": "elperuano-ia",
+   "name": "El Peruano",
+   "ok": true,
+   "items": 60,
+   "secs": 0.3
+  },
+  {
+   "id": "andina-ia",
+   "name": "Andina",
+   "ok": true,
+   "items": 56,
+   "secs": 0.3
+  },
+  {
+   "id": "gestion",
+   "name": "Gestión",
+   "ok": true,
+   "items": 0,
+   "secs": 0.5
+  },
+  {
+   "id": "gestion-tec",
+   "name": "Gestión · Tecnología",
+   "ok": true,
+   "items": 0,
+   "secs": 0.2
+  },
+  {
+   "id": "gestion-ia",
+   "name": "Gestión",
+   "ok": true,
+   "items": 58,
+   "secs": 0.5
+  },
+  {
+   "id": "elcomercio-ia",
+   "name": "El Comercio",
+   "ok": true,
+   "items": 57,
+   "secs": 0.5
+  },
+  {
+   "id": "semanaeconomica-ia",
+   "name": "Semana Económica",
+   "ok": true,
+   "items": 10,
+   "secs": 0.2
+  },
+  {
+   "id": "rpp-ia",
+   "name": "RPP",
+   "ok": true,
+   "items": 60,
+   "secs": 0.4
+  },
+  {
+   "id": "infobae-pe-ia",
+   "name": "Infobae Perú",
+   "ok": true,
+   "items": 60,
+   "secs": 0.5
+  },
+  {
+   "id": "peru-ia-general",
+   "name": "Prensa peruana",
+   "ok": true,
+   "items": 60,
+   "secs": 0.5
+  },
+  {
+   "id": "cepal-ia",
+   "name": "CEPAL",
+   "ok": true,
+   "items": 13,
+   "secs": 0.2
+  },
+  {
+   "id": "bid-ia",
+   "name": "BID",
+   "ok": true,
+   "items": 6,
+   "secs": 0.3
+  },
+  {
+   "id": "bloomberglinea-ia",
+   "name": "Bloomberg Línea",
+   "ok": true,
+   "items": 60,
+   "secs": 0.5
+  },
+  {
+   "id": "dplnews-ia",
+   "name": "DPL News",
+   "ok": true,
+   "items": 57,
+   "secs": 0.3
+  },
+  {
+   "id": "americaeconomia-ia",
+   "name": "América Economía",
+   "ok": true,
+   "items": 0,
+   "secs": 0.2
+  },
+  {
+   "id": "elpais-america-ia",
+   "name": "El País América",
+   "ok": true,
+   "items": 57,
+   "secs": 0.5
+  },
+  {
+   "id": "latam-regulacion-ia",
+   "name": "Prensa latinoamericana",
+   "ok": true,
+   "items": 29,
+   "secs": 0.4
+  },
+  {
+   "id": "oecd-ai",
+   "name": "OCDE",
+   "ok": true,
+   "items": 9,
+   "secs": 0.3
+  },
+  {
+   "id": "unesco-ia",
+   "name": "UNESCO",
+   "ok": true,
+   "items": 36,
+   "secs": 0.4
+  },
+  {
+   "id": "nist-ai",
+   "name": "NIST",
+   "ok": true,
+   "items": 9,
+   "secs": 0.2
+  },
+  {
+   "id": "eu-ai-act",
+   "name": "Comisión Europea",
+   "ok": true,
+   "items": 49,
+   "secs": 0.3
+  },
+  {
+   "id": "stanford-hai",
+   "name": "Stanford HAI",
+   "ok": true,
+   "items": 30,
+   "secs": 0.2
+  },
+  {
+   "id": "mit-tr-ai",
+   "name": "MIT Technology Review",
+   "ok": true,
+   "items": 9,
+   "secs": 0.1
+  },
+  {
+   "id": "reuters-ai",
+   "name": "Reuters",
+   "ok": true,
+   "items": 60,
+   "secs": 0.5
+  },
+  {
+   "id": "ft-ai",
+   "name": "Financial Times",
+   "ok": true,
+   "items": 60,
+   "secs": 0.5
+  },
+  {
+   "id": "mckinsey-ai",
+   "name": "McKinsey",
+   "ok": true,
+   "items": 54,
+   "secs": 0.4
+  },
+  {
+   "id": "gartner-ai",
+   "name": "Gartner",
+   "ok": true,
+   "items": 17,
+   "secs": 0.2
+  },
+  {
+   "id": "hbr-ai",
+   "name": "Harvard Business Review",
+   "ok": true,
+   "items": 36,
+   "secs": 0.3
+  }
+ ]
+}
