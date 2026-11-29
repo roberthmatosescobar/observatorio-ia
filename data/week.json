@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:18:48.626824-05:00",
+ "updated": "2026-11-29T05:54:17.107683-05:00",
  "from": "2026-11-22",
  "to": "2026-11-29",
  "items": [
@@ -22,7 +22,7 @@
    "id": "8abc3d4dc841",
    "src": "elperuano-ia",
    "tier": 3,
-   "score": 7.24,
+   "score": 7.22,
    "also": []
   },
   {
@@ -46,7 +46,7 @@
    "id": "c59361d7bf55",
    "src": "dplnews-ia",
    "tier": 2,
-   "score": 6.82,
+   "score": 6.8,
    "also": []
   },
   {
@@ -66,7 +66,7 @@
    "id": "97f4aa4edd39",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 4.99,
+   "score": 4.97,
    "also": []
   }
  ]

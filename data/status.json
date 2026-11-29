@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:18:48.626824-05:00",
+ "updated": "2026-11-29T05:54:17.107683-05:00",
  "sources_ok": 30,
  "sources_total": 30,
  "why_generated": 0,
@@ -18,15 +18,15 @@
    "id": "gobpe-ia",
    "name": "gob.pe",
    "ok": true,
-   "items": 20,
-   "secs": 0.5
+   "items": 7,
+   "secs": 0.6
   },
   {
    "id": "elperuano-ia",
    "name": "El Peruano",
    "ok": true,
-   "items": 8,
-   "secs": 0.3
+   "items": 9,
+   "secs": 0.4
   },
   {
    "id": "andina-ia",
@@ -40,21 +40,21 @@
    "name": "Gestión",
    "ok": true,
    "items": 0,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "gestion-tec",
    "name": "Gestión · Tecnología",
    "ok": true,
    "items": 0,
-   "secs": 0.3
+   "secs": 0.5
   },
   {
    "id": "gestion-ia",
    "name": "Gestión",
    "ok": true,
-   "items": 11,
-   "secs": 0.4
+   "items": 8,
+   "secs": 0.5
   },
   {
    "id": "elcomercio-ia",
@@ -74,8 +74,8 @@
    "id": "rpp-ia",
    "name": "RPP",
    "ok": true,
-   "items": 5,
-   "secs": 0.4
+   "items": 8,
+   "secs": 0.5
   },
   {
    "id": "infobae-pe-ia",
@@ -88,15 +88,15 @@
    "id": "peru-ia-general",
    "name": "Prensa peruana",
    "ok": true,
-   "items": 23,
-   "secs": 0.3
+   "items": 41,
+   "secs": 0.5
   },
   {
    "id": "cepal-ia",
    "name": "CEPAL",
    "ok": true,
    "items": 6,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "bid-ia",
@@ -110,13 +110,13 @@
    "name": "Bloomberg Línea",
    "ok": true,
    "items": 17,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "dplnews-ia",
    "name": "DPL News",
    "ok": true,
-   "items": 34,
+   "items": 33,
    "secs": 0.4
   },
   {
@@ -131,28 +131,28 @@
    "name": "El País América",
    "ok": true,
    "items": 8,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "latam-regulacion-ia",
    "name": "Prensa latinoamericana",
    "ok": true,
-   "items": 22,
-   "secs": 0.3
+   "items": 32,
+   "secs": 0.5
   },
   {
    "id": "oecd-ai",
    "name": "OCDE",
    "ok": true,
-   "items": 5,
-   "secs": 0.3
+   "items": 6,
+   "secs": 0.5
   },
   {
    "id": "unesco-ia",
    "name": "UNESCO",
    "ok": true,
    "items": 6,
-   "secs": 0.3
+   "secs": 0.5
   },
   {
    "id": "nist-ai",
@@ -165,7 +165,7 @@
    "id": "eu-ai-act",
    "name": "Comisión Europea",
    "ok": true,
-   "items": 30,
+   "items": 31,
    "secs": 0.3
   },
   {
@@ -180,27 +180,27 @@
    "name": "MIT Technology Review",
    "ok": true,
    "items": 9,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "reuters-ai",
    "name": "Reuters",
    "ok": true,
    "items": 23,
-   "secs": 0.4
+   "secs": 0.6
   },
   {
    "id": "ft-ai",
    "name": "Financial Times",
    "ok": true,
    "items": 34,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "mckinsey-ai",
    "name": "McKinsey",
    "ok": true,
-   "items": 18,
+   "items": 17,
    "secs": 0.3
   },
   {
