@@ -5,39 +5,21 @@
         "url": "https://rutgerbregman.substack.com/p/yes-you-should-panic-about-ai",
         "nombre": "Versión completa del autor (inglés)",
         "fuente": "Rutger Bregman"
+      },
+      "suscripcion": true,
+      "original": {
+        "url": "https://elpais.com/ideas/2026-11-29/si-debemos-sentir-panico-por-la-ia.html",
+        "fuente": "El País América"
       }
     }
   },
-  "fuentes_publicas": [
-    "gob.pe",
-    "elperuano.pe",
-    "andina.pe",
-    "europa.eu",
-    "nist.gov",
-    "unesco.org",
-    "arxiv.org",
-    "cepal.org",
-    "enfoquederecho.com",
-    "lacamara.pe",
-    "infobae.com",
-    "xataka.com",
-    "genbeta.com",
-    "techcrunch.com",
-    "openai.com",
-    "blog.google",
-    "deepmind.google",
-    "anthropic.com",
-    "blogs.microsoft.com",
-    "developer.nvidia.com",
-    "nvidianews.nvidia.com",
-    "ai.meta.com",
-    "mistral.ai",
-    "huggingface.co",
-    "artificialanalysis.ai",
-    "imda.gov.sg",
-    "iadb.org",
-    "oecd.org",
-    "hai.stanford.edu",
-    "dplnews.com"
+  "pueden_requerir_suscripcion": [
+    "elpais.com",
+    "gestion.pe",
+    "elcomercio.pe",
+    "ft.com",
+    "economist.com",
+    "technologyreview.com",
+    "hbr.org"
   ]
 }
