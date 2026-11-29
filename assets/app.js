@@ -344,7 +344,7 @@
     if (state.latest.updated) {
       const s = state.status;
       $('#editionMeta').textContent = `Actualizado ${fmtTime(state.latest.updated)} · ${state.latest.count} notas${s ? ` de ${s.sources_ok} fuentes activas` : ''}`;
-      if (s) $('#footerStatus').textContent = `Última actualización: ${fmtDate(s.updated)} ${fmtTime(s.updated)}. Fuentes respondiendo: ${s.sources_ok} de ${s.sources_total}. Se actualiza a las 6, 9, 12, 15, 18 y 21 h (hora de Lima).`;
+      if (s) $('#footerStatus').textContent = `Última actualización: ${fmtDate(s.updated)}, ${fmtTime(s.updated)} · Fuentes respondiendo: ${s.sources_ok} de ${s.sources_total}. Se actualiza a las 6, 9, 12, 15, 18 y 21 h (hora de Lima).`;
     } else {
       $('#editionMeta').textContent = 'Primera edición en preparación';
     }

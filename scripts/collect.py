@@ -359,13 +359,16 @@ def main():
 
     # Semana: las mejores de los últimos 7 días, una por tema principal cuando se pueda
     week_items = [i for i in items if i["d"] and NOW - i["d"] <= timedelta(days=7)]
+    core = [i for i in week_items if set(i["axes"]) & {"regulacion", "gobierno", "empresas"}]
+    week_items = core if len(core) >= 3 else week_items
     week_items.sort(key=lambda x: x["score"], reverse=True)
     picked, used_axes = [], set()
     for it in week_items:
-        if it["axes"][0] in used_axes and len(week_items) > 6:
+        main_axis = next((a for a in it["axes"] if a != "latam"), it["axes"][0])
+        if main_axis in used_axes and len(week_items) > 6:
             continue
         picked.append(it)
-        used_axes.add(it["axes"][0])
+        used_axes.add(main_axis)
         if len(picked) == 3:
             break
     save(os.path.join(DATA, "week.json"), {
