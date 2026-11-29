@@ -1,7 +1,7 @@
 """Inteligencia del observatorio: temas, entidades, tendencias, punto ciego,
-canal RSS propio, alertas gratuitas y salud de las fuentes.
+canal RSS propio y salud de las fuentes.
 
-Se ejecuta después de collect.py y solo usa los datos ya publicados.
+Se ejecuta después de collect.py y prepara los datos para su publicación.
 """
 import json
 import os
@@ -10,10 +10,8 @@ from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
 
-import requests
-
 sys.path.insert(0, os.path.dirname(__file__))
-from collect import DATA, ROOT, UA, classify, has, load, norm, save, score  # noqa: E402
+from collect import DATA, ROOT, classify, has, load, norm, save, score  # noqa: E402
 
 NOW = datetime.now(timezone.utc)
 LIMA = timezone(timedelta(hours=-5))
@@ -158,30 +156,6 @@ def main():
            + "".join(rows) + "</channel></rss>\n")
     with open(os.path.join(ROOT, "feed.xml"), "w", encoding="utf-8") as fh:
         fh.write(rss)
-
-    # ---- alertas gratuitas (ntfy) ----
-    cfg = load(os.path.join(ROOT, "config", "alertas.json"), {})
-    sent_path = os.path.join(DATA, "alertas_enviadas.json")
-    sent = load(sent_path, None)
-    candidates = [i for i in latest["items"] if i.get("d") and NOW - datetime.fromisoformat(i["d"]) < timedelta(hours=36)
-                  and ((i.get("type") == "norma" and i.get("region") == "PE") or i.get("score", 0) >= cfg.get("umbral", 9.5))]
-    if sent is None:  # primera vez: no inundar, solo registrar
-        sent = {"ids": [i["id"] for i in candidates]}
-    else:
-        n = 0
-        for i in sorted(candidates, key=lambda x: x.get("score", 0), reverse=True):
-            if i["id"] in sent["ids"] or n >= cfg.get("max_por_corrida", 3) or not cfg.get("ntfy_topic"):
-                continue
-            title = ("Norma peruana" if i.get("type") == "norma" else "Clave del día") + f" · {i['f']}"
-            try:
-                requests.post(f"https://ntfy.sh/{cfg['ntfy_topic']}", data=i["t"].encode("utf-8"), timeout=10,
-                              headers={**UA, "Title": title.encode("utf-8"), "Click": i["u"], "Tags": "robot"})
-                sent["ids"].append(i["id"])
-                n += 1
-            except Exception:  # noqa: BLE001
-                pass
-    sent["ids"] = sent["ids"][-500:]
-    save(sent_path, sent)
 
     # ---- salud de las fuentes ----
     status = load(os.path.join(DATA, "status.json"), {"sources": []})
