@@ -844,7 +844,7 @@
       </div>
       <h2 class="block-title">Las fuentes</h2>
       <div class="table-wrap"><table class="table"><thead><tr><th>Fuente</th><th>Tipo</th><th>Región</th><th>Canal</th><th>Estado</th></tr></thead><tbody>
-        ${(srcCfg.sources || []).map((s) => { const o = okMap[s.id]; return `<tr><td>${esc(s.name)}</td><td>${esc(trustOf(s))}</td><td>${esc(REGIONS[s.region] || s.region)}</td><td>${s.kind === 'rss' ? 'Directo' : s.kind === 'gn' ? 'Búsqueda' : 'Oficial'}</td><td>${o ? (o.ok ? '<span class="ok">Responde</span>' : '<span class="ko">Sin respuesta</span>') : '—'}</td></tr>`; }).join('')}
+        ${(srcCfg.sources || []).map((s) => { const o = okMap[s.id]; return `<tr><td>${s.homepage ? `<a href="${esc(s.homepage)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)}</td><td>${esc(trustOf(s))}</td><td>${esc(REGIONS[s.region] || s.region)}</td><td>${s.kind === 'rss' ? 'Directo' : s.kind === 'gn' ? 'Búsqueda' : 'Oficial'}</td><td>${o ? (o.ok ? '<span class="ok">Responde</span>' : '<span class="ko">Sin respuesta</span>') : '—'}</td></tr>`; }).join('')}
       </tbody></table></div>`;
   }
 
@@ -870,8 +870,46 @@
   }
 
   // ---------- enrutador ----------
+
+  const dashboard = window.ObservatorioDashboard;
+  const dashboardRoutes = new Set(['hoy', 'briefing', 'boletin', 'herramientas', 'comparador', 'mercado', 'asistente', 'preferencias', 'automatizacion', 'beneficios', 'caene']);
+  const dashboardHelpers = {
+    esc, fold, fmtDay, fmtTime, dayKey, storyLink, eventKey, guide, allItems, isMine, isEnglish, today: todayYMD,
+    exportPrefs() {
+      const payload = { version: 1, prefs, ideas: saved, read: [...read] };
+      download('observatorio-ia-preferencias.json', JSON.stringify(payload, null, 2), 'application/json');
+    },
+    importPrefs(data) {
+      if (data?.version !== 1 || !data.prefs || !data.ideas || !Array.isArray(data.read)) throw new Error('Formato no válido');
+      const strings = value => Array.isArray(value) ? value.filter(s => typeof s === 'string' && s.length <= 250).slice(0, 800) : [];
+      const p = data.prefs;
+      for (const key of ['follow', 'mute', 'muteWords']) prefs[key] = strings(p[key]);
+      if (['detalle', 'compacta'].includes(p.view)) prefs.view = p.view;
+      if (['', 'PE', 'LATAM', 'INT'].includes(p.hoyRegion)) prefs.hoyRegion = p.hoyRegion;
+      const valid = Object.entries(data.ideas).filter(([id, item]) =>
+        /^[a-f0-9]{12}$/.test(id) && item?.id === id && typeof item.t === 'string' && typeof item.f === 'string' &&
+        typeof item.u === 'string' && /^https?:\/\//i.test(item.u) &&
+        ['axes', 'areas', 'also', 'temas', 'ent'].every(key => item[key] == null || Array.isArray(item[key])));
+      for (const [id, item] of valid) saved[id] = item;
+      read = new Set([...read, ...strings(data.read)].slice(-800));
+      savePrefs();
+      store.set('ideas', saved);
+      store.set('read', [...read]);
+      updateIdeasBadge();
+    }
+  };
+  function viewDashboard(route) {
+    return dashboard.render(route, {
+      ...dashboardHelpers,
+      state,
+      items: visible(state.latest.items),
+      defs: lazy.temas || {},
+      deadlines: lazy.intel?.fechas || []
+    });
+  }
+
   const ROUTES = {
-    hoy: viewHoy, noticias: viewNoticias, regulacion: viewRegulacion, tendencias: viewTendencias, semana: viewSemana,
+    hoy: viewHoy, edicion: viewHoy, noticias: viewNoticias, regulacion: viewRegulacion, tendencias: viewTendencias, semana: viewSemana,
     archivo: viewArchivo, ideas: viewIdeas, temas: viewTemas, tema: viewTema, area: viewArea, estudios: viewEstudios,
     glosario: viewGlosario, informe: viewInforme, metodo: viewMetodo, mas: viewMas
   };
@@ -895,14 +933,15 @@
     const hash = location.hash;
     const path = location.hash.replace(/^#\//, '').split('?')[0] || 'hoy';
     const [route, arg] = path.split('/');
-    const fn = ROUTES[route] || viewHoy;
+    const fn = dashboard && dashboardRoutes.has(route) ? () => viewDashboard(route) : ROUTES[route] || viewHoy;
     stopListening();
     const nav = NAV_OF[route] || route;
     document.querySelectorAll('[data-route]').forEach((a) => a.setAttribute('aria-current', a.dataset.route === nav || a.dataset.route === route ? 'page' : 'false'));
+    document.querySelectorAll('[data-dash-route]').forEach(a => a.setAttribute('aria-current', a.dataset.dashRoute === route || (route === 'edicion' && a.dataset.dashRoute === 'hoy') ? 'page' : 'false'));
     const html = await fn(arg ? decodeURIComponent(arg) : undefined);
     if (location.hash !== hash) return;
     main.innerHTML = html;
-    document.title = (TITLES[route] ? TITLES[route] + ' · ' : '') + 'Observatorio de IA · Roberth Matos Escobar';
+    document.title = (TITLES[route] ? TITLES[route] + ' · ' : '') + 'Observatorio de IA 2.0 · Executive Intelligence';
     updateIdeasBadge();
     await openLinkedContent(parseQuery(), hash);
   }
@@ -1091,6 +1130,10 @@
     await render();
     window.addEventListener('hashchange', () => { closeFicha(); render(); window.scrollTo({ top: 0 }); });
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+  if (dashboard && $('#intel-nav')) {
+    dashboard.mount($('#intel-nav'));
+    dashboard.bind(main, dashboardHelpers);
   }
   boot();
 })();
