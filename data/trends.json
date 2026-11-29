@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:05:33.381385+00:00",
+ "updated": "2026-11-29T20:19:51.224674+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-05",
@@ -17,9 +17,9 @@
   0,
   0,
   0,
-  9,
-  187,
-  394
+  7,
+  183,
+  374
  ],
  "ejes": {
   "regulacion": [
@@ -29,8 +29,8 @@
    0,
    0,
    0,
-   32,
-   73
+   31,
+   68
   ],
   "gobierno": [
    0,
@@ -40,7 +40,7 @@
    0,
    2,
    30,
-   57
+   51
   ],
   "empresas": [
    0,
@@ -48,9 +48,9 @@
    0,
    0,
    0,
-   4,
-   58,
-   169
+   2,
+   54,
+   157
   ],
   "herramientas": [
    0,
@@ -58,9 +58,9 @@
    0,
    0,
    0,
-   6,
+   5,
    68,
-   157
+   151
   ],
   "latam": [
    0,
@@ -70,14 +70,14 @@
    0,
    1,
    89,
-   164
+   163
   ]
  },
  "temas_suben": [
   {
    "id": "mercados",
    "nombre": "Mercados e inversión",
-   "actual": 40,
+   "actual": 35,
    "anterior": 11,
    "serie": [
     0,
@@ -87,13 +87,13 @@
     0,
     1,
     11,
-    40
+    35
    ]
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "actual": 38,
+   "actual": 35,
    "anterior": 12,
    "serie": [
     0,
@@ -101,15 +101,15 @@
     0,
     0,
     0,
-    1,
+    0,
     12,
-    38
+    35
    ]
   },
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "actual": 27,
+   "actual": 26,
    "anterior": 10,
    "serie": [
     0,
@@ -117,15 +117,15 @@
     0,
     0,
     0,
-    1,
+    0,
     10,
-    27
+    26
    ]
   },
   {
    "id": "regulacion-ia",
    "nombre": "Leyes y regulación de IA",
-   "actual": 24,
+   "actual": 22,
    "anterior": 13,
    "serie": [
     0,
@@ -135,23 +135,7 @@
     0,
     0,
     13,
-    24
-   ]
-  },
-  {
-   "id": "banca",
-   "nombre": "Banca, finanzas y seguros",
-   "actual": 13,
-   "anterior": 5,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    5,
-    13
+    22
    ]
   },
   {
@@ -187,59 +171,9 @@
    ]
   },
   {
-   "id": "educacion",
-   "nombre": "Educación",
-   "actual": 11,
-   "anterior": 4,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    4,
-    11
-   ]
-  }
- ],
- "entidades_suben": [
-  {
-   "id": "nvidia",
-   "nombre": "Nvidia",
-   "actual": 33,
-   "anterior": 3,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    33
-   ]
-  },
-  {
-   "id": "anthropic",
-   "nombre": "Anthropic",
-   "actual": 24,
-   "anterior": 8,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    8,
-    24
-   ]
-  },
-  {
-   "id": "china",
-   "nombre": "China",
-   "actual": 20,
+   "id": "banca",
+   "nombre": "Banca, finanzas y seguros",
+   "actual": 12,
    "anterior": 5,
    "serie": [
     0,
@@ -249,13 +183,79 @@
     0,
     0,
     5,
-    20
+    12
+   ]
+  },
+  {
+   "id": "educacion",
+   "nombre": "Educación",
+   "actual": 10,
+   "anterior": 4,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4,
+    10
+   ]
+  }
+ ],
+ "entidades_suben": [
+  {
+   "id": "nvidia",
+   "nombre": "Nvidia",
+   "actual": 31,
+   "anterior": 3,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    31
+   ]
+  },
+  {
+   "id": "anthropic",
+   "nombre": "Anthropic",
+   "actual": 23,
+   "anterior": 8,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    23
+   ]
+  },
+  {
+   "id": "china",
+   "nombre": "China",
+   "actual": 19,
+   "anterior": 5,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    19
    ]
   },
   {
    "id": "google",
    "nombre": "Google",
-   "actual": 19,
+   "actual": 18,
    "anterior": 12,
    "serie": [
     0,
@@ -265,7 +265,7 @@
     0,
     0,
     12,
-    19
+    18
    ]
   },
   {
@@ -335,69 +335,69 @@
  ],
  "punto_ciego": [
   {
-   "id": "energia",
-   "nombre": "Energía y agua",
-   "mundo": 4,
-   "peru": 0
-  },
-  {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "mundo": 32,
+   "mundo": 30,
    "peru": 4
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "mundo": 36,
+   "mundo": 32,
    "peru": 7
   },
   {
    "id": "regulacion-ia",
    "nombre": "Leyes y regulación de IA",
-   "mundo": 17,
+   "mundo": 15,
    "peru": 6
-  },
-  {
-   "id": "banca",
-   "nombre": "Banca, finanzas y seguros",
-   "mundo": 11,
-   "peru": 4
   },
   {
    "id": "salud",
    "nombre": "Salud",
    "mundo": 5,
    "peru": 2
+  },
+  {
+   "id": "banca",
+   "nombre": "Banca, finanzas y seguros",
+   "mundo": 9,
+   "peru": 4
+  },
+  {
+   "id": "mineria",
+   "nombre": "Minería e industria",
+   "mundo": 7,
+   "peru": 4
   }
  ],
  "conteo_temas": {
-  "agentes": 38,
-  "regulacion-ia": 37,
-  "empleo": 22,
-  "banca": 19,
-  "chips": 51,
+  "agentes": 36,
+  "regulacion-ia": 35,
+  "empleo": 20,
+  "banca": 17,
+  "chips": 47,
   "ciberseguridad": 27,
-  "mercados": 52,
+  "mercados": 47,
   "salud": 8,
-  "educacion": 16,
+  "educacion": 15,
   "datos-personales": 4,
   "derechos-autor": 0,
   "sector-publico": 5,
-  "energia": 6,
+  "energia": 5,
   "mineria": 12
  },
  "conteo_entidades": {
   "openai": 45,
-  "anthropic": 32,
-  "google": 31,
+  "anthropic": 31,
+  "google": 30,
   "microsoft": 6,
-  "nvidia": 36,
+  "nvidia": 34,
   "meta": 11,
   "amazon": 7,
   "apple": 3,
   "ue": 7,
-  "china": 25,
+  "china": 24,
   "pcm": 1,
   "indecopi": 0,
   "sunat": 1,
