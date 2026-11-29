@@ -6,6 +6,9 @@ on:
     - cron: "7 11,14,17,20,23 * * *"
     - cron: "7 2 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["config/**", "scripts/**", ".github/workflows/**"]
 
 permissions:
   contents: write
