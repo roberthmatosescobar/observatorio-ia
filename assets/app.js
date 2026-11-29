@@ -874,6 +874,7 @@
   // ---------- enrutador ----------
 
   const dashboard = window.ObservatorioDashboard;
+  const etapa = window.ObservatorioEtapa;
   const dashboardRoutes = new Set(['hoy', 'briefing', 'boletin', 'herramientas', 'comparador', 'mercado', 'asistente', 'preferencias', 'automatizacion', 'beneficios', 'caene']);
   const dashboardHelpers = {
     esc, fold, fmtDay, fmtTime, dayKey, storyLink, eventKey, guide, allItems, isMine, isEnglish, today: todayYMD,
@@ -906,20 +907,30 @@
     }
   };
   function viewDashboard(route) {
-    return dashboard.render(route, {
+    const context = {
       ...dashboardHelpers,
       state,
       items: visible(state.latest.items),
       defs: lazy.temas || {},
       trends: lazy.trends,
       editorial: lazy.editorial,
-      deadlines: lazy.intel?.fechas || []
-    });
+      deadlines: lazy.intel?.fechas || [],
+      stage: lazy.etapa || {},
+      query: parseQuery(),
+      isNew,
+      hasPreviousVisit: Boolean(lastVisit)
+    };
+    if (etapa && route === 'hoy') return etapa.home(context, dashboard.overview(context, true));
+    if (etapa && route === 'herramientas') {
+      if (context.query.vista !== 'directorio') return etapa.releases(context);
+      return etapa.tabs('#/herramientas',[['lanzamientos','Lanzamientos'],['actualizaciones','Actualizaciones'],['directorio','Directorio']],'directorio') + dashboard.render(route, context);
+    }
+    return etapa && Object.hasOwn(etapa.routes, route) ? etapa.routes[route](context) : dashboard.render(route, context);
   }
 
   const ROUTES = {
     hoy: viewHoy, edicion: viewHoy, noticias: viewNoticias, regulacion: viewRegulacion, tendencias: viewTendencias, semana: viewSemana,
-    archivo: viewArchivo, ideas: viewIdeas, temas: viewTemas, tema: viewTema, area: viewArea, estudios: viewEstudios,
+    archivo: viewArchivo, ideas: viewIdeas, 'ideas-original': viewIdeas, temas: viewTemas, tema: viewTema, area: viewArea, estudios: viewEstudios,
     glosario: viewGlosario, informe: viewInforme, metodo: viewMetodo, mas: viewMas
   };
   const TITLES = { hoy: '', noticias: 'Noticias', regulacion: 'Regulación', tendencias: 'Tendencias', semana: 'La semana', archivo: 'Archivo', ideas: 'Mis ideas', temas: 'Temas', tema: 'Tema', area: 'Tu área', estudios: 'Estudios', glosario: 'Glosario', informe: 'Informe mensual', metodo: 'Cómo funciona', mas: 'Más' };
@@ -942,11 +953,15 @@
     const hash = location.hash;
     const path = location.hash.replace(/^#\//, '').split('?')[0] || 'hoy';
     const [route, arg] = path.split('/');
-    const fn = dashboard && dashboardRoutes.has(route) ? () => viewDashboard(route) : ROUTES[route] || viewHoy;
+    const isDashboard = dashboard && (dashboardRoutes.has(route) || (etapa && Object.hasOwn(etapa.routes,route)));
+    const fn = isDashboard ? () => viewDashboard(route) : ROUTES[route] || viewHoy;
     stopListening();
     const nav = NAV_OF[route] || route;
     document.querySelectorAll('[data-route]').forEach((a) => a.setAttribute('aria-current', a.dataset.route === nav || a.dataset.route === route ? 'page' : 'false'));
     document.querySelectorAll('[data-dash-route]').forEach(a => a.setAttribute('aria-current', a.dataset.dashRoute === route || (route === 'edicion' && a.dataset.dashRoute === 'hoy') ? 'page' : 'false'));
+    const mobileRoute = ['noticias-clave','noticias','briefing','radar'].includes(route) ? 'noticias-clave' :
+      ['hoy','herramientas','ia-aplicada'].includes(route) ? route : 'mas';
+    document.querySelectorAll('[data-stage-nav]').forEach(a => a.setAttribute('aria-current',a.dataset.stageNav===mobileRoute?'page':'false'));
     const html = await fn(arg ? decodeURIComponent(arg) : undefined);
     if (location.hash !== hash) return;
     main.innerHTML = html;
@@ -1007,6 +1022,9 @@
     if (fa) {
       const it = byId(fa.closest('[data-id]').dataset.id);
       if (fa.dataset.fichaAct === 'idea') {
+        if (etapa && !saved[it.id]) {
+          try { etapa.openSave('noticia',it.t,it.u); } catch (e) { /* almacenamiento deshabilitado */ }
+        }
         if (saved[it.id]) delete saved[it.id]; else saved[it.id] = { ...it, _savedAt: Date.now() };
         store.set('ideas', saved); updateIdeasBadge(); fa.innerHTML = `${ICON.idea} ${saved[it.id] ? 'En Mis ideas' : 'Guardar idea'}`;
         toast(saved[it.id] ? 'Guardada en Mis ideas' : 'Quitada de tus ideas');
@@ -1128,6 +1146,7 @@
       state.latest = { items: [], updated: null };
     }
     await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], paises: [], indicadores: [] }), need('trends', 'data/trends.json', null), need('temas', 'config/temas.json', { temas: [], entidades: [] }), need('editorial', 'data/briefing-editorial.json', {})]);
+    await need('etapa','data/observatorio.json',{});
     $('#editionDate').textContent = cap(new Date().toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: TZ }));
     if (state.latest.updated) {
       const s = state.status;
@@ -1143,6 +1162,7 @@
   if (dashboard && $('#intel-nav')) {
     dashboard.mount($('#intel-nav'));
     dashboard.bind(main, dashboardHelpers);
+    etapa?.bind(main);
   }
   boot();
 })();
