@@ -34,7 +34,7 @@
   let lastVisit = null;
   try {
     lastVisit = sessionStorage.getItem('obs:prevVisit');
-    if (!lastVisit) {
+    if (lastVisit === null) {
       lastVisit = localStorage.getItem('obs:lastVisit');
       sessionStorage.setItem('obs:prevVisit', lastVisit || '');
     }
@@ -922,7 +922,7 @@
       isNew,
       hasPreviousVisit: Boolean(lastVisit)
     };
-    if (etapa && route === 'hoy') return etapa.home(context, dashboard.overview(context, true));
+    if (etapa && route === 'hoy') return etapa.home(context, dashboard.editionCoverage(context),dashboard.icon);
     if (etapa && route === 'herramientas') {
       if (context.query.vista !== 'directorio') return etapa.releases(context);
       return etapa.tabs('#/herramientas',[['lanzamientos','Lanzamientos'],['actualizaciones','Actualizaciones'],['directorio','Directorio']],'directorio') + dashboard.render(route, context);
@@ -1120,7 +1120,7 @@
     }
     if (e.key === 'Escape' && !$('#ficha').hidden) { closeFicha(); return; }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearch(); }
-    else if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); }
+    else if (e.key === '/' && !document.activeElement.matches('input, textarea, select, [contenteditable]')) { e.preventDefault(); openSearch(); }
     else if (e.key === 'Escape' && !search.hidden) closeSearch();
   });
   document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && !$('#present').hidden) closePresent(); });
@@ -1153,7 +1153,10 @@
     if (state.latest.updated) {
       const s = state.status;
       $('#editionMeta').textContent = `${edition()} · Actualizado a las ${fmtTime(state.latest.updated)} · ${state.latest.count} notas${s ? ` de ${s.sources_ok} fuentes` : ''}`;
-      if (s) $('#footerStatus').textContent = `Última actualización: ${fmtDate(s.updated)}, ${fmtTime(s.updated)} · Fuentes respondiendo: ${s.sources_ok} de ${s.sources_total}. Se actualiza a las 6, 9, 12, 15, 18 y 21 h (hora de Lima).`;
+      if (s) {
+        const updated = Number.isFinite(Date.parse(s.updated)) ? s.updated : state.latest.updated;
+        $('#footerStatus').textContent = `Última actualización: ${fmtDate(updated)}, ${fmtTime(updated)} · Fuentes respondiendo: ${s.sources_ok} de ${s.sources_total}. Se actualiza a las 6, 9, 12, 15, 18 y 21 h (hora de Lima).`;
+      }
     } else {
       $('#editionMeta').textContent = 'Primera edición en preparación';
     }

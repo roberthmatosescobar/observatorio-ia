@@ -142,15 +142,20 @@
       <a class="card__link" href="#/tendencias">Explorar tendencias →</a></section>`;
   }
 
-  function overview(d, coverageOnly=false) {
-    const {items, state, defs, deadlines, esc} = d;
+  function editionCoverage(d) {
     const coverage = Object.fromEntries(Object.keys(captions).map(key=>[key,0]));
-    for (const item of state.latest.items || []) {
+    for (const item of d.state.latest.items || []) {
       const category = item.axes?.[0];
       if (category in coverage) coverage[category] += 1;
     }
     const total = Object.values(coverage).reduce((a,b)=>a+b,0);
     const counts = Object.entries(coverage).sort((a,b)=>b[1]-a[1]);
+    return {total, distribution:coveragePanel(counts,total), activity:activityPanel(d)};
+  }
+
+  function overview(d) {
+    const {items, state, defs, deadlines, esc} = d;
+    const {total,distribution,activity}=editionCoverage(d);
     const status = state.status || {};
     const pending = deadlines.filter(item=>item.jur==='Perú'&&item.fecha>=d.today()).sort((a,b)=>a.fecha.localeCompare(b.fecha))[0];
     const editionDay = state.latest.updated ? d.dayKey(state.latest.updated) : d.today();
@@ -162,7 +167,6 @@
       ['Entidades',defs.entidades?.length??'—','case','amber']
     ];
     const stamp = state.latest.updated ? `${esc(d.fmtDay(editionDay))} · ${esc(d.fmtTime(state.latest.updated))}` : 'Primera edición en preparación';
-    if (coverageOnly) return `<div class="dash-grid"><section class="dash-card dash-coverage-panel"><h2>Distribución de cobertura</h2><p class="dash-sub">${whole(total)} notas clasificadas por eje principal.</p>${coveragePanel(counts,total)}</section>${activityPanel(d)}</div>`;
     return heading('Panorama ejecutivo','',stamp)+
       `<div class="dash-quick" aria-label="Accesos rápidos"><a class="btn dash-primary" href="#/briefing">Leer briefing</a><a class="btn btn--ghost" href="#/regulacion?tab=fechas">Ver plazos en Perú</a><a class="btn btn--ghost" href="#/ideas">Mis ideas</a></div>`+
       `<section class="dash-kpis" aria-label="Indicadores de la última edición">${kpis.map(([label,val,glyph,color])=>`<div class="dash-kpi" style="--kpi-color:var(--intel-${color})"><span class="dash-kpi__icon">${icon(glyph)}</span><span>${label}</span><b>${val}</b></div>`).join('')}</section>
@@ -176,8 +180,8 @@
       </div>
       <div class="dash-column">
         <section class="dash-card dash-coverage-panel"><h2>${icon('chart')} Distribución de cobertura</h2><p class="dash-sub">${whole(total)} notas clasificadas por eje principal.</p>
-          ${coveragePanel(counts,total)}</section>
-        ${activityPanel(d)}
+          ${distribution}</section>
+        ${activity}
       </div>
       </div>`;
   }
@@ -307,5 +311,5 @@
     });
   }
 
-  window.ObservatorioDashboard = {mount,render,bind,readingBody,overview};
+  window.ObservatorioDashboard = {mount,render,bind,readingBody,editionCoverage,icon};
 })();
