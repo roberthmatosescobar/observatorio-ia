@@ -21,7 +21,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.29,
+   "score": 5.28,
    "temas": [],
    "ent": [
     "openai",
@@ -67,7 +67,7 @@
    "src": "elcomercio-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.89,
+   "score": 5.88,
    "temas": [],
    "ent": []
   },
@@ -190,7 +190,7 @@
    "id": "32f46faa674d",
    "src": "ft-ai",
    "tier": 2,
-   "score": 5.36,
+   "score": 5.35,
    "temas": [
     "regulacion-ia"
    ],
@@ -280,7 +280,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 6.74,
+   "score": 6.73,
    "temas": [
     "mercados"
    ],
@@ -303,7 +303,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.04,
+   "score": 5.03,
    "temas": [],
    "ent": []
   },
@@ -521,7 +521,7 @@
    "id": "2896a24411bb",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 5.32,
+   "score": 5.31,
    "temas": [
     "mercados",
     "educacion"
@@ -715,7 +715,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.47,
+   "score": 4.46,
    "temas": [
     "mercados"
    ],
@@ -871,7 +871,7 @@
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 4.87,
+   "score": 4.86,
    "temas": [
     "ciberseguridad"
    ],
@@ -938,7 +938,7 @@
    "id": "97f4aa4edd39",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 4.79,
+   "score": 4.78,
    "temas": [],
    "ent": []
   },
@@ -1160,7 +1160,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.52,
+   "score": 5.51,
    "temas": [],
    "ent": [
     "openai",
@@ -1249,7 +1249,7 @@
    "id": "fd3f1c1058a8",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 5.46,
+   "score": 5.45,
    "temas": [],
    "ent": [
     "google"
@@ -1435,7 +1435,7 @@
    "id": "5e26d88d40d3",
    "src": "ft-ai",
    "tier": 2,
-   "score": 2.69,
+   "score": 2.68,
    "temas": [],
    "ent": []
   },
@@ -1536,7 +1536,7 @@
    "id": "9b56021da30d",
    "src": "reuters-ai",
    "tier": 2,
-   "score": 3.65,
+   "score": 3.64,
    "temas": [],
    "ent": []
   },
@@ -1621,7 +1621,7 @@
    "id": "665f015ebba2",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "score": 3.24,
+   "score": 3.23,
    "temas": [],
    "ent": []
   },
@@ -1645,7 +1645,7 @@
    "id": "8abc3d4dc841",
    "src": "elperuano-ia",
    "tier": 3,
-   "score": 8.04,
+   "score": 8.03,
    "temas": [
     "empleo"
    ],
@@ -1861,7 +1861,7 @@
    "id": "5e4dbe9b81f5",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 5.41,
+   "score": 5.4,
    "temas": [
     "educacion"
    ],
@@ -1999,7 +1999,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.57,
+   "score": 1.56,
    "temas": [],
    "ent": []
   },
@@ -2316,7 +2316,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.35,
+   "score": 1.34,
    "temas": [],
    "ent": [
     "china"
@@ -2504,7 +2504,7 @@
    "id": "e60670724aff",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 3.64,
+   "score": 3.63,
    "temas": [],
    "ent": []
   },

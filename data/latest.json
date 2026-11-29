@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T12:34:32.733420-05:00",
- "count": 305,
+ "updated": "2026-11-29T12:38:21.075040-05:00",
+ "count": 303,
  "items": [
   {
    "t": "¿Está realmente preparada la legislación penal peruana para combatir la estafa mediante inteligencia artificial? Análisis de la Ley N.º 32314",
@@ -82,7 +82,7 @@
    "src": "elperuano-ia",
    "tier": 3,
    "trust": "Oficial",
-   "score": 8.04,
+   "score": 8.03,
    "also": [],
    "temas": [
     "empleo"
@@ -276,12 +276,12 @@
    "src": "peru-empresas-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 6.67,
-   "also": [],
+   "score": 6.66,
    "temas": [
     "empleo"
    ],
-   "ent": []
+   "ent": [],
+   "also": []
   },
   {
    "t": "Pagos y compras con agentes de IA podrían acelerarse en Perú desde el 2028",
@@ -435,33 +435,6 @@
    "ent": []
   },
   {
-   "t": "El amor en tiempos de inteligencia artificial: ¿estamos dejando que las máquinas ‘amen’ por nosotros?",
-   "u": "https://elcomercio.pe/eldominical/actualidad/el-amor-en-tiempos-de-inteligencia-artificial-estamos-dejando-que-las-maquinas-amen-por-nosotros-noticia/",
-   "d": "2026-11-29T13:28:26+00:00",
-   "s": "La inteligencia artificial ya escribe mensajes románticos, ofrece compañía y hasta permite conversar con quienes han muerto. Una mirada sobre el valor de la comunicación afectiva.",
-   "f": "El Comercio Tecnología",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "a7f63c9049c5",
-   "src": "elcomercio-tec",
-   "tier": 2,
-   "trust": "Prensa general",
-   "score": 6.29,
-   "also": [
-    {
-     "f": "El Comercio Perú",
-     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOelZZTl9EOWc3Sng0TGhuMDF3bVBoTTBmS1ViTGI2YllLNFM4NlNsUDJocS1JUnhsUXNKSVpwQXp3VFQyOVJIemVHZlhZOW9QTjJZaDhNRml1dGdwNTZxOHVabmdUcWdpTlFSSzhCR2NnYi1rYzhKYjhaSkxHMlJqcG1YVFVzZFdLYnNMVnhITFFqUWNvdGFQUlpjeDd6aF9NbkJXTkx6V0c3LVVnOXFVZUhQRTJ5ZEZPSmU4WlRXVFJQZW5QYmZlLWQtR19wX3RHa2JZeV9xR3hhU2xRNEtseDZCbjTSAfgBQVVfeXFMT25jQ2ZtY1prdzFsSklTT0g3TF9uYU11QUlUem01Y3RQenNHUEpPS3N3c3ZQTjM2NTh3R3J4ZWFVclU0UXNSMDdxT3FjNlJyV2JheDNVbENFMGo3MG1ZNDhVcUdsTmFRaUJjeXFjMVlmYl9BblJxMzRLdEZHeWRmeEx6dms1a3VxWG9KSlhkMlh3UkZUR1RYbWRLN0REWFpBU1lleWZISXl6TWVjR2xFT2J0UmlZWGxrN19STVg1RGI0dzFwdlhsMzZJZE9jOEZWYWJ0SVN0UG9oS2g1U2xUTS1wNmNQbE53bDNIRmpwUE14VDg4cmt3VEU?oc=5"
-    }
-   ],
-   "temas": [],
-   "ent": []
-  },
-  {
    "t": "Brooke Weddle, socia senior de McKinsey & Company: “El 20% de las organizaciones está capturando valor empresarial de la IA”",
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa0dVZ0JuSVktZE5SbXJjWlBGYU52NTF3c2NOenZNbzJRbkJIY0ozaTlhcUJyX0x0MzRwV21NSkJZYTEzOERfYlFlOHN5Qnh4VWRZMnduWjJjU2o0UnRWa0NLY2dvNzA2aWxkcnh0VHRwc3RXV3ZIZm9EVEV1SFg1c1NFZ09jVzlNSG50TFJPUDNiWU1pS2RueTY3QVctT2tEeXRiT01KZDE2WWg3TnBWRUdHYnVjWW0wSWZ3X3hXX1pmakpZdE9ab29kWDlYajVmSF9NaW5nRElnRlVUek13M0EtOHF1MGs2RTBZejJR0gGCAkFVX3lxTE90QkNXTDR3U0UtTnBKR0NEQThWeG56UFJraDhkeG91dE93R1RVLV84TkZpYjE4Tk8yLXE1end3bUZYUkExSzQzUElfN2ZjUnh5c1BYalpuYTNQY3phNTB3RVVWcVROa1ZJVnJiS29DVXJ3QVlSazFyR1QtNHpsTVJxZldEZXFEbG4zZmR0V0Nhd1dBN3pmWFloWnBUUmJhdWlWRDB0bkpLY0VsRUYxeXdIeFpzOXRuTXByRG55RmdBNzNFLTF5SnE1NS0xZW5IWHd1V3ozdG9Yc096YUJTYXJOYi1zd3pmZG1DRnd4RERZaFBIcld4dGtnVm05ZTVCbGlUdw?oc=5",
    "d": "2026-11-26T20:25:08+00:00",
@@ -482,6 +455,33 @@
    "trust": "Prensa general",
    "score": 6.28,
    "also": [],
+   "temas": [],
+   "ent": []
+  },
+  {
+   "t": "El amor en tiempos de inteligencia artificial: ¿estamos dejando que las máquinas ‘amen’ por nosotros?",
+   "u": "https://elcomercio.pe/eldominical/actualidad/el-amor-en-tiempos-de-inteligencia-artificial-estamos-dejando-que-las-maquinas-amen-por-nosotros-noticia/",
+   "d": "2026-11-29T13:28:26+00:00",
+   "s": "La inteligencia artificial ya escribe mensajes románticos, ofrece compañía y hasta permite conversar con quienes han muerto. Una mirada sobre el valor de la comunicación afectiva.",
+   "f": "El Comercio Tecnología",
+   "axes": [
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "id": "a7f63c9049c5",
+   "src": "elcomercio-tec",
+   "tier": 2,
+   "trust": "Prensa general",
+   "score": 6.28,
+   "also": [
+    {
+     "f": "El Comercio Perú",
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOelZZTl9EOWc3Sng0TGhuMDF3bVBoTTBmS1ViTGI2YllLNFM4NlNsUDJocS1JUnhsUXNKSVpwQXp3VFQyOVJIemVHZlhZOW9QTjJZaDhNRml1dGdwNTZxOHVabmdUcWdpTlFSSzhCR2NnYi1rYzhKYjhaSkxHMlJqcG1YVFVzZFdLYnNMVnhITFFqUWNvdGFQUlpjeDd6aF9NbkJXTkx6V0c3LVVnOXFVZUhQRTJ5ZEZPSmU4WlRXVFJQZW5QYmZlLWQtR19wX3RHa2JZeV9xR3hhU2xRNEtseDZCbjTSAfgBQVVfeXFMT25jQ2ZtY1prdzFsSklTT0g3TF9uYU11QUlUem01Y3RQenNHUEpPS3N3c3ZQTjM2NTh3R3J4ZWFVclU0UXNSMDdxT3FjNlJyV2JheDNVbENFMGo3MG1ZNDhVcUdsTmFRaUJjeXFjMVlmYl9BblJxMzRLdEZHeWRmeEx6dms1a3VxWG9KSlhkMlh3UkZUR1RYbWRLN0REWFpBU1lleWZISXl6TWVjR2xFT2J0UmlZWGxrN19STVg1RGI0dzFwdlhsMzZJZE9jOEZWYWJ0SVN0UG9oS2g1U2xUTS1wNmNQbE53bDNIRmpwUE14VDg4cmt3VEU?oc=5"
+    }
+   ],
    "temas": [],
    "ent": []
   },
@@ -638,7 +638,7 @@
    "src": "elcomercio-ia",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.45,
+   "score": 5.44,
    "also": [
     {
      "f": "Gestión",
@@ -693,7 +693,7 @@
    "src": "elcomercio-ia",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.41,
+   "score": 5.4,
    "also": [],
    "temas": [
     "educacion"
@@ -974,7 +974,7 @@
    "src": "elcomercio-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.27,
+   "score": 5.26,
    "also": [],
    "temas": [
     "ciberseguridad"
@@ -1083,41 +1083,9 @@
    "src": "elcomercio-ia",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.16,
+   "score": 5.15,
    "also": [],
    "temas": [],
-   "ent": []
-  },
-  {
-   "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdXN1cFdobHh1bFA5dzF4aEZLTDJUd2hpT1B2eExveFhUOHdoTFladnh5Q1E3QXVUM3JsdVFPamF2MFdpUzB4S0hyWFEzMWY0T1Qtc1FVRmI0eFRORHZVTjEtb0lNWGZ3MGZYeTZoc2FsckFYaDNUUVRGYWRUaFVKWnpHbm53TW1nb1BGUlA5QUZxLV80SkVMaVBWOWR3SE1uNjRLYlFDQVNaUjRWbVFtMkU0c2gyOHRRVGdxOG1RMzA?oc=5",
-   "d": "2026-11-25T21:56:00+00:00",
-   "s": "",
-   "f": "tvperu.gob.pe",
-   "axes": [
-    "empresas",
-    "herramientas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "44df24fa83ac",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 5.1,
-   "also": [
-    {
-     "f": "Mercado Negro",
-     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1FIcmFSazJBRkFCZlB5MmxzMEN2Tks4RU5GcnFoV1ZDZ2xWc2JiMGgyeFBVcllYU2Rhc3oxN25KX3RZNngxS2VUNlpBYkRfMThPWkJURzdtOVN0NmpnbHJCZVdBbmQ5VDE0TjlVUVRucWRORi1hYkRYZ0d3YjhJRUhqMk80QXZGeHc3NndYbnF4OTVzb1dxZnhaSmlfR2U4TDljanVrc2lFRldxRnEwSVhVTW1pOHBMZ0Rj?oc=5"
-    }
-   ],
-   "temas": [
-    "educacion"
-   ],
    "ent": []
   },
   {
@@ -1263,11 +1231,11 @@
    "tier": 3,
    "trust": "Organismo internacional",
    "score": 4.87,
-   "also": [],
    "temas": [
     "ciberseguridad"
    ],
-   "ent": []
+   "ent": [],
+   "also": []
   },
   {
    "t": "Governance and enforcement of the AI Act",
@@ -1313,7 +1281,7 @@
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 4.79,
+   "score": 4.78,
    "also": [],
    "temas": [],
    "ent": []
@@ -1389,7 +1357,7 @@
     "Tecnología"
    ],
    "id": "09a5e6f5142f",
-   "src": "peru-ia-general",
+   "src": "peru-empresas-ia",
    "tier": 1,
    "trust": "Prensa",
    "score": 4.7,
@@ -1417,11 +1385,11 @@
    "tier": 1,
    "trust": "Prensa",
    "score": 4.7,
+   "also": [],
    "temas": [
     "mineria"
    ],
-   "ent": [],
-   "also": []
+   "ent": []
   },
   {
    "t": "Wall Street cierra en terreno mixto con nuevas caídas de Anthropic y Nvidia l mercados",
@@ -1506,6 +1474,28 @@
    "ent": [
     "google"
    ]
+  },
+  {
+   "t": "Perú solo supera a Venezuela en adopción de IA en Latinoamérica: ¿qué explica este rezago?",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHh1bGhsR3pOaTJzRl9VNk9SRDVINXZkbWpNWDVCaXJTZUVrNXBzLXFmSjJHVDd4bU95VWtLVzZwa1ZFcmplNmdWX3A5T2Q1MEpVcTU4NFd4V3pBcWtjZE15YXRzSUUxWmlMeGJ4QUNrRFpRMFZXdW5xNGlLWDFKcU9vRVRCNUhrRFFuQU4ycDdvVlpQVzFodEdqXzVzQ29yUm42YkRIbXdRbFFDZ3V3UHlRMnRVdm1ubklaN0lzWQ?oc=5",
+   "d": "2026-11-29T03:46:25+00:00",
+   "s": "",
+   "f": "Perú Retail",
+   "axes": [
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "id": "49fd3ec00026",
+   "src": "peru-ia-general",
+   "tier": 1,
+   "trust": "Prensa",
+   "score": 4.61,
+   "also": [],
+   "temas": [],
+   "ent": []
   },
   {
    "t": "Ministros de América Latina y el Caribe se reunirán en São Paulo para definir una nueva agenda digital en la era de la inteligencia artificial",
@@ -1670,33 +1660,6 @@
    "ent": [
     "ue"
    ]
-  },
-  {
-   "t": "Perú solo supera a Venezuela en la región sobre adopción digital y uso de la IA, ¿por qué?",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzEzclMwTUZlQ2FWaUx0Wl9iYkt2dmJSdGlzdDhvSnpwVU9nMTV2R1Q3YmpRS3phSXFPTkVyd0xlX281RlVzQnpGNGRrR2s4TUdtOWlCZzdRcmx3WWs2Q1ZZazRMNnZCVFh2M3lya0tzTGk4SWs2a2xGalZGZnpvZWw5SGtLRTNEQ3BCSTF5ZXJCa0JHYlpUVXVPVVYydThkZ1h0SzlDajVjQV90YjNYQjZPOHpfUE55ekF2THcta25QUQ?oc=5",
-   "d": "2026-11-25T02:45:00+00:00",
-   "s": "",
-   "f": "Gestión",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "f982be866983",
-   "src": "gestion-ia",
-   "tier": 2,
-   "trust": "Prensa de negocios",
-   "score": 4.4,
-   "also": [
-    {
-     "f": "Perú Retail",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHh1bGhsR3pOaTJzRl9VNk9SRDVINXZkbWpNWDVCaXJTZUVrNXBzLXFmSjJHVDd4bU95VWtLVzZwa1ZFcmplNmdWX3A5T2Q1MEpVcTU4NFd4V3pBcWtjZE15YXRzSUUxWmlMeGJ4QUNrRFpRMFZXdW5xNGlLWDFKcU9vRVRCNUhrRFFuQU4ycDdvVlpQVzFodEdqXzVzQ29yUm42YkRIbXdRbFFDZ3V3UHlRMnRVdm1ubklaN0lzWQ?oc=5"
-    }
-   ],
-   "temas": [],
-   "ent": []
   },
   {
    "t": "Infraestructura digital para la era de la inteligencia artificial. Computación de alto rendimiento en América Latina: estado del arte, perspectivas y oportunidades de cooperación",
@@ -1953,6 +1916,38 @@
    "ent": []
   },
   {
+   "t": "Estudiante peruano de 15 años crea plataforma de inteligencia artificial para empresas",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdXN1cFdobHh1bFA5dzF4aEZLTDJUd2hpT1B2eExveFhUOHdoTFladnh5Q1E3QXVUM3JsdVFPamF2MFdpUzB4S0hyWFEzMWY0T1Qtc1FVRmI0eFRORHZVTjEtb0lNWGZ3MGZYeTZoc2FsckFYaDNUUVRGYWRUaFVKWnpHbm53TW1nb1BGUlA5QUZxLV80SkVMaVBWOWR3SE1uNjRLYlFDQVNaUjRWbVFtMkU0c2gyOHRRVGdxOG1RMzA?oc=5",
+   "d": "2026-11-25T21:56:00+00:00",
+   "s": "",
+   "f": "tvperu.gob.pe",
+   "axes": [
+    "empresas",
+    "herramientas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [
+    "Tecnología"
+   ],
+   "id": "44df24fa83ac",
+   "src": "peru-empresas-ia",
+   "tier": 1,
+   "trust": "Oficial",
+   "score": 4.1,
+   "also": [
+    {
+     "f": "Mercado Negro",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1FIcmFSazJBRkFCZlB5MmxzMEN2Tks4RU5GcnFoV1ZDZ2xWc2JiMGgyeFBVcllYU2Rhc3oxN25KX3RZNngxS2VUNlpBYkRfMThPWkJURzdtOVN0NmpnbHJCZVdBbmQ5VDE0TjlVUVRucWRORi1hYkRYZ0d3YjhJRUhqMk80QXZGeHc3NndYbnF4OTVzb1dxZnhaSmlfR2U4TDljanVrc2lFRldxRnEwSVhVTW1pOHBMZ0Rj?oc=5"
+    }
+   ],
+   "temas": [
+    "educacion"
+   ],
+   "ent": []
+  },
+  {
    "t": "AI agents are coming for big business",
    "u": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
    "d": "2026-11-28T08:25:11+00:00",
@@ -2176,11 +2171,11 @@
    "tier": 3,
    "trust": "Organismo internacional",
    "score": 4.0,
+   "also": [],
    "temas": [
     "sector-publico"
    ],
-   "ent": [],
-   "also": []
+   "ent": []
   },
   {
    "t": "Pope León XIV Warns of AI Militarization Threats to Peace",
@@ -2398,6 +2393,28 @@
    "ent": []
   },
   {
+   "t": "Perú solo supera a Venezuela en la región sobre adopción digital y uso de la IA, ¿por qué?",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzEzclMwTUZlQ2FWaUx0Wl9iYkt2dmJSdGlzdDhvSnpwVU9nMTV2R1Q3YmpRS3phSXFPTkVyd0xlX281RlVzQnpGNGRrR2s4TUdtOWlCZzdRcmx3WWs2Q1ZZazRMNnZCVFh2M3lya0tzTGk4SWs2a2xGalZGZnpvZWw5SGtLRTNEQ3BCSTF5ZXJCa0JHYlpUVXVPVVYydThkZ1h0SzlDajVjQV90YjNYQjZPOHpfUE55ekF2THcta25QUQ?oc=5",
+   "d": "2026-11-25T02:45:00+00:00",
+   "s": "",
+   "f": "Gestión",
+   "axes": [
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "id": "f982be866983",
+   "src": "gestion-ia",
+   "tier": 2,
+   "trust": "Prensa de negocios",
+   "score": 4.0,
+   "also": [],
+   "temas": [],
+   "ent": []
+  },
+  {
    "t": "Diego Cavero, CEO de BCP: “La IA Es una pieza fundamental para atender mejor a los clientes”",
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPa2hzQ04tcnBxazFuN25FRldxdnkzbFQzOWhFN0h3bDRtYzFQLVJoUjBYamxnMy1hMW8tVkQwcFBweUVrWkhQOTNDMC04OFNKenNwd04tQm1GV3ZUc0pBdks4WFF3aEZXUE84N0dTNThuOE5kUVBTaVFUMG9sdUxscVktVjFMMXNQODBmdVB3WGVCeVJ0U21vZEJ6bGZVSUFzeC1zNWtXeDRHZW1ISEsySnhEVDRCTnlTR2hYUzhVMmhWSUxrcEExNUtlck1GMHozM2xYNklPOExJTTMtREJyNGRSRWkzRDQwdmZrZlNR0gGCAkFVX3lxTE9Qb3Bnb082RDctaGdsSlJ1MVNfSkVhem1Md2lOcUFVMlJ6UnNoeUF2WVJjNm0yRF8zMGpubUtKSnh6UHFEbGhyeGNmZ1FwQkhxVEJSelprTVlqSW9iOEZtT2FiQVltNXNSX0QxTi1TOWY3a2FscGJmYldNUEl1SFpTUGE1ekdLUzB4MnpnOVVvNk5FVGhEUU1NNUNfWHljc1BYRFBqZHZobm8waUtiR3Z5eUlhR3FYcXE1RFQycHozdl96dDZGeDBYWVoyRXZ1YjEyYmdnZ3A0N2swc1VRQ3BsckNaYk9QczM5RUhfQlhseXVSNkxzay0zWF8xZXE4UW02dw?oc=5",
    "d": "2026-11-24T23:37:04+00:00",
@@ -2462,9 +2479,9 @@
    "tier": 3,
    "trust": "Oficial",
    "score": 4.0,
+   "also": [],
    "temas": [],
-   "ent": [],
-   "also": []
+   "ent": []
   },
   {
    "t": "Anthropic cae pese al repunte de la IA por regreso de Huang a Nvidia",
@@ -2591,56 +2608,6 @@
    "ent": []
   },
   {
-   "t": "Ministerio de Transportes y Comunicaciones estrena presentadores con inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObXp0R0xQejR5NUZzYVhGRHlWSWJYZWE1SjQxOUt2dU9ERnpLdHBGbkZsVFI0N1dJYTlIdUJaN19FcElXdXhXZWZ3OUE0MXB3aERBY0tfYk5WOWZhNjg5NnctVGxiTmFxakU0QnBoeThJRi1MdVNlQzhtV2ktMXR4ZHNIdGNsTTdHY3pXWkZteUgxMF9NODVSSHFxMUFRMTRVM25ocjFhZXhWTlhPV1pEOWQweVc?oc=5",
-   "d": "2026-11-19T11:11:52+00:00",
-   "s": "",
-   "f": "tvperu.gob.pe",
-   "axes": [
-    "regulacion",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "ac5a00976f75",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 4.0,
-   "also": [],
-   "temas": [
-    "sector-publico"
-   ],
-   "ent": []
-  },
-  {
-   "t": "Google revoluciona la educación digital con inteligencia artificial y aprendizaje personalizado",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNy1HOWV5WGd5TlpzaDNsX2psMWVBNUlJeE5oMExDT0ZFXzRDQ3RrWkNTOGdHZ3poUUxqU0c5UzB4bXJ4bWFZMkRRSlF4aGFwalR2TUxUa3ZxLVlpMTVtX1FHV2JtNXJMRC1KZXVJbVUwXzM0dXpRZ0xtdXFVa2JXb2RnRmhldWp1NmFmUmJaT0U2OEhkRnZmbkRqX3k2QU1ObEtZT0o3R2FuNE5CbWhTWWwtbGcydw?oc=5",
-   "d": "2026-11-18T14:55:30+00:00",
-   "s": "",
-   "f": "tvperu.gob.pe",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [],
-   "id": "253d500bbed9",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 4.0,
-   "also": [],
-   "temas": [
-    "educacion"
-   ],
-   "ent": [
-    "google"
-   ]
-  },
-  {
    "t": "Building AI that can work across the enterprise",
    "u": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
    "d": "2026-11-16T13:00:00+00:00",
@@ -2703,7 +2670,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.95,
+   "score": 3.94,
    "also": [],
    "temas": [
     "mercados"
@@ -2751,7 +2718,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.9,
+   "score": 3.89,
    "temas": [],
    "ent": [
     "microsoft"
@@ -2843,9 +2810,9 @@
    "tier": 3,
    "trust": "Oficial",
    "score": 3.8,
-   "also": [],
    "temas": [],
-   "ent": []
+   "ent": [],
+   "also": []
   },
   {
    "t": "AI-Driven Identity Fraud Leads to Rs 1 Crore Loan Scam in Gurugram",
@@ -2864,11 +2831,11 @@
    "tier": 3,
    "trust": "Organismo internacional",
    "score": 3.8,
-   "also": [],
    "temas": [
     "ciberseguridad"
    ],
-   "ent": []
+   "ent": [],
+   "also": []
   },
   {
    "t": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
@@ -3405,34 +3372,6 @@
    "ent": []
   },
   {
-   "t": "EE. UU. busca bloquear el acceso de China a chips de inteligencia artificial a través de terceros países",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOWYyNDdMUFg5a2JHdmVDV3BhaXRNWHhobm9YYXFSam9mSlJaQ3lKRVFUY1lpRF8zN0lvQXJIdndkbzFKUGFHYnhXenNMN1ZpakJLN0JiZTZtZWlOM09OVU80WXAwRi1weEVFaDdwaFBXM0FZaXZocDFxem11enVzQUItTHotVWd3VDRvLXlWR2x2S19PaDFyMFVPWGRiZ0l6N3lNU2paUGZJanlaaGZWLWhodFJIdWNBakVjNXRBVUY?oc=5",
-   "d": "2026-11-17T02:55:19+00:00",
-   "s": "",
-   "f": "tvperu.gob.pe",
-   "axes": [
-    "regulacion",
-    "herramientas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [
-    "Tecnología"
-   ],
-   "id": "5fc9fe92e34e",
-   "src": "gobpe-ia",
-   "tier": 2,
-   "trust": "Oficial",
-   "score": 3.7,
-   "also": [],
-   "temas": [
-    "chips"
-   ],
-   "ent": [
-    "china"
-   ]
-  },
-  {
    "t": "Navigating the AI infrastructure mismatch: Equinix CEO Adaire Fox-Martin",
    "u": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox-martin",
    "d": "2026-11-16T00:00:00+00:00",
@@ -3496,9 +3435,9 @@
    "tier": 1,
    "trust": "Prensa",
    "score": 3.64,
-   "also": [],
    "temas": [],
-   "ent": []
+   "ent": [],
+   "also": []
   },
   {
    "t": "Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las funciones capadas de tu cámara de fotos",
@@ -3800,7 +3739,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.34,
+   "score": 3.33,
    "temas": [
     "banca"
    ],
@@ -3853,11 +3792,11 @@
    "tier": 1,
    "trust": "Prensa",
    "score": 3.3,
+   "also": [],
    "temas": [
     "regulacion-ia"
    ],
-   "ent": [],
-   "also": []
+   "ent": []
   },
   {
    "t": "Diego Veroiza, gerente gremial de FinteChile: “Se necesita que la Ley de IA no duplique la regulación sectorial existente”",
@@ -5273,7 +5212,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 2.51,
+   "score": 2.5,
    "temas": [],
    "ent": [],
    "also": []
@@ -5772,9 +5711,9 @@
    "tier": 1,
    "trust": "Prensa",
    "score": 2.0,
+   "also": [],
    "temas": [],
-   "ent": [],
-   "also": []
+   "ent": []
   },
   {
    "t": "Has vibe coding made open source the new normal for synths?",
@@ -6582,7 +6521,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.35,
+   "score": 1.34,
    "also": [],
    "temas": [],
    "ent": [
