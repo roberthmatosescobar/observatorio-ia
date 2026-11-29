@@ -80,21 +80,60 @@
     </article>`;
   }
 
+  function sourceLibrary(d) {
+    const groups=d.stage.references||[];
+    const selected=groups.find(([id])=>id===d.query.grupo);
+    const visible=selected?[selected]:groups;
+    const monitored=new Set(d.sources.map(source=>source.id));
+    return page('Fuentes y lecturas','Newsletters, análisis, fuentes primarias y directorios para consultar según lo que necesites.')+
+      tabs('#/lecturas',[['todas','Todas'],...groups.map(([id,label])=>[id,label])],selected?.[0]||'todas','grupo')+
+      visible.map(([id,label,rows])=>`<section class="source-section"><h2>${d.esc(label)}</h2>
+        ${id==='estrategia'?`<p class="stage-meta"><a href="#/noticias-clave?vista=semana&amp;formato=rapido">Revisar la semana en el Observatorio</a></p>`:''}<div class="source-library">
+        ${rows.map(([name,url,detail,sourceId])=>`<article class="dash-card source-card">
+          <h3><a href="${d.esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${d.esc(name)} ↗</a></h3>
+          <p>${d.esc(detail)}</p>
+          ${monitored.has(sourceId)?followButton('fuente:'+sourceId,name,d):''}
+        </article>`).join('')}
+      </div></section>`).join('');
+  }
+
+  function quickNews(rows,d) {
+    return `<ol class="quick-news">${rows.slice(0,5).map(item=>{
+      const editorial=d.editorial?.[item.id];
+      const impact=editorial?.impact;
+      const text=editorial?.summary || item.s;
+      const short=text && (text.length<=245?text:text.slice(0,245).replace(/\s+\S*$/,'')+'…');
+      return `<li class="dash-card">
+        <p class="stage-meta">${d.esc(themes[topic(item,d.fold)])} · ${d.esc(item.f)}
+          ${item.trust?.includes('fuente primaria')?' · Anuncio del proveedor':''}</p>
+        <h2><a href="${noteLink(item,d)}">${d.esc(primary(d,item))}</a></h2>
+        ${short?`<p>${d.esc(short)}</p>`:''}
+        ${impact?`<p class="quick-impact"><strong>Por qué importa</strong> ${d.esc(impact)}</p>`:''}
+        ${d.readingLinks(item)}
+      </li>`;
+    }).join('')}</ol>`;
+  }
+
   function news(d) {
     const q=d.query, view=['hoy','semana','visita','siguiendo'].includes(q.vista)?q.vista:'hoy', region=Object.hasOwn(regions,q.region)?q.region:'', category=Object.hasOwn(themes,q.tema)?q.tema:'';
     const followed=stored('obs:seguimiento',{});
+    const quick=q.formato==='rapido';
+    const format=quick?'&amp;formato=rapido':'';
+    const windowTabs='#/noticias-clave'+[region&&'region='+region,category&&'tema='+category,quick&&'formato=rapido'].filter(Boolean).reduce((url,part)=>url+(url?'&amp;':'?')+part,'');
     const base=fresh(d,view==='hoy'?24:view==='visita'?336:168);
     const rows=base.filter(item=>(view!=='visita'||d.isNew(item)) &&
-      (view!=='siguiendo'||d.isMine(item)||Object.keys(followed).some(key=>key.startsWith('tag:')?[...(item.temas||[]),...(item.ent||[])].includes(key.slice(4)):d.fold(item.t).includes(d.fold(followed[key])))) &&
+      (view!=='siguiendo'||d.isMine(item)||Object.keys(followed).some(key=>key.startsWith('fuente:')?key.slice(7)===item.src:key.startsWith('tag:')?[...(item.temas||[]),...(item.ent||[])].includes(key.slice(4)):d.fold(item.t).includes(d.fold(followed[key])))) &&
       (!region||zone(item,d)===region) &&
       (!category||topic(item,d.fold)===category));
-    const url=(nextRegion,nextCategory)=>`#/noticias-clave?vista=${view}${nextRegion?`&amp;region=${nextRegion}`:''}${nextCategory?`&amp;tema=${nextCategory}`:''}`;
+    const url=(nextRegion,nextCategory)=>`#/noticias-clave?vista=${view}${nextRegion?`&amp;region=${nextRegion}`:''}${nextCategory?`&amp;tema=${nextCategory}`:''}${format}`;
+    const formatUrl=`#/noticias-clave?vista=${view}${region?`&amp;region=${region}`:''}${category?`&amp;tema=${category}`:''}`;
     return page('Noticias clave','Novedades de IA con contexto empresarial y acceso a las fuentes.')+
-      tabs('#/noticias-clave',[['hoy','Últimas 24 horas'],['semana','Últimos 7 días'],['visita','Desde mi última visita'],['siguiendo','Siguiendo']],view)+
+      `<nav class="stage-tabs" aria-label="Formato de lectura"><a href="${formatUrl}" aria-current="${!quick?'page':'false'}">En detalle</a><a href="${formatUrl}&amp;formato=rapido" aria-current="${quick?'page':'false'}">Lectura rápida</a><a href="#/lecturas">Fuentes y lecturas</a></nav>`+
+      tabs(windowTabs,[['hoy','Últimas 24 horas'],['semana','Últimos 7 días'],['visita','Desde mi última visita'],['siguiendo','Siguiendo']],view)+
       `<div class="stage-filter" aria-label="Regiones"><a aria-current="${region?'false':'page'}" href="${url('',category)}">Todas las regiones</a>${Object.entries(regions).map(([id,label])=>`<a aria-current="${region===id?'page':'false'}" href="${url(id,category)}">${label}</a>`).join('')}</div>
       <div class="stage-filter" aria-label="Temas"><a aria-current="${category?'false':'page'}" href="${url(region,'')}">Todos los temas</a>${Object.entries(themes).map(([id,label])=>`<a aria-current="${category===id?'page':'false'}" href="${url(region,id)}">${label}</a>`).join('')}</div>
-      <p class="stage-meta">${rows.length} novedades · ${rows.filter(i=>d.editorial?.[i.id]).length} con revisión editorial</p>`+
-      (rows.length?`<div class="stage-stack">${rows.map(item=>note(item,d)).join('')}</div>`:empty(view==='visita'&&!d.hasPreviousVisit?'Las novedades aparecerán cuando vuelvas después de una actualización.':'Sin novedades que coincidan con esta selección.'))+
+      <p class="stage-meta">${quick?`${Math.min(rows.length,5)} de `:''}${rows.length} novedades · ${rows.filter(i=>d.editorial?.[i.id]).length} con revisión editorial</p>`+
+      (rows.length?(quick?quickNews(rows,d):`<div class="stage-stack">${rows.map(item=>note(item,d)).join('')}</div>`):empty(view==='visita'&&!d.hasPreviousVisit?'Las novedades aparecerán cuando vuelvas después de una actualización.':'Sin novedades que coincidan con esta selección.'))+
       `<p>${action('Ver toda la actualidad','#/noticias')} ${action('Abrir briefing','#/briefing')}</p>`;
   }
 
@@ -203,7 +242,7 @@
 
   function more(d) {
     const groups=[
-      ['Seguir la actualidad',[['Radar global','radar'],['Regulación','regulacion'],['Plazos de IA en Perú','regulacion?tab=fechas'],['Alertas en el celular','alertas'],['Boletín','boletin']]],
+      ['Seguir la actualidad',[['Fuentes y lecturas','lecturas'],['Radar global','radar'],['Regulación','regulacion'],['Plazos de IA en Perú','regulacion?tab=fechas'],['Alertas en el celular','alertas'],['Boletín','boletin']]],
       ['Investigar y decidir',[['El libro de la semana','libros'],['Podcasts y YouTube','podcasts'],['Mi lectura para LinkedIn','ideas'],['Investigación','estudios'],['Mercado','mercado'],['Tendencias','tendencias'],['Archivo','archivo'],['Comparador','comparador'],['Informes','informe']]],
       ['Aplicar IA',[['CAENE Intelligence','caene'],['Automatización','automatizacion'],['Beneficios educativos','beneficios'],['Personalización','preferencias'],['Método y fuentes','metodo']]]
     ];
@@ -234,7 +273,7 @@
     ];
     const updated=state.latest.updated?`Actualizado ${esc(d.fmtDay(d.dayKey(state.latest.updated)))} · ${esc(d.fmtTime(state.latest.updated))} (Lima)`:'Primera edición en preparación';
     return `<div class="console-home">
-      <header class="console-heading"><div><h1>Panorama ejecutivo</h1><p>${updated}</p></div><div class="console-heading__actions">${action('Desde mi última visita','#/noticias-clave?vista=visita')}${action('Radar global','#/radar')}</div></header>
+      <header class="console-heading"><div><h1>Panorama ejecutivo</h1><p>${updated}</p></div><div class="console-heading__actions">${action('Lectura rápida','#/noticias-clave?formato=rapido')}${action('Radar global','#/radar')}</div></header>
       ${warning?`<aside class="stage-warning"><strong>Calendario regulatorio</strong><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(warning))}">${esc(warning.titulo)}</a> · ${esc(d.fmtDay(warning.fecha))}</p></aside>`:''}
       <div class="console-grid">
         <section class="dash-card console-news"><h2>${icon('news')} Noticias clave</h2><p class="dash-sub">Prioridades de las últimas 24 horas</p>
@@ -311,6 +350,6 @@
     }).join('')}</div><p class="stage-meta">Los seguimientos guardados en Noticias son de este navegador. Las alertas del teléfono dependen de los canales a los que te suscribas.</p>`;
   }
 
-  const routes={'noticias-clave':news,radar,'ia-aplicada':cases,libros:books,podcasts,ideas,mas:more,alertas:alerts};
+  const routes={'noticias-clave':news,lecturas:sourceLibrary,radar,'ia-aplicada':cases,libros:books,podcasts,ideas,mas:more,alertas:alerts};
   window.ObservatorioEtapa = { routes,home,releases,bind,tabs,openSave };
 })();

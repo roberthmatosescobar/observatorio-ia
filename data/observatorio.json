@@ -294,5 +294,169 @@
       "podcast": "https://deepmind.google/the-podcast/",
       "youtube": "https://www.youtube.com/@googledeepmind"
     }
+  ],
+  "references": [
+    [
+      "diarias",
+      "Newsletters diarias",
+      [
+        [
+          "The Rundown AI",
+          "https://www.therundown.ai/",
+          "Titulares, contexto y tutoriales cortos en una misma edición.",
+          "rundown-ai"
+        ],
+        [
+          "Superhuman AI",
+          "https://www.superhuman.ai/",
+          "Noticias, herramientas y ejercicios prácticos para el trabajo.",
+          "superhuman-ai"
+        ],
+        [
+          "The Neuron",
+          "https://www.theneurondaily.com/",
+          "Explicaciones de novedades de IA, con guías y selección de herramientas.",
+          "the-neuron"
+        ],
+        [
+          "TLDR AI",
+          "https://tldr.tech/ai",
+          "Lectura breve con enlaces a investigación, lanzamientos y herramientas.",
+          "tldr-ai"
+        ]
+      ]
+    ],
+    [
+      "estrategia",
+      "Análisis y negocios",
+      [
+        [
+          "One Useful Thing",
+          "https://www.oneusefulthing.org/archive",
+          "Ethan Mollick analiza cómo usar IA en el trabajo y qué límites aparecen en la práctica.",
+          "one-useful-thing"
+        ],
+        [
+          "The Batch",
+          "https://www.deeplearning.ai/the-batch/",
+          "Selección semanal de DeepLearning.AI, con cartas de Andrew Ng y contexto sobre el sector.",
+          "the-batch"
+        ],
+        [
+          "Ben’s Bites",
+          "https://www.bensbites.com/",
+          "Apuntes y guías sobre construcción de productos con IA.",
+          "bens-bites"
+        ]
+      ]
+    ],
+    [
+      "espanol",
+      "Noticias en español",
+      [
+        [
+          "WIRED en Español",
+          "https://es.wired.com/tag/inteligencia-artificial",
+          "Noticias, reportajes y guías sobre usos y riesgos de la IA.",
+          "wired-es"
+        ],
+        [
+          "Xataka",
+          "https://www.xataka.com/tag/inteligencia-artificial",
+          "Cobertura de modelos, productos y efectos de la tecnología.",
+          "xataka-ia"
+        ],
+        [
+          "MIT Technology Review en español",
+          "https://www.technologyreview.es/temas/inteligencia-artificial",
+          "Análisis de investigación, adopción empresarial y evolución de la IA.",
+          "mit-tr-es"
+        ]
+      ]
+    ],
+    [
+      "tecnicas",
+      "Fuentes directas y técnicas",
+      [
+        [
+          "OpenAI News",
+          "https://openai.com/news/",
+          "Anuncios, investigación y documentación del proveedor.",
+          "openai"
+        ],
+        [
+          "Anthropic News",
+          "https://www.anthropic.com/news",
+          "Novedades de Claude, investigaciones y comunicados de la empresa.",
+          "anthropic"
+        ],
+        [
+          "Google DeepMind",
+          "https://deepmind.google/blog/",
+          "Publicaciones del laboratorio sobre investigación y nuevos modelos.",
+          "deepmind"
+        ],
+        [
+          "Hugging Face",
+          "https://huggingface.co/blog",
+          "Guías y novedades sobre modelos, datos y software abierto.",
+          "huggingface"
+        ],
+        [
+          "Latent Space",
+          "https://www.latent.space/",
+          "Entrevistas y análisis técnicos sobre ingeniería de IA.",
+          "latent-space"
+        ]
+      ]
+    ],
+    [
+      "directorios",
+      "Directorios de herramientas",
+      [
+        [
+          "Futurepedia",
+          "https://www.futurepedia.io/",
+          "Herramientas agrupadas por uso y recursos para aprender a utilizarlas.",
+          "futurepedia"
+        ],
+        [
+          "There’s An AI For That",
+          "https://theresanaiforthat.com/",
+          "Búsqueda de herramientas a partir de la tarea que quieres resolver."
+        ],
+        [
+          "Toolify",
+          "https://www.toolify.ai/",
+          "Catálogo por categorías, con buscador y fichas de herramientas."
+        ],
+        [
+          "Product Hunt",
+          "https://www.producthunt.com/categories/ai-software",
+          "Lanzamientos y comentarios de la comunidad sobre productos de IA."
+        ]
+      ]
+    ],
+    [
+      "agregadores",
+      "Agregadores y descubrimiento",
+      [
+        [
+          "Flipboard",
+          "https://flipboard.com/",
+          "Colecciones editoriales y seguimiento de temas en formato revista."
+        ],
+        [
+          "Feedly",
+          "https://feedly.com/",
+          "Seguimiento y organización de publicaciones y canales RSS."
+        ],
+        [
+          "Perplexity Discover",
+          "https://www.perplexity.ai/discover",
+          "Descubrimiento de historias organizadas por tema."
+        ]
+      ]
+    ]
   ]
 }

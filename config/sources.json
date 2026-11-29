@@ -648,15 +648,16 @@
     {
       "id": "rundown-ai",
       "name": "The Rundown AI",
-      "kind": "gn",
-      "q": "site:therundown.ai AI",
+      "kind": "rss",
       "homepage": "https://www.therundown.ai/",
       "region": "INT",
       "tier": 1,
       "trust": "Especializada",
       "lang": "en",
       "axis": "herramientas",
-      "max": 5
+      "max": 5,
+      "url": "https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml",
+      "ai_only": true
     },
     {
       "id": "decoder-ai",
@@ -803,6 +804,106 @@
       "region": "INT",
       "tier": 2,
       "max": 8
+    },
+    {
+      "id": "superhuman-ai",
+      "name": "Superhuman AI",
+      "kind": "gn",
+      "q": "site:superhuman.ai AI",
+      "lang": "en",
+      "homepage": "https://www.superhuman.ai/",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Especializada",
+      "max": 4
+    },
+    {
+      "id": "the-neuron",
+      "name": "The Neuron",
+      "kind": "gn",
+      "q": "(site:theneurondaily.com OR site:theneuron.ai) AI",
+      "lang": "en",
+      "homepage": "https://www.theneurondaily.com/",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Especializada",
+      "max": 4
+    },
+    {
+      "id": "the-batch",
+      "name": "The Batch",
+      "kind": "gn",
+      "q": "site:deeplearning.ai/the-batch AI",
+      "lang": "en",
+      "homepage": "https://www.deeplearning.ai/the-batch/",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Especializada",
+      "max": 4
+    },
+    {
+      "id": "mit-tr-es",
+      "name": "MIT Technology Review en español",
+      "kind": "gn",
+      "q": "site:technologyreview.es inteligencia artificial",
+      "lang": "es",
+      "homepage": "https://www.technologyreview.es/temas/inteligencia-artificial",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Especializada",
+      "max": 4
+    },
+    {
+      "id": "tldr-ai",
+      "name": "TLDR AI",
+      "kind": "rss",
+      "url": "https://tldr.tech/api/rss/ai",
+      "lang": "en",
+      "ai_only": true,
+      "homepage": "https://tldr.tech/ai",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Especializada",
+      "max": 4
+    },
+    {
+      "id": "one-useful-thing",
+      "name": "One Useful Thing",
+      "kind": "rss",
+      "url": "https://www.oneusefulthing.org/feed",
+      "lang": "en",
+      "ai_only": true,
+      "homepage": "https://www.oneusefulthing.org/archive",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Especializada",
+      "max": 4
+    },
+    {
+      "id": "bens-bites",
+      "name": "Ben’s Bites",
+      "kind": "rss",
+      "url": "https://www.bensbites.com/feed",
+      "lang": "en",
+      "ai_only": true,
+      "homepage": "https://www.bensbites.com/",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Especializada",
+      "max": 4
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "kind": "rss",
+      "url": "https://www.latent.space/feed",
+      "lang": "en",
+      "ai_only": true,
+      "homepage": "https://www.latent.space/",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Especializada",
+      "max": 4
     }
   ]
 }
