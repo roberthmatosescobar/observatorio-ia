@@ -1,5 +1,5 @@
 /* Service worker: siempre intenta la red primero (versión más reciente) y usa la copia guardada solo sin señal. */
-const CACHE = 'obs-ia-v6';
+const CACHE = 'obs-ia-v7';
 const ASSETS = ['./', './index.html', './assets/styles.css', './assets/app.js', './assets/icon.svg', './manifest.webmanifest'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
