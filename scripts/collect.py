@@ -153,7 +153,10 @@ def classify(item, src, tax):
     n = norm(item["t"] + " " + item["s"])
     if any_in(n, tax["exclude"]):
         return None
-    if not src.get("ai_only") and not is_ai(n, tax):
+    # Las búsquedas de Google News devuelven notas que solo mencionan la IA de pasada:
+    # se exige que el titular (o el extracto, si existe) hable de IA.
+    trust_source = src.get("ai_only") and src["kind"] == "rss"
+    if not trust_source and not is_ai(n, tax):
         return None
     axes = [k for k, v in tax["axes"].items() if any_in(n, v["terms"])]
     region = src.get("region", "INT")
