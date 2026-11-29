@@ -309,9 +309,13 @@ def main():
     # Mezclar con lo ya publicado (para no perder notas de fuentes que fallaron hoy)
     prev = load(os.path.join(DATA, "latest.json"), {"items": []})
     seen = {it["id"] for it in collected}
+    by_id = {s["id"]: s for s in cfg["sources"]}
     for old in prev.get("items", []):
         d = datetime.fromisoformat(old["d"]) if old.get("d") else None
         if old["id"] in seen or (d and NOW - d > timedelta(days=LATEST_DAYS)):
+            continue
+        src_old = by_id.get(old.get("src"))
+        if not src_old or classify(old, src_old, tax) is None:
             continue
         old["d"] = d
         old.pop("also", None)
