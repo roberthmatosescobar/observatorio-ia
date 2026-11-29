@@ -1,6 +1,12 @@
 {
   "pueden_requerir_suscripcion": [
-    "elpais.com"
+    "elpais.com",
+    "gestion.pe",
+    "elcomercio.pe",
+    "ft.com",
+    "economist.com",
+    "technologyreview.com",
+    "hbr.org"
   ],
   "articulos": {
     "elpais.com/ideas/2026-11-29/si-debemos-sentir-panico-por-la-ia.html": {
@@ -10,5 +16,15 @@
         "nombre": "Versión completa del autor (inglés)"
       }
     }
-  }
+  },
+  "fuentes_publicas": [
+    "gob.pe",
+    "elperuano.pe",
+    "andina.pe",
+    "europa.eu",
+    "nist.gov",
+    "unesco.org",
+    "arxiv.org",
+    "cepal.org"
+  ]
 }
