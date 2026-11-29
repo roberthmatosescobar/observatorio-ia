@@ -3,7 +3,7 @@ const PREFIX = 'obs-ia-';
 const CACHE = PREFIX + 'consola-v9';
 const INDEX = new URL('index.html', self.registration.scope).href;
 const ASSETS = [
-  './index.html', './assets/styles.css', './assets/app.js?v=9',
+  './index.html', './config/lectura.json', './assets/styles.css', './assets/app.js?v=9',
   './assets/dashboard.css?v=9', './assets/dashboard.js?v=6',
   './assets/observatorio.js?v=9', './assets/icon.svg', './manifest.webmanifest'
 ];
