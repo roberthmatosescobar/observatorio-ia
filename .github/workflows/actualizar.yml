@@ -42,5 +42,6 @@ jobs:
             echo "Sin cambios"
           else
             git commit -m "Actualización $(TZ=America/Lima date '+%Y-%m-%d %H:%M')"
+            git pull --rebase -X theirs origin main || git pull --rebase origin main
             git push
           fi

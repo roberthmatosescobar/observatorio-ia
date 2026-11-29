@@ -224,10 +224,14 @@ def cluster(items):
     return kept
 
 
+MODEL_LOG = []
+
+
 def why_it_matters(items, cache):
     """Síntesis opcional con GitHub Models. Solo usa título y extracto; sin datos nuevos."""
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
+        MODEL_LOG.append("sin token")
         return 0
     done = 0
     for it in items[:15]:
@@ -251,6 +255,7 @@ def why_it_matters(items, cache):
             )
             if r.status_code != 200:
                 print("  modelos:", r.status_code, r.text[:160])
+                MODEL_LOG.append(f"{r.status_code} {r.text[:200]}")
                 break
             text = r.json()["choices"][0]["message"]["content"].strip()
             text = "" if "SIN_DATOS" in text else text
@@ -260,6 +265,7 @@ def why_it_matters(items, cache):
             time.sleep(4)
         except Exception as exc:  # noqa: BLE001
             print("  modelos error:", exc)
+            MODEL_LOG.append(str(exc)[:200])
             break
     for it in items:
         if "why" not in it and it["id"] in cache:
@@ -379,6 +385,7 @@ def main():
         "sources_ok": ok,
         "sources_total": len(status),
         "why_generated": n_why,
+        "model_log": MODEL_LOG[-3:],
         "sources": status,
     })
     print(f"\n{len(items)} notas · {ok}/{len(status)} fuentes OK · {n_why} síntesis nuevas")
