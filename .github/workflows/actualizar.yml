@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pages: read
 
 concurrency:
   group: actualizar
@@ -58,7 +59,7 @@ jobs:
           git archive HEAD index.html manifest.webmanifest sw.js feed.xml .nojekyll assets config data tools |
             tar -x -C "$RUNNER_TEMP/observatorio-site"
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ runner.temp }}/observatorio-site
   publicar:
