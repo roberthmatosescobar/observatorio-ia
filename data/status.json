@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:38:21.075040-05:00",
+ "updated": "2026-11-29T12:47:48.891707-05:00",
  "sources_ok": 63,
  "sources_total": 63,
  "calidad": {
@@ -8,11 +8,11 @@
    "regulacion": 18,
    "gobierno": 13,
    "empresas": 40,
-   "herramientas": 21,
+   "herramientas": 22,
    "latam": 7
   },
   "con_tipo_pct": 15,
-  "agrupadas": 8,
+  "agrupadas": 10,
   "enlace_directo_pct": 51,
   "extractos_consultados": 0
  },
@@ -36,56 +36,56 @@
    "name": "El Comercio",
    "ok": true,
    "items": 0,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "elcomercio-tec",
    "name": "El Comercio Tecnología",
    "ok": true,
    "items": 3,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "id": "gestion",
    "name": "Gestión",
    "ok": true,
    "items": 0,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "gestion-economia",
    "name": "Gestión Economía",
    "ok": true,
    "items": 1,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "id": "infobae-peru",
    "name": "Infobae Perú",
    "ok": true,
    "items": 0,
-   "secs": 0.3
+   "secs": 0.5
   },
   {
    "id": "infobae-tec",
    "name": "Infobae Tecno",
    "ok": true,
    "items": 1,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "bloomberglinea",
    "name": "Bloomberg Línea",
    "ok": true,
    "items": 2,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "dplnews",
    "name": "DPL News",
    "ok": true,
    "items": 2,
-   "secs": 0.3
+   "secs": 0.5
   },
   {
    "id": "elpais-america",
@@ -99,14 +99,14 @@
    "name": "El País Tecnología",
    "ok": true,
    "items": 4,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "xataka-ia",
    "name": "Xataka",
    "ok": true,
    "items": 8,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "wired-es",
@@ -169,7 +169,7 @@
    "name": "McKinsey",
    "ok": true,
    "items": 9,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "mit-sloan",
@@ -183,7 +183,7 @@
    "name": "TechCrunch",
    "ok": true,
    "items": 8,
-   "secs": 0.0
+   "secs": 0.1
   },
   {
    "id": "theverge-ai",
@@ -204,7 +204,7 @@
    "name": "OpenAI",
    "ok": true,
    "items": 10,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "google-ai",
@@ -225,14 +225,14 @@
    "name": "El Peruano",
    "ok": true,
    "items": 5,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "peru-empresas-ia",
    "name": "Empresas peruanas e IA",
    "ok": true,
-   "items": 15,
-   "secs": 0.5
+   "items": 13,
+   "secs": 0.3
   },
   {
    "id": "larepublica-ia",
@@ -246,7 +246,7 @@
    "name": "El Comercio",
    "ok": true,
    "items": 14,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "id": "gestion-ia",
@@ -273,8 +273,8 @@
    "id": "peru-ia-general",
    "name": "Prensa peruana",
    "ok": true,
-   "items": 22,
-   "secs": 0.5
+   "items": 17,
+   "secs": 0.3
   },
   {
    "id": "cepal-ia",
@@ -288,7 +288,7 @@
    "name": "BID",
    "ok": true,
    "items": 1,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "americaeconomia-ia",
@@ -301,22 +301,22 @@
    "id": "latam-regulacion-ia",
    "name": "Prensa latinoamericana",
    "ok": true,
-   "items": 13,
-   "secs": 0.4
+   "items": 10,
+   "secs": 0.5
   },
   {
    "id": "oecd-ai",
    "name": "OCDE",
    "ok": true,
    "items": 6,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "unesco-ia",
    "name": "UNESCO",
    "ok": true,
    "items": 0,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "id": "stanford-hai",
@@ -337,7 +337,7 @@
    "name": "Gartner",
    "ok": true,
    "items": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "hbr-ai",
@@ -351,7 +351,7 @@
    "name": "Comisión Europea",
    "ok": true,
    "items": 6,
-   "secs": 0.4
+   "secs": 0.2
   },
   {
    "id": "anthropic",
@@ -386,7 +386,7 @@
    "name": "Meta AI",
    "ok": true,
    "items": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "deepseek",
@@ -421,14 +421,14 @@
    "name": "VentureBeat",
    "ok": true,
    "items": 5,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "genbeta-ai",
    "name": "Genbeta",
    "ok": true,
    "items": 0,
-   "secs": 0.6
+   "secs": 0.4
   },
   {
    "id": "artificial-analysis",
