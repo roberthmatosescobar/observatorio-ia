@@ -207,3 +207,19 @@ body:has(#intel-nav details) .tabs,body:has(#intel-nav details) .bottomnav{displ
 .book-entry[open]{grid-column:1/-1;display:grid;grid-template-columns:minmax(76px,130px) minmax(0,1fr);gap:clamp(10px,2vw,20px);align-items:start}
 .book-entry[open] summary{width:100%}
 .book-entry[open] .book-entry__details{margin-top:0}
+
+.source-section{margin:20px 0 24px}
+.source-section h2{font:650 1.15rem var(--sans);margin:0 0 10px}
+.source-library{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:12px}
+.source-card{display:flex;flex-direction:column;align-items:start}
+.source-card h3{margin:0}
+.source-card p{margin:.55em 0 12px}
+.source-card button{margin-top:auto;min-height:44px}
+.quick-news{margin:12px 0;padding:0;display:grid;gap:10px;list-style:none;counter-reset:quick}
+.quick-news li{counter-increment:quick;position:relative;padding-left:44px}
+.quick-news li::before{content:counter(quick,decimal-leading-zero);position:absolute;inset:18px auto auto 15px;color:var(--intel-cyan);font:650 .72rem var(--sans)}
+.quick-news h2{margin:.2rem 0 .4rem}
+.quick-news .quick-impact{color:var(--muted)}
+.quick-impact strong{color:var(--ink);margin-right:4px}
+.tool-directory-card h2{margin-top:5px}
+#dash-tools-type{min-height:44px;max-width:100%}

@@ -944,6 +944,7 @@
       trends: lazy.trends,
       editorial: lazy.editorial,
       alertConfig: lazy.alertConfig,
+      sources: lazy.sourceConfig?.sources || [],
       sourceZones: Object.fromEntries((lazy.sourceConfig?.sources||[]).filter(source=>source.radar).map(source=>[source.id,source.radar])),
       deadlines: lazy.intel?.fechas || [],
       stage: lazy.etapa || {},

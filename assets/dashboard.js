@@ -3,7 +3,7 @@
   'use strict';
   const groups = [
     ['Seguimiento diario', [['hoy','Inicio','grid'],['noticias-clave','Noticias clave','news'],['radar','Radar global','chart'],['herramientas','Herramientas','tool'],['ia-aplicada','IA aplicada','case'],['regulacion','Regulación','legal']]],
-    ['Investigar y decidir', [['libros','El libro de la semana','book'],['podcasts','Podcasts y YouTube','news'],['ideas','Mis ideas','archive'],['estudios','Investigación','book'],['archivo','Archivo','archive'],['comparador','Comparador','chart'],['informe','Informes','archive']]],
+    ['Investigar y decidir', [['libros','El libro de la semana','book'],['podcasts','Podcasts y YouTube','news'],['lecturas','Fuentes y lecturas','book'],['ideas','Mis ideas','archive'],['estudios','Investigación','book'],['archivo','Archivo','archive'],['comparador','Comparador','chart'],['informe','Informes','archive']]],
     ['Aplicación', [['caene','CAENE','case'],['automatizacion','Automatización','grid'],['beneficios','Beneficios','case'],['preferencias','Personalización','tool'],['boletin','Boletín','news'],['mas','Más secciones','grid']]]
   ];
   const paths = {
@@ -200,9 +200,10 @@
   }
 
   function tools() {
-    return heading('Herramientas','Planes y precios de referencia publicados por cada proveedor.')+
-      `<div class="module-tools"><input class="input" type="search" id="dash-tools-q" aria-label="Buscar herramientas" placeholder="Buscar herramientas"><a class="btn btn--ghost" href="#/noticias?axis=herramientas">Últimas noticias de herramientas</a></div>
-      <div class="module-grid" id="dash-tools-list">${catalog.map(([name,type,use,price,url])=>`<article class="dash-card"><span class="dash-tag">${type}</span><h2>${name}</h2><p>${use}</p><p><b>${price}</b></p><p>${source(url,'Ver planes')}</p></article>`).join('')}</div><p class="count">Revisado el 29 de noviembre de 2026. Impuestos, disponibilidad y límites pueden variar según el país.</p><p id="dash-tools-empty" hidden>Sin resultados.</p>`;
+    const tasks=[...new Set(catalog.map(([,type])=>type))];
+    return heading('Herramientas','Busca por tarea y revisa los planes en la fuente oficial.')+
+      `<div class="module-tools"><input class="input" type="search" id="dash-tools-q" aria-label="Buscar herramientas" placeholder="Buscar herramientas"><label>Categoría <select id="dash-tools-type"><option value="">Todas</option>${tasks.map(type=>`<option>${type}</option>`).join('')}</select></label><a class="btn btn--ghost" href="#/lecturas?grupo=directorios">Explorar más directorios</a></div>
+      <div class="module-grid" id="dash-tools-list">${catalog.map(([name,type,use,price,url])=>`<article class="dash-card tool-directory-card" data-type="${type}"><span class="dash-tag">${type}</span><h2>${name}</h2><p>${use}</p><p><b>${price}</b></p><p>${source(url,'Ver planes')}</p></article>`).join('')}</div><p class="count">Revisado el 29 de noviembre de 2026. Impuestos, disponibilidad y límites pueden variar según el país.</p><p id="dash-tools-empty" hidden>Sin resultados.</p>`;
   }
 
   function comparison() {
@@ -250,10 +251,11 @@
 
   function bind(host,d) {
     host.addEventListener('input',e=>{
-      if(e.target.id!=='dash-tools-q')return;
-      const q=d.fold(e.target.value.trim());
+      if(!['dash-tools-q','dash-tools-type'].includes(e.target.id))return;
+      const q=d.fold(host.querySelector('#dash-tools-q').value.trim());
+      const type=host.querySelector('#dash-tools-type').value;
       const entries=[...host.querySelectorAll('#dash-tools-list article')];
-      entries.forEach(entry=>{entry.hidden=!d.fold(entry.textContent).includes(q);});
+      entries.forEach(entry=>{entry.hidden=(type && entry.dataset.type!==type) || !d.fold(entry.textContent).includes(q);});
       host.querySelector('#dash-tools-empty').hidden=entries.some(entry=>!entry.hidden);
     });
     host.addEventListener('submit',async e=>{
