@@ -238,7 +238,9 @@
   }
   async function openFicha(id) {
     const it = byId(id); if (!it) return;
+    const hash = location.hash;
     await Promise.all([need('intel', 'data/inteligencia.json', {}), need('temas', 'config/temas.json', { temas: [], entidades: [] })]);
+    if (location.hash !== hash) return;
     read.add(id); store.set('read', [...read].slice(-800));
     document.querySelectorAll(`.story[data-id="${CSS.escape(id)}"]`).forEach((c) => c.classList.add('is-read'));
     const axis = mainAxis(it);
@@ -279,6 +281,39 @@
     return `Edición ${slot} · N.º ${n}`;
   }
 
+  function pickExecutive(items, deadlines) {
+    const recent = items.filter((item) => item.d && Date.now() - new Date(item.d) <= 72 * 36e5 && new Date(item.d) <= Date.now());
+    const regulation = (item) => item.region === 'PE' && item.type === 'norma';
+    const signals = [...recent].sort((a, b) => Number(regulation(b)) - Number(regulation(a)) || (b.score || 0) - (a.score || 0) || b.d.localeCompare(a.d)).slice(0, 3);
+    const peruDeadlines = deadlines.filter((item) => item.jur === 'Perú' && item.fecha >= todayYMD());
+    return { signals, deadline: peruDeadlines.sort((a, b) => a.fecha.localeCompare(b.fecha))[0] };
+  }
+
+  function viewExecutive(items, deadlines) {
+    const { signals, deadline } = pickExecutive(items, deadlines);
+    return `<section class="executive" aria-labelledby="executive-title">
+      <header><h1 id="executive-title">Observatorio de IA 2.0</h1><p class="executive__subtitle">Executive Intelligence</p></header>
+      <div class="executive__columns">
+        <div><h2>Qué merece tu atención</h2>
+        ${signals.length ? `<ul class="executive__signals">${signals.map((item) => `<li>
+          <p class="note">${esc(item.f)} · ${esc(REGIONS[item.region] || 'Mundo')} · ${esc(ago(item.d))}</p>
+          <a href="${esc(storyLink(item))}">${esc(item.t)}</a>
+          <p>${esc(guide(item)[0] || 'Abre la ficha para revisar la fuente y su contexto.')}</p>
+        </li>`).join('')}</ul>` : '<p>Sin señales recientes para esta selección.</p>'}</div>
+        <div class="executive__deadline"><h2>Próximo plazo en Perú</h2>
+        ${deadline ? `<p class="executive__date">${esc(fmtDay(deadline.fecha))}</p>
+          <a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(eventKey(deadline))}">${esc(deadline.titulo)}</a>
+          ${deadline.revision ? `<p>${esc(deadline.revision)}</p>` : ''}` : '<p>Consulta el calendario regulatorio.</p>'}
+        <p><a class="card__link" href="#/regulacion?tab=fechas">Ver fechas clave →</a></p></div>
+      </div>
+    </section>`;
+  }
+
+  function storyLink(it) {
+    const base = it.axes?.includes('regulacion') ? 'regulacion' : 'noticias';
+    return `#/${base}?${new URLSearchParams({ ficha: it.id, mes: dayKey(it.d).slice(0, 7) })}`;
+  }
+
   function viewHoy() {
     const all = visible(state.latest.items);
     if (!all.length) return emptyState();
@@ -306,7 +341,7 @@
     const fechas = (lazy.intel?.fechas || []).filter((f) => f.fecha >= todayYMD()).slice(0, 3);
     const sube = (lazy.trends?.temas_suben || []).filter((t) => t.actual > t.anterior).slice(0, 4);
     const muted = state.latest.items.length - all.length;
-    return `<div class="brief">
+    return `${viewExecutive(items, lazy.intel?.fechas || [])}<div class="brief">
         <div class="brief__stats">
           <div><b>${last24}</b><span>notas en 24 horas</span></div>
           ${lastVisit ? `<div><b>${nuevos}</b><span>nuevas desde tu última visita</span></div>` : `<div><b>${new Set(all.map((i) => i.f)).size}</b><span>medios distintos</span></div>`}
@@ -427,14 +462,27 @@
       <p class="more">¿Buscas algo de hace más de 14 días? <a href="#/archivo">Abre el archivo →</a></p>`;
   }
 
+  function eventKey(f) {
+    return f.id || [f.fecha, f.jur, f.titulo, f.url].join('|');
+  }
+
+  function eventStatus(f) {
+    return f.fecha < todayYMD() ? 'Plazo vencido' : f.fecha === todayYMD() ? 'Vence hoy' : 'Próximo plazo';
+  }
+
+  function regulatoryDetails(item) {
+    return `${item.afecta ? `<p><strong>A quién afecta</strong> ${esc(item.afecta)}</p>` : ''}
+      ${item.revision ? `<p><strong>Qué revisar</strong> ${esc(item.revision)}</p>` : ''}`;
+  }
+
   async function viewRegulacion() {
     const intel = await need('intel', 'data/inteligencia.json', { fechas: [], paises: [] });
-    const tab = parseQuery().tab || 'peru';
+    const requestedTab = parseQuery().tab;
+    const tab = ['mundo', 'fechas'].includes(requestedTab) ? requestedTab : 'peru';
     const tabs = [['peru', 'Perú'], ['mundo', 'Comparativo por país'], ['fechas', 'Fechas clave']];
-    const head = `<p class="kicker">Regulación</p>
-      <h1 class="section-title">El marco de la IA en el Perú y el mundo</h1>
+    const head = `<h1 class="section-title">El marco de la IA en el Perú y el mundo</h1>
       <p class="section-sub">Hitos, estado por país y plazos, cada dato con su fuente. Revisado al ${esc(fmtDay(intel.revisado || state.reg?.revisado || todayYMD()))}.</p>
-      <div class="seg seg--tabs" role="tablist">${tabs.map(([k, v]) => `<a role="tab" href="#/regulacion?tab=${k}" aria-selected="${tab === k}">${v}</a>`).join('')}</div>`;
+      <nav class="seg seg--tabs" aria-label="Vistas de regulación">${tabs.map(([k, v]) => `<a href="#/regulacion?tab=${k}" aria-current="${tab === k ? 'page' : 'false'}">${v}</a>`).join('')}</nav>`;
     if (tab === 'mundo') {
       return head + `<div class="tracker">${intel.paises.map((p) => `<article class="card country">
           <header><h3>${esc(p.pais)}</h3><span class="status status--${p.nivel}">${esc(p.estado)}</span></header>
@@ -448,8 +496,12 @@
     if (tab === 'fechas') {
       const fut = intel.fechas.filter((f) => f.fecha >= todayYMD());
       const past = intel.fechas.filter((f) => f.fecha < todayYMD());
-      const row = (f, done) => `<li class="${done ? 'done' : ''}"><div class="date">${esc(fmtDay(f.fecha))} · ${esc(f.jur)}${done ? ' · vencido' : ` · en ${-daysFrom(f.fecha)} días`}</div><div class="ttl">${esc(f.titulo)}</div><p>${esc(f.detalle)}</p><span class="row-actions"><a href="${esc(f.url)}" target="_blank" rel="noopener">Fuente: ${esc(f.fuente)} →</a>${done ? '' : `<button class="linkbtn" data-ics="${esc(f.fecha)}">${ICON.cal} Añadir a mi calendario</button>`}</span></li>`;
-      return head + `<div class="toolbar"><button class="btn" data-ics="all">${ICON.cal} Añadir todas a mi calendario</button></div>
+      const row = (f, done) => `<li id="plazo-${esc(eventKey(f))}" tabindex="-1" class="${done ? 'done' : ''}">
+        <div class="date">${esc(fmtDay(f.fecha))} · ${esc(f.jur)} · ${eventStatus(f)}</div>
+        <div class="ttl">${esc(f.titulo)}</div><p>${esc(f.detalle)}</p>${regulatoryDetails(f)}
+        <span class="row-actions"><a href="${esc(f.url)}" target="_blank" rel="noopener">Fuente: ${esc(f.fuente)} →</a>${done ? '' : `<button class="linkbtn" data-ics="${esc(eventKey(f))}">${ICON.cal} Añadir a mi calendario</button>`}</span>
+      </li>`;
+      return head + `${fut.length ? `<div class="toolbar"><button class="btn" data-ics="all">${ICON.cal} Añadir todas a mi calendario</button></div>` : ''}
         <ul class="timeline timeline--big">${fut.map((f) => row(f, false)).join('')}${past.map((f) => row(f, true)).join('')}</ul>
         <p class="count">El archivo de calendario (.ics) funciona con Outlook, Google Calendar y Apple Calendar.</p>`;
     }
@@ -459,7 +511,7 @@
         <section aria-label="Hitos del Perú">
           <ul class="timeline timeline--big">${hitos.map((h) => {
             const when = h.fecha_aprox ? fmtDay(h.fecha, { month: 'long', year: 'numeric' }) : fmtDay(h.fecha);
-            return `<li><div class="date">${esc(when)} · ${esc(h.tipo)}</div><div class="ttl">${esc(h.titulo)}</div><p>${esc(h.detalle)}</p><a href="${esc(h.url)}" target="_blank" rel="noopener">Fuente: ${esc(h.fuente)} →</a></li>`;
+            return `<li><div class="date">${esc(when)} · ${esc(h.estado || h.tipo)}</div><div class="ttl">${esc(h.titulo)}</div><p>${esc(h.detalle)}</p>${regulatoryDetails(h)}<a href="${esc(h.url)}" target="_blank" rel="noopener">Fuente: ${esc(h.fuente)} →</a></li>`;
           }).join('')}</ul>
         </section>
         <section aria-label="Últimas noticias regulatorias">
@@ -474,13 +526,24 @@
     const ev = list.map((f) => {
       const d = f.fecha.replace(/-/g, '');
       const next = new Date(f.fecha + 'T12:00:00Z'); next.setUTCDate(next.getUTCDate() + 1);
-      const fold75 = (s) => s.replace(/[,;]/g, (m) => '\\' + m).replace(/\n/g, '\\n');
-      return ['BEGIN:VEVENT', `UID:${d}-${fold(f.titulo).replace(/[^a-z0-9]/g, '').slice(0, 30)}@observatorio-ia`, `DTSTAMP:${stamp}`,
+      const icsText = (s) => s.replace(/[\\,;]/g, (m) => '\\' + m).replace(/\r?\n/g, '\\n');
+      return ['BEGIN:VEVENT', `UID:${encodeURIComponent(eventKey(f))}@observatorio-ia`, `DTSTAMP:${stamp}`,
         `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${next.toISOString().slice(0, 10).replace(/-/g, '')}`,
-        `SUMMARY:${fold75(f.jur + ': ' + f.titulo)}`, `DESCRIPTION:${fold75(f.detalle + ' Fuente: ' + f.fuente + ' ' + f.url)}`,
-        'BEGIN:VALARM', 'TRIGGER:-P14D', 'ACTION:DISPLAY', `DESCRIPTION:${fold75(f.titulo)}`, 'END:VALARM', 'END:VEVENT'].join('\r\n');
+        `SUMMARY:${icsText(f.jur + ': ' + f.titulo)}`, `DESCRIPTION:${icsText(f.detalle + ' Fuente: ' + f.fuente + ' ' + f.url)}`,
+        'BEGIN:VALARM', 'TRIGGER:-P14D', 'ACTION:DISPLAY', `DESCRIPTION:${icsText(f.titulo)}`, 'END:VALARM', 'END:VEVENT'].join('\r\n');
     });
-    return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Observatorio de IA//Roberth Matos Escobar//ES', 'CALSCALE:GREGORIAN', ...ev, 'END:VCALENDAR'].join('\r\n');
+    const calendar = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Observatorio de IA//Roberth Matos Escobar//ES', 'CALSCALE:GREGORIAN', ...ev, 'END:VCALENDAR', ''].join('\r\n');
+    const utf8 = new TextEncoder();
+    return calendar.split('\r\n').map((line) => {
+      let folded = ''; let length = 0;
+      for (const character of line) {
+        const size = utf8.encode(character).length;
+        if (length + size > 75) { folded += '\r\n '; length = 1; }
+        folded += character;
+        length += size;
+      }
+      return folded;
+    }).join('\r\n');
   }
 
   // ---------- tendencias ----------
@@ -814,16 +877,34 @@
   };
   const TITLES = { hoy: '', noticias: 'Noticias', regulacion: 'Regulación', tendencias: 'Tendencias', semana: 'La semana', archivo: 'Archivo', ideas: 'Mis ideas', temas: 'Temas', tema: 'Tema', area: 'Tu área', estudios: 'Estudios', glosario: 'Glosario', informe: 'Informe mensual', metodo: 'Cómo funciona', mas: 'Más' };
   const NAV_OF = { tema: 'temas', estudios: 'mas', glosario: 'mas', archivo: 'mas', ideas: 'mas', metodo: 'mas' };
+  async function openLinkedContent(query, hash) {
+    if (query.ficha) {
+      if (!byId(query.ficha) && /^\d{4}-\d{2}$/.test(query.mes || '')) await loadMonth(query.mes);
+      if (location.hash !== hash) return;
+      if (byId(query.ficha)) await openFicha(query.ficha);
+      else toast('Esta ficha ya no está disponible. Puedes buscar el titular en el archivo.');
+    }
+    if (query.plazo && location.hash === hash) {
+      const card = document.getElementById(`plazo-${query.plazo}`);
+      card?.focus({ preventScroll: true });
+      card?.scrollIntoView({ block: 'center' });
+    }
+  }
+
   async function render() {
+    const hash = location.hash;
     const path = location.hash.replace(/^#\//, '').split('?')[0] || 'hoy';
     const [route, arg] = path.split('/');
     const fn = ROUTES[route] || viewHoy;
     stopListening();
     const nav = NAV_OF[route] || route;
     document.querySelectorAll('[data-route]').forEach((a) => a.setAttribute('aria-current', a.dataset.route === nav || a.dataset.route === route ? 'page' : 'false'));
-    main.innerHTML = await fn(arg ? decodeURIComponent(arg) : undefined);
+    const html = await fn(arg ? decodeURIComponent(arg) : undefined);
+    if (location.hash !== hash) return;
+    main.innerHTML = html;
     document.title = (TITLES[route] ? TITLES[route] + ' · ' : '') + 'Observatorio de IA · Roberth Matos Escobar';
     updateIdeasBadge();
+    await openLinkedContent(parseQuery(), hash);
   }
   function updateIdeasBadge() {
     const n = Object.keys(saved).length;
@@ -904,8 +985,9 @@
     if (vt) { prefs.view = vt.dataset.view; savePrefs(); render(); }
     const ics = e.target.closest('[data-ics]');
     if (ics) {
-      const f = (lazy.intel?.fechas || []).filter((x) => x.fecha >= todayYMD() && (ics.dataset.ics === 'all' || x.fecha === ics.dataset.ics));
-      download(ics.dataset.ics === 'all' ? 'fechas-clave-ia.ics' : `plazo-ia-${ics.dataset.ics}.ics`, icsFor(f), 'text/calendar;charset=utf-8');
+      const f = (lazy.intel?.fechas || []).filter((x) => x.fecha >= todayYMD() && (ics.dataset.ics === 'all' || eventKey(x) === ics.dataset.ics));
+      if (!f.length) return;
+      download(ics.dataset.ics === 'all' ? 'fechas-clave-ia.ics' : `plazo-ia-${f[0].id || f[0].fecha}.ics`, icsFor(f), 'text/calendar;charset=utf-8');
       toast('Abre el archivo para añadirlo a tu calendario');
     }
     if (e.target.closest('#listen')) listen(e.target.closest('#listen'));
