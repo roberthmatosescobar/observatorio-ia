@@ -28,6 +28,7 @@ LIMA = timezone(timedelta(hours=-5))
 NOW = datetime.now(timezone.utc)
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ObservatorioRoberthMatos/1.0; +https://github.com/roberthmatosescobar)"}
 LATEST_DAYS = 14
+GN_DAYS = 7
 MAX_LATEST = 400
 
 
@@ -399,6 +400,9 @@ def main():
         if old["id"] in seen or (d and NOW - d > timedelta(days=LATEST_DAYS)):
             continue
         src_old = by_id.get(old.get("src"))
+        via_gn = "news.google.com" in old.get("u", "")
+        if src_old and via_gn and (src_old["kind"] != "gn" or (d and NOW - d > timedelta(days=GN_DAYS))):
+            continue  # las notas sin enlace directo se guardan menos tiempo
         c_old = classify(old, src_old, tax) if src_old else None
         if not c_old:
             continue

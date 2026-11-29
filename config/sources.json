@@ -473,36 +473,6 @@
       "ai_only": true,
       "lang": "en",
       "trust": "Oficial"
-    },
-    {
-      "id": "gestion-ia",
-      "name": "Gestión",
-      "kind": "gn",
-      "q": "\"inteligencia artificial\" site:gestion.pe",
-      "region": "PE",
-      "tier": 2,
-      "ai_only": true,
-      "trust": "Prensa de negocios"
-    },
-    {
-      "id": "elcomercio-ia",
-      "name": "El Comercio",
-      "kind": "gn",
-      "q": "\"inteligencia artificial\" site:elcomercio.pe",
-      "region": "PE",
-      "tier": 2,
-      "ai_only": true,
-      "trust": "Prensa general"
-    },
-    {
-      "id": "andina-ia",
-      "name": "Andina",
-      "kind": "gn",
-      "q": "\"inteligencia artificial\" site:andina.pe",
-      "region": "PE",
-      "tier": 2,
-      "ai_only": true,
-      "trust": "Oficial"
     }
   ]
 }
