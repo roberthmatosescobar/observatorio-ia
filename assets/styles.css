@@ -287,7 +287,7 @@ kbd{font:11px var(--sans);border:1px solid var(--rule-strong);border-radius:4px;
 .seg--tabs{margin:0 0 24px;flex-wrap:wrap}
 .seg--tabs a{color:var(--muted);text-decoration:none;font:500 13px var(--sans);padding:6px 14px;border-radius:18px;display:inline-flex;align-items:center;gap:6px}
 .seg--tabs a svg{width:15px;height:15px}
-.seg--tabs a[aria-current="page"]{background:var(--navy);color:var(--navy-ink)}
+.seg--tabs a[aria-current="page"],.seg--tabs a[aria-selected="true"]{background:var(--navy);color:var(--navy-ink)}
 [data-theme="dark"] .seg--tabs a[aria-current="page"]{background:var(--bronze);color:#111}
 
 /* Ficha de nota */
