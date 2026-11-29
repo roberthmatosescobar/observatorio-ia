@@ -425,6 +425,17 @@ def main():
         collected.append(old)
         seen.add(old["id"])
 
+    # Tope por fuente también para lo heredado de corridas anteriores
+    per_src = {}
+    capped = []
+    for it in sorted(collected, key=lambda x: x["d"] or NOW, reverse=True):
+        cap = by_id.get(it.get("src"), {}).get("max")
+        per_src[it.get("src")] = per_src.get(it.get("src"), 0) + 1
+        if cap and per_src[it.get("src")] > cap * 1.5:
+            continue
+        capped.append(it)
+    collected = capped
+
     meta_cache = load(os.path.join(DATA, "meta_cache.json"), {})
     collected.sort(key=lambda x: x["score"], reverse=True)
     n_meta = enrich_extracts(collected, meta_cache)

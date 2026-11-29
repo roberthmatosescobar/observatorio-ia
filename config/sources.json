@@ -331,6 +331,54 @@
       "trust": "Oficial"
     },
     {
+      "id": "peru-empresas-ia",
+      "name": "Empresas peruanas e IA",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" Perú banco OR minera OR retail OR gerente OR empresa",
+      "region": "PE",
+      "tier": 1,
+      "ai_only": true,
+      "lang": "es",
+      "trust": "",
+      "max": 20
+    },
+    {
+      "id": "larepublica-ia",
+      "name": "La República",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:larepublica.pe",
+      "region": "PE",
+      "tier": 1,
+      "ai_only": true,
+      "lang": "es",
+      "trust": "Prensa general",
+      "max": 15
+    },
+    {
+      "id": "elcomercio-ia",
+      "name": "El Comercio",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:elcomercio.pe",
+      "region": "PE",
+      "tier": 2,
+      "ai_only": true,
+      "lang": "es",
+      "trust": "Prensa general",
+      "max": 20
+    },
+    {
+      "id": "gestion-ia",
+      "name": "Gestión",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:gestion.pe",
+      "region": "PE",
+      "tier": 2,
+      "ai_only": true,
+      "lang": "es",
+      "trust": "Prensa de negocios",
+      "max": 20
+    },
+    {
       "id": "semanaeconomica-ia",
       "name": "Semana Económica",
       "kind": "gn",
