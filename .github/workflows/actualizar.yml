@@ -12,7 +12,6 @@ on:
 
 permissions:
   contents: write
-  models: read
 
 concurrency:
   group: actualizar
@@ -31,7 +30,7 @@ jobs:
         run: pip install feedparser==6.0.11 requests==2.32.3
       - name: Recolectar y clasificar
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/collect.py
       - name: Guardar cambios
         run: |

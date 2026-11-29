@@ -5,7 +5,7 @@ Lee las fuentes de config/sources.json, clasifica cada nota con
 config/taxonomy.json, calcula su relevancia ejecutiva, agrupa duplicados
 y escribe data/latest.json, data/week.json, data/status.json y el archivo
 mensual en data/archive/. Opcionalmente agrega una línea "Por qué importa"
-con GitHub Models (si el workflow tiene permiso models: read).
+si el repositorio tiene el secreto ANTHROPIC_API_KEY.
 """
 import hashlib
 import html
@@ -239,15 +239,18 @@ MODEL_LOG = []
 
 
 def why_it_matters(items, cache):
-    """Síntesis opcional con GitHub Models. Solo usa título y extracto; sin datos nuevos."""
-    token = os.environ.get("GITHUB_TOKEN")
-    if not token:
-        MODEL_LOG.append("sin token")
+    """Síntesis opcional "Por qué importa". Solo se activa si existe el secreto ANTHROPIC_API_KEY.
+    Usa únicamente el titular y el extracto; nunca agrega datos."""
+    key = os.environ.get("ANTHROPIC_API_KEY")
+    for it in items:
+        if it["id"] in cache:
+            it["why"] = cache[it["id"]]
+    if not key:
+        MODEL_LOG.append("desactivado: no hay ANTHROPIC_API_KEY")
         return 0
     done = 0
     for it in items[:15]:
         if it["id"] in cache or done >= 12:
-            it["why"] = cache.get(it["id"], "")
             continue
         prompt = (
             "Eres analista de un vicepresidente de gestión corporativa (legal, finanzas, administración y tecnología) "
@@ -258,33 +261,23 @@ def why_it_matters(items, cache):
         )
         try:
             r = requests.post(
-                "https://models.github.ai/inference/chat/completions",
-                headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
-                json={"model": "openai/gpt-4.1-mini", "messages": [{"role": "user", "content": prompt}],
-                      "temperature": 0.2, "max_tokens": 90},
+                "https://api.anthropic.com/v1/messages",
+                headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+                json={"model": os.environ.get("MODELO_SINTESIS", "claude-haiku-5-5"), "max_tokens": 120,
+                      "messages": [{"role": "user", "content": prompt}]},
                 timeout=30,
             )
             if r.status_code != 200:
-                print("  modelos:", r.status_code, r.text[:160])
                 MODEL_LOG.append(f"{r.status_code} {r.text[:200]}")
                 break
-            try:
-                text = r.json()["choices"][0]["message"]["content"].strip()
-            except ValueError:
-                MODEL_LOG.append(f"respuesta no JSON {r.status_code} {r.headers.get('content-type')} {r.text[:150]}")
-                break
+            text = r.json()["content"][0]["text"].strip()
             text = "" if "SIN_DATOS" in text else text
             cache[it["id"]] = text
             it["why"] = text
             done += 1
-            time.sleep(4)
         except Exception as exc:  # noqa: BLE001
-            print("  modelos error:", exc)
             MODEL_LOG.append(str(exc)[:200])
             break
-    for it in items:
-        if "why" not in it and it["id"] in cache:
-            it["why"] = cache[it["id"]]
     return done
 
 
