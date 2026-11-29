@@ -909,6 +909,7 @@
       state,
       items: visible(state.latest.items),
       defs: lazy.temas || {},
+      trends: lazy.trends,
       deadlines: lazy.intel?.fechas || []
     });
   }

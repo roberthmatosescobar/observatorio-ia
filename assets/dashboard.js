@@ -21,6 +21,10 @@
     herramientas:['Herramientas','#/noticias?axis=herramientas'],gobierno:['Gobierno y riesgo','#/noticias?axis=gobierno'],
     latam:['Latinoamérica','#/noticias?axis=latam']
   };
+  const seriesColors = {
+    empresas:'var(--intel-cyan)', regulacion:'var(--intel-violet)', herramientas:'var(--intel-mint)',
+    gobierno:'var(--intel-amber)', latam:'var(--intel-blue)'
+  };
   const catalog = [
     ['ChatGPT','Asistentes','Consultas y borradores','Gratis · Plus USD 20/mes','https://help.openai.com/es-419/articles/6950777-what-is-chatgpt-plus'],
     ['Claude','Asistentes','Lectura y redacción','Plan gratuito · planes pagos','https://claude.com/pricing'],
@@ -51,6 +55,8 @@
     ['FRAD y ELE','Identificar casos empresariales y tendencias que puedan convertirse en preguntas para paneles.','empresas']
   ];
   const dollars = n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:4}).format(n);
+  const whole = n=>Number(n).toLocaleString('es-PE');
+  const icon = name=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[name]}"/></svg>`;
   const heading = (title, note='', aside='')=>`<header class="dash-heading"><div class="dash-lead"><h1>${title}</h1>${note?`<p>${note}</p>`:''}</div>${aside?`<span class="dash-stamp">${aside}</span>`:''}</header>`;
   const source = (url,label='Fuente oficial')=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
 
@@ -69,6 +75,34 @@
     return dayItems.sort((a,b)=>peruvianRule(b)-peruvianRule(a)||Number(d.isMine(b))-Number(d.isMine(a))||(b.score||0)-(a.score||0)||Date.parse(b.d)-Date.parse(a.d)).slice(0,10);
   }
 
+  function coveragePanel(counts,total) {
+    if (!total) return '<p>La cobertura se mostrará con la primera edición.</p>';
+    let start = 0;
+    const colors = counts.filter(([,n])=>n>0).map(([key,n])=>{
+      const end=start+n/total*100;
+      const stop=`${seriesColors[key]} ${start}% ${end}%`;
+      start=end;
+      return stop;
+    });
+    const ring = `<div class="dash-ring" aria-hidden="true" style="--ring-palette:conic-gradient(${colors.join(',')})"><div><strong>${whole(total)}</strong><span>notas</span></div></div>`;
+    const list = `<ul class="dash-bars">${counts.map(([key,n])=>{
+      const percent=n/total*100;
+      return `<li><a href="${captions[key][1]}" style="--series-color:${seriesColors[key]}"><span class="dash-row"><span><i aria-hidden="true"></i>${captions[key][0]}</span><b>${percent.toLocaleString('es-PE',{maximumFractionDigits:1})}%</b></span></a></li>`;
+    }).join('')}</ul>`;
+    return `<div class="dash-coverage">${ring}${list}</div>`;
+  }
+
+  function activityPanel(d) {
+    const trend=d.trends;
+    const weeks=(trend?.semanas||[]).map((day,index)=>({day,count:trend.total?.[index]}))
+      .filter(w=>Number.isFinite(w.count)).slice(-5);
+    while(weeks.length && weeks[0].count===0 && weeks[0].day<trend.desde) weeks.shift();
+    const max=Math.max(1,...weeks.map(w=>w.count));
+    return `<section class="dash-card dash-activity"><h2>${icon('trend')} Pulso de cobertura</h2><p class="dash-sub">Notas registradas por semana · la semana actual puede estar en curso.</p>
+      ${weeks.length?`<ol class="dash-week">${weeks.map(w=>`<li><span class="dash-week__number">${whole(w.count)}</span><span class="dash-week__track" aria-hidden="true"><i style="--bar-fill:${100*w.count/max}%"></i></span><time datetime="${w.day}">${d.esc(d.fmtDay(w.day,{day:'numeric',month:'short'}))}</time></li>`).join('')}</ol>`:'<p>El pulso aparecerá cuando se publique el historial.</p>'}
+      <a class="card__link" href="#/tendencias">Explorar tendencias →</a></section>`;
+  }
+
   function overview(d) {
     const {items, state, defs, deadlines, esc} = d;
     const coverage = Object.fromEntries(Object.keys(captions).map(key=>[key,0]));
@@ -83,22 +117,27 @@
     const editionDay = state.latest.updated ? d.dayKey(state.latest.updated) : d.today();
     const brief = selectBrief(items, editionDay, d);
     const kpis = [
-      ['Fuentes activas',status.sources_total != null ? `${status.sources_ok}/${status.sources_total}` : '—'],
-      ['Actualizaciones programadas','6/día'],
-      ['Temas',defs.temas?.length??'—'],
-      ['Entidades',defs.entidades?.length??'—']
+      ['Fuentes activas',status.sources_total != null ? `${status.sources_ok}/${status.sources_total}` : '—','archive','cyan'],
+      ['Actualizaciones programadas','6/día','trend','mint'],
+      ['Temas',defs.temas?.length??'—','grid','violet'],
+      ['Entidades',defs.entidades?.length??'—','case','amber']
     ];
     const stamp = state.latest.updated ? `${esc(d.fmtDay(editionDay))} · ${esc(d.fmtTime(state.latest.updated))}` : 'Primera edición en preparación';
     return heading('Panorama ejecutivo','Observatorio de IA 2.0 · Executive Intelligence',stamp)+
-      `<section class="dash-kpis" aria-label="Indicadores de la última edición">${kpis.map(([label,val])=>`<div class="dash-kpi"><span>${label}</span><b>${val}</b></div>`).join('')}</section>
+      `<section class="dash-kpis" aria-label="Indicadores de la última edición">${kpis.map(([label,val,glyph,color])=>`<div class="dash-kpi" style="--kpi-color:var(--intel-${color})"><span class="dash-kpi__icon">${icon(glyph)}</span><span>${label}</span><b>${val}</b></div>`).join('')}</section>
       <div class="dash-grid">
-        <section class="dash-card"><h2>Distribución de cobertura</h2><p class="dash-sub">${total} notas clasificadas por eje principal.</p>
-          ${total?`<ul class="dash-bars">${counts.map(([key,n])=>{const percent=n/total*100;return `<li><a href="${captions[key][1]}"><span class="dash-row"><span>${captions[key][0]}</span><b>${percent.toLocaleString('es-PE',{maximumFractionDigits:1})}%</b></span><span class="dash-track" aria-hidden="true"><i style="width:${percent}%"></i></span></a></li>`;}).join('')}</ul>`:'<p>La cobertura se mostrará con la primera edición.</p>'}</section>
-        <section class="dash-card"><h2>Briefing ejecutivo</h2><p class="dash-sub">Noticias prioritarias de la edición · ${brief.length} seleccionadas</p>
+      <div class="dash-column">
+        <section class="dash-card dash-coverage-panel"><h2>${icon('chart')} Distribución de cobertura</h2><p class="dash-sub">${whole(total)} notas clasificadas por eje principal.</p>
+          ${coveragePanel(counts,total)}</section>
+        ${activityPanel(d)}
+      </div>
+      <div class="dash-column">
+        <section class="dash-card dash-brief"><h2>${icon('news')} Briefing ejecutivo</h2><p class="dash-sub">Noticias prioritarias de la edición · ${brief.length} seleccionadas</p>
           ${brief.length?`<ul class="dash-lines">${brief.slice(0,3).map(item=>`<li><a href="${esc(d.storyLink(item))}">${esc(item.t)}</a><p>${esc(d.guide(item)[0]||item.f)}</p></li>`).join('')}</ul>`:'<p>Aún no hay notas para esta edición.</p>'}
           <a class="card__link" href="#/briefing">Abrir briefing →</a></section>
-        <section class="dash-card"><h2>Próximo plazo en Perú</h2>${pending?`<p class="dash-tag">${esc(d.fmtDay(pending.fecha))}</p><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(pending))}">${esc(pending.titulo)}</a></p><p>${esc(pending.revision||pending.detalle)}</p>`:'<p>Consulta el calendario regulatorio.</p>'}<a class="card__link" href="#/regulacion?tab=fechas">Ver fechas clave →</a></section>
-        <section class="dash-card"><h2>Preparar contenido</h2><ul class="dash-actions"><li><a href="#/estudios">Estudios para el jueves</a></li><li><a href="#/semana">Comentario del viernes</a></li><li><a href="#/ideas">Banco de ideas</a></li></ul><a class="card__link" href="#/edicion">Ver la edición completa →</a></section>
+        <div class="dash-side"><section class="dash-card"><h2>${icon('legal')} Próximo plazo en Perú</h2>${pending?`<p class="dash-tag">${esc(d.fmtDay(pending.fecha))}</p><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(pending))}">${esc(pending.titulo)}</a></p><p>${esc(pending.revision||pending.detalle)}</p>`:'<p>Consulta el calendario regulatorio.</p>'}<a class="card__link" href="#/regulacion?tab=fechas">Ver fechas clave →</a></section>
+        <section class="dash-card"><h2>${icon('book')} Preparar contenido</h2><ul class="dash-actions"><li><a href="#/estudios">Estudios para el jueves</a></li><li><a href="#/semana">Comentario del viernes</a></li><li><a href="#/ideas">Banco de ideas</a></li></ul><a class="card__link" href="#/edicion">Ver la edición completa →</a></section></div>
+      </div>
       </div>`;
   }
 
