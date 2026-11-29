@@ -136,8 +136,11 @@ def has(n, term):
     rx = _RX.get(term)
     if rx is None:
         t = norm(term).strip()
-        tail = r"(?![a-z0-9])" if len(t) <= 4 else ""
-        rx = _RX[term] = re.compile(r"(?<![a-z0-9])" + re.escape(t) + tail)
+        if t.endswith("*"):  # raíz: coincide con cualquier terminación
+            body, tail = t[:-1], ""
+        else:  # palabra completa, admite plural
+            body, tail = t, r"(?:s|es)?(?![a-z0-9])"
+        rx = _RX[term] = re.compile(r"(?<![a-z0-9])" + re.escape(body) + tail)
     return rx.search(n) is not None
 
 
@@ -160,6 +163,10 @@ def classify(item, src, tax):
         return None
     axes = [k for k, v in tax["axes"].items() if any_in(n, v["terms"])]
     region = src.get("region", "INT")
+    if region in ("PE", "LATAM") and any_in(n, tax["region_terms"]["INT"]) and not any_in(n, tax["region_terms"]["PE"]):
+        region = "LATAM" if any_in(n, tax["region_terms"]["LATAM"]) else "INT"
+    elif region == "PE" and any_in(n, tax["region_terms"]["LATAM"]) and not any_in(n, tax["region_terms"]["PE"]):
+        region = "LATAM"
     if region == "INT":
         if any_in(n, tax["region_terms"]["PE"]):
             region = "PE"
@@ -184,9 +191,13 @@ def classify(item, src, tax):
 
 def score(item, src):
     s = {3: 3.0, 2: 2.0, 1: 1.0}.get(src.get("tier", 1), 1.0)
-    s += {"norma": 2.5, "estudio": 1.5, "caso": 1.0}.get(item["type"], 0)
-    s += {"PE": 1.5, "LATAM": 0.8}.get(item["region"], 0)
-    s += min(len(item["areas"]), 2) * 0.6
+    s += {"norma": 2.0, "estudio": 1.5, "caso": 1.0}.get(item["type"], 0)
+    s += {"PE": 1.0, "LATAM": 0.6}.get(item["region"], 0)
+    s += min(len(item["areas"]), 2) * 0.7
+    axes = item["axes"]
+    s += 1.0 if "regulacion" in axes else 0
+    s += 0.8 if "gobierno" in axes else 0
+    s += 1.0 if "empresas" in axes else 0
     if item["d"]:
         age_h = max((NOW - item["d"]).total_seconds() / 3600, 0)
         s += max(0, 2.0 - age_h / 36)
@@ -257,7 +268,11 @@ def why_it_matters(items, cache):
                 print("  modelos:", r.status_code, r.text[:160])
                 MODEL_LOG.append(f"{r.status_code} {r.text[:200]}")
                 break
-            text = r.json()["choices"][0]["message"]["content"].strip()
+            try:
+                text = r.json()["choices"][0]["message"]["content"].strip()
+            except ValueError:
+                MODEL_LOG.append(f"respuesta no JSON {r.status_code} {r.headers.get('content-type')} {r.text[:150]}")
+                break
             text = "" if "SIN_DATOS" in text else text
             cache[it["id"]] = text
             it["why"] = text
