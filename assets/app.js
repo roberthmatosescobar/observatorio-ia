@@ -886,11 +886,16 @@
       for (const key of ['follow', 'mute', 'muteWords']) prefs[key] = strings(p[key]);
       if (['detalle', 'compacta'].includes(p.view)) prefs.view = p.view;
       if (['', 'PE', 'LATAM', 'INT'].includes(p.hoyRegion)) prefs.hoyRegion = p.hoyRegion;
+      const url = value => typeof value === 'string' && /^https?:\/\//i.test(value);
       const valid = Object.entries(data.ideas).filter(([id, item]) =>
         /^[a-f0-9]{12}$/.test(id) && item?.id === id && typeof item.t === 'string' && typeof item.f === 'string' &&
-        typeof item.u === 'string' && /^https?:\/\//i.test(item.u) &&
-        ['axes', 'areas', 'also', 'temas', 'ent'].every(key => item[key] == null || Array.isArray(item[key])));
-      for (const [id, item] of valid) saved[id] = item;
+        url(item.u) && (item.d == null || Number.isFinite(Date.parse(item.d))));
+      for (const [id, item] of valid) {
+        const axes = strings(item.axes).filter(axis => Object.hasOwn(AXES, axis));
+        const also = Array.isArray(item.also) ? item.also.filter(link => link && typeof link.f === 'string' && url(link.u)).slice(0, 8) : [];
+        saved[id] = { ...item, s: typeof item.s === 'string' ? item.s : '', axes, also,
+          areas: strings(item.areas), temas: strings(item.temas), ent: strings(item.ent) };
+      }
       read = new Set([...read, ...strings(data.read)].slice(-800));
       savePrefs();
       store.set('ideas', saved);

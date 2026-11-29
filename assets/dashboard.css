@@ -1,6 +1,6 @@
 .intel-wrap{max-width:1440px;margin-inline:auto;display:grid;grid-template-columns:216px minmax(0,1fr);gap:32px;padding:28px 28px 0}
 .intel-wrap>main.wrap{width:100%;max-width:none;padding:0 0 64px;margin:0;min-width:0}
-body:has(.intel-wrap) .tabs,body:has(.intel-wrap) .bottomnav{display:none}
+body:has(#intel-nav details) .tabs,body:has(#intel-nav details) .bottomnav{display:none}
 .intel-nav{align-self:start;position:sticky;top:20px;min-width:0;max-height:calc(100dvh - 40px);overflow:auto;scrollbar-width:thin}
 .intel-nav summary{font-weight:600;cursor:pointer;padding:12px 15px;background:var(--surface);border:1px solid var(--rule);border-radius:8px}
 .intel-nav .nav-groups{display:grid;gap:14px;margin-top:8px}
@@ -63,3 +63,4 @@ body:has(.intel-wrap) .tabs,body:has(.intel-wrap) .bottomnav{display:none}
 @media(min-width:901px){.intel-nav>details>summary{display:none}.intel-nav>details:not([open])>.nav-groups{display:grid}}
 @media(max-width:900px){.intel-wrap{display:block;padding:14px 16px 0}.intel-nav{position:relative;top:auto;max-height:none;overflow:visible;margin-bottom:18px}.intel-nav .nav-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.intel-nav a{font-size:.88rem}}
 @media(max-width:600px){.dash-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dash-grid,.module-grid{grid-template-columns:1fr;gap:10px}.dash-heading{align-items:start;flex-direction:column;gap:7px}.dash-stamp{white-space:normal}.dash-kpi{padding:13px}}
+@media print{.intel-nav{display:none!important}.intel-wrap{display:block;max-width:none;padding:0}.intel-wrap>main.wrap{padding:0}}
