@@ -1,4 +1,4 @@
-# Observatorio de IA
+# Observatorio de IA 2.0 · Executive Intelligence
 
 La inteligencia artificial que importa a quien dirige una organización: regulación, gobierno y riesgo, casos en empresas y estudios, del Perú, Latinoamérica y el mundo.
 
@@ -10,6 +10,14 @@ Creado por **Roberth Matos Escobar**, cofundador y vicepresidente de Gestión Co
 - `data/regulacion.json` contiene los hitos de la regulación peruana de IA, verificados a mano y con su fuente.
 - La página (`index.html`, `assets/`) es estática, funciona en el celular y se puede instalar como app.
 - Las síntesis "Por qué importa" son opcionales: se activan agregando el secreto `ANTHROPIC_API_KEY` al repositorio, usan solo el titular y el extracto, y se marcan como automáticas.
+
+## Publicación y alertas
+
+En GitHub, selecciona **Settings → Pages → Source → GitHub Actions**. El flujo `Actualizar observatorio` recoge las fuentes, guarda los datos, publica el sitio estático y envía alertas cuando la edición ya responde en GitHub Pages. Puedes iniciar una edición manual desde Actions, en `main`.
+
+Las alertas priorizan normas peruanas, consideran noticias de las últimas 36 horas y hacen hasta tres intentos por ejecución. Cada aviso abre la ficha de la noticia. El registro local de la ejecución solo guarda los envíos aceptados por ntfy.
+
+El tema actual sigue configurado en `config/alertas.json` para la suscripción pública. Para usar un tema reservado, configúralo y suscríbete en ntfy, deja el valor público en blanco y registra `NTFY_TOPIC` y `NTFY_TOKEN` como secretos de Actions. Si quieres mantener lectura pública y restringir la publicación, reserva el tema en ntfy y configura solo el token para publicar.
 
 ## Contenido de terceros
 
