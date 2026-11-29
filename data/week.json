@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:44:30.977946-05:00",
+ "updated": "2026-11-29T07:50:54.539161-05:00",
  "from": "2026-11-22",
  "to": "2026-11-29",
  "items": [
@@ -16,7 +16,7 @@
     "latam"
    ],
    "region": "PE",
-   "type": "norma",
+   "type": "estudio",
    "areas": [
     "Legal",
     "Administración"
@@ -25,7 +25,7 @@
    "src": "enfoque-derecho",
    "tier": 2,
    "trust": "Análisis",
-   "score": 9.2,
+   "score": 8.7,
    "also": []
   },
   {
@@ -70,7 +70,7 @@
    "src": "gestion-economia",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.87,
+   "score": 5.83,
    "also": []
   }
  ]

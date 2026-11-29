@@ -2,6 +2,31 @@
  "month": "2026-11",
  "items": [
   {
+   "t": "¿Tu empresa sabe qué herramientas de IA utilizan sus trabajadores? Cinco medidas para evitar riesgos",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVTRjZGI5ekVSZ3NOVTc2ZzY0cDB5R0NCcHA4TnI2NXNkWDI3akN1cHlzajkxMjRMdFFmaFhlc1U1UU1aV01UcmdLQzNQc1NEQ2J6QlgwLU1PTUZ0N0ZvWlVCOXhZT09hcXhBbzhTWlJ4LWRZZ0p2ZEh6WHl6OEtSZ3EyNHRVRVEtTUhHUXNOLXVPakZGY3FMVmtfNUdmMXYyNnN4aXdfTDA5LUR6YmUtVjFmMkNHLUMyOUFBNnBzUXRaampkRXVMYkxselYwdE9oQndfNA?oc=5",
+   "d": "2026-11-29T12:44:00+00:00",
+   "s": "",
+   "f": "Business Empresarial",
+   "axes": [
+    "empresas",
+    "gobierno",
+    "herramientas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "caso",
+   "areas": [],
+   "id": "21ac778dc9bb",
+   "src": "peru-ia-general",
+   "tier": 1,
+   "trust": "Prensa",
+   "score": 6.8,
+   "temas": [
+    "empleo"
+   ],
+   "ent": []
+  },
+  {
    "t": "¿Por qué hay dudas sobre la IA en los mercados?Esto ve un gigante de la gestión de fondos",
    "u": "https://www.bloomberglinea.com/mercados/por-que-hay-dudas-sobre-la-ia-en-los-mercadosesto-ve-un-gigante-de-la-gestion-de-fondos/",
    "d": "2026-11-29T08:00:00+00:00",
@@ -21,7 +46,7 @@
    "src": "bloomberglinea",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 6.87,
+   "score": 6.86,
    "temas": [
     "mercados"
    ],
@@ -504,7 +529,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.17,
+   "score": 4.16,
    "temas": [
     "mineria"
    ],
@@ -528,7 +553,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.07,
+   "score": 4.06,
    "temas": [],
    "ent": []
   },
@@ -836,7 +861,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.92,
+   "score": 4.91,
    "temas": [
     "salud"
    ],
@@ -946,7 +971,7 @@
    "id": "d2b905e17da6",
    "src": "ft-ai",
    "tier": 2,
-   "score": 4.01,
+   "score": 4.0,
    "temas": [
     "mineria"
    ],
@@ -1585,7 +1610,7 @@
    "src": "dplnews",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.06,
+   "score": 5.05,
    "temas": [],
    "ent": [
     "google"
@@ -2075,7 +2100,7 @@
    "id": "e14cba0f5d37",
    "src": "reuters-ai",
    "tier": 2,
-   "score": 2.51,
+   "score": 2.5,
    "temas": [],
    "ent": []
   },
@@ -2634,7 +2659,7 @@
    "id": "df0b64a27f32",
    "src": "reuters-ai",
    "tier": 2,
-   "score": 2.87,
+   "score": 2.86,
    "temas": [
     "chips"
    ],
@@ -2857,7 +2882,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.62,
+   "score": 4.61,
    "temas": [
     "ciberseguridad"
    ],
