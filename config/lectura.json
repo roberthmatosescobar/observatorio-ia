@@ -1,0 +1,14 @@
+{
+  "pueden_requerir_suscripcion": [
+    "elpais.com"
+  ],
+  "articulos": {
+    "elpais.com/ideas/2026-11-29/si-debemos-sentir-panico-por-la-ia.html": {
+      "suscripcion": true,
+      "abierto": {
+        "url": "https://rutgerbregman.substack.com/p/yes-you-should-panic-about-ai",
+        "nombre": "Versión completa del autor (inglés)"
+      }
+    }
+  }
+}

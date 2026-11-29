@@ -73,6 +73,7 @@
       <h2><a href="${noteLink(item,d)}">${esc(primary(d,item))}</a></h2>
       ${editorial?.summary?`<p>${esc(editorial.summary)}</p>`:(item.s?`<p class="stage-context">${esc(item.s)}</p>`:'')}
       ${hint(d,item)?`<p class="stage-context"><strong>Qué revisar</strong> ${esc(hint(d,item))}</p>`:''}
+      ${d.readingLinks(item)}
       <p class="stage-meta"><a href="${esc(safeUrl(item.u)||'#')}" target="_blank" rel="noopener noreferrer">${esc(item.f)} ↗</a>${independent.length?` · ${independent.length} coberturas adicionales en la ficha`:''}</p>${saveButton('noticia',primary(d,item),item.u,d)}
       ${practical?`<a class="btn btn--ghost stage-save" href="#/ia-aplicada?caso=${practical.id}">Ver caso práctico</a>`:''}
       ${[...(item.temas||[]),...(item.ent||[])].slice(0,2).map(id=>{const def=[...(d.defs.temas||[]),...(d.defs.entidades||[])].find(row=>row.id===id);return def?followButton('tag:'+id,def.nombre,d):'';}).join('')}
