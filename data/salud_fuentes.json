@@ -238,5 +238,80 @@
   "fallos_seguidos": 0,
   "nombre": "Comisión Europea",
   "ultimo_error": ""
+ },
+ "anthropic": {
+  "fallos_seguidos": 0,
+  "nombre": "Anthropic",
+  "ultimo_error": ""
+ },
+ "deepmind": {
+  "fallos_seguidos": 0,
+  "nombre": "Google DeepMind",
+  "ultimo_error": ""
+ },
+ "microsoft-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Microsoft AI",
+  "ultimo_error": ""
+ },
+ "nvidia-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "NVIDIA",
+  "ultimo_error": ""
+ },
+ "meta-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Meta AI",
+  "ultimo_error": ""
+ },
+ "deepseek": {
+  "fallos_seguidos": 0,
+  "nombre": "DeepSeek",
+  "ultimo_error": ""
+ },
+ "mistral-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Mistral AI",
+  "ultimo_error": ""
+ },
+ "rundown-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "The Rundown AI",
+  "ultimo_error": ""
+ },
+ "decoder-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "The Decoder",
+  "ultimo_error": ""
+ },
+ "venturebeat-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "VentureBeat",
+  "ultimo_error": ""
+ },
+ "genbeta-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Genbeta",
+  "ultimo_error": ""
+ },
+ "artificial-analysis": {
+  "fallos_seguidos": 0,
+  "nombre": "Artificial Analysis",
+  "ultimo_error": ""
+ },
+ "huggingface": {
+  "fallos_seguidos": 0,
+  "nombre": "Hugging Face",
+  "ultimo_error": ""
+ },
+ "futurepedia": {
+  "fallos_seguidos": 0,
+  "nombre": "Futurepedia",
+  "ultimo_error": ""
+ },
+ "arxiv-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "arXiv · Artificial Intelligence",
+  "ultimo_error": ""
  }
 }
