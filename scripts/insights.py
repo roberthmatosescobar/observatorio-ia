@@ -51,6 +51,41 @@ def week_start(d):
     return d - timedelta(days=d.weekday())
 
 
+
+def publish_daily_brief(latest):
+    edition = datetime.fromisoformat(latest["updated"]).astimezone(LIMA)
+    day = edition.date()
+    today_items = [item for item in latest["items"] if item.get("d")
+                   and datetime.fromisoformat(item["d"]).astimezone(LIMA).date() == day]
+    top = sorted(today_items, key=lambda item: (
+        item.get("region") == "PE" and item.get("type") == "norma",
+        item.get("score", 0), datetime.fromisoformat(item["d"])), reverse=True)[:10]
+    filename = os.path.join(ROOT, "boletin.xml")
+    history_path = os.path.join(DATA, "boletin.json")
+    history = load(history_path, {})
+    if top:
+        links = "".join(
+            f'<li><a href="{escape(item["u"], {chr(34): "&quot;"})}">{escape(item["t"])}</a>'
+            f' · {escape(item["f"])}</li>' for item in top)
+        history[day.isoformat()] = {"date": edition.isoformat(), "body": f"<ol>{links}</ol>"}
+    dates = sorted(history, reverse=True)[:30]
+    save(history_path, {key: history[key] for key in dates})
+    rows = []
+    for key in dates:
+        entry = history[key]
+        rows.append(
+            f"<item><title>Briefing ejecutivo · {key}</title><link>{SITE}#/boletin</link>"
+            f'<guid isPermaLink="false">briefing-{key}</guid>'
+            f"<pubDate>{format_datetime(datetime.fromisoformat(entry['date']))}</pubDate>"
+            f"<description>{escape(entry['body'])}</description></item>")
+    with open(filename, "w", encoding="utf-8") as fh:
+        fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+                 "<title>Observatorio de IA · Boletín diario</title>"
+                 f"<link>{SITE}#/boletin</link><description>Las noticias prioritarias de cada día en Lima.</description>"
+                 f"<language>es-pe</language><lastBuildDate>{format_datetime(edition)}</lastBuildDate>"
+                 + "".join(rows) + "</channel></rss>\n")
+
+
 def main():
     defs = load(os.path.join(ROOT, "config", "temas.json"))
     latest = load(os.path.join(DATA, "latest.json"))
@@ -156,6 +191,7 @@ def main():
            + "".join(rows) + "</channel></rss>\n")
     with open(os.path.join(ROOT, "feed.xml"), "w", encoding="utf-8") as fh:
         fh.write(rss)
+    publish_daily_brief(latest)
 
     # ---- salud de las fuentes ----
     status = load(os.path.join(DATA, "status.json"), {"sources": []})
