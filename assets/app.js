@@ -153,12 +153,34 @@
     tecnologia: AXIS_ICON.herramientas
   };
 
+  function readingAccess(it) {
+    try {
+      const url = new URL(it.u);
+      const host = url.hostname.replace(/^www\./, '');
+      const config = lazy.lectura;
+      const entry = config?.articulos?.[host + url.pathname.replace(/\/$/, '')];
+      const notice = entry?.suscripcion ? 'Requiere suscripción' :
+        config?.pueden_requerir_suscripcion?.includes(host) ? 'Puede requerir suscripción' : '';
+      return { notice, open: entry?.abierto };
+    } catch { return {}; }
+  }
+
+  function readingLinks(it) {
+    const { notice, open } = readingAccess(it);
+    if (!notice && !open) return '';
+    return `<div class="reading-access">
+      ${open ? `<a class="btn" href="${esc(open.url)}" target="_blank" rel="noopener noreferrer">${esc(open.nombre)}</a>` : ''}
+      ${notice ? `<span class="stage-meta">${esc(it.f)} · ${notice}</span>` : ''}
+    </div>`;
+  }
+
   // ---------- tarjeta de noticia ----------
   function story(it, size = 'normal') {
     const axis = mainAxis(it);
     const isSaved = !!saved[it.id];
     const isRead = read.has(it.id);
     const others = (it.also || []);
+    const { notice, open } = readingAccess(it);
     const meta = [
       `<strong>${esc(it.f)}</strong>`,
       `<time datetime="${esc(it.d || '')}">${ago(it.d)}</time>`,
@@ -171,7 +193,7 @@
     const actions = `<span class="story__actions">
           <button class="act" data-act="idea" aria-pressed="${isSaved}" title="Guardar como idea para post" aria-label="Guardar como idea para post">${ICON.idea}</button>
           <button class="act" data-act="read" aria-pressed="${isRead}" title="Marcar como leído" aria-label="Marcar como leído">${ICON.read}</button>
-          <a class="act" href="${esc(it.u)}" target="_blank" rel="noopener" title="Abrir en ${esc(it.f)}" aria-label="Abrir en ${esc(it.f)}">${ICON.out}</a>
+          <a class="act" href="${esc(open?.url || it.u)}" target="_blank" rel="noopener" title="${esc(open?.nombre || notice || 'Abrir en ' + it.f)}" aria-label="${esc(open?.nombre || 'Abrir en ' + it.f + (notice ? '. ' + notice : ''))}">${ICON.out}</a>
         </span>`;
     const title = `<a href="${esc(it.u)}" target="_blank" rel="noopener" data-open="${esc(it.id)}" title="Ver la ficha de la nota">${esc(it.t)}</a>`;
     if (size === 'compact') {
@@ -179,7 +201,7 @@
         <span class="dot" style="--axis-color:var(--ax-${axis})" title="${esc(AXES[axis])}"></span>
         <div class="story__body">
           <h3 class="story__title">${isNew(it) ? '<span class="new">Nuevo</span>' : ''}${title}</h3>
-          <div class="story__meta">${meta.slice(0, 2).join('<span class="sep">·</span>')}${others.length ? `<span class="sep">·</span><span>+${others.length} medios</span>` : ''}</div>
+          <div class="story__meta">${meta.slice(0, 2).join('<span class="sep">·</span>')}${notice ? `<span>${notice}</span>` : ''}${others.length ? `<span class="sep">·</span><span>+${others.length} medios</span>` : ''}</div>
         </div>
         ${actions}
       </article>`;
@@ -191,7 +213,7 @@
       ${it.s ? `<p class="story__extract">${esc(it.s)}</p>` : ''}
       ${areas}
       <div class="story__foot">
-        <div class="story__meta">${meta.join('<span class="sep">·</span>')}</div>
+        <div class="story__meta">${meta.join('<span class="sep">·</span>')}${notice ? `<span>${notice}</span>` : ''}</div>
         ${actions}
       </div>
       ${coverage}
@@ -253,13 +275,14 @@
       <p class="axis" style="--axis-color:var(--ax-${axis})">${AXIS_ICON[axis]}${esc(AXES[axis])}</p>
       <h2 class="sheet__title" id="fichaTitle">${esc(editorial?.title || it.t)}</h2>
       <p class="story__meta"><strong>${esc(it.f)}</strong>${it.trust ? `<span class="sep">·</span><span class="trust${/Oficial|Organismo/.test(it.trust) ? ' trust--official' : ''}">${esc(it.trust)}</span>` : ''}<span class="sep">·</span>${esc(fmtDate(it.d, { day: 'numeric', month: 'long', year: 'numeric' }))}<span class="sep">·</span>${esc(TYPES[it.type] || 'Noticia')}<span class="sep">·</span>${esc(REGIONS[it.region] || 'Mundo')}</p>
+      ${readingLinks(it)}
       ${editorial && dashboard ? dashboard.readingBody(it, {...dashboardHelpers, editorial:lazy.editorial}) :
         `<section class="part"><h3>Qué pasó</h3>${it.s ? `<p>${esc(it.s)}</p><p class="note">Extracto publicado por ${esc(it.f)}.</p>` : `<p class="note">${esc(it.f)} no publica un resumen en su canal. Abre la nota original para leerla completa.</p>`}</section>
         <section class="part"><h3>Qué revisar en tu organización</h3><ul class="checks">${guide(it).map((g) => `<li>${esc(g)}</li>`).join('')}</ul><p class="note">Guía de revisión por tema.</p></section>`}
       <section class="part"><h3><span>3</span>Quién más lo cubre</h3>${others.length ? `<ul class="plain">${others.slice(0, 8).map((a) => `<li><a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.f)}</a></li>`).join('')}</ul>` : '<p class="note">Por ahora, solo este medio entre las fuentes del observatorio.</p>'}</section>
       <section class="part"><h3><span>4</span>Contexto</h3>${tagLinks(it) ? `<div class="tags">${tagLinks(it)}</div>` : ''}${rel.length ? `<div class="list list--compact">${rel.map((r) => story(r, 'compact')).join('')}</div>` : '<p class="note">Sin notas relacionadas en los últimos 14 días.</p>'}</section>
       <div class="sheet__actions">
-        <a class="btn" href="${esc(it.u)}" target="_blank" rel="noopener">${ICON.out} Leer en ${esc(it.f)}</a>
+        <a class="btn" href="${esc(it.u)}" target="_blank" rel="noopener">${ICON.out} Leer en ${esc(it.f)}${readingAccess(it).notice ? ` · ${readingAccess(it).notice}` : ''}</a>
         <button class="btn btn--ghost" data-ficha-act="idea">${ICON.idea} ${saved[it.id] ? 'En Mis ideas' : 'Guardar idea'}</button>
         <button class="btn btn--ghost" data-ficha-act="draft">${ICON.copy} Copiar borrador</button>
         <a class="btn btn--ghost" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(it.u)}" target="_blank" rel="noopener">${ICON.share} Compartir en LinkedIn</a>
@@ -877,7 +900,7 @@
   const etapa = window.ObservatorioEtapa;
   const dashboardRoutes = new Set(['hoy', 'briefing', 'boletin', 'herramientas', 'comparador', 'mercado', 'asistente', 'preferencias', 'automatizacion', 'beneficios', 'caene']);
   const dashboardHelpers = {
-    esc, fold, fmtDay, fmtTime, dayKey, storyLink, eventKey, guide, allItems, isMine, isEnglish, today: todayYMD,
+    esc, fold, fmtDay, fmtTime, dayKey, storyLink, readingLinks, eventKey, guide, allItems, isMine, isEnglish, today: todayYMD,
     exportPrefs() {
       const payload = { version: 1, prefs, ideas: saved, read: [...read] };
       download('observatorio-ia-preferencias.json', JSON.stringify(payload, null, 2), 'application/json');
@@ -1148,7 +1171,7 @@
       state.latest = { items: [], updated: null };
     }
     await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], paises: [], indicadores: [] }), need('trends', 'data/trends.json', null), need('temas', 'config/temas.json', { temas: [], entidades: [] }), need('editorial', 'data/briefing-editorial.json', {})]);
-    await Promise.all([need('etapa','data/observatorio.json',{}),need('sourceConfig','config/sources.json',{}),need('alertConfig','config/alertas.json',{})]);
+    await Promise.all([need('etapa','data/observatorio.json',{}),need('sourceConfig','config/sources.json',{}),need('alertConfig','config/alertas.json',{}),need('lectura','config/lectura.json',{})]);
     $('#editionDate').textContent = cap(new Date().toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: TZ }));
     if (state.latest.updated) {
       const s = state.status;

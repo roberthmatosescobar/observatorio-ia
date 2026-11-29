@@ -183,3 +183,7 @@ body:has(#intel-nav details) .tabs,body:has(#intel-nav details) .bottomnav{displ
   .console-distribution .dash-coverage{grid-template-columns:minmax(90px,.8fr) minmax(136px,1fr)}
 }
 @media(max-width:355px){.console-distribution .dash-coverage{grid-template-columns:1fr}}
+
+.reading-access{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin:12px 0}
+.reading-access .btn{min-height:44px;max-width:100%;white-space:normal;text-align:center;background:var(--intel-cyan);border-color:var(--intel-cyan);color:white}
+[data-theme=dark] .reading-access .btn{color:#061725}
