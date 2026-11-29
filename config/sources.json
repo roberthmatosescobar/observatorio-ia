@@ -1,283 +1,508 @@
 {
- "_nota": "Fuentes del Observatorio de IA. tier: 3 oficial/organismo, 2 prensa de negocios/especializada, 1 general. ai_only: la fuente ya trata solo de IA. gn = búsqueda de Google News (cuando el sitio no publica RSS estable).",
- "sources": [
-  {
-   "id": "elperuano-normas",
-   "name": "El Peruano · Normas legales",
-   "kind": "sitemap_elperuano",
-   "url": "https://busquedas.elperuano.pe/sitemap/sitemap-normas_legales.xml",
-   "region": "PE",
-   "tier": 3,
-   "type": "norma"
-  },
-  {
-   "id": "gobpe-ia",
-   "name": "gob.pe",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:gob.pe",
-   "region": "PE",
-   "tier": 2,
-   "ai_only": true
-  },
-  {
-   "id": "elperuano-ia",
-   "name": "El Peruano",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:elperuano.pe",
-   "region": "PE",
-   "tier": 3,
-   "ai_only": true
-  },
-  {
-   "id": "andina-ia",
-   "name": "Andina",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:andina.pe",
-   "region": "PE",
-   "tier": 2,
-   "ai_only": true
-  },
-  {
-   "id": "gestion",
-   "name": "Gestión",
-   "kind": "rss",
-   "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "region": "PE",
-   "tier": 2
-  },
-  {
-   "id": "gestion-tec",
-   "name": "Gestión · Tecnología",
-   "kind": "rss",
-   "url": "https://gestion.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
-   "region": "PE",
-   "tier": 2
-  },
-  {
-   "id": "gestion-ia",
-   "name": "Gestión",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:gestion.pe",
-   "region": "PE",
-   "tier": 2,
-   "ai_only": true
-  },
-  {
-   "id": "elcomercio-ia",
-   "name": "El Comercio",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:elcomercio.pe",
-   "region": "PE",
-   "tier": 2,
-   "ai_only": true
-  },
-  {
-   "id": "semanaeconomica-ia",
-   "name": "Semana Económica",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:semanaeconomica.com",
-   "region": "PE",
-   "tier": 2,
-   "ai_only": true
-  },
-  {
-   "id": "rpp-ia",
-   "name": "RPP",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:rpp.pe",
-   "region": "PE",
-   "tier": 1,
-   "ai_only": true
-  },
-  {
-   "id": "infobae-pe-ia",
-   "name": "Infobae Perú",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" Perú site:infobae.com",
-   "region": "PE",
-   "tier": 1,
-   "ai_only": true
-  },
-  {
-   "id": "peru-ia-general",
-   "name": "Prensa peruana",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" Perú empresas OR regulación OR ley",
-   "region": "PE",
-   "tier": 1,
-   "ai_only": true
-  },
-  {
-   "id": "cepal-ia",
-   "name": "CEPAL",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:cepal.org",
-   "region": "LATAM",
-   "tier": 3,
-   "ai_only": true
-  },
-  {
-   "id": "bid-ia",
-   "name": "BID",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:iadb.org",
-   "region": "LATAM",
-   "tier": 3,
-   "ai_only": true
-  },
-  {
-   "id": "bloomberglinea-ia",
-   "name": "Bloomberg Línea",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:bloomberglinea.com",
-   "region": "LATAM",
-   "tier": 2,
-   "ai_only": true
-  },
-  {
-   "id": "dplnews-ia",
-   "name": "DPL News",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:dplnews.com",
-   "region": "LATAM",
-   "tier": 2,
-   "ai_only": true
-  },
-  {
-   "id": "americaeconomia-ia",
-   "name": "América Economía",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:americaeconomia.com",
-   "region": "LATAM",
-   "tier": 2,
-   "ai_only": true
-  },
-  {
-   "id": "elpais-america-ia",
-   "name": "El País América",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" América Latina site:elpais.com",
-   "region": "LATAM",
-   "tier": 2,
-   "ai_only": true
-  },
-  {
-   "id": "latam-regulacion-ia",
-   "name": "Prensa latinoamericana",
-   "kind": "gn",
-   "q": "ley \"inteligencia artificial\" Chile OR Colombia OR Brasil OR México OR Argentina regulación",
-   "region": "LATAM",
-   "tier": 1,
-   "ai_only": true
-  },
-  {
-   "id": "oecd-ai",
-   "name": "OCDE",
-   "kind": "gn",
-   "q": "\"artificial intelligence\" site:oecd.org OR site:oecd.ai",
-   "region": "INT",
-   "tier": 3,
-   "ai_only": true,
-   "lang": "en"
-  },
-  {
-   "id": "unesco-ia",
-   "name": "UNESCO",
-   "kind": "gn",
-   "q": "\"inteligencia artificial\" site:unesco.org",
-   "region": "INT",
-   "tier": 3,
-   "ai_only": true
-  },
-  {
-   "id": "nist-ai",
-   "name": "NIST",
-   "kind": "gn",
-   "q": "\"artificial intelligence\" site:nist.gov",
-   "region": "INT",
-   "tier": 3,
-   "ai_only": true,
-   "lang": "en"
-  },
-  {
-   "id": "eu-ai-act",
-   "name": "Comisión Europea",
-   "kind": "gn",
-   "q": "\"AI Act\" site:europa.eu",
-   "region": "INT",
-   "tier": 3,
-   "ai_only": true,
-   "lang": "en"
-  },
-  {
-   "id": "stanford-hai",
-   "name": "Stanford HAI",
-   "kind": "gn",
-   "q": "site:hai.stanford.edu",
-   "region": "INT",
-   "tier": 3,
-   "ai_only": true,
-   "lang": "en"
-  },
-  {
-   "id": "mit-tr-ai",
-   "name": "MIT Technology Review",
-   "kind": "rss",
-   "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-   "region": "INT",
-   "tier": 2,
-   "ai_only": true,
-   "lang": "en"
-  },
-  {
-   "id": "reuters-ai",
-   "name": "Reuters",
-   "kind": "gn",
-   "q": "\"artificial intelligence\" regulation OR companies site:reuters.com",
-   "region": "INT",
-   "tier": 2,
-   "ai_only": true,
-   "lang": "en"
-  },
-  {
-   "id": "ft-ai",
-   "name": "Financial Times",
-   "kind": "gn",
-   "q": "\"artificial intelligence\" site:ft.com",
-   "region": "INT",
-   "tier": 2,
-   "ai_only": true,
-   "lang": "en"
-  },
-  {
-   "id": "mckinsey-ai",
-   "name": "McKinsey",
-   "kind": "gn",
-   "q": "\"AI\" site:mckinsey.com",
-   "region": "INT",
-   "tier": 2,
-   "ai_only": true,
-   "lang": "en"
-  },
-  {
-   "id": "gartner-ai",
-   "name": "Gartner",
-   "kind": "gn",
-   "q": "\"AI\" site:gartner.com/en/newsroom",
-   "region": "INT",
-   "tier": 2,
-   "ai_only": true,
-   "lang": "en"
-  },
-  {
-   "id": "hbr-ai",
-   "name": "Harvard Business Review",
-   "kind": "gn",
-   "q": "\"AI\" site:hbr.org",
-   "region": "INT",
-   "tier": 2,
-   "ai_only": true,
-   "lang": "en"
-  }
- ]
+  "_nota": "Fuentes del Observatorio de IA. tier: 3 oficial/organismo, 2 prensa de negocios/especializada, 1 general. ai_only: la fuente ya trata solo de IA. gn = búsqueda de Google News (cuando el sitio no publica RSS estable).",
+  "sources": [
+    {
+      "id": "elperuano-normas",
+      "name": "El Peruano · Normas legales",
+      "kind": "sitemap_elperuano",
+      "url": "https://busquedas.elperuano.pe/sitemap/sitemap-normas_legales.xml",
+      "region": "PE",
+      "tier": 3,
+      "type": "norma",
+      "trust": "Oficial"
+    },
+    {
+      "id": "andina",
+      "name": "Andina",
+      "kind": "rss",
+      "url": "https://andina.pe/agencia/rss/3.xml",
+      "region": "PE",
+      "tier": 3,
+      "trust": "Oficial",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "elcomercio",
+      "name": "El Comercio",
+      "kind": "rss",
+      "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
+      "region": "PE",
+      "tier": 2,
+      "trust": "Prensa general",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "elcomercio-tec",
+      "name": "El Comercio Tecnología",
+      "kind": "rss",
+      "url": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
+      "region": "PE",
+      "tier": 2,
+      "trust": "Prensa general",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "gestion",
+      "name": "Gestión",
+      "kind": "rss",
+      "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
+      "region": "PE",
+      "tier": 2,
+      "trust": "Prensa de negocios",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "gestion-economia",
+      "name": "Gestión Economía",
+      "kind": "rss",
+      "url": "https://gestion.pe/arc/outboundfeeds/rss/category/economia/?outputType=xml",
+      "region": "PE",
+      "tier": 2,
+      "trust": "Prensa de negocios",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "infobae-peru",
+      "name": "Infobae Perú",
+      "kind": "rss",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
+      "region": "PE",
+      "tier": 1,
+      "trust": "Prensa general",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "infobae-tec",
+      "name": "Infobae Tecno",
+      "kind": "rss",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/tecno/",
+      "region": "LATAM",
+      "tier": 1,
+      "trust": "Prensa general",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "bloomberglinea",
+      "name": "Bloomberg Línea",
+      "kind": "rss",
+      "url": "https://www.bloomberglinea.com/arc/outboundfeeds/rss/?outputType=xml",
+      "region": "LATAM",
+      "tier": 2,
+      "trust": "Prensa de negocios",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "dplnews",
+      "name": "DPL News",
+      "kind": "rss",
+      "url": "https://dplnews.com/feed/",
+      "region": "LATAM",
+      "tier": 2,
+      "trust": "Especializada",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "elpais-america",
+      "name": "El País América",
+      "kind": "rss",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+      "region": "LATAM",
+      "tier": 2,
+      "trust": "Prensa general",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "elpais-tec",
+      "name": "El País Tecnología",
+      "kind": "rss",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Prensa general",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "xataka-ia",
+      "name": "Xataka",
+      "kind": "rss",
+      "url": "https://www.xataka.com/tag/inteligencia-artificial/rss2.xml",
+      "region": "INT",
+      "tier": 1,
+      "trust": "Especializada",
+      "ai_only": true,
+      "lang": "es"
+    },
+    {
+      "id": "wired-es",
+      "name": "Wired en español",
+      "kind": "rss",
+      "url": "https://es.wired.com/feed/rss",
+      "region": "INT",
+      "tier": 1,
+      "trust": "Especializada",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "enfoque-derecho",
+      "name": "Enfoque Derecho",
+      "kind": "rss",
+      "url": "https://enfoquederecho.com/feed/",
+      "region": "PE",
+      "tier": 2,
+      "trust": "Análisis",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "camara-lima",
+      "name": "Cámara de Comercio de Lima",
+      "kind": "rss",
+      "url": "https://lacamara.pe/feed/",
+      "region": "PE",
+      "tier": 2,
+      "trust": "Gremio empresarial",
+      "ai_only": false,
+      "lang": "es"
+    },
+    {
+      "id": "eu-digital",
+      "name": "Comisión Europea, estrategia digital",
+      "kind": "rss",
+      "url": "https://digital-strategy.ec.europa.eu/en/rss.xml",
+      "region": "INT",
+      "tier": 3,
+      "trust": "Oficial",
+      "ai_only": false,
+      "lang": "en"
+    },
+    {
+      "id": "nist",
+      "name": "NIST",
+      "kind": "rss",
+      "url": "https://www.nist.gov/news-events/news/rss.xml",
+      "region": "INT",
+      "tier": 3,
+      "trust": "Oficial",
+      "ai_only": false,
+      "lang": "en"
+    },
+    {
+      "id": "mit-tr-ai",
+      "name": "MIT Technology Review",
+      "kind": "rss",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Especializada",
+      "ai_only": true,
+      "lang": "en"
+    },
+    {
+      "id": "ft-ai",
+      "name": "Financial Times",
+      "kind": "rss",
+      "url": "https://www.ft.com/artificial-intelligence?format=rss",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Prensa de negocios",
+      "ai_only": true,
+      "lang": "en"
+    },
+    {
+      "id": "economist-tech",
+      "name": "The Economist",
+      "kind": "rss",
+      "url": "https://www.economist.com/science-and-technology/rss.xml",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Prensa de negocios",
+      "ai_only": false,
+      "lang": "en"
+    },
+    {
+      "id": "mckinsey",
+      "name": "McKinsey",
+      "kind": "rss",
+      "url": "https://www.mckinsey.com/insights/rss",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Análisis",
+      "ai_only": false,
+      "lang": "en"
+    },
+    {
+      "id": "mit-sloan",
+      "name": "MIT Sloan Management Review",
+      "kind": "rss",
+      "url": "https://sloanreview.mit.edu/feed/",
+      "region": "INT",
+      "tier": 2,
+      "trust": "Análisis",
+      "ai_only": false,
+      "lang": "en"
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch",
+      "kind": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "region": "INT",
+      "tier": 1,
+      "trust": "Especializada",
+      "ai_only": true,
+      "lang": "en"
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge",
+      "kind": "rss",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "region": "INT",
+      "tier": 1,
+      "trust": "Especializada",
+      "ai_only": true,
+      "lang": "en"
+    },
+    {
+      "id": "arstechnica-ai",
+      "name": "Ars Technica",
+      "kind": "rss",
+      "url": "https://arstechnica.com/ai/feed/",
+      "region": "INT",
+      "tier": 1,
+      "trust": "Especializada",
+      "ai_only": true,
+      "lang": "en"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "kind": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "region": "INT",
+      "tier": 1,
+      "trust": "Empresa (fuente primaria)",
+      "ai_only": true,
+      "lang": "en"
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "kind": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "region": "INT",
+      "tier": 1,
+      "trust": "Empresa (fuente primaria)",
+      "ai_only": true,
+      "lang": "en"
+    },
+    {
+      "id": "gobpe-ia",
+      "name": "gob.pe",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:gob.pe",
+      "region": "PE",
+      "tier": 2,
+      "ai_only": true,
+      "trust": "Oficial"
+    },
+    {
+      "id": "elperuano-ia",
+      "name": "El Peruano",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:elperuano.pe",
+      "region": "PE",
+      "tier": 3,
+      "ai_only": true,
+      "trust": "Oficial"
+    },
+    {
+      "id": "semanaeconomica-ia",
+      "name": "Semana Económica",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:semanaeconomica.com",
+      "region": "PE",
+      "tier": 2,
+      "ai_only": true,
+      "trust": "Prensa de negocios"
+    },
+    {
+      "id": "rpp-ia",
+      "name": "RPP",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:rpp.pe",
+      "region": "PE",
+      "tier": 1,
+      "ai_only": true,
+      "trust": "Prensa general"
+    },
+    {
+      "id": "peru-ia-general",
+      "name": "Prensa peruana",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" Perú empresas OR regulación OR ley",
+      "region": "PE",
+      "tier": 1,
+      "ai_only": true,
+      "trust": "Prensa general"
+    },
+    {
+      "id": "cepal-ia",
+      "name": "CEPAL",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:cepal.org",
+      "region": "LATAM",
+      "tier": 3,
+      "ai_only": true,
+      "trust": "Organismo internacional"
+    },
+    {
+      "id": "bid-ia",
+      "name": "BID",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:iadb.org",
+      "region": "LATAM",
+      "tier": 3,
+      "ai_only": true,
+      "trust": "Organismo internacional"
+    },
+    {
+      "id": "americaeconomia-ia",
+      "name": "América Economía",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:americaeconomia.com",
+      "region": "LATAM",
+      "tier": 2,
+      "ai_only": true,
+      "trust": "Prensa de negocios"
+    },
+    {
+      "id": "latam-regulacion-ia",
+      "name": "Prensa latinoamericana",
+      "kind": "gn",
+      "q": "ley \"inteligencia artificial\" Chile OR Colombia OR Brasil OR México OR Argentina regulación",
+      "region": "LATAM",
+      "tier": 1,
+      "ai_only": true,
+      "trust": "Prensa general"
+    },
+    {
+      "id": "oecd-ai",
+      "name": "OCDE",
+      "kind": "gn",
+      "q": "\"artificial intelligence\" site:oecd.org OR site:oecd.ai",
+      "region": "INT",
+      "tier": 3,
+      "ai_only": true,
+      "lang": "en",
+      "trust": "Organismo internacional"
+    },
+    {
+      "id": "unesco-ia",
+      "name": "UNESCO",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:unesco.org",
+      "region": "INT",
+      "tier": 3,
+      "ai_only": true,
+      "trust": "Organismo internacional"
+    },
+    {
+      "id": "stanford-hai",
+      "name": "Stanford HAI",
+      "kind": "gn",
+      "q": "site:hai.stanford.edu",
+      "region": "INT",
+      "tier": 3,
+      "ai_only": true,
+      "lang": "en",
+      "trust": "Académica"
+    },
+    {
+      "id": "reuters-ai",
+      "name": "Reuters",
+      "kind": "gn",
+      "q": "\"artificial intelligence\" regulation OR companies site:reuters.com",
+      "region": "INT",
+      "tier": 2,
+      "ai_only": true,
+      "lang": "en",
+      "trust": "Agencia internacional"
+    },
+    {
+      "id": "gartner-ai",
+      "name": "Gartner",
+      "kind": "gn",
+      "q": "\"AI\" site:gartner.com/en/newsroom",
+      "region": "INT",
+      "tier": 2,
+      "ai_only": true,
+      "lang": "en",
+      "trust": "Análisis"
+    },
+    {
+      "id": "hbr-ai",
+      "name": "Harvard Business Review",
+      "kind": "gn",
+      "q": "\"AI\" site:hbr.org",
+      "region": "INT",
+      "tier": 2,
+      "ai_only": true,
+      "lang": "en",
+      "trust": "Análisis"
+    },
+    {
+      "id": "eu-ai-act",
+      "name": "Comisión Europea",
+      "kind": "gn",
+      "q": "\"AI Act\" site:europa.eu",
+      "region": "INT",
+      "tier": 3,
+      "ai_only": true,
+      "lang": "en",
+      "trust": "Oficial"
+    },
+    {
+      "id": "gestion-ia",
+      "name": "Gestión",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:gestion.pe",
+      "region": "PE",
+      "tier": 2,
+      "ai_only": true,
+      "trust": "Prensa de negocios"
+    },
+    {
+      "id": "elcomercio-ia",
+      "name": "El Comercio",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:elcomercio.pe",
+      "region": "PE",
+      "tier": 2,
+      "ai_only": true,
+      "trust": "Prensa general"
+    },
+    {
+      "id": "andina-ia",
+      "name": "Andina",
+      "kind": "gn",
+      "q": "\"inteligencia artificial\" site:andina.pe",
+      "region": "PE",
+      "tier": 2,
+      "ai_only": true,
+      "trust": "Oficial"
+    }
+  ]
 }

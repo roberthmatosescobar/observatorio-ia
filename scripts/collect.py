@@ -157,16 +157,23 @@ def is_ai(n, tax):
     return any_in(n, tax["ai_terms"])
 
 
+AXIS_PRIORITY = ["regulacion", "gobierno", "empresas", "herramientas"]
+PCT = re.compile(r"\d+(?:[.,]\d+)?\s?%")
+
+
 def classify(item, src, tax):
     n = norm(item["t"] + " " + item["s"])
-    if any_in(n, tax["exclude"]):
+    if any_in(n, tax["exclude"]) or len(item["t"].split()) < tax.get("min_title_words", 0):
         return None
     # Las búsquedas de Google News devuelven notas que solo mencionan la IA de pasada:
     # se exige que el titular (o el extracto, si existe) hable de IA.
     trust_source = src.get("ai_only") and src["kind"] == "rss"
-    if not trust_source and not is_ai(n, tax):
-        return None
-    axes = [k for k, v in tax["axes"].items() if any_in(n, v["terms"])]
+    if not trust_source:
+        in_title = is_ai(norm(item["t"]), tax)
+        in_body = sum(1 for t in tax["ai_terms"] if has(norm(item["s"]), t))
+        if not (in_title or in_body >= 2):
+            return None
+    hits = {k: sum(1 for t in v["terms"] if has(n, t)) for k, v in tax["axes"].items()}
     region = src.get("region", "INT")
     if region in ("PE", "LATAM") and any_in(n, tax["region_terms"]["INT"]) and not any_in(n, tax["region_terms"]["PE"]):
         region = "LATAM" if any_in(n, tax["region_terms"]["LATAM"]) else "INT"
@@ -177,17 +184,29 @@ def classify(item, src, tax):
             region = "PE"
         elif any_in(n, tax["region_terms"]["LATAM"]):
             region = "LATAM"
-    if region in ("PE", "LATAM") and "latam" not in axes:
-        axes.append("latam")
+    # Tipo
     typ = src.get("type")
     if not typ:
         typ = "noticia"
-        for k in ("norma", "estudio", "caso"):
-            if any_in(n, tax["types"][k]):
-                typ = k
-                break
-    if typ == "norma" and "regulacion" not in axes:
+        if any_in(n, tax["types"]["norma"]) and hits["regulacion"]:
+            typ = "norma"
+        elif any_in(n, tax["types"]["estudio"]) or PCT.search(item["t"]):
+            typ = "estudio"
+        elif any_in(n, tax["types"]["caso"]) and (hits["empresas"] or hits["herramientas"]):
+            typ = "caso"
+    # Ejes: el principal es el de más coincidencias; en empate manda la prioridad de gestión.
+    # "Herramientas" solo es principal si no hay señales de regulación, riesgo o negocio.
+    scored = [(hits[a], -AXIS_PRIORITY.index(a), a) for a in AXIS_PRIORITY if hits[a]]
+    scored.sort(reverse=True)
+    axes = [a for _, _, a in scored]
+    if "herramientas" in axes and len(axes) > 1 and axes[0] == "herramientas":
+        axes.remove("herramientas")
+        axes.append("herramientas")
+    if typ == "norma" and "regulacion" in axes:
+        axes.remove("regulacion")
         axes.insert(0, "regulacion")
+    if region in ("PE", "LATAM"):
+        axes.append("latam")
     areas = [a for a, terms in tax["areas"].items() if any_in(n, terms)]
     if not axes:
         axes = ["empresas"] if areas else ["herramientas"]
@@ -209,9 +228,12 @@ def score(item, src):
     return round(s, 2)
 
 
+STOP = set("para como sobre entre desde hasta este esta estos estas pero porque cuando donde segun tras ante with from that this into about over what will have their more than after says said".split())
+
+
 def tokens(title):
     words = re.findall(r"[a-z0-9]{4,}", norm(title))
-    return set(words)
+    return {w[:6] for w in words if w not in STOP}
 
 
 def cluster(items):
@@ -223,10 +245,19 @@ def cluster(items):
         for k in kept:
             inter = len(tk & k["_tk"])
             union = len(tk | k["_tk"]) or 1
-            if inter / union >= 0.55:
+            close_in_time = not (it["d"] and k["d"]) or abs((it["d"] - k["d"]).total_seconds()) < 4 * 86400
+            if close_in_time and inter / union >= 0.45:
                 dup = k
                 break
         if dup:
+            direct_it = "news.google.com" not in it["u"]
+            direct_dup = "news.google.com" not in dup["u"]
+            # La nota principal del grupo es la que trae enlace directo y extracto.
+            if (direct_it and not direct_dup) or (it["s"] and not dup["s"] and direct_it >= direct_dup):
+                for key in ("t", "u", "s", "f", "trust", "lang"):
+                    if key in it:
+                        it_val, dup[key] = dup.get(key), it[key]
+                        it[key] = it_val
             if it["f"] not in [dup["f"]] + [a["f"] for a in dup["also"]]:
                 dup["also"].append({"f": it["f"], "u": it["u"]})
                 if len(dup["also"]) <= 3:
@@ -286,6 +317,39 @@ def why_it_matters(items, cache):
     return done
 
 
+META_RX = re.compile(r'<meta[^>]+(?:name|property)=["\'](?:og:description|description|twitter:description)["\'][^>]*content=["\']([^"\']{40,600})', re.I)
+META_RX2 = re.compile(r'<meta[^>]+content=["\']([^"\']{40,600})["\'][^>]*(?:name|property)=["\'](?:og:description|description)["\']', re.I)
+
+
+def enrich_extracts(items, cache, limit=90):
+    """Para las notas sin extracto, toma la descripción pública que el propio medio publica en su página."""
+    done = 0
+    for it in items:
+        if it["s"]:
+            continue
+        if it["id"] in cache:
+            it["s"] = cache[it["id"]]
+            continue
+        if done >= limit or "news.google.com" in it["u"]:
+            continue
+        done += 1
+        try:
+            r = requests.get(it["u"], headers=UA, timeout=8)
+            if r.status_code != 200 or "html" not in r.headers.get("content-type", ""):
+                cache[it["id"]] = ""
+                continue
+            head = r.text[:60000]
+            m = META_RX.search(head) or META_RX2.search(head)
+            text = clean(html.unescape(m.group(1))) if m else ""
+            if text and norm(text).strip()[:60] == norm(it["t"]).strip()[:60]:
+                text = ""  # la descripción solo repite el titular
+            cache[it["id"]] = text
+            it["s"] = text
+        except Exception:  # noqa: BLE001
+            cache[it["id"]] = ""
+    return done
+
+
 def serial(it):
     out = dict(it)
     out["d"] = it["d"].isoformat() if it["d"] else None
@@ -314,6 +378,7 @@ def main():
                 it["id"] = hashlib.sha1((it["u"] or it["t"]).encode()).hexdigest()[:12]
                 it["src"] = src["id"]
                 it["tier"] = src.get("tier", 1)
+                it["trust"] = src.get("trust", "Prensa")
                 it["score"] = score(it, src)
                 collected.append(it)
                 n_in += 1
@@ -334,13 +399,22 @@ def main():
         if old["id"] in seen or (d and NOW - d > timedelta(days=LATEST_DAYS)):
             continue
         src_old = by_id.get(old.get("src"))
-        if not src_old or classify(old, src_old, tax) is None:
+        c_old = classify(old, src_old, tax) if src_old else None
+        if not c_old:
             continue
+        old.update(c_old)
         old["d"] = d
+        old["trust"] = src_old.get("trust", "Prensa")
+        old["score"] = score(old, src_old)
         old.pop("also", None)
+        old.pop("_tk", None)
         collected.append(old)
         seen.add(old["id"])
 
+    meta_cache = load(os.path.join(DATA, "meta_cache.json"), {})
+    collected.sort(key=lambda x: x["score"], reverse=True)
+    n_meta = enrich_extracts(collected, meta_cache)
+    save(os.path.join(DATA, "meta_cache.json"), dict(list(meta_cache.items())[-4000:]))
     items = cluster(collected)
     items.sort(key=lambda x: x["score"], reverse=True)
     items = items[:MAX_LATEST]
@@ -396,11 +470,21 @@ def main():
     save(os.path.join(DATA, "months.json"), {"months": months[::-1]})
 
     ok = sum(1 for s in status if s["ok"])
+    total = len(items) or 1
+    quality = {
+        "con_extracto_pct": round(100 * sum(1 for i in items if i["s"]) / total),
+        "eje_principal_pct": {k: round(100 * sum(1 for i in items if i["axes"][0] == k) / total) for k in tax["axes"]},
+        "con_tipo_pct": round(100 * sum(1 for i in items if i["type"] != "noticia") / total),
+        "agrupadas": sum(1 for i in items if i.get("also")),
+        "enlace_directo_pct": round(100 * sum(1 for i in items if "news.google.com" not in i["u"]) / total),
+        "extractos_consultados": n_meta,
+    }
     save(os.path.join(DATA, "status.json"), {
         "updated": updated.isoformat(),
         "sources_ok": ok,
         "sources_total": len(status),
         "why_generated": n_why,
+        "calidad": quality,
         "model_log": MODEL_LOG[-3:],
         "sources": status,
     })

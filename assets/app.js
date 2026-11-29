@@ -3,13 +3,13 @@
   'use strict';
 
   const AXES = {
-    regulacion: 'Regulación y normas',
+    regulacion: 'Regulación y políticas públicas',
     gobierno: 'Gobierno, riesgo y ética',
     empresas: 'IA en empresas y gestión',
-    herramientas: 'Herramientas y modelos',
+    herramientas: 'Tecnología y modelos',
     latam: 'Perú y Latinoamérica'
   };
-  const AXES_HOY = ['regulacion', 'empresas', 'gobierno', 'herramientas'];
+  const AXES_HOY = ['regulacion', 'empresas', 'gobierno', 'latam', 'herramientas'];
   const REGIONS = { PE: 'Perú', LATAM: 'Latinoamérica', INT: 'Mundo' };
   const TYPES = { norma: 'Norma', estudio: 'Estudio', caso: 'Caso', noticia: 'Noticia' };
   const $ = (s, el = document) => el.querySelector(s);
@@ -97,6 +97,7 @@
       esc(TYPES[it.type] || 'Noticia'),
       esc(REGIONS[it.region] || 'Mundo')
     ];
+    if (it.trust) meta.splice(1, 0, `<span class="trust${/Oficial|Organismo/.test(it.trust) ? ' trust--official' : ''}" title="Tipo de fuente">${esc(it.trust)}</span>`);
     if (isEnglish(it.t)) meta.push('<span class="lang" title="Nota en inglés">EN</span>');
     const coverage = others.length ? `<details class="coverage"><summary>+${others.length} ${others.length === 1 ? 'medio' : 'medios'}</summary>${others.slice(0, 8).map((a) => `<a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.f)}</a>`).join('')}</details>` : '';
     const actions = `<span class="story__actions">
