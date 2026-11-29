@@ -58,14 +58,16 @@ def payload_for(item, topic):
     }
 
 
-def send_alerts(config, items, sent_path, session, now, topic, token=""):
+def send_alerts(config, items, sent_path, session, now, topic, token="", channel=None):
     sent_path = os.fspath(sent_path)
     selected = candidates(items, config.get("umbral", 9.5), now)
-    state = load(sent_path, None)
-    if state is None:
-        save(sent_path, {"ids": list(dict.fromkeys(item["id"] for item in selected))[-500:]})
+    state = load(sent_path, {}) or {}
+    target = state if channel is None else state.setdefault("temas", {}).setdefault(channel, {})
+    if "ids" not in target:
+        target["ids"] = list(dict.fromkeys(item["id"] for item in selected))[-500:]
+        save(sent_path, state)
         return 0
-    ids = state["ids"]
+    ids = target["ids"]
     seen = set(ids)
     limit = min(3, max(0, int(config.get("max_por_corrida", 3))))
     headers = {"Authorization": f"Bearer {token}"} if token else {}
@@ -88,10 +90,23 @@ def send_alerts(config, items, sent_path, session, now, topic, token=""):
             print(f"No se pudo enviar la ficha {item['id']} ({type(error).__name__}).", file=sys.stderr)
             continue
         ids.append(item["id"])
-        save(sent_path, {"ids": ids[-500:]})
+        target["ids"] = ids[-500:]
+        save(sent_path, state)
         succeeded += 1
     print(f"Alertas aceptadas por ntfy: {succeeded}/{attempted}")
     return int(succeeded != attempted)
+
+
+def send_edition(config, items, sent_path, session, now, topic, token=""):
+    outcomes = [send_alerts(config, items, sent_path, session, now, topic, token)]
+    for channel in config.get("temas_notificacion", []):
+        channel_id = channel["id"]
+        channel_topic = f"{topic}-{channel_id}"
+        if not re.fullmatch(r"[-_a-zA-Z0-9]{1,64}", channel_topic):
+            continue
+        matching = [item for item in items if channel["eje"] in (item.get("axes") or [])]
+        outcomes.append(send_alerts(config, matching, sent_path, session, now, channel_topic, token, channel_id))
+    return int(any(outcomes))
 
 
 def main():
@@ -116,7 +131,7 @@ def main():
         if live.get("updated") != expected["updated"]:
             print("La edición pública aún no coincide con la edición preparada.", file=sys.stderr)
             return 1
-        return send_alerts(config, live["items"], Path(DATA) / "alertas_enviadas.json", session,
+        return send_edition(config, live["items"], Path(DATA) / "alertas_enviadas.json", session,
                            datetime.now(timezone.utc), topic, os.environ.get("NTFY_TOKEN", ""))
 
 

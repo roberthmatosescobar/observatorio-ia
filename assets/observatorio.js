@@ -17,12 +17,13 @@
   const update = /\b(actualiza\w*|mejora\w*|incorpora\w*|update\w*|upgrade\w*|adds|expands|new feature)\b/;
   const products = /\b(model\w*|chatgpt|claude|gemini|copilot|notebooklm|perplexity|deepseek|agente\w*|agent\w*|gpt\S*|api|tool\w*|herramienta\w*)\b/;
 
-  function zone(item, fold) {
+  function zone(item, d) {
+    const {fold}=d;
     if (item.region === 'PE' || item.region === 'LATAM') return item.region;
     const title = fold(item.t);
     const extract = fold(item.s);
     return (geography.find(([,pattern])=>pattern.test(title)) ||
-      geography.find(([,pattern])=>pattern.test(extract)))?.[0] || 'WORLD';
+      geography.find(([,pattern])=>pattern.test(extract)))?.[0] || d.sourceZones?.[item.src] || 'WORLD';
   }
 
   function topic(item, fold) {
@@ -65,7 +66,7 @@
     const match=skills.find(([,pattern])=>pattern.test(d.fold(item.t+' '+(item.s||''))))?.[0];
     const practical=cases.find(row=>row.id===match);
     return `<article class="dash-card stage-note">
-      <p class="stage-meta">${esc(regions[zone(item,d.fold)])} · ${esc(themes[topic(item,d.fold)])} · ${esc(d.fmtDay(d.dayKey(item.d),{day:'numeric',month:'short'}))} · ${sourceKind}</p>
+      <p class="stage-meta">${esc(regions[zone(item,d)])} · ${esc(themes[topic(item,d.fold)])} · ${esc(d.fmtDay(d.dayKey(item.d),{day:'numeric',month:'short'}))} · ${sourceKind}</p>
       <h2><a href="${noteLink(item,d)}">${esc(primary(d,item))}</a></h2>
       ${editorial?.summary?`<p>${esc(editorial.summary)}</p>`:(item.s?`<p class="stage-context">${esc(item.s)}</p>`:'')}
       ${hint(d,item)?`<p class="stage-context"><strong>Qué revisar</strong> ${esc(hint(d,item))}</p>`:''}
@@ -81,7 +82,7 @@
     const base=fresh(d,view==='hoy'?24:view==='visita'?336:168);
     const rows=base.filter(item=>(view!=='visita'||d.isNew(item)) &&
       (view!=='siguiendo'||d.isMine(item)||Object.keys(followed).some(key=>key.startsWith('tag:')?[...(item.temas||[]),...(item.ent||[])].includes(key.slice(4)):d.fold(item.t).includes(d.fold(followed[key])))) &&
-      (!region||zone(item,d.fold)===region) &&
+      (!region||zone(item,d)===region) &&
       (!category||topic(item,d.fold)===category));
     const url=(nextRegion,nextCategory)=>`#/noticias-clave?vista=${view}${nextRegion?`&amp;region=${nextRegion}`:''}${nextCategory?`&amp;tema=${nextCategory}`:''}`;
     return page('Noticias clave','Novedades de IA con contexto empresarial y acceso a las fuentes.')+
@@ -95,9 +96,9 @@
 
   function radar(d) {
     const pool=fresh(d,168);
-    return page('Radar global','Novedades por región en los últimos siete días. Las menciones geográficas se detectan en titulares y extractos.')+
+    return page('Radar global','Novedades de los últimos siete días por lugar del acontecimiento o cobertura regional de la fuente.')+
       `<div class="module-grid">${Object.entries(regions).filter(([id])=>id!=='WORLD').map(([id,label])=>{
-        const list=pool.filter(i=>zone(i,d.fold)===id), last=[...list].sort((a,b)=>Date.parse(b.d)-Date.parse(a.d))[0];
+        const list=pool.filter(i=>zone(i,d)===id), last=[...list].sort((a,b)=>Date.parse(b.d)-Date.parse(a.d))[0];
         return `<section class="dash-card"><h2>${label}</h2><p class="stage-meta">${last?`Última novedad · ${d.esc(d.fmtDay(d.dayKey(last.d)))}`:'Sin novedades identificadas'}</p>${list.length?`<ul class="dash-lines">${list.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${d.esc(primary(d,i))}</a><p>${d.esc(i.f)}</p></li>`).join('')}</ul>`:''}<a class="card__link" href="#/noticias-clave?vista=semana&amp;region=${id}">Ver cobertura →</a></section>`;
       }).join('')}</div>`;
   }
@@ -175,7 +176,7 @@
   }
 
   function more(d) {
-    const links=[['Radar global','radar'],['Calendario regulatorio de IA en Perú','regulacion?tab=fechas'],['El libro de la semana','libros'],['Podcasts y YouTube','podcasts'],['Mi lectura para LinkedIn','ideas'],['Alertas y suscripción','metodo'],['Mercado','mercado'],['Tendencias','tendencias'],['Investigación','estudios'],['Archivo','archivo'],['Comparador','comparador'],['Informes','informe'],['Boletín','boletin'],['Personalización','preferencias']];
+    const links=[['Radar global','radar'],['Calendario regulatorio de IA en Perú','regulacion?tab=fechas'],['El libro de la semana','libros'],['Podcasts y YouTube','podcasts'],['Mi lectura para LinkedIn','ideas'],['Alertas y suscripción','alertas'],['Método y fuentes','metodo'],['Mercado','mercado'],['Tendencias','tendencias'],['Investigación','estudios'],['Archivo','archivo'],['Comparador','comparador'],['Informes','informe'],['Boletín','boletin'],['Personalización','preferencias']];
     return page('Más','Recursos para investigar, seguir y aplicar IA')+`<div class="module-grid">${links.map(([label,path])=>`<article class="dash-card"><h2><a href="#/${path}">${label}</a></h2></article>`).join('')}</div>`;
   }
 
@@ -186,7 +187,7 @@
     return page('Panorama ejecutivo',d.state.latest.updated?`Última edición · ${d.esc(d.fmtDay(d.dayKey(d.state.latest.updated)))} · ${d.esc(d.fmtTime(d.state.latest.updated))} (Lima)`:'')+
       `<div class="dash-quick">${action('Desde mi última visita','#/noticias-clave?vista=visita')}${action('Radar global','#/radar')}</div>`+
       (warning?`<aside class="stage-warning"><strong>Calendario regulatorio</strong><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(warning))}">${d.esc(warning.titulo)}</a> · ${d.esc(d.fmtDay(warning.fecha))}</p></aside>`:'')+
-      `<div class="dash-grid stage-home"><section class="dash-card"><h2>Noticias clave</h2>${latest.length?`<ul class="dash-lines">${latest.map(item=>`<li><a href="${noteLink(item,d)}">${d.esc(primary(d,item))}</a><p>${d.esc(regions[zone(item,d.fold)])} · ${d.esc(item.f)}</p>${hint(d,item)?`<p>${d.esc(hint(d,item))}</p>`:''}</li>`).join('')}</ul>`:empty('Sin novedades en las últimas 24 horas. Consulta la semana.')}<a class="card__link" href="#/noticias-clave">Todas las noticias clave →</a></section>
+      `<div class="dash-grid stage-home"><section class="dash-card"><h2>Noticias clave</h2>${latest.length?`<ul class="dash-lines">${latest.map(item=>`<li><a href="${noteLink(item,d)}">${d.esc(primary(d,item))}</a><p>${d.esc(regions[zone(item,d)])} · ${d.esc(item.f)}</p>${hint(d,item)?`<p>${d.esc(hint(d,item))}</p>`:''}</li>`).join('')}</ul>`:empty('Sin novedades en las últimas 24 horas. Consulta la semana.')}<a class="card__link" href="#/noticias-clave">Todas las noticias clave →</a></section>
       <div class="dash-column"><section class="dash-card"><h2>Nuevos modelos y herramientas</h2>${detected.length?`<ul class="dash-lines">${detected.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${d.esc(i.t)}</a><p>${d.esc(i.f)}</p></li>`).join('')}</ul>`:manual.length?`<p>${d.esc(manual[0].name)} · ${d.esc(d.fmtDay(manual[0].date))}</p>`:empty('Sin novedades identificadas.')}<a class="card__link" href="#/herramientas">Explorar lanzamientos →</a></section>
       <section class="dash-card"><h2>IA aplicada a la empresa</h2><p>Casos de Legal, Finanzas, Administración y Tecnología.</p><a class="card__link" href="#/ia-aplicada">Ver casos prácticos →</a></section>
       <section class="dash-card"><h2>Para profundizar</h2><p><a href="#/libros">El libro de la semana</a></p><p><a href="#/podcasts?enfoque=Empresa">Podcasts sobre IA en empresas</a></p><p><a href="#/regulacion?tab=fechas">Calendario regulatorio de IA en Perú</a></p></section></div></div>
@@ -234,6 +235,17 @@
     });
   }
 
-  const routes={'noticias-clave':news,radar,'ia-aplicada':cases,libros:books,podcasts,ideas,mas:more};
+  function alerts(d) {
+    const config=d.alertConfig||{}, base=config.ntfy_topic;
+    const heading=page('Alertas en el celular','Elige los temas que quieres recibir en ntfy.');
+    if(!/^[-_a-zA-Z0-9]{1,64}$/.test(base||'')) return heading+empty('La suscripción por tema no está disponible en esta edición.');
+    const channels=[{id:'',nombre:'Alertas generales'},...(config.temas_notificacion||[])];
+    return heading+`<p class="stage-context">En la app ntfy del iPhone, toca el botón de añadir y pega el nombre del tema. Si te suscribes al canal general y a uno temático, el mismo aviso puede llegar por ambos.</p><div class="module-grid">${channels.map(row=>{
+      const topic=row.id?`${base}-${row.id}`:base;
+      return `<article class="dash-card"><h2>${d.esc(row.nombre)}</h2><p><code>${d.esc(topic)}</code></p><a href="https://ntfy.sh/${encodeURIComponent(topic)}" target="_blank" rel="noopener noreferrer">Ver canal en ntfy ↗</a></article>`;
+    }).join('')}</div><p class="stage-meta">Los seguimientos guardados en Noticias son de este navegador. Las alertas del teléfono dependen de los canales a los que te suscribas.</p>`;
+  }
+
+  const routes={'noticias-clave':news,radar,'ia-aplicada':cases,libros:books,podcasts,ideas,mas:more,alertas:alerts};
   window.ObservatorioEtapa = { routes,home,releases,bind,tabs,openSave };
 })();

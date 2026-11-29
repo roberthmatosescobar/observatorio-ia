@@ -1,1 +1,27 @@
-{"ntfy_topic": "obs-ia-rme-d5b3c27a", "umbral": 9.5, "max_por_corrida": 3}
+{
+  "ntfy_topic": "obs-ia-rme-d5b3c27a",
+  "umbral": 9.5,
+  "max_por_corrida": 3,
+  "temas_notificacion": [
+    {
+      "id": "modelos",
+      "nombre": "Modelos y herramientas",
+      "eje": "herramientas"
+    },
+    {
+      "id": "empresa",
+      "nombre": "IA en empresas",
+      "eje": "empresas"
+    },
+    {
+      "id": "regulacion",
+      "nombre": "Regulación",
+      "eje": "regulacion"
+    },
+    {
+      "id": "riesgos",
+      "nombre": "Gobierno y riesgos",
+      "eje": "gobierno"
+    }
+  ]
+}

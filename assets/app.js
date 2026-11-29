@@ -914,6 +914,8 @@
       defs: lazy.temas || {},
       trends: lazy.trends,
       editorial: lazy.editorial,
+      alertConfig: lazy.alertConfig,
+      sourceZones: Object.fromEntries((lazy.sourceConfig?.sources||[]).filter(source=>source.radar).map(source=>[source.id,source.radar])),
       deadlines: lazy.intel?.fechas || [],
       stage: lazy.etapa || {},
       query: parseQuery(),
@@ -1146,7 +1148,7 @@
       state.latest = { items: [], updated: null };
     }
     await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], paises: [], indicadores: [] }), need('trends', 'data/trends.json', null), need('temas', 'config/temas.json', { temas: [], entidades: [] }), need('editorial', 'data/briefing-editorial.json', {})]);
-    await need('etapa','data/observatorio.json',{});
+    await Promise.all([need('etapa','data/observatorio.json',{}),need('sourceConfig','config/sources.json',{}),need('alertConfig','config/alertas.json',{})]);
     $('#editionDate').textContent = cap(new Date().toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: TZ }));
     if (state.latest.updated) {
       const s = state.status;
