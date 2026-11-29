@@ -2,8 +2,8 @@
 (function dashboardModule() {
   'use strict';
   const groups = [
-    ['Seguimiento diario', [['hoy','Inicio','grid'],['briefing','Briefing','news'],['regulacion','Regulación','legal'],['noticias','Actualidad','news'],['mercado','Mercado','chart'],['tendencias','Tendencias','trend']]],
-    ['Investigar y decidir', [['estudios','Investigación','book'],['archivo','Archivo','archive'],['asistente','Consultar el archivo','book'],['herramientas','Herramientas','tool'],['comparador','Comparador','chart'],['informe','Informes','archive']]],
+    ['Seguimiento diario', [['hoy','Inicio','grid'],['noticias-clave','Noticias clave','news'],['radar','Radar global','chart'],['herramientas','Herramientas','tool'],['ia-aplicada','IA aplicada','case'],['regulacion','Regulación','legal']]],
+    ['Investigar y decidir', [['libros','El libro de la semana','book'],['podcasts','Podcasts y YouTube','news'],['ideas','Mis ideas','archive'],['estudios','Investigación','book'],['archivo','Archivo','archive'],['comparador','Comparador','chart'],['informe','Informes','archive']]],
     ['Aplicación', [['caene','CAENE','case'],['automatizacion','Automatización','grid'],['beneficios','Beneficios','case'],['preferencias','Personalización','tool'],['boletin','Boletín','news'],['mas','Más secciones','grid']]]
   ];
   const paths = {
@@ -142,7 +142,7 @@
       <a class="card__link" href="#/tendencias">Explorar tendencias →</a></section>`;
   }
 
-  function overview(d) {
+  function overview(d, coverageOnly=false) {
     const {items, state, defs, deadlines, esc} = d;
     const coverage = Object.fromEntries(Object.keys(captions).map(key=>[key,0]));
     for (const item of state.latest.items || []) {
@@ -162,6 +162,7 @@
       ['Entidades',defs.entidades?.length??'—','case','amber']
     ];
     const stamp = state.latest.updated ? `${esc(d.fmtDay(editionDay))} · ${esc(d.fmtTime(state.latest.updated))}` : 'Primera edición en preparación';
+    if (coverageOnly) return `<div class="dash-grid"><section class="dash-card dash-coverage-panel"><h2>Distribución de cobertura</h2><p class="dash-sub">${whole(total)} notas clasificadas por eje principal.</p>${coveragePanel(counts,total)}</section>${activityPanel(d)}</div>`;
     return heading('Panorama ejecutivo','',stamp)+
       `<div class="dash-quick" aria-label="Accesos rápidos"><a class="btn dash-primary" href="#/briefing">Leer briefing</a><a class="btn btn--ghost" href="#/regulacion?tab=fechas">Ver plazos en Perú</a><a class="btn btn--ghost" href="#/ideas">Mis ideas</a></div>`+
       `<section class="dash-kpis" aria-label="Indicadores de la última edición">${kpis.map(([label,val,glyph,color])=>`<div class="dash-kpi" style="--kpi-color:var(--intel-${color})"><span class="dash-kpi__icon">${icon(glyph)}</span><span>${label}</span><b>${val}</b></div>`).join('')}</section>
@@ -306,5 +307,5 @@
     });
   }
 
-  window.ObservatorioDashboard = {mount,render,bind,readingBody};
+  window.ObservatorioDashboard = {mount,render,bind,readingBody,overview};
 })();

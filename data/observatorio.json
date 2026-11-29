@@ -1,0 +1,284 @@
+{
+  "releases": [
+    {
+      "type": "lanzamientos",
+      "name": "Gemini 4 Carbon",
+      "date": "2026-11-10",
+      "checked": "2026-11-29",
+      "summary": "Google anunció la disponibilidad de su modelo y documentó su uso para desarrolladores.",
+      "use": "Evaluar agentes para tareas delimitadas con un conjunto de pruebas interno.",
+      "status": "Disponibilidad anunciada por Google",
+      "url": "https://blog.google/intl/es-419/noticias-de-la-empresa/tecnologia/gemini-4-carbon-ahora-disponible/",
+      "caseId": "reuniones",
+      "history": [
+        [
+          "2026-11-10",
+          "Disponibilidad anunciada por Google",
+          "https://blog.google/intl/es-419/noticias-de-la-empresa/tecnologia/gemini-4-carbon-ahora-disponible/"
+        ]
+      ]
+    },
+    {
+      "type": "actualizaciones",
+      "name": "Microsoft Foundry en AKS",
+      "date": "2026-11-17",
+      "checked": "2026-11-29",
+      "summary": "Microsoft presentó la integración de modelos y agentes de Foundry con Azure Kubernetes Service.",
+      "use": "Explorar despliegue y supervisión de agentes en infraestructura corporativa.",
+      "status": "Versión preliminar, según Microsoft Ignite",
+      "url": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "caseId": "inventario"
+    }
+  ],
+  "cases": [
+    {
+      "id": "contratos",
+      "area": "Legal",
+      "title": "Revisar cláusulas de contratos",
+      "problem": "Localizar obligaciones relevantes en contratos comparables.",
+      "steps": [
+        "Preparar contratos ficticios y una lista de cláusulas.",
+        "Pedir una tabla con cláusula, página y cita exacta.",
+        "Comparar con una revisión manual y registrar omisiones."
+      ],
+      "tools": "Asistente con lectura de PDF y hoja de revisión.",
+      "control": "Validar citas y vigencia con el equipo Legal antes de actuar.",
+      "metric": "Cláusulas relevantes detectadas, errores de cita y minutos por contrato."
+    },
+    {
+      "id": "facturas",
+      "area": "Finanzas",
+      "title": "Extraer datos de facturas",
+      "problem": "Reducir la transcripción al preparar un registro de comprobantes.",
+      "steps": [
+        "Crear un lote de facturas ficticias con formatos distintos.",
+        "Extraer proveedor, moneda, fecha y monto en una tabla.",
+        "Revisar discrepancias y marcar campos sin evidencia."
+      ],
+      "tools": "OCR o lector de documentos y hoja de cálculo.",
+      "control": "Reconciliar importes y validar el documento antes de registrar.",
+      "metric": "Exactitud por campo y minutos de revisión."
+    },
+    {
+      "id": "reuniones",
+      "area": "Administración",
+      "title": "Convertir acuerdos de reunión en tareas",
+      "problem": "Dar seguimiento a compromisos sin perder responsables o fechas.",
+      "steps": [
+        "Preparar notas de reunión autorizadas.",
+        "Separar acuerdos, responsables y fechas indicadas.",
+        "Confirmar la lista con quien lideró la reunión."
+      ],
+      "tools": "Asistente de texto y gestor de tareas.",
+      "control": "Dejar en blanco los responsables o fechas que no consten.",
+      "metric": "Acuerdos recuperados y correcciones antes de publicar."
+    },
+    {
+      "id": "inventario",
+      "area": "Tecnología",
+      "title": "Inventariar los usos de IA",
+      "problem": "Entender qué herramientas usa el equipo y qué datos procesa.",
+      "steps": [
+        "Registrar herramienta, finalidad y responsable.",
+        "Anotar datos, accesos e integraciones.",
+        "Priorizar los usos que requieren controles y asignar revisión."
+      ],
+      "tools": "Formulario interno y hoja de inventario.",
+      "control": "Restringir accesos y pedir revisión antes de aprobar nuevos usos.",
+      "metric": "Usos con responsable, controles documentados y revisión vigente."
+    }
+  ],
+  "books": [
+    {
+      "week": "2026-11-23",
+      "titles": [
+        [
+          "Co-Intelligence",
+          "Ethan Mollick",
+          "Formas concretas de incorporar IA al trabajo cotidiano.",
+          "Diseñar una prueba corta para una tarea recurrente.",
+          "https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/9780593716717/"
+        ],
+        [
+          "Competing in the Age of AI",
+          "Marco Iansiti y Karim R. Lakhani",
+          "Cómo cambia el modelo operativo cuando la IA pasa al centro del negocio.",
+          "Mapear qué procesos, datos y equipos tendrían que cambiar al escalar un piloto.",
+          "https://store.hbr.org/product/competing-in-the-age-of-ai-strategy-and-leadership-when-algorithms-and-networks-run-the-world/10272"
+        ],
+        [
+          "Prediction Machines",
+          "Ajay Agrawal, Joshua Gans y Avi Goldfarb",
+          "Una explicación económica de por qué la predicción cambia las decisiones.",
+          "Distinguir las decisiones que requieren predicción de las que requieren juicio.",
+          "https://www.predictionmachines.ai/"
+        ],
+        [
+          "Power and Prediction",
+          "Ajay Agrawal, Joshua Gans y Avi Goldfarb",
+          "Qué ocurre cuando una herramienta de predicción cambia el sistema en el que opera.",
+          "Ubicar dependencias entre áreas antes de automatizar un paso aislado.",
+          "https://www.predictionmachines.ai/power-prediction"
+        ],
+        [
+          "AI Snake Oil",
+          "Arvind Narayanan y Sayash Kapoor",
+          "Una mirada crítica a las promesas de la IA y a la evidencia que las respalda.",
+          "Pedir una prueba verificable antes de adoptar una herramienta.",
+          "https://press.princeton.edu/books/hardcover/9780691249131/ai-snake-oil"
+        ],
+        [
+          "Human Compatible",
+          "Stuart Russell",
+          "Una introducción a la necesidad de alinear los sistemas con objetivos humanos.",
+          "Definir cuándo una decisión debe escalar a una persona.",
+          "https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/"
+        ],
+        [
+          "Designing Machine Learning Systems",
+          "Chip Huyen",
+          "Diseño de sistemas de aprendizaje automático que operan en producción.",
+          "Definir calidad de datos, seguimiento y criterios de fallo para un piloto.",
+          "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/"
+        ]
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "titles": [
+        [
+          "Working with AI",
+          "Thomas H. Davenport y Steven M. Miller",
+          "Casos de colaboración entre equipos y sistemas de IA.",
+          "Definir qué tareas retiene una persona y cuáles puede asistir la IA.",
+          "https://mitpress.mit.edu/9780262047241/working-with-ai/"
+        ],
+        [
+          "The Worlds I See",
+          "Fei-Fei Li",
+          "Memorias sobre investigación en visión por computadora y su trayectoria.",
+          "Revisar de dónde salen las imágenes y datos de una prueba.",
+          "https://us.macmillan.com/books/9781250911131/theworldsisee/"
+        ],
+        [
+          "Empire of AI",
+          "Karen Hao",
+          "Una investigación periodística sobre la industria de la IA y sus costos.",
+          "Incluir dependencias y costos del proveedor en la evaluación.",
+          "https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/9780593657508/"
+        ],
+        [
+          "Atlas of AI",
+          "Kate Crawford",
+          "Examina los recursos, el trabajo y los datos que sostienen a los sistemas de IA.",
+          "Preguntar qué datos y recursos requiere la solución.",
+          "https://yalebooks.yale.edu/book/9780300264630/atlas-of-ai/"
+        ],
+        [
+          "The Alignment Problem",
+          "Brian Christian",
+          "Explora casos en los que los objetivos de un sistema se apartan de lo esperado.",
+          "Diseñar pruebas que revelen cuándo la métrica premia el resultado equivocado.",
+          "https://wwnorton.co.uk/books/9780393868333-the-alignment-problem-adf18110-ee56-4725-b0d4-26478803d52b"
+        ],
+        [
+          "The Coming Wave",
+          "Mustafa Suleyman con Michael Bhaskar",
+          "Describe el reto de gobernar tecnologías de rápido desarrollo.",
+          "Preguntar qué controles seguirían siendo útiles al escalar.",
+          "https://www.penguinrandomhouse.com/books/722674/the-coming-wave-by-mustafa-suleyman-with-michael-bhaskar/"
+        ],
+        [
+          "AI Superpowers",
+          "Kai-Fu Lee",
+          "Una perspectiva sobre la competencia tecnológica entre China y Estados Unidos.",
+          "Contrastarla con información reciente sobre proveedores y mercados.",
+          "https://www.aisuperpowers.com/"
+        ]
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "IA al Día con Omar Florez, Ragi Burhum e Ingrid Alvarez",
+      "region": "PE",
+      "language": "Español",
+      "focus": "Noticias",
+      "description": "Conversaciones sobre avances y aplicaciones desde una mirada peruana.",
+      "podcast": "https://open.spotify.com/show/033dW4KtWJNFtmWplHnAWr",
+      "youtube": "https://www.youtube.com/@iA_alDiaE"
+    },
+    {
+      "name": "IA al Día",
+      "region": "LATAM",
+      "language": "Español",
+      "focus": "Noticias",
+      "description": "Conversaciones sobre impacto de la IA en el mundo hispanohablante.",
+      "podcast": "https://open.spotify.com/show/37uhJHBUZPREgia6c1nhLf",
+      "youtube": "https://www.youtube.com/@estoesiaaldia"
+    },
+    {
+      "name": "The AI Daily Brief",
+      "region": "US",
+      "language": "Inglés",
+      "focus": "Noticias",
+      "description": "Análisis del ecosistema, nuevos modelos y movimientos de proveedores.",
+      "podcast": "https://www.aidailybrief.ai/",
+      "youtube": "https://www.youtube.com/@AIDailyBrief"
+    },
+    {
+      "name": "AI in Business",
+      "region": "US",
+      "language": "Inglés",
+      "focus": "Empresa",
+      "description": "Entrevistas sobre adopción empresarial, casos y retorno de inversión.",
+      "podcast": "https://podcast.emerj.com/",
+      "youtube": ""
+    },
+    {
+      "name": "Practical AI",
+      "region": "US",
+      "language": "Inglés",
+      "focus": "Empresa",
+      "description": "Conversaciones sobre agentes, automatización y evaluación en equipos reales.",
+      "podcast": "https://practicalai.show/episodes",
+      "youtube": "https://www.youtube.com/@practicalai_show"
+    },
+    {
+      "name": "Latent Space",
+      "region": "US",
+      "language": "Inglés",
+      "focus": "Investigación",
+      "description": "Entrevistas con ingenieros e investigadores sobre modelos y agentes.",
+      "podcast": "https://latent.space/podcasts/",
+      "youtube": "https://www.youtube.com/@LatentSpacePod"
+    },
+    {
+      "name": "ChinaTalk",
+      "region": "ASIA",
+      "language": "Inglés",
+      "focus": "Noticias",
+      "description": "Cobertura de China, semiconductores y política tecnológica, con selección de episodios sobre IA.",
+      "podcast": "https://www.chinatalk.media/podcast",
+      "youtube": "https://www.youtube.com/channel/UCXOtILmQEo3pL_1bJfUOFWw"
+    },
+    {
+      "name": "Inteligencia Artificial con Jon Hernández",
+      "region": "EU",
+      "language": "Español",
+      "focus": "Noticias",
+      "description": "Análisis, demostraciones y entrevistas sobre modelos, herramientas e impacto en el trabajo.",
+      "podcast": "https://www.jonhernandez.education/podcast-ia/",
+      "youtube": "https://www.youtube.com/@la_inteligencia_artificial"
+    },
+    {
+      "name": "Google DeepMind: The Podcast",
+      "region": "EU",
+      "language": "Inglés",
+      "focus": "Investigación",
+      "description": "Conversaciones con investigadores sobre avances y aplicaciones científicas de la IA.",
+      "podcast": "https://deepmind.google/the-podcast/",
+      "youtube": "https://www.youtube.com/@googledeepmind"
+    }
+  ]
+}

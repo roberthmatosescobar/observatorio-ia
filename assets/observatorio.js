@@ -1,0 +1,239 @@
+(() => {
+  'use strict';
+  const regions = {
+    PE: 'Perú', LATAM: 'América Latina', US: 'Estados Unidos', ASIA: 'Asia', EU: 'Europa', WORLD: 'Global'
+  };
+  const geography = [
+    ['PE', /\b(peru|peruvian|peruano\w*|lima)\b/],
+    ['LATAM', /\b(latam|latin america|america latina|brasil|brazil|mexico|chile|colombia|argentina|ecuador|uruguay|bolivia|costa rica)\b/],
+    ['US', /\b(estados unidos|ee\.?\s*uu|united states|u\.s\.|us-based|washington|white house|silicon valley)\b/],
+    ['ASIA', /\b(asia|china|chinese|japon|japan|corea|korea|india|singapur|singapore|taiwan|vietnam|indonesia|malasia|malaysia)\b/],
+    ['EU', /\b(europa|europe\w*|ue|eu|united kingdom|reino unido|alemania|germany|francia|france|espana|spain|bruselas|brussels|italia|italy|netherlands)\b/]
+  ];
+  const themes = {
+    modelos: 'Modelos', investigacion: 'Investigación', negocios: 'Negocios', regulacion: 'Regulación', riesgos: 'Riesgos e incidentes'
+  };
+  const release = /\b(lanza\w*|estrena\w*|presenta\w*|launch\w*|releas\w*|introduc\w*|nuevo modelo|new model|now available|ya esta disponible|beta|preview)\b/;
+  const update = /\b(actualiza\w*|mejora\w*|incorpora\w*|update\w*|upgrade\w*|adds|expands|new feature)\b/;
+  const products = /\b(model\w*|chatgpt|claude|gemini|copilot|notebooklm|perplexity|deepseek|agente\w*|agent\w*|gpt\S*|api|tool\w*|herramienta\w*)\b/;
+
+  function zone(item, fold) {
+    if (item.region === 'PE' || item.region === 'LATAM') return item.region;
+    const title = fold(item.t);
+    const extract = fold(item.s);
+    return (geography.find(([,pattern])=>pattern.test(title)) ||
+      geography.find(([,pattern])=>pattern.test(extract)))?.[0] || 'WORLD';
+  }
+
+  function topic(item, fold) {
+    const title=fold(item.t);
+    if (/\b(incidente\w*|breach|fraude|fraud|vulnerabil\w*|riesgo\w*|risk|outage|fallo\w*)\b/.test(title)) return 'riesgos';
+    if (item.type==='norma' || item.axes?.[0]==='regulacion') return 'regulacion';
+    if (item.type==='estudio') return 'investigacion';
+    if (products.test(title) && (item.axes?.includes('herramientas') || release.test(title))) return 'modelos';
+    return 'negocios';
+  }
+
+  function age(item, d) {
+    const time=Date.parse(item.d);
+    const ref=Math.max(Date.now(),Date.parse(d.state.latest.updated)||0);
+    return Number.isFinite(time) ? (ref-time)/36e5 : Infinity;
+  }
+
+  function fresh(d,hours) {
+    return d.items.filter(item=>age(item,d)>=0 && age(item,d)<=hours)
+      .sort((a,b)=>Number(b.region==='PE' && b.type==='norma')-Number(a.region==='PE' && a.type==='norma') ||
+        Number(d.isMine(b))-Number(d.isMine(a)) || (b.score||0)-(a.score||0) || Date.parse(b.d)-Date.parse(a.d));
+  }
+
+  const safeUrl = value=>/^https?:\/\//i.test(value||'') ? value : '';
+  const page = (title,sub)=>`<header class="dash-heading"><div><h1>${title}</h1>${sub?`<p>${sub}</p>`:''}</div></header>`;
+  const empty = label=>`<p class="empty">${label}</p>`;
+  const action = (label,href)=>`<a class="btn btn--ghost" href="${href}">${label}</a>`;
+  const tabs = (base, values, selected, key='vista')=>`<nav class="stage-tabs" aria-label="Filtros">${values.map(([value,label])=>`<a href="${base}${base.includes('?')?'&amp;':'?'}${key}=${value}" aria-current="${value===selected?'page':'false'}">${label}</a>`).join('')}</nav>`;
+  const noteLink = (item,d)=>d.esc(d.storyLink(item));
+  const primary = (d,item)=>d.editorial?.[item.id]?.title || item.t;
+  const hint = (d,item)=>d.editorial?.[item.id]?.impact || d.guide(item)[0] || '';
+
+  function note(item,d) {
+    const {esc}=d, editorial=d.editorial?.[item.id];
+    const related=(item.also||[]).filter(row=>safeUrl(row.u));
+    const independent=related.filter(row=>row.f && row.f!==item.f);
+    const sourceKind=/empresa|proveedor/i.test(item.trust||'')?'Anuncio del proveedor':editorial?'Revisión editorial':'Cobertura de fuente';
+    const cases=d.stage.cases||[];
+    const skills=[['facturas',/\b(factura\w*|invoice\w*|ocr)\b/],['contratos',/\b(contrato\w*|contract\w*|clausula\w*)\b/],['reuniones',/\b(reunion\w*|meeting\w*)\b/]];
+    const match=skills.find(([,pattern])=>pattern.test(d.fold(item.t+' '+(item.s||''))))?.[0];
+    const practical=cases.find(row=>row.id===match);
+    return `<article class="dash-card stage-note">
+      <p class="stage-meta">${esc(regions[zone(item,d.fold)])} · ${esc(themes[topic(item,d.fold)])} · ${esc(d.fmtDay(d.dayKey(item.d),{day:'numeric',month:'short'}))} · ${sourceKind}</p>
+      <h2><a href="${noteLink(item,d)}">${esc(primary(d,item))}</a></h2>
+      ${editorial?.summary?`<p>${esc(editorial.summary)}</p>`:(item.s?`<p class="stage-context">${esc(item.s)}</p>`:'')}
+      ${hint(d,item)?`<p class="stage-context"><strong>Qué revisar</strong> ${esc(hint(d,item))}</p>`:''}
+      <p class="stage-meta"><a href="${esc(safeUrl(item.u)||'#')}" target="_blank" rel="noopener noreferrer">${esc(item.f)} ↗</a>${independent.length?` · ${independent.length} coberturas adicionales en la ficha`:''}</p>${saveButton('noticia',primary(d,item),item.u,d)}
+      ${practical?`<a class="btn btn--ghost stage-save" href="#/ia-aplicada?caso=${practical.id}">Ver caso práctico</a>`:''}
+      ${[...(item.temas||[]),...(item.ent||[])].slice(0,2).map(id=>{const def=[...(d.defs.temas||[]),...(d.defs.entidades||[])].find(row=>row.id===id);return def?followButton('tag:'+id,def.nombre,d):'';}).join('')}
+    </article>`;
+  }
+
+  function news(d) {
+    const q=d.query, view=['hoy','semana','visita','siguiendo'].includes(q.vista)?q.vista:'hoy', region=Object.hasOwn(regions,q.region)?q.region:'', category=Object.hasOwn(themes,q.tema)?q.tema:'';
+    const followed=stored('obs:seguimiento',{});
+    const base=fresh(d,view==='hoy'?24:view==='visita'?336:168);
+    const rows=base.filter(item=>(view!=='visita'||d.isNew(item)) &&
+      (view!=='siguiendo'||d.isMine(item)||Object.keys(followed).some(key=>key.startsWith('tag:')?[...(item.temas||[]),...(item.ent||[])].includes(key.slice(4)):d.fold(item.t).includes(d.fold(followed[key])))) &&
+      (!region||zone(item,d.fold)===region) &&
+      (!category||topic(item,d.fold)===category));
+    const url=(nextRegion,nextCategory)=>`#/noticias-clave?vista=${view}${nextRegion?`&amp;region=${nextRegion}`:''}${nextCategory?`&amp;tema=${nextCategory}`:''}`;
+    return page('Noticias clave','Novedades de IA con contexto empresarial y acceso a las fuentes.')+
+      tabs('#/noticias-clave',[['hoy','Últimas 24 horas'],['semana','Últimos 7 días'],['visita','Desde mi última visita'],['siguiendo','Siguiendo']],view)+
+      `<div class="stage-filter" aria-label="Regiones"><a aria-current="${region?'false':'page'}" href="${url('',category)}">Todas las regiones</a>${Object.entries(regions).map(([id,label])=>`<a aria-current="${region===id?'page':'false'}" href="${url(id,category)}">${label}</a>`).join('')}</div>
+      <div class="stage-filter" aria-label="Temas"><a aria-current="${category?'false':'page'}" href="${url(region,'')}">Todos los temas</a>${Object.entries(themes).map(([id,label])=>`<a aria-current="${category===id?'page':'false'}" href="${url(region,id)}">${label}</a>`).join('')}</div>
+      <p class="stage-meta">${rows.length} novedades · ${rows.filter(i=>d.editorial?.[i.id]).length} con revisión editorial</p>`+
+      (rows.length?`<div class="stage-stack">${rows.map(item=>note(item,d)).join('')}</div>`:empty(view==='visita'&&!d.hasPreviousVisit?'Las novedades aparecerán cuando vuelvas después de una actualización.':'Sin novedades que coincidan con esta selección.'))+
+      `<p>${action('Ver toda la actualidad','#/noticias')} ${action('Abrir briefing','#/briefing')}</p>`;
+  }
+
+  function radar(d) {
+    const pool=fresh(d,168);
+    return page('Radar global','Novedades por región en los últimos siete días. Las menciones geográficas se detectan en titulares y extractos.')+
+      `<div class="module-grid">${Object.entries(regions).filter(([id])=>id!=='WORLD').map(([id,label])=>{
+        const list=pool.filter(i=>zone(i,d.fold)===id), last=[...list].sort((a,b)=>Date.parse(b.d)-Date.parse(a.d))[0];
+        return `<section class="dash-card"><h2>${label}</h2><p class="stage-meta">${last?`Última novedad · ${d.esc(d.fmtDay(d.dayKey(last.d)))}`:'Sin novedades identificadas'}</p>${list.length?`<ul class="dash-lines">${list.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${d.esc(primary(d,i))}</a><p>${d.esc(i.f)}</p></li>`).join('')}</ul>`:''}<a class="card__link" href="#/noticias-clave?vista=semana&amp;region=${id}">Ver cobertura →</a></section>`;
+      }).join('')}</div>`;
+  }
+
+  function changes(d,type) {
+    const seed=(d.stage.releases||[]).filter(row=>row.type===type);
+    const feed=fresh(d,168).filter(item=>{
+      const title=d.fold(item.t);
+      return products.test(title) && (type==='lanzamientos'?release.test(title):update.test(title)&&!release.test(title));
+    });
+    return [seed,feed.filter(i=>!seed.some(r=>d.fold(i.t).includes(d.fold(r.name))))];
+  }
+
+  function releases(d) {
+    const type=d.query.vista==='actualizaciones'?'actualizaciones':'lanzamientos';
+    const [verified,feed]=changes(d,type);
+    return page('Modelos y herramientas','Lanzamientos, cambios de producto y acceso al directorio.')+
+      tabs('#/herramientas',[['lanzamientos','Lanzamientos'],['actualizaciones','Actualizaciones'],['directorio','Directorio']],type)+
+      `<div class="module-grid">${verified.map(row=>`<article class="dash-card stage-note"><p class="stage-meta">Anuncio del proveedor · ${d.esc(d.fmtDay(row.date))}</p><h2>${d.esc(row.name)}</h2><p>${d.esc(row.summary)}</p><p><strong>Para qué sirve</strong> ${d.esc(row.use)}</p><p><strong>Estado</strong> ${d.esc(row.status)}</p><p><strong>Precio</strong> ${d.esc(row.price||'Por confirmar')} · <strong>Perú</strong> ${d.esc(row.peru||'Por confirmar')}</p>${row.history?.length?`<details><summary>Evolución del lanzamiento</summary><ol>${row.history.map(([day,detail,url])=>`<li>${d.esc(d.fmtDay(day))} · <a href="${d.esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${d.esc(detail)} ↗</a></li>`).join('')}</ol></details>`:''}<p class="stage-meta">Revisado el ${d.esc(d.fmtDay(row.checked))} · <a href="${d.esc(safeUrl(row.url))}" target="_blank" rel="noopener noreferrer">Anuncio original ↗</a></p>${row.caseId?`<a class="card__link" href="#/ia-aplicada?caso=${row.caseId}">Ver caso práctico →</a>`:''}${saveButton('herramienta',row.name,row.url,d)}${followButton('tool:'+row.name,row.name,d)}</article>`).join('')}</div>`+
+      `<h2 class="block-title">Anuncios detectados en fuentes recientes</h2><p class="stage-meta">Los anuncios detectados pueden estar pendientes de verificar en cuanto a disponibilidad y precio.</p>`+
+      (feed.length?`<div class="stage-stack">${feed.map(i=>note(i,d)).join('')}</div>`:empty('Sin anuncios adicionales identificados en esta vista.'));
+  }
+
+  function cases(d) {
+    const areas=['Legal','Finanzas','Administración','Tecnología'];
+    return page('IA aplicada a la empresa','Flujos para probar con datos de ejemplo y revisión humana.')+
+      areas.map(area=>{
+        const matching=(d.stage.cases||[]).filter(row=>row.area===area && (!d.query.caso||row.id===d.query.caso));
+        return matching.length?`<section class="stage-case"><h2>${area}</h2><div class="module-grid">${matching.map(row=>`<article class="dash-card"><h3>${d.esc(row.title)}</h3><p>${d.esc(row.problem)}</p><ol>${row.steps.map(step=>`<li>${d.esc(step)}</li>`).join('')}</ol><p><strong>Herramientas</strong> ${d.esc(row.tools)}</p><p><strong>Control</strong> ${d.esc(row.control)}</p><p><strong>Métrica</strong> ${d.esc(row.metric)}</p></article>`).join('')}</div></section>`:'';
+      }).join('')+(d.query.caso?`<p>${action('Ver todos los casos','#/ia-aplicada')}</p>`:'');
+  }
+
+  function saveButton(kind,title,url,d) {
+    return safeUrl(url)?`<button class="btn btn--ghost stage-save" type="button" data-stage-save="${d.esc(kind)}" data-title="${d.esc(title)}" data-url="${d.esc(url)}">Guardar en Mis ideas</button>`:'';
+  }
+
+  function monday(iso,d) {
+    const day=new Date(d.dayKey(iso)+'T12:00:00Z');
+    day.setUTCDate(day.getUTCDate()-(day.getUTCDay()+6)%7);
+    return day.toISOString().slice(0,10);
+  }
+
+  function books(d) {
+    const now=monday(new Date().toISOString(),d), lists=d.stage.books||[];
+    const chosen=lists.find(item=>item.week===d.query.semana&&item.week<=now) || lists.find(item=>item.week===now) ||
+      [...lists].reverse().find(item=>item.week<=now);
+    if(!chosen) return page('El libro de la semana')+empty('La primera selección está en preparación.');
+    return page('El libro de la semana',chosen.week===now?`Semana del ${d.esc(d.fmtDay(chosen.week))}`:`Selección del ${d.esc(d.fmtDay(chosen.week))}`)+
+      `<div class="stage-filter">${lists.filter(i=>i.week<=now).map(i=>`<a aria-current="${i.week===chosen.week?'page':'false'}" href="#/libros?semana=${i.week}">${d.esc(d.fmtDay(i.week,{day:'numeric',month:'short'}))}</a>`).join('')}</div><div class="module-grid">${chosen.titles.map(([title,author,description,application,url],index)=>`<article class="dash-card ${index===0?'stage-featured':''}"><p class="stage-meta">${index===0?'Libro destacado':'Lectura complementaria'}</p><h2>${d.esc(title)}</h2><p>${d.esc(author)}</p><p>${d.esc(description)}</p><p><strong>Para aplicar</strong> ${d.esc(application)}</p><p><a href="${d.esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">Consultar el libro ↗</a></p>${saveButton('libro',title,url,d)}</article>`).join('')}</div>`;
+  }
+
+  function podcasts(d) {
+    const {query:q}=d, list=d.stage.podcasts||[];
+    const shown=list.filter(row=>(!q.region||row.region===q.region)&&(!q.idioma||row.language===q.idioma)&&(!q.enfoque||row.focus===q.enfoque));
+    return page('Podcasts y YouTube','Voces y episodios para profundizar en IA desde distintas regiones.')+
+      `<form class="stage-filter" data-stage-podcasts><label>Región <select name="region"><option value="">Todas</option>${Object.entries(regions).filter(([id])=>id!=='WORLD').map(([id,label])=>`<option value="${id}" ${q.region===id?'selected':''}>${label}</option>`).join('')}</select></label><label>Idioma <select name="idioma"><option value="">Todos</option>${[...new Set(list.map(i=>i.language))].map(i=>`<option value="${d.esc(i)}" ${q.idioma===i?'selected':''}>${d.esc(i)}</option>`).join('')}</select></label><label>Enfoque <select name="enfoque"><option value="">Todos</option>${[...new Set(list.map(i=>i.focus))].map(i=>`<option value="${d.esc(i)}" ${q.enfoque===i?'selected':''}>${d.esc(i)}</option>`).join('')}</select></label><button class="btn btn--ghost">Filtrar</button></form>`+
+      (shown.length?`<div class="module-grid">${shown.map(row=>`<article class="dash-card"><p class="stage-meta">${regions[row.region]} · ${d.esc(row.language)} · ${d.esc(row.focus)}</p><h2>${d.esc(row.name)}</h2><p>${d.esc(row.description)}</p><p class="stage-filter">${[['Podcast',row.podcast],['YouTube',row.youtube]].filter(([,url])=>safeUrl(url)).map(([label,url])=>`<a href="${d.esc(url)}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`).join('')}</p>${saveButton('fuente',row.name,row.podcast||row.youtube,d)}</article>`).join('')}</div>`:empty('Sin resultados para estos filtros.'));
+  }
+
+  function readIdeas() {
+    try{const rows=JSON.parse(localStorage.getItem('obs:lectura')||'[]');return Array.isArray(rows)?rows:[];}catch{return [];}
+  }
+  function stored(key,fallback) {
+    try{return JSON.parse(localStorage.getItem(key)||'null') || fallback;}catch{return fallback;}
+  }
+  function followButton(key,label,d) {
+    const follows=Object.hasOwn(stored('obs:seguimiento',{}),key);
+    return `<button type="button" class="btn btn--ghost stage-save" data-stage-follow="${d.esc(key)}" data-label="${d.esc(label)}" aria-pressed="${follows}">${follows?'Siguiendo':'Seguir'} ${d.esc(label)}</button>`;
+  }
+  function ideas(d) {
+    const rows=readIdeas();
+    return page('Mi lectura para LinkedIn','Guarda tu punto de vista junto a la fuente.')+
+      `<p>${action('Ver noticias guardadas','#/ideas-original')}</p>`+
+      (rows.length?`<div class="stage-stack">${rows.map((row,index)=>`<article class="dash-card"><p class="stage-meta">${d.esc(row.kind)}</p><h2>${d.esc(row.title)}</h2><p><a href="${d.esc(safeUrl(row.url))}" target="_blank" rel="noopener noreferrer">Fuente ↗</a></p><form data-stage-idea="${index}" class="stage-idea">${[['learned','Qué aprendí'],['apply','Cómo lo aplicaría'],['verify','Qué falta comprobar']].map(([id,label])=>`<label>${label}<textarea name="${id}" rows="2" maxlength="2500">${d.esc(row[id]||'')}</textarea></label>`).join('')}<button class="btn btn--ghost">Guardar mi lectura</button><span role="status"></span></form></article>`).join('')}</div>`:empty('Guarda una noticia, herramienta, libro o podcast para escribir tu lectura.'));
+  }
+
+  function more(d) {
+    const links=[['Radar global','radar'],['Calendario regulatorio de IA en Perú','regulacion?tab=fechas'],['El libro de la semana','libros'],['Podcasts y YouTube','podcasts'],['Mi lectura para LinkedIn','ideas'],['Alertas y suscripción','metodo'],['Mercado','mercado'],['Tendencias','tendencias'],['Investigación','estudios'],['Archivo','archivo'],['Comparador','comparador'],['Informes','informe'],['Boletín','boletin'],['Personalización','preferencias']];
+    return page('Más','Recursos para investigar, seguir y aplicar IA')+`<div class="module-grid">${links.map(([label,path])=>`<article class="dash-card"><h2><a href="#/${path}">${label}</a></h2></article>`).join('')}</div>`;
+  }
+
+  function home(d, coverage) {
+    const latest=fresh(d,24).slice(0,5), [manual,detected]=changes(d,'lanzamientos'), now=d.today();
+    const warning=d.deadlines.filter(item=>item.jur==='Perú'&&item.fecha>=now&&
+      Date.parse(item.fecha)-Date.parse(now)<=30*864e5).sort((a,b)=>a.fecha.localeCompare(b.fecha))[0];
+    return page('Panorama ejecutivo',d.state.latest.updated?`Última edición · ${d.esc(d.fmtDay(d.dayKey(d.state.latest.updated)))} · ${d.esc(d.fmtTime(d.state.latest.updated))} (Lima)`:'')+
+      `<div class="dash-quick">${action('Desde mi última visita','#/noticias-clave?vista=visita')}${action('Radar global','#/radar')}</div>`+
+      (warning?`<aside class="stage-warning"><strong>Calendario regulatorio</strong><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(warning))}">${d.esc(warning.titulo)}</a> · ${d.esc(d.fmtDay(warning.fecha))}</p></aside>`:'')+
+      `<div class="dash-grid stage-home"><section class="dash-card"><h2>Noticias clave</h2>${latest.length?`<ul class="dash-lines">${latest.map(item=>`<li><a href="${noteLink(item,d)}">${d.esc(primary(d,item))}</a><p>${d.esc(regions[zone(item,d.fold)])} · ${d.esc(item.f)}</p>${hint(d,item)?`<p>${d.esc(hint(d,item))}</p>`:''}</li>`).join('')}</ul>`:empty('Sin novedades en las últimas 24 horas. Consulta la semana.')}<a class="card__link" href="#/noticias-clave">Todas las noticias clave →</a></section>
+      <div class="dash-column"><section class="dash-card"><h2>Nuevos modelos y herramientas</h2>${detected.length?`<ul class="dash-lines">${detected.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${d.esc(i.t)}</a><p>${d.esc(i.f)}</p></li>`).join('')}</ul>`:manual.length?`<p>${d.esc(manual[0].name)} · ${d.esc(d.fmtDay(manual[0].date))}</p>`:empty('Sin novedades identificadas.')}<a class="card__link" href="#/herramientas">Explorar lanzamientos →</a></section>
+      <section class="dash-card"><h2>IA aplicada a la empresa</h2><p>Casos de Legal, Finanzas, Administración y Tecnología.</p><a class="card__link" href="#/ia-aplicada">Ver casos prácticos →</a></section>
+      <section class="dash-card"><h2>Para profundizar</h2><p><a href="#/libros">El libro de la semana</a></p><p><a href="#/podcasts?enfoque=Empresa">Podcasts sobre IA en empresas</a></p><p><a href="#/regulacion?tab=fechas">Calendario regulatorio de IA en Perú</a></p></section></div></div>
+      <details class="stage-coverage"><summary>Cobertura de la edición</summary><p class="stage-meta">${d.state.status?.sources_ok??'—'} fuentes respondieron · ${new Set(d.state.latest.items.map(item=>item.src).filter(Boolean)).size} fuentes de recolección aportaron notas · ${latest.filter(i=>d.editorial?.[i.id]).length} de ${latest.length} noticias de Inicio con revisión editorial</p>${coverage}</details>`;
+  }
+
+  function openSave(kind,title,url) {
+    if(!safeUrl(url))return;
+    const rows=readIdeas();
+    if(!rows.some(row=>row.url===url)){rows.unshift({kind,title,url});localStorage.setItem('obs:lectura',JSON.stringify(rows));}
+  }
+
+  function bind(host) {
+    host.addEventListener('click',event=>{
+      const follow=event.target.closest('[data-stage-follow]');
+      if(follow){
+        const state=stored('obs:seguimiento',{}), key=follow.dataset.stageFollow, label=follow.dataset.label;
+        const next=!Object.hasOwn(state,key);
+        if(next)state[key]=label;else delete state[key];
+        try{
+          localStorage.setItem('obs:seguimiento',JSON.stringify(state));
+          host.querySelectorAll('[data-stage-follow]').forEach(button=>{if(button.dataset.stageFollow===key){button.setAttribute('aria-pressed',String(next));button.textContent=(next?'Siguiendo ':'Seguir ')+label;}});
+        }catch{follow.textContent='No se pudo guardar el seguimiento';}
+      }
+      const button=event.target.closest('[data-stage-save]');
+      if(button){
+        try{openSave(button.dataset.stageSave,button.dataset.title,button.dataset.url);button.textContent='Guardado en Mis ideas';}
+        catch{button.textContent='No se pudo guardar';}
+      }
+    });
+    host.addEventListener('submit',event=>{
+      const form=event.target;
+      if(form.matches('[data-stage-idea]')){
+        event.preventDefault();
+        const rows=readIdeas(), row=rows[Number(form.dataset.stageIdea)];
+        if(!row)return;
+        try{Object.assign(row,Object.fromEntries(new FormData(form)));localStorage.setItem('obs:lectura',JSON.stringify(rows));form.querySelector('[role=status]').textContent='Lectura guardada.';}
+        catch{form.querySelector('[role=status]').textContent='No se pudo guardar la lectura.';}
+      }
+      if(form.matches('[data-stage-podcasts]')){
+        event.preventDefault();
+        const query=new URLSearchParams([...new FormData(form)].filter(([,value])=>value));
+        location.hash='#/podcasts'+(query.size?'?'+query:'');
+      }
+    });
+  }
+
+  const routes={'noticias-clave':news,radar,'ia-aplicada':cases,libros:books,podcasts,ideas,mas:more};
+  window.ObservatorioEtapa = { routes,home,releases,bind,tabs,openSave };
+})();
