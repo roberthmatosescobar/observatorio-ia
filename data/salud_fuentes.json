@@ -333,5 +333,45 @@
   "fallos_seguidos": 0,
   "nombre": "Comisión Europea · IA",
   "ultimo_error": ""
+ },
+ "superhuman-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Superhuman AI",
+  "ultimo_error": ""
+ },
+ "the-neuron": {
+  "fallos_seguidos": 0,
+  "nombre": "The Neuron",
+  "ultimo_error": ""
+ },
+ "the-batch": {
+  "fallos_seguidos": 0,
+  "nombre": "The Batch",
+  "ultimo_error": ""
+ },
+ "mit-tr-es": {
+  "fallos_seguidos": 0,
+  "nombre": "MIT Technology Review en español",
+  "ultimo_error": ""
+ },
+ "tldr-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "TLDR AI",
+  "ultimo_error": ""
+ },
+ "one-useful-thing": {
+  "fallos_seguidos": 0,
+  "nombre": "One Useful Thing",
+  "ultimo_error": ""
+ },
+ "bens-bites": {
+  "fallos_seguidos": 0,
+  "nombre": "Ben’s Bites",
+  "ultimo_error": ""
+ },
+ "latent-space": {
+  "fallos_seguidos": 0,
+  "nombre": "Latent Space",
+  "ultimo_error": ""
  }
 }
