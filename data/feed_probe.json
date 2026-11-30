@@ -5,8 +5,8 @@
   "status": 200,
   "n": 20,
   "with_summary": 100,
-  "newest": "2026-11-30T12:41:24",
-  "sample": "Inversión minera registró US$ 5,523 millones entre enero y setiembre del 2026",
+  "newest": "2026-11-30T21:59:09",
+  "sample": "Mincetur reconoce a dos emprendedoras con el Premio Nacional a la Mujer Artesana",
   "ai_hits": 0
  },
  {
@@ -21,8 +21,8 @@
   "status": 200,
   "n": 20,
   "with_summary": 100,
-  "newest": "2026-11-30T12:41:24",
-  "sample": "Inversión minera registró US$ 5,523 millones entre enero y setiembre del 2026",
+  "newest": "2026-11-30T21:59:09",
+  "sample": "Mincetur reconoce a dos emprendedoras con el Premio Nacional a la Mujer Artesana",
   "ai_hits": 0
  },
  {
@@ -42,19 +42,19 @@
   "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
   "status": 200,
   "n": 100,
-  "with_summary": 94,
-  "newest": "2026-11-30T12:45:22",
-  "sample": "Ser bruja en Disney era una condena desde el principio. “Hexed” cambia el guion ",
+  "with_summary": 97,
+  "newest": "2026-11-30T22:20:00",
+  "sample": "Precio del Dólar en Colombia hoy, lunes 30 de noviembre 2026: TRM, compra y vent",
   "ai_hits": 2
  },
  {
   "name": "elcomercio-tec",
   "url": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
   "status": 200,
-  "n": 10,
-  "with_summary": 70,
-  "newest": "2026-11-29T13:28:26",
-  "sample": "El balance final de la COP 31: qué avanzó y qué retrocedió en la lucha contra la",
+  "n": 16,
+  "with_summary": 88,
+  "newest": "2026-11-30T21:35:32",
+  "sample": "Lima fue sede del congreso Flasog 2026 que reunió avances en salud femenina",
   "ai_hits": 3
  },
  {
@@ -62,36 +62,40 @@
   "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
   "status": 200,
   "n": 100,
-  "with_summary": 96,
-  "newest": "2026-11-30T12:30:04",
-  "sample": "BonoMype: publican lista de más de 94 mil microempresas para proteger el empleo ",
-  "ai_hits": 1
+  "with_summary": 94,
+  "newest": "2026-12-01T00:00:00",
+  "sample": "Ley MAPE: Congreso replantea proyecto del Gobierno para extender Reinfo hasta 20",
+  "ai_hits": 4
  },
  {
   "name": "gestion-tec",
   "url": "https://gestion.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
   "status": 200,
-  "n": 0
+  "n": 2,
+  "with_summary": 100,
+  "newest": "2026-11-30T21:17:37",
+  "sample": "OpenAI y Anthropic piden límites para la IA por riesgo a perder el control",
+  "ai_hits": 2
  },
  {
   "name": "gestion-economia",
   "url": "https://gestion.pe/arc/outboundfeeds/rss/category/economia/?outputType=xml",
   "status": 200,
-  "n": 43,
-  "with_summary": 95,
-  "newest": "2026-11-30T12:30:04",
-  "sample": "BonoMype: publican lista de más de 94 mil microempresas para proteger el empleo ",
-  "ai_hits": 0
+  "n": 53,
+  "with_summary": 98,
+  "newest": "2026-11-30T22:23:18",
+  "sample": "Precio del petróleo subiría en 2027: el pronóstico de BofA",
+  "ai_hits": 3
  },
  {
   "name": "infobae-peru",
   "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
   "status": 200,
   "n": 100,
-  "with_summary": 99,
-  "newest": "2026-11-30T12:45:59",
-  "sample": "Temblor HOY en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del lun",
-  "ai_hits": 1
+  "with_summary": 98,
+  "newest": "2026-11-30T22:20:53",
+  "sample": "Ministro de Vivienda niega haber faltado el respeto a vecino de Piura al pedirle",
+  "ai_hits": 0
  },
  {
   "name": "infobae-tec",
@@ -99,18 +103,18 @@
   "status": 200,
   "n": 100,
   "with_summary": 100,
-  "newest": "2026-11-30T12:50:24",
-  "sample": "SpaceX y Tesla están cada vez más cerca de fusionarse: así avanza el ambicioso p",
-  "ai_hits": 21
+  "newest": "2026-11-30T22:02:25",
+  "sample": "Amazon venderá desde fines de 2027 sus chips de inteligencia artificial a otras ",
+  "ai_hits": 22
  },
  {
   "name": "infobae-america",
   "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
   "status": 200,
   "n": 100,
-  "with_summary": 45,
-  "newest": "2026-11-30T12:53:08",
-  "sample": "Estados Unidos aprueba más impuestos para financiar el cuidado infantil",
+  "with_summary": 69,
+  "newest": "2026-11-30T22:21:53",
+  "sample": "Amazon venderá desde fines de 2027 sus chips de inteligencia artificial a otras ",
   "ai_hits": 1
  },
  {
@@ -118,10 +122,10 @@
   "url": "https://rpp.pe/rss",
   "status": 200,
   "n": 60,
-  "with_summary": 100,
-  "newest": "2026-11-30T12:35:10",
-  "sample": "Cúal fue el último temblor en México hoy 30 de noviembre según SSN",
-  "ai_hits": 0
+  "with_summary": 98,
+  "newest": "2026-11-30T22:05:03",
+  "sample": "Temblor en Chile hoy 30 de noviembre: Epicentro del sismo según CSN",
+  "ai_hits": 2
  },
  {
   "name": "rpp-tec",
@@ -153,9 +157,9 @@
   "status": 200,
   "n": 100,
   "with_summary": 100,
-  "newest": "2026-11-30T10:00:00",
-  "sample": "Subida del dólar en Colombia es más una oportunidad para vender que para comprar",
-  "ai_hits": 6
+  "newest": "2026-11-30T21:46:57",
+  "sample": "Dólar entre COP$3.000 y COP$3.600: la proyección para Colombia en 2027, según Gr",
+  "ai_hits": 5
  },
  {
   "name": "dplnews",
@@ -163,9 +167,9 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-30T00:52:33",
-  "sample": "DPL Spotlight Política Digital Weekly",
-  "ai_hits": 2
+  "newest": "2026-11-30T21:37:17",
+  "sample": "Chile | Cobertura satelital directa al celular de Entel consolida conectividad m",
+  "ai_hits": 1
  },
  {
   "name": "americaeconomia",
@@ -185,19 +189,19 @@
   "status": 200,
   "n": 22,
   "with_summary": 100,
-  "newest": "2026-11-30T04:30:01",
-  "sample": "La tecnología de la guerra ‘low cost’ trastorna el poder disuasorio de los Estad",
-  "ai_hits": 4
+  "newest": "2026-11-30T15:38:32",
+  "sample": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que s",
+  "ai_hits": 5
  },
  {
   "name": "elpais-america",
   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
   "status": 200,
-  "n": 116,
+  "n": 118,
   "with_summary": 98,
-  "newest": "2026-11-30T12:53:56",
+  "newest": "2026-11-30T21:57:07",
   "sample": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29",
-  "ai_hits": 6
+  "ai_hits": 8
  },
  {
   "name": "xataka",
@@ -205,9 +209,9 @@
   "status": 200,
   "n": 30,
   "with_summary": 100,
-  "newest": "2026-11-30T12:46:20",
-  "sample": "El Cyber Monday de Internxt no quiere que te quedes sin un servicio en la nube s",
-  "ai_hits": 12
+  "newest": "2026-11-30T22:00:24",
+  "sample": "La china GAC ha presentado una batería capaz de sobrevivir a la explosión de una",
+  "ai_hits": 10
  },
  {
   "name": "xataka-ia",
@@ -215,8 +219,8 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-30T12:00:25",
-  "sample": "Gemini 4 ha dado un salto enorme en calidad. Google reconoce parte del secreto: ",
+  "newest": "2026-11-30T20:30:23",
+  "sample": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidi",
   "ai_hits": 10
  },
  {
@@ -225,9 +229,9 @@
   "status": 200,
   "n": 50,
   "with_summary": 100,
-  "newest": "2026-11-30T01:36:20",
-  "sample": "Un millonario emiratí quiere hacer un hotel frente al famoso glaciar Perito More",
-  "ai_hits": 10
+  "newest": "2026-11-30T22:17:17",
+  "sample": "El eclipse solar más largo del siglo en tierra firme será en 2027: dónde podrá v",
+  "ai_hits": 12
  },
  {
   "name": "cepal",
@@ -278,7 +282,8 @@
  {
   "name": "unesco",
   "url": "https://www.unesco.org/en/rss.xml",
-  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "status": 404,
+  "n": 0
  },
  {
   "name": "nist",
@@ -302,8 +307,8 @@
   "status": 200,
   "n": 10,
   "with_summary": 90,
-  "newest": "2026-11-30T10:00:00",
-  "sample": "AI learns from us. How can we learn from AI?",
+  "newest": "2026-11-30T18:19:07",
+  "sample": "AI has helped crack the No. 1 problem in math. What now?",
   "ai_hits": 9
  },
  {
@@ -312,9 +317,9 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-29T21:43:48",
-  "sample": "Jensen Huang scheduled to testify before Congress this week",
-  "ai_hits": 6
+  "newest": "2026-11-30T20:32:52",
+  "sample": "The College Board says SAT test taker data was breached with help from AI",
+  "ai_hits": 8
  },
  {
   "name": "techcrunch-ai",
@@ -322,9 +327,9 @@
   "status": 200,
   "n": 20,
   "with_summary": 100,
-  "newest": "2026-11-29T21:54:57",
-  "sample": "From smart contact lenses to smart bandages, tech is getting closer to the human",
-  "ai_hits": 10
+  "newest": "2026-11-30T21:17:40",
+  "sample": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+  "ai_hits": 13
  },
  {
   "name": "venturebeat-ai",
@@ -338,9 +343,9 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-30T08:00:00",
-  "sample": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-  "ai_hits": 7
+  "newest": "2026-11-30T18:02:03",
+  "sample": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quan",
+  "ai_hits": 6
  },
  {
   "name": "arstechnica-ai",
@@ -348,9 +353,9 @@
   "status": 200,
   "n": 20,
   "with_summary": 100,
-  "newest": "2026-11-25T16:47:14",
-  "sample": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-  "ai_hits": 11
+  "newest": "2026-11-30T22:19:21",
+  "sample": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos",
+  "ai_hits": 13
  },
  {
   "name": "ft-ai",
@@ -358,18 +363,18 @@
   "status": 200,
   "n": 25,
   "with_summary": 96,
-  "newest": "2026-11-30T10:39:29",
-  "sample": "US tech stocks set to rise at end of bruising month",
-  "ai_hits": 23
+  "newest": "2026-11-30T21:51:01",
+  "sample": "US tech stocks rise at end of bruising month",
+  "ai_hits": 21
  },
  {
   "name": "economist-tech",
   "url": "https://www.economist.com/science-and-technology/rss.xml",
   "status": 200,
   "n": 300,
-  "with_summary": 38,
-  "newest": "2026-11-27T17:34:31",
-  "sample": "How much cardio exercise is too much?",
+  "with_summary": 39,
+  "newest": "2026-11-30T19:41:54",
+  "sample": "Watermarking AI-generated text is getting easier",
   "ai_hits": 42
  },
  {
@@ -384,8 +389,8 @@
   "n": 50,
   "with_summary": 100,
   "newest": "2026-11-30T00:00:00",
-  "sample": "State of Fashion 2027: Designing the next wave of growth",
-  "ai_hits": 21
+  "sample": "The pharma operations reset: Choosing what matters",
+  "ai_hits": 22
  },
  {
   "name": "gartner",
@@ -419,21 +424,21 @@
   "name": "openai",
   "url": "https://openai.com/news/rss.xml",
   "status": 200,
-  "n": 1430,
+  "n": 1433,
   "with_summary": 88,
-  "newest": "2026-11-24T13:00:00",
-  "sample": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-  "ai_hits": 1080
+  "newest": "2026-11-30T08:00:00",
+  "sample": "Netomi unlocks the agentic web for the enterprise",
+  "ai_hits": 1082
  },
  {
   "name": "google-ai",
   "url": "https://blog.google/technology/ai/rss/",
   "status": 200,
   "n": 20,
-  "with_summary": 75,
-  "newest": "2026-11-24T16:00:00",
-  "sample": "How Gemini is changing the game for Golden State's organization and fans.",
-  "ai_hits": 4
+  "with_summary": 85,
+  "newest": "2026-11-30T17:00:00",
+  "sample": "How agents are reshaping software engineering",
+  "ai_hits": 5
  },
  {
   "name": "anthropic",
@@ -465,9 +470,9 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-29T00:50:51",
-  "sample": "THE CHAT ED | Entrevista a Álvaro Galindo, conducida por Fabio Núñez del Prado",
-  "ai_hits": 1
+  "newest": "2026-11-30T21:20:33",
+  "sample": "Minería ilegal: ¿Cómo se acredita el peligro ambiental cuando no existe daño efe",
+  "ai_hits": 0
  },
  {
   "name": "perucheck",
@@ -487,9 +492,9 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-30T12:00:27",
-  "sample": "Conservación obligatoria de la documentación laboral",
-  "ai_hits": 2
+  "newest": "2026-11-30T22:05:17",
+  "sample": "CCL reúne a sus nuevos asociados en un encuentro de bienvenida",
+  "ai_hits": 1
  },
  {
   "name": "mercado-negro",
