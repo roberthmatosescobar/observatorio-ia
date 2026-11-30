@@ -8,6 +8,7 @@ mensual en data/archive/.
 """
 import hashlib
 import html
+from html.parser import HTMLParser
 import json
 import os
 import re
@@ -328,8 +329,33 @@ def cluster(items):
     return kept
 
 
-META_RX = re.compile(r'<meta[^>]+(?:name|property)=["\'](?:og:description|description|twitter:description)["\'][^>]*content=["\']([^"\']{40,600})', re.I)
-META_RX2 = re.compile(r'<meta[^>]+content=["\']([^"\']{40,600})["\'][^>]*(?:name|property)=["\'](?:og:description|description)["\']', re.I)
+class ExtractDescription(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.fields = {}
+        self.in_head = True
+
+    def handle_starttag(self, tag, attrs):
+        if tag != "meta" or not self.in_head:
+            return
+        values = dict(attrs)
+        key = (values.get("property") or values.get("name") or "").lower()
+        if key in {"og:description", "description", "twitter:description"} and values.get("content"):
+            self.fields.setdefault(key, values["content"])
+
+    def handle_endtag(self, tag):
+        if tag == "head":
+            self.in_head = False
+
+
+def public_description(html_text, title):
+    parser = ExtractDescription()
+    parser.feed(html_text)
+    for key in ("og:description", "description", "twitter:description"):
+        text = clean(parser.fields.get(key, ""))
+        if len(text) >= 40 and norm(text).strip()[:60] != norm(title).strip()[:60]:
+            return text
+    return ""
 
 
 def enrich_extracts(items, cache, limit=90):
@@ -338,8 +364,9 @@ def enrich_extracts(items, cache, limit=90):
     for it in items:
         if it["s"]:
             continue
-        if it["id"] in cache:
-            it["s"] = cache[it["id"]]
+        key = "v2:" + it["id"]
+        if key in cache or cache.get(it["id"]):
+            it["s"] = cache[key] if key in cache else cache[it["id"]]
             continue
         if done >= limit or "news.google.com" in it["u"]:
             continue
@@ -347,18 +374,55 @@ def enrich_extracts(items, cache, limit=90):
         try:
             r = requests.get(it["u"], headers=UA, timeout=8)
             if r.status_code != 200 or "html" not in r.headers.get("content-type", ""):
-                cache[it["id"]] = ""
+                cache[key] = ""
                 continue
-            head = r.text[:60000]
-            m = META_RX.search(head) or META_RX2.search(head)
-            text = clean(html.unescape(m.group(1))) if m else ""
-            if text and norm(text).strip()[:60] == norm(it["t"]).strip()[:60]:
-                text = ""  # la descripción solo repite el titular
-            cache[it["id"]] = text
+            text = public_description(r.text[:200000], it["t"])
+            cache[key] = text
             it["s"] = text
         except Exception:  # noqa: BLE001
-            cache[it["id"]] = ""
+            cache[key] = ""
     return done
+
+
+def direct(item):
+    return urllib.parse.urlparse(item["u"]).hostname not in {None, "news.google.com"}
+
+
+def apply_verified_link(item, verified):
+    match = verified.get(item["id"])
+    if (match and not direct(item) and item.get("f") == match["source"]
+            and norm(item["t"]) == norm(match["title"])):
+        item["u"] = match["url"]
+
+
+def current_edition(candidates, threshold):
+    """Prioriza fichas documentadas. El resto permanece en el archivo y en el conjunto de reintentos."""
+    def essential(item):
+        return (item["type"] == "norma" and item["region"] == "PE") or (
+            item["d"] and timedelta() <= NOW - item["d"] <= timedelta(hours=36)
+            and item["score"] >= threshold
+        )
+
+    chosen = [item for item in candidates if essential(item)]
+    used = {item["id"] for item in chosen}
+    candidates = [item for item in candidates if item["id"] not in used]
+    chosen.extend(item for item in candidates if direct(item) and item["s"])
+    chosen = chosen[:MAX_LATEST]
+    direct_count = sum(direct(item) for item in chosen)
+    extract_count = sum(bool(item["s"]) for item in chosen)
+    represented = {item.get("src") for item in chosen}
+    remaining = [item for item in candidates if not (direct(item) and item["s"])]
+    remaining.sort(key=lambda item: (item.get("src") in represented, not direct(item), -item["score"]))
+    for item in remaining:
+        total = len(chosen) + 1
+        if total > MAX_LATEST:
+            break
+        links = direct_count + direct(item)
+        extracts = extract_count + bool(item["s"])
+        if 5 * min(links, extracts) >= 3 * total:
+            chosen.append(item)
+            direct_count, extract_count = links, extracts
+    return sorted(chosen, key=lambda item: item["score"], reverse=True)
 
 
 def serial(it):
@@ -401,6 +465,7 @@ def main():
     cfg = load(os.path.join(ROOT, "config", "sources.json"))
     tax = load(os.path.join(ROOT, "config", "taxonomy.json"))
     reading = load(os.path.join(ROOT, "config", "lectura.json"), {})
+    verified = load(os.path.join(ROOT, "config", "enlaces-verificados.json"), {})
     originals = {row["abierto"]["url"]: row["original"] for row in reading.get("articulos", {}).values() if row.get("original") and row.get("abierto")}
     status = []
     collected = []
@@ -419,6 +484,7 @@ def main():
                     continue
                 it.update(c)
                 it["id"] = hashlib.sha1((it["u"] or it["t"]).encode()).hexdigest()[:12]
+                apply_verified_link(it, verified)
                 it["src"] = src["id"]
                 it["tier"] = src.get("tier", 1)
                 it["trust"] = src.get("trust") or outlet_trust(it["f"], "", tax)
@@ -434,10 +500,11 @@ def main():
         time.sleep(2.0 if src["kind"] == "gn" else 0.5)
 
     # Mezclar con lo ya publicado (para no perder notas de fuentes que fallaron hoy)
-    prev = load(os.path.join(DATA, "latest.json"), {"items": []})
+    prev = load(os.path.join(DATA, "candidatas.json"), None) or load(os.path.join(DATA, "latest.json"), {"items": []})
     seen = {it["id"] for it in collected}
     by_id = {s["id"]: s for s in cfg["sources"]}
     for old in prev.get("items", []):
+        apply_verified_link(old, verified)
         original = originals.get(old.get("u")) if old.get("lectura") else None
         if original:
             old.update(u=original["url"], f=original["fuente"])
@@ -478,9 +545,14 @@ def main():
     save(os.path.join(DATA, "meta_cache.json"), dict(list(meta_cache.items())[-4000:]))
     items = cluster(collected)
     items.sort(key=lambda x: x["score"], reverse=True)
-    items = items[:MAX_LATEST]
+    candidates = items[:MAX_LATEST]
+    for item in candidates:
+        item["ai_relevant"] = has_ai_context(item, tax)
+    alert_cfg = load(os.path.join(ROOT, "config", "alertas.json"), {})
+    items = current_edition(candidates, float(alert_cfg.get("umbral", 9.5)))
 
     updated = NOW.astimezone(LIMA)
+    save(os.path.join(DATA, "candidatas.json"), {"updated": updated.isoformat(), "items": [serial(i) for i in candidates]})
     latest = {
         "updated": updated.isoformat(),
         "count": len(items),
@@ -515,15 +587,22 @@ def main():
     for item in removed:
         print(json.dumps(item, ensure_ascii=False))
 
-    # Archivo mensual
-    for it in items:
+    # Archivo mensual completo, incluidas las notas que no entraron en la edición actual.
+    for it in candidates:
         if not it["d"]:
             continue
         month = it["d"].astimezone(LIMA).strftime("%Y-%m")
         path = os.path.join(DATA, "archive", f"{month}.json")
         arch = load(path, {"month": month, "items": []})
-        ids = {a["id"] for a in arch["items"]}
-        if it["id"] not in ids:
+        old_entry = next((entry for entry in arch["items"] if entry["id"] == it["id"]), None)
+        if old_entry is not None:
+            before = (old_entry.get("u"), old_entry.get("s"))
+            apply_verified_link(old_entry, verified)
+            if it["s"] and not old_entry.get("s") and it["u"] == old_entry["u"]:
+                old_entry["s"] = it["s"]
+            if (old_entry.get("u"), old_entry.get("s")) != before:
+                save(path, arch)
+        else:
             entry = serial(it)
             entry.pop("also", None)
             arch["items"].append(entry)
@@ -539,7 +618,10 @@ def main():
         "eje_principal_pct": {k: round(100 * sum(1 for i in items if i["axes"][0] == k) / total) for k in tax["axes"]},
         "con_tipo_pct": round(100 * sum(1 for i in items if i["type"] != "noticia") / total),
         "agrupadas": sum(1 for i in items if i.get("also")),
-        "enlace_directo_pct": round(100 * sum(1 for i in items if "news.google.com" not in i["u"]) / total),
+        "enlace_directo_pct": round(100 * sum(direct(i) for i in items) / total),
+        "candidatas_total": len(candidates),
+        "candidatas_con_extracto": sum(bool(i["s"]) for i in candidates),
+        "candidatas_enlace_directo": sum(direct(i) for i in candidates),
         "extractos_consultados": n_meta,
     }
     save(os.path.join(DATA, "status.json"), {
@@ -560,4 +642,5 @@ if __name__ == "__main__":
         print(json.dumps(audit_archive(cfg["sources"], taxonomy), ensure_ascii=False, indent=2))
     else:
         sys.exit(main())
+
 
