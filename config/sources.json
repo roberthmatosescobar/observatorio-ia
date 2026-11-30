@@ -568,8 +568,9 @@
     {
       "id": "deepmind",
       "name": "Google DeepMind",
-      "kind": "gn",
-      "q": "site:deepmind.google/blog DeepMind",
+      "kind": "rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "ai_only": true,
       "homepage": "https://deepmind.google/blog/",
       "region": "INT",
       "tier": 1,
@@ -594,8 +595,8 @@
     {
       "id": "nvidia-ai",
       "name": "NVIDIA",
-      "kind": "gn",
-      "q": "site:blogs.nvidia.com AI OR GPU",
+      "kind": "rss",
+      "url": "https://nvidianews.nvidia.com/releases.xml",
       "homepage": "https://blogs.nvidia.com/",
       "region": "INT",
       "tier": 1,
@@ -1346,3 +1347,4 @@
     }
   ]
 }
+
