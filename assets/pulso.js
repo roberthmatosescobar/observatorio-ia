@@ -93,13 +93,6 @@
     ]]
   ];
 
-  const featured = [
-    ['Legal','El fraude con IA exige revisar cómo se conserva evidencia','La discusión peruana sobre la Ley 32314 pone el foco en la trazabilidad de los incidentes. Para gestionar el riesgo conviene documentar el proceso interno de respuesta.','Pedir a Legal y Tecnología un protocolo breve para preservar registros y derivar casos de suplantación o fraude.','Análisis de Enfoque Derecho','https://enfoquederecho.com/esta-realmente-preparada-la-legislacion-penal-peruana-para-combatir-la-estafa-mediante-inteligencia-artificial-analisis-de-la-ley-n-o-32314/'],
-    ['Finanzas','Pedir evidencia de retorno antes de ampliar el gasto','Las notas sobre retorno de la IA recogen expectativas de mercado. Para la empresa, la decisión depende de métricas propias y de los costos de revisión y operación.','Separar costo recurrente, ahorro observado y costo de supervisión. Fijar un umbral de éxito antes de ampliar cualquier piloto.','Cobertura de Bloomberg Línea','https://bloomberglinea-bloomberglinea-prod.cdn.arcpublishing.com/mercados/por-que-hay-dudas-sobre-la-ia-en-los-mercadosesto-ve-un-gigante-de-la-gestion-de-fondos/'],
-    ['Administración','Hacer visible qué IA se usa en el trabajo','El uso de asistentes para redactar, analizar documentos y automatizar procesos puede extenderse antes de que la organización tenga reglas claras.','Levantar un inventario de herramientas, responsables, tareas y tipos de datos. Elegir un proceso repetitivo y medir tiempo y errores.','Guía de Business Empresarial','https://www.businessempresarial.com.pe/tu-empresa-sabe-que-herramientas-de-ia-utilizan-sus-trabajadores-cinco-medidas-para-evitar-riesgos/'],
-    ['Tecnología','Probar permisos antes de conectar agentes a pagos','La posibilidad de iniciar pagos mediante agentes hace que el control de autorizaciones y la trazabilidad formen parte del diseño del piloto.','Si se prueba un agente, empezar en un entorno de prueba, con datos ficticios, permisos mínimos, topes y aprobación humana antes de un pago.','Cobertura de Mercado Negro','https://www.mercadonegro.pe/economia/pagos-compras-ia/']
-  ];
-
   const sourceLibrary = etapa.routes.lecturas;
   etapa.routes.lecturas = d => {
     const groups = new Map((d.stage.references || []).map(([id,label,rows]) => [id,[id,label,[...rows]]]));
@@ -110,12 +103,48 @@
     return sourceLibrary({...d,stage:{...d.stage,references:[...groups.values()]}});
   };
 
-  etapa.routes['pulso-semanal'] = ({esc}) =>
-    '<header class="dash-heading"><div><h1>Pulso semanal</h1><p>Edición del 23 al 29 de noviembre de 2026</p></div></header>' +
-    '<p class="stage-meta">Lectura editorial · Perú primero</p>' +
-    '<p>Prioriza pilotos que puedan medirse y supervisarse. Esta semana, la evidencia sobre retorno, el uso interno de asistentes y los posibles pagos con agentes apuntan a una misma decisión: acordar los controles antes de escalar.</p>' +
-    '<div class="module-grid">' + featured.map(([area,title,conclusion,action,label,url]) =>
-      '<article class="dash-card"><p class="stage-meta">' + esc(area) + '</p><h2>' + esc(title) + '</h2><p>' + esc(conclusion) + '</p><p><strong>Acción propuesta</strong> ' + esc(action) + '</p><p><a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(label) + ' ↗</a></p></article>').join('') +
-    '</div><p><a class="btn btn--ghost" href="#/noticias-clave?vista=semana&amp;formato=rapido">Ver las noticias recientes</a> <a class="btn btn--ghost" href="#/ideas">Abrir mis ideas</a></p>';
+  function editionDate(today) {
+    const day = new Date(today + 'T12:00:00Z');
+    day.setUTCDate(day.getUTCDate() - (day.getUTCDay() + 6) % 7);
+    return day.toISOString().slice(0,10);
+  }
+  etapa.edition = d => {
+    const data = d.pulso || {};
+    const today = d.today();
+    const week = editionDate(today);
+    const approved = Object.values(data.approved || {}).filter(entry =>
+      entry.week <= week && d.dayKey(entry.date) <= today).sort((a,b) => b.week.localeCompare(a.week));
+    const live = data.version === 1 && data.week === week &&
+      d.dayKey(data.generatedAt) <= today ? data : null;
+    return {week, live, current:approved.find(entry => entry.week === week), past:approved.find(entry => entry.week < week), approved};
+  };
+
+  etapa.routes['pulso-semanal'] = d => {
+    const {esc,fmtDay,dayKey} = d;
+    const {week,live,current,past,approved} = etapa.edition(d);
+    const requested = d.query.edicion;
+    const selected = requested ? approved.find(entry => entry.week === requested) : current;
+    const pastLink = past && !requested ?
+      '<p><a class="card__link" href="#/pulso-semanal?edicion=' + encodeURIComponent(past.week) +
+      '">Última edición aprobada · ' + esc(fmtDay(past.week)) + '</a></p>' : '';
+    const report = selected ? '<p class="stage-meta">' + (selected.week === week ? 'Edición aprobada' : 'Edición aprobada · Archivo') +
+      ' · Aprobada el ' + esc(fmtDay(dayKey(selected.date))) + '</p><div class="module-grid">' +
+      selected.items.map(row => '<article class="dash-card"><p class="stage-meta">' + esc(row.area) +
+        '</p><h2>' + esc(row.title) + '</h2><p><strong>Qué revisar</strong> ' + esc(row.review) +
+        '</p><p><strong>Acción propuesta</strong> ' + esc(row.action) +
+        '</p><p><a href="' + esc(row.url) + '" target="_blank" rel="noopener noreferrer">' + esc(row.source) +
+        '</a> · ' + esc(fmtDay(dayKey(row.date))) + '</p></article>').join('') + '</div>' : '';
+    const auto = '<h2 class="block-title">Selección automática</h2>' +
+      (live ? '<p class="stage-meta">Corte del ' + esc(fmtDay(live.windowFrom)) + ' al ' + esc(fmtDay(live.windowTo)) +
+        ' · Actualizado a las ' + esc(d.fmtTime(live.generatedAt)) + ' (Lima)</p>' : '') +
+      (live?.selection?.length ? '<ol class="dash-lines">' + live.selection.map(row =>
+        '<li><a href="' + esc(row.url) + '" target="_blank" rel="noopener noreferrer">' + esc(row.title) +
+        '</a><p>' + esc(row.source) + ' · ' + esc(fmtDay(dayKey(row.date))) + '</p></li>').join('') +
+        '</ol>' : '<p class="empty">La selección de esta edición se está preparando.</p>');
+    return '<header class="dash-heading"><div><h1>Pulso semanal</h1><p>Edición del ' +
+      esc(fmtDay(selected?.week || week)) + '</p></div></header>' + report +
+      (requested && selected ? '<p><a href="#/pulso-semanal">Volver a la edición vigente</a></p>' : pastLink + auto);
+  };
 
 })();
+
