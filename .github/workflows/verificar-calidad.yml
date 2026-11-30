@@ -74,7 +74,7 @@ jobs:
           NODE
       - run: node --check assets/app.js && node --check assets/observatorio.js
       - name: Medir canales con una edición de prueba
-        if: github.event_name == 'pull_request' && github.head_ref == 'pulso-ia-etapa-2-canales'
+        if: github.event_name == 'pull_request' && contains(fromJSON('["pulso-ia-etapa-2-canales","pulso-ia-entrega-integrada"]'), github.head_ref)
         timeout-minutes: 15
         run: |
           python scripts/collect.py
@@ -95,7 +95,12 @@ jobs:
                          peru=sum(i["region"] == "PE" for i in items),
                          extractos=sum(bool(i["s"]) for i in items),
                          enlaces=sum("news.google.com" not in i["u"] for i in items),
-                         medios=len({i["f"] for i in items}))
+                         medios=len({i["f"].strip().casefold() for i in items}),
+                         fuentes=len({i["src"] for i in items}),
+                         norma_estudio_caso=sum(i.get("type") in {"norma", "estudio", "caso"} for i in items),
+                         tecnologia=sum((i.get("axes") or [""])[0] == "herramientas" for i in items),
+                         exclusiones=status.get("exclusiones", {}),
+                         medios_excluidos_peru=status.get("exclusiones_medios_peru", []))
           print("METRICAS_PREVIA", json.dumps(metrics, ensure_ascii=False))
           print("CANALES_PREVIA", json.dumps([s for s in status["sources"] if s["id"] in target], ensure_ascii=False))
           print("INDICES_PREVIA", json.dumps(status.get("indices_publicos_consultados", {}), ensure_ascii=False))
