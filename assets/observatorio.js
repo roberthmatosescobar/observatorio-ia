@@ -153,9 +153,10 @@
 
   function radar(d) {
     const pool=fresh(d,168);
+    const ordered=Object.entries(regions).filter(([id])=>id!=='WORLD').map(([id,label])=>[id,label,pool.filter(i=>zone(i,d)===id)]).sort((a,b)=>b[2].length-a[2].length);
     return page('Radar global','Novedades de los últimos siete días por lugar del acontecimiento o cobertura regional de la fuente.')+
-      `<div class="module-grid">${Object.entries(regions).filter(([id])=>id!=='WORLD').map(([id,label])=>{
-        const list=pool.filter(i=>zone(i,d)===id), last=[...list].sort((a,b)=>Date.parse(b.d)-Date.parse(a.d))[0];
+      `<div class="module-grid">${ordered.map(([id,label,list])=>{
+        const last=[...list].sort((a,b)=>Date.parse(b.d)-Date.parse(a.d))[0];
         return `<section class="dash-card"><h2>${label}</h2><p class="stage-meta">${last?`Última novedad · ${d.esc(d.fmtDay(d.dayKey(last.d)))}`:'Sin novedades identificadas'}</p>${list.length?`<ul class="dash-lines">${list.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${d.esc(primary(d,i))}</a><p>${d.esc(i.f)}</p></li>`).join('')}</ul>`:''}<a class="card__link" href="#/noticias-clave?vista=semana&amp;region=${id}">Ver cobertura →</a></section>`;
       }).join('')}</div>`;
   }
@@ -272,7 +273,7 @@
       Date.parse(item.fecha)-Date.parse(now)<=30*864e5).sort((a,b)=>a.fecha.localeCompare(b.fecha))[0];
     const week=fresh(d,168);
     const regional=Object.entries(regions).filter(([id])=>id!=='WORLD').map(([id,label])=>
-      [id,label,week.filter(item=>zone(item,d)===id).length]);
+      [id,label,week.filter(item=>zone(item,d)===id).length]).sort((a,b)=>b[2]-a[2]);
     const greatest=Math.max(1,...regional.map(([, ,count])=>count));
     const sourceCount=new Set(state.latest.items.map(item=>item.src).filter(Boolean)).size;
     const latest=generated.filter(row=>Date.now()-Date.parse(row.date)<24*36e5);
@@ -372,4 +373,5 @@
   const routes={'noticias-clave':news,lecturas:sourceLibrary,radar,'ia-aplicada':cases,libros:books,podcasts,ideas,mas:more,alertas:alerts};
   window.ObservatorioEtapa = { routes,home,releases,bind,tabs,openSave };
 })();
+
 

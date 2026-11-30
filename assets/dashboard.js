@@ -133,11 +133,13 @@
 
   function activityPanel(d) {
     const trend=d.trends;
+    const comparable=new Set(trend?.semanas_comparables||[]);
+    if(comparable.size<4)return '';
     const weeks=(trend?.semanas||[]).map((day,index)=>({day,count:trend.total?.[index]}))
-      .filter(w=>Number.isFinite(w.count)).slice(-5);
-    while(weeks.length && weeks[0].count===0 && weeks[0].day<trend.desde) weeks.shift();
+      .filter(w=>comparable.has(w.day) && Number.isFinite(w.count));
+    if(weeks.length<4)return '';
     const max=Math.max(1,...weeks.map(w=>w.count));
-    return `<section class="dash-card dash-activity"><h2>${icon('trend')} Pulso de cobertura</h2><p class="dash-sub">Notas registradas por semana · la semana actual puede estar en curso.</p>
+    return `<section class="dash-card dash-activity"><h2>${icon('trend')} Pulso de cobertura</h2><p class="dash-sub">Cuatro semanas completas con las mismas fuentes y metodología.</p>
       ${weeks.length?`<ol class="dash-week">${weeks.map(w=>`<li><span class="dash-week__number">${whole(w.count)}</span><span class="dash-week__track" aria-hidden="true"><i style="--bar-fill:${100*w.count/max}%"></i></span><time datetime="${w.day}">${d.esc(d.fmtDay(w.day,{day:'numeric',month:'short'}))}</time></li>`).join('')}</ol>`:'<p>El pulso aparecerá cuando se publique el historial.</p>'}
       <a class="card__link" href="#/tendencias">Explorar tendencias →</a></section>`;
   }
@@ -315,3 +317,4 @@
 
   window.ObservatorioDashboard = {mount,render,bind,readingBody,editionCoverage,icon};
 })();
+
