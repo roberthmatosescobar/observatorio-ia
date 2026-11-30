@@ -1,11 +1,11 @@
 /* La red tiene prioridad. Sin conexión, conserva la portada y la última edición consultada. */
 const PREFIX = 'obs-ia-';
-const CACHE = PREFIX + 'pulso-v14';
+const CACHE = PREFIX + 'pulso-v15';
 const INDEX = new URL('index.html', self.registration.scope).href;
 const ASSETS = [
-  './index.html', './config/lectura.json', './assets/styles.css', './assets/app.js?v=13', './assets/pulso.js?v=14',
+  './index.html', './config/lectura.json', './assets/styles.css', './assets/app.js?v=15', './assets/pulso.js?v=15',
   './assets/dashboard.css?v=13', './assets/dashboard.js?v=14',
-  './assets/observatorio.js?v=13', './assets/icon.svg', './manifest.webmanifest'
+  './assets/observatorio.js?v=15', './assets/icon.svg', './manifest.webmanifest'
 ];
 
 self.addEventListener('install', event => {
@@ -36,3 +36,4 @@ self.addEventListener('fetch', event => {
     }
   })());
 });
+

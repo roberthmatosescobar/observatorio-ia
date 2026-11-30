@@ -957,6 +957,7 @@
       defs: lazy.temas || {},
       trends: lazy.trends,
       editorial: lazy.editorial,
+      pulso: lazy.pulso,
       alertConfig: lazy.alertConfig,
       sources: lazy.sourceConfig?.sources || [],
       sourceZones: Object.fromEntries((lazy.sourceConfig?.sources||[]).filter(source=>source.radar).map(source=>[source.id,source.radar])),
@@ -1191,7 +1192,7 @@
     } catch (e) {
       state.latest = { items: [], updated: null };
     }
-    await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], paises: [], indicadores: [] }), need('trends', 'data/trends.json', null), need('temas', 'config/temas.json', { temas: [], entidades: [] }), need('editorial', 'data/briefing-editorial.json', {})]);
+    await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], paises: [], indicadores: [] }), need('trends', 'data/trends.json', null), need('temas', 'config/temas.json', { temas: [], entidades: [] }), need('pulso','data/pulso-editorial.json',{})]);
     await Promise.all([need('etapa','data/observatorio.json',{}),need('sourceConfig','config/sources.json',{}),need('alertConfig','config/alertas.json',{}),need('lectura','config/lectura.json',{}),need('traducciones','data/traducciones.json',{})]);
     state.latest.items = spanishItems(state.latest.items);
     if (state.week) state.week.items = spanishItems(state.week.items);
@@ -1217,3 +1218,4 @@
   }
   boot();
 })();
+

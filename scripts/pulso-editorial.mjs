@@ -1,0 +1,156 @@
+import {execFileSync} from 'node:child_process';
+import {readFileSync, writeFileSync} from 'node:fs';
+import {pathToFileURL} from 'node:url';
+
+const HOUR = 3600000;
+const DAY = 24 * HOUR;
+const formatLima = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'America/Lima', year: 'numeric', month: '2-digit', day: '2-digit'
+});
+const release = /\b(lanza\w*|estrena\w*|presenta\w*|launch\w*|releas\w*|introduc\w*|now available|ya esta disponible|beta|preview)\b/;
+const update = /\b(actualiza\w*|mejora\w*|incorpora\w*|update\w*|upgrade\w*|adds|expands|new feature)\b/;
+const product = /\b(model\w*|chatgpt|claude|gemini|copilot|notebooklm|perplexity|deepseek|gpt\S*|llama\.cpp|tool\w*|herramienta\w*)\b/;
+const areas = ['Legal', 'Finanzas', 'Administración', 'Tecnología'];
+const fold = value => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+const fiscalDay = value => formatLima.format(new Date(value));
+const mondayOf = now => {
+  const day = new Date(fiscalDay(now) + 'T12:00:00Z');
+  day.setUTCDate(day.getUTCDate() - (day.getUTCDay() + 6) % 7);
+  return day.toISOString().slice(0, 10);
+};
+function sourceUrl(value) {
+  try {
+    const url = new URL(value);
+    return ['https:', 'http:'].includes(url.protocol) && !url.username && !url.password ? url.href : '';
+  } catch {
+    return '';
+  }
+}
+function note(item, translations) {
+  const title = translations[item.id]?.t || item.t;
+  if (!item.id || !title || !item.f || !sourceUrl(item.u)) return null;
+  return {id:item.id, title, source:item.f, url:sourceUrl(item.u), date:item.d, original:item.t};
+}
+function sortedNotes(items, translations, now, maxAge) {
+  const unique = new Map();
+  for (const item of items) {
+    const elapsed = now - Date.parse(item.d);
+    if (!(elapsed >= 0 && elapsed < maxAge) || unique.has(item.id)) continue;
+    const row = note(item, translations);
+    if (row) unique.set(item.id, {item, row});
+  }
+  const localNorm = item => Number(item.region === 'PE' && item.type === 'norma');
+  return [...unique.values()].sort((a,b) => localNorm(b.item) - localNorm(a.item) ||
+    (b.item.score || 0) - (a.item.score || 0) || Date.parse(b.row.date) - Date.parse(a.row.date) ||
+    a.row.id.localeCompare(b.row.id));
+}
+export function generate(now, latest, weekly, translations, sources, previous = {}) {
+  const current = mondayOf(now);
+  const pool = sortedNotes([...(latest.items || []), ...(weekly.items || [])], translations, now, 7 * DAY);
+  const highlights = pool.filter(({row}) => now - Date.parse(row.date) < DAY).slice(0, 5).map(({row}) => row);
+  const primary = new Set(sources.filter(x => /empresa \(fuente primaria\)/i.test(x.trust || '')).map(x => x.id));
+  const models = pool.flatMap(({item,row}) => {
+    if (!primary.has(item.src) || new URL(row.url).hostname === 'news.google.com') return [];
+    const title = fold(row.original + ' ' + row.title);
+    if (!product.test(title)) return [];
+    const type = release.test(title) ? 'lanzamientos' : update.test(title) ? 'actualizaciones' : null;
+    return type ? [{...row,type}] : [];
+  });
+  const kept = previous.approved && typeof previous.approved === 'object' ? previous.approved : {};
+  return {
+    version:1, generatedAt:new Date(now).toISOString(), week:current, windowFrom:fiscalDay(now - 7 * DAY),
+    windowTo:fiscalDay(now), selection:pool.slice(0, 10).map(({row}) => row), highlights,
+    models:models.sort((a,b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 30),
+    approved:kept, issue:previous.issue?.week === current ? previous.issue : null
+  };
+}
+export function approval(comment, issue, week, owner, now) {
+  const created = Date.parse(comment.created_at);
+  const edited = Date.parse(comment.updated_at || comment.created_at);
+  if (comment.user?.login?.toLowerCase() !== owner.toLowerCase() ||
+      comment.author_association !== 'OWNER' || !(created <= edited && edited <= now) ||
+      !(created >= Date.parse(issue.created_at)) || mondayOf(edited) !== week) return null;
+  const lines = comment.body.replace(/\r\n/g, '\n').trim().split('\n');
+  if (lines.shift() !== 'APROBAR ' + week) return null;
+  const records = [];
+  for (const line of lines) {
+    if (!line.trim()) continue;
+    const parts = line.split('|').map(x => x.trim());
+    const [area,id,review,action] = parts;
+    const selected = issue.notes.find(row => row.id === id);
+    if (parts.length !== 4 || !areas.includes(area) || !selected ||
+        !review || review.length > 600 || !action || action.length > 600 ||
+        records.some(row => row.area === area || row.id === id)) return null;
+    records.push({...selected, area, review, action});
+  }
+  if (!records.length) return null;
+  records.sort((a,b) => areas.indexOf(a.area) - areas.indexOf(b.area));
+  return {week, date:new Date(edited).toISOString(), comment:comment.id, items:records};
+}
+
+const read = (path, fallback) => {
+  try { return JSON.parse(readFileSync(path, 'utf8')); }
+  catch (error) {
+    if (error.code !== 'ENOENT' || fallback === undefined) throw error;
+    return fallback;
+  }
+};
+function gh(...args) {
+  return execFileSync('gh', args, {encoding:'utf8',timeout:20000,maxBuffer:8*1024*1024}).trim();
+}
+function list(path) {
+  return JSON.parse(gh('api','--paginate','--slurp',path)).flat();
+}
+function review(data, repo, now) {
+  const owner = repo.split('/')[0];
+  const title = 'Revisión editorial · Pulso semanal · ' + data.week;
+  let issue = data.issue;
+  if (!issue && data.selection.length) {
+    const marker = '<!-- pulso-editorial:' + data.week + ' -->';
+    const issues = list('repos/' + repo + '/issues?state=all&creator=github-actions%5Bbot%5D&per_page=100');
+    const known = issues.find(entry => !entry.pull_request && entry.title === title && entry.body?.startsWith(marker));
+    if (known) {
+      const match = /<!-- pulso-notes:([A-Za-z0-9_-]+) -->/.exec(known.body);
+      if (!match) throw new Error('El issue editorial no contiene la selección original.');
+      issue = {week:data.week, number:known.number, created_at:known.created_at,
+        notes:JSON.parse(Buffer.from(match[1],'base64url').toString('utf8'))};
+    } else {
+      const rows = data.selection.map(row =>
+        '- ' + row.id + ' · ' + row.title.replace(/\s+/g,' ') + ' — ' + row.source + ' · ' + fiscalDay(row.date) + ' — <' + row.url + '>');
+      const body = [marker,'<!-- pulso-notes:' + Buffer.from(JSON.stringify(data.selection)).toString('base64url') + ' -->',
+        'Selección automática para preparar tu análisis. Solo tu comentario con el formato de aprobación autoriza publicarlo. Los issues de este repositorio son públicos.',
+        ...rows,
+        '', 'Para aprobar desde el celular, comenta con el siguiente formato (una línea por nota y área):',
+        '', '    APROBAR ' + data.week,
+        '    Legal | ' + data.selection[0].id + ' | Escribe qué revisar | Escribe la acción propuesta',
+        '', 'Puedes usar Legal, Finanzas, Administración y Tecnología. Sustituye ambos textos de ejemplo. La próxima actualización incorpora el comentario.'].join('\n');
+      const url = gh('issue','create','--repo',repo,'--title',title,'--body',body);
+      const number = Number(new URL(url).pathname.split('/').at(-1));
+      if (!Number.isInteger(number) || number <= 0) throw new Error('GitHub no devolvió un número de issue.');
+      const created = JSON.parse(gh('api','repos/' + repo + '/issues/' + number));
+      issue = {week:data.week, number, created_at:created.created_at, notes:data.selection};
+    }
+  }
+  if (!issue) return;
+  data.issue = issue;
+  const comments = list('repos/' + repo + '/issues/' + issue.number + '/comments?per_page=100');
+  const confirmed = comments.map(comment => approval(comment,issue,data.week,owner,now)).filter(Boolean)
+    .sort((a,b) => b.date.localeCompare(a.date) || b.comment - a.comment)[0];
+  if (confirmed) data.approved[data.week] = confirmed;
+}
+function main() {
+  const now = Date.now();
+  const path = 'data/pulso-editorial.json';
+  const data = generate(now, read('data/latest.json'), read('data/week.json',{}),
+    read('data/traducciones.json',{}), read('config/sources.json').sources, read(path,{}));
+  if (process.env.GH_TOKEN && process.env.GITHUB_REPOSITORY) {
+    try { review(data,process.env.GITHUB_REPOSITORY,now); }
+    catch (error) {
+      console.warn('::warning::La revisión editorial no respondió. Se publicará la selección automática.');
+      console.warn(error.message.split('\n')[0]);
+    }
+  }
+  writeFileSync(path, JSON.stringify(data,null,2) + '\n');
+}
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();
+

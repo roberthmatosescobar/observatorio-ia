@@ -16,7 +16,6 @@
     modelos: 'Modelos', investigacion: 'Investigación', negocios: 'Negocios', regulacion: 'Regulación', riesgos: 'Riesgos e incidentes'
   };
   const release = /\b(lanza\w*|estrena\w*|presenta\w*|launch\w*|releas\w*|introduc\w*|nuevo modelo|new model|now available|ya esta disponible|beta|preview)\b/;
-  const update = /\b(actualiza\w*|mejora\w*|incorpora\w*|update\w*|upgrade\w*|adds|expands|new feature)\b/;
   const products = /\b(model\w*|chatgpt|claude|gemini|copilot|notebooklm|perplexity|deepseek|agente\w*|agent\w*|gpt\S*|api|tool\w*|herramienta\w*)\b/;
 
   function zone(item, d) {
@@ -161,23 +160,17 @@
       }).join('')}</div>`;
   }
 
-  function changes(d,type) {
-    const seed=(d.stage.releases||[]).filter(row=>row.type===type);
-    const feed=fresh(d,168).filter(item=>{
-      const title=d.fold(item.t);
-      return products.test(title) && (type==='lanzamientos'?release.test(title):update.test(title)&&!release.test(title));
-    });
-    return [seed,feed.filter(i=>!seed.some(r=>d.fold(i.t).includes(d.fold(r.name))))];
-  }
-
   function releases(d) {
     const type=d.query.vista==='actualizaciones'?'actualizaciones':'lanzamientos';
-    const [verified,feed]=changes(d,type);
+    const {live}=window.ObservatorioEtapa.edition(d);
+    const feed=(live?.models || []).filter(row=>row.type===type);
+    const {esc}=d;
+    const verified=(d.stage.releases||[]).filter(row=>row.type===type);
     return page('Modelos y herramientas','Lanzamientos, cambios de producto y acceso al directorio.')+
       tabs('#/herramientas',[['lanzamientos','Lanzamientos'],['actualizaciones','Actualizaciones'],['directorio','Directorio']],type)+
-      `<div class="module-grid">${verified.map(row=>`<article class="dash-card stage-note"><p class="stage-meta">Anuncio del proveedor · ${d.esc(d.fmtDay(row.date))}</p><h2>${d.esc(row.name)}</h2><p>${d.esc(row.summary)}</p><p><strong>Para qué sirve</strong> ${d.esc(row.use)}</p><p><strong>Estado</strong> ${d.esc(row.status)}</p><p><strong>Precio</strong> ${d.esc(row.price||'Por confirmar')} · <strong>Perú</strong> ${d.esc(row.peru||'Por confirmar')}</p>${row.history?.length?`<details><summary>Evolución del lanzamiento</summary><ol>${row.history.map(([day,detail,url])=>`<li>${d.esc(d.fmtDay(day))} · <a href="${d.esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${d.esc(detail)} ↗</a></li>`).join('')}</ol></details>`:''}<p class="stage-meta">Revisado el ${d.esc(d.fmtDay(row.checked))} · <a href="${d.esc(safeUrl(row.url))}" target="_blank" rel="noopener noreferrer">Anuncio original ↗</a></p>${row.caseId?`<a class="card__link" href="#/ia-aplicada?caso=${row.caseId}">Ver caso práctico →</a>`:''}${saveButton('herramienta',row.name,row.url,d)}${followButton('tool:'+row.name,row.name,d)}</article>`).join('')}</div>`+
-      `<h2 class="block-title">Anuncios detectados en fuentes recientes</h2><p class="stage-meta">Los anuncios detectados pueden estar pendientes de verificar en cuanto a disponibilidad y precio.</p>`+
-      (feed.length?`<div class="stage-stack">${feed.map(i=>note(i,d)).join('')}</div>`:empty('Sin anuncios adicionales identificados en esta vista.'));
+      `<h2 class="block-title">Catálogo automático</h2><p class="stage-meta">Anuncios recientes enlazados a su fuente primaria.</p>`+
+      (feed.length?`<div class="module-grid">${feed.map(row=>`<article class="dash-card"><h3><a href="${esc(row.url)}" target="_blank" rel="noopener noreferrer">${esc(row.title)}</a></h3><p class="stage-meta">${esc(row.source)} · ${esc(d.fmtDay(d.dayKey(row.date)))}</p></article>`).join('')}</div>`:empty('Sin anuncios verificables en esta edición.'))+
+      (verified.length?`<details><summary>Ver archivo de lanzamientos revisados</summary><div class="module-grid">${verified.map(row=>`<article class="dash-card stage-note"><p class="stage-meta">Anuncio del proveedor · ${d.esc(d.fmtDay(row.date))}</p><h2>${d.esc(row.name)}</h2><p>${d.esc(row.summary)}</p><p><strong>Para qué sirve</strong> ${d.esc(row.use)}</p><p><strong>Estado</strong> ${d.esc(row.status)}</p><p><strong>Precio</strong> ${d.esc(row.price||'Por confirmar')} · <strong>Perú</strong> ${d.esc(row.peru||'Por confirmar')}</p>${row.history?.length?`<details><summary>Evolución del lanzamiento</summary><ol>${row.history.map(([day,detail,url])=>`<li>${d.esc(d.fmtDay(day))} · <a href="${d.esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${d.esc(detail)} ↗</a></li>`).join('')}</ol></details>`:''}<p class="stage-meta">Revisado el ${d.esc(d.fmtDay(row.checked))} · <a href="${d.esc(safeUrl(row.url))}" target="_blank" rel="noopener noreferrer">Anuncio original ↗</a></p>${row.caseId?`<a class="card__link" href="#/ia-aplicada?caso=${row.caseId}">Ver caso práctico →</a>`:''}${saveButton('herramienta',row.name,row.url,d)}${followButton('tool:'+row.name,row.name,d)}</article>`).join('')}</div></details>`:'');
   }
 
   function cases(d) {
@@ -270,8 +263,10 @@
   function home(d, coverage, icon) {
     const {esc,state}=d;
     const freshItems=fresh(d,24);
-    const latest=freshItems.slice(0,5);
-    const [manual,detected]=changes(d,'lanzamientos');
+    const edition=window.ObservatorioEtapa.edition(d);
+    const detected=edition.live?.models?.filter(row=>row.type==='lanzamientos') || [];
+    const generated=edition.live?.highlights || [];
+    const reviewedById=new Map((edition.current?.items||[]).map(row=>[row.id,row]));
     const now=d.today();
     const warning=d.deadlines.filter(item=>item.jur==='Perú' && item.fecha>=now &&
       Date.parse(item.fecha)-Date.parse(now)<=30*864e5).sort((a,b)=>a.fecha.localeCompare(b.fecha))[0];
@@ -280,7 +275,8 @@
       [id,label,week.filter(item=>zone(item,d)===id).length]);
     const greatest=Math.max(1,...regional.map(([, ,count])=>count));
     const sourceCount=new Set(state.latest.items.map(item=>item.src).filter(Boolean)).size;
-    const reviewed=latest.filter(item=>d.editorial?.[item.id]).length;
+    const latest=generated.filter(row=>Date.now()-Date.parse(row.date)<24*36e5);
+    const reviewed=latest.filter(row=>reviewedById.has(row.id)).length;
     const status=state.status;
     const stats=[
       ['Notas en 24 horas',freshItems.length,'news','cyan'],
@@ -293,12 +289,12 @@
       <header class="console-heading"><div><h1>Panorama ejecutivo</h1><p>${updated}</p></div><div class="console-heading__actions">${action('Lectura rápida','#/noticias-clave?formato=rapido')}${action('Pulso semanal','#/pulso-semanal')}</div></header>
       ${warning?`<aside class="stage-warning"><strong>Calendario regulatorio</strong><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(warning))}">${esc(warning.titulo)}</a> · ${esc(d.fmtDay(warning.fecha))}</p></aside>`:''}
       <div class="console-grid">
-        <section class="dash-card console-news"><h2>${icon('news')} Noticias clave</h2><p class="dash-sub">Prioridades de las últimas 24 horas</p>
-          ${latest.length?`<ol class="console-news__list">${latest.map(item=>`<li><div><p class="stage-meta">${esc(regions[zone(item,d)])} · ${esc(item.f)}</p><a href="${noteLink(item,d)}">${esc(primary(d,item))}</a>${hint(d,item)?`<p class="console-news__impact">${esc(hint(d,item))}</p>`:''}</div></li>`).join('')}</ol>`:empty('Sin novedades en las últimas 24 horas. Consulta la semana.')}
+        <section class="dash-card console-news"><h2>${icon('news')} Noticias clave</h2><p class="dash-sub">Selección automática · Últimas 24 horas</p>
+          ${latest.length?`<ol class="console-news__list">${latest.map(row=>{const review=reviewedById.get(row.id);const item=d.items.find(i=>i.id===row.id);return `<li><div><p class="stage-meta">${esc(row.source)} · ${esc(d.fmtDay(d.dayKey(row.date)))}</p><a href="${item?noteLink(item,d):esc(row.url)}">${esc(row.title)}</a>${review?`<p class="console-news__impact"><strong>Qué revisar</strong> ${esc(review.review)}</p>`:''}</div></li>`;}).join('')}</ol>`:empty('Sin destacadas verificables de las últimas 24 horas. Consulta la selección semanal.')}
           <a class="card__link" href="#/noticias-clave">Todas las noticias clave →</a></section>
         <div class="console-priorities">
           <section class="dash-card"><h2>${icon('tool')} Nuevos modelos y herramientas</h2>
-          ${detected.length?`<ul class="dash-lines">${detected.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${esc(i.t)}</a><p>${esc(i.f)}</p></li>`).join('')}</ul>`:manual.length?`<p>${esc(manual[0].name)} · ${esc(d.fmtDay(manual[0].date))}</p>`:empty('Sin novedades identificadas.')}
+          ${detected.length?`<ul class="dash-lines">${detected.slice(0,3).map(row=>`<li><a href="${esc(row.url)}" target="_blank" rel="noopener noreferrer">${esc(row.title)}</a><p>${esc(row.source)} · ${esc(d.fmtDay(d.dayKey(row.date)))}</p></li>`).join('')}</ul>`:empty('Sin anuncios recientes de fuentes primarias.')}
           <a class="card__link" href="#/herramientas">Explorar lanzamientos →</a></section>
           <section class="dash-card"><h2>${icon('case')} IA aplicada a la empresa</h2><p>Casos de Legal, Finanzas, Administración y Tecnología.</p><a class="card__link" href="#/ia-aplicada">Ver casos prácticos →</a></section>
         </div>
@@ -376,3 +372,4 @@
   const routes={'noticias-clave':news,lecturas:sourceLibrary,radar,'ia-aplicada':cases,libros:books,podcasts,ideas,mas:more,alertas:alerts};
   window.ObservatorioEtapa = { routes,home,releases,bind,tabs,openSave };
 })();
+
