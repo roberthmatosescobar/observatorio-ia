@@ -18,7 +18,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.9,
+   "score": 5.89,
    "temas": [
     "ciberseguridad"
    ],
@@ -110,7 +110,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.91,
+   "score": 3.9,
    "temas": [
     "chips"
    ],
@@ -251,7 +251,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.74,
+   "score": 3.73,
    "temas": [
     "mercados"
    ],
@@ -297,7 +297,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.07,
+   "score": 4.06,
    "temas": [
     "agentes"
    ],
@@ -324,7 +324,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 6.07,
+   "score": 6.06,
    "temas": [
     "banca",
     "chips"
@@ -379,7 +379,7 @@
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 6.46,
+   "score": 6.45,
    "temas": [
     "empleo"
    ],
@@ -404,7 +404,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.32,
+   "score": 4.31,
    "temas": [
     "agentes"
    ],
@@ -451,7 +451,7 @@
    "src": "bloomberglinea",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 6.53,
+   "score": 6.52,
    "temas": [
     "mercados"
    ],
@@ -656,7 +656,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.02,
+   "score": 5.01,
    "temas": [],
    "ent": []
   },
@@ -760,7 +760,7 @@
    "src": "mit-tr-es",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.24,
+   "score": 4.23,
    "temas": [],
    "ent": []
   },
@@ -852,7 +852,7 @@
    "src": "ialtanto",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.16,
+   "score": 3.15,
    "temas": [],
    "ent": [
     "openai"
@@ -964,7 +964,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.1,
+   "score": 5.09,
    "temas": [
     "empleo"
    ],
@@ -1016,7 +1016,7 @@
    "src": "elcomercio-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.06,
+   "score": 5.05,
    "temas": [
     "ciberseguridad"
    ],
@@ -1059,7 +1059,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.83,
+   "score": 3.82,
    "temas": [
     "mineria"
    ],
@@ -1083,7 +1083,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.73,
+   "score": 3.72,
    "temas": [],
    "ent": []
   },
@@ -1174,7 +1174,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.76,
+   "score": 4.75,
    "temas": [
     "ciberseguridad"
    ],
@@ -1392,7 +1392,7 @@
    "id": "cbcb9e589ac4",
    "src": "ft-ai",
    "tier": 2,
-   "score": 2.78,
+   "score": 2.77,
    "temas": [],
    "ent": []
   },
@@ -1413,7 +1413,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.58,
+   "score": 4.57,
    "temas": [
     "salud"
    ],
@@ -1460,7 +1460,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.13,
+   "score": 3.12,
    "temas": [
     "banca"
    ],
@@ -1484,7 +1484,7 @@
    "src": "gestion-economia",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.5,
+   "score": 5.49,
    "temas": [
     "ciberseguridad"
    ],
@@ -1567,7 +1567,7 @@
    "id": "d2b905e17da6",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.67,
+   "score": 3.66,
    "temas": [
     "mineria"
    ],
@@ -1589,7 +1589,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 2.67,
+   "score": 2.66,
    "temas": [],
    "ent": [
     "china"
@@ -1949,7 +1949,7 @@
    "src": "venturebeat-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.51,
+   "score": 2.5,
    "temas": [],
    "ent": []
   },
@@ -2281,7 +2281,7 @@
    "id": "e68e200b803c",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 5.23,
+   "score": 5.22,
    "temas": [],
    "ent": []
   },
@@ -2334,7 +2334,7 @@
    "src": "dplnews",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.72,
+   "score": 4.71,
    "temas": [],
    "ent": [
     "google"
@@ -2501,7 +2501,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.1,
+   "score": 4.09,
    "temas": [
     "chips",
     "energia"
@@ -2759,7 +2759,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 1.32,
+   "score": 1.31,
    "temas": [],
    "ent": [
     "china"
@@ -2802,7 +2802,7 @@
    "src": "sifted",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.01,
+   "score": 4.0,
    "temas": [],
    "ent": []
   },
@@ -2888,7 +2888,7 @@
    "id": "28671af81d46",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 4.95,
+   "score": 4.94,
    "temas": [],
    "ent": []
   },
@@ -2951,7 +2951,7 @@
    "src": "futurepedia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.2,
+   "score": 1.19,
    "temas": [],
    "ent": []
   },
@@ -3044,7 +3044,7 @@
    "id": "e14cba0f5d37",
    "src": "reuters-ai",
    "tier": 2,
-   "score": 2.17,
+   "score": 2.16,
    "temas": [],
    "ent": []
   },
@@ -3064,7 +3064,7 @@
    "src": "nikkei-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.16,
+   "score": 2.15,
    "temas": [],
    "ent": [
     "china"
@@ -3153,7 +3153,7 @@
    "src": "disrupt-africa-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.14,
+   "score": 3.13,
    "temas": [],
    "ent": []
   },
@@ -9401,6 +9401,28 @@
    "score": 2.0,
    "temas": [],
    "ent": []
+  },
+  {
+   "t": "OpenAI propone establecer límites al desarrollo de inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZndjenJ2VlFPck91OE5iWms3UjZ5X2J0Z2RpVXJpVkxzTlpoWUxDYU5IYXVtNDFjT29KZ0FQNlJIZm40d3RMSFV2WGVnM05DQlZSWmczakVUNzVLOWlGdjVJcjBycGFjQ1NOVUpUTVhVd21NbFFxWS1KZ09vQ3JWVnFJOVoyS3owVkdHWHVhX3ZEYXlMTHV0QXFDM2dBN1N4STFSLQ?oc=5",
+   "d": "2026-11-23T10:09:32+00:00",
+   "s": "",
+   "f": "5Días Paraguay",
+   "axes": [
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "noticia",
+   "areas": [],
+   "id": "e9be64675d94",
+   "src": "5dias-py",
+   "tier": 2,
+   "trust": "Especializada",
+   "score": 2.6,
+   "temas": [],
+   "ent": [
+    "openai"
+   ]
   },
   {
    "t": "South Korean minister says he is too old to tackle AI exam cheating",

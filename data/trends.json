@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:03:20.798758+00:00",
+ "updated": "2026-11-30T01:10:02.183354+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-05",
@@ -40,7 +40,7 @@
    0,
    2,
    30,
-   63
+   62
   ],
   "empresas": [
    0,
@@ -70,7 +70,7 @@
    0,
    1,
    89,
-   187
+   188
   ]
  },
  "temas_suben": [
@@ -141,7 +141,7 @@
   {
    "id": "ciberseguridad",
    "nombre": "Ciberseguridad y fraude",
-   "actual": 20,
+   "actual": 19,
    "anterior": 10,
    "serie": [
     0,
@@ -151,7 +151,7 @@
     0,
     0,
     10,
-    20
+    19
    ]
   },
   {
@@ -255,7 +255,7 @@
   {
    "id": "openai",
    "nombre": "OpenAI",
-   "actual": 32,
+   "actual": 33,
    "anterior": 20,
    "serie": [
     0,
@@ -265,7 +265,7 @@
     0,
     2,
     20,
-    32
+    33
    ]
   },
   {
@@ -377,7 +377,7 @@
   "empleo": 23,
   "banca": 19,
   "chips": 58,
-  "ciberseguridad": 30,
+  "ciberseguridad": 29,
   "mercados": 55,
   "salud": 8,
   "educacion": 16,
@@ -388,7 +388,7 @@
   "mineria": 12
  },
  "conteo_entidades": {
-  "openai": 54,
+  "openai": 55,
   "anthropic": 40,
   "google": 35,
   "microsoft": 8,
