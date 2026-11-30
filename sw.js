@@ -1,10 +1,10 @@
 /* La red tiene prioridad. Sin conexión, conserva la portada y la última edición consultada. */
 const PREFIX = 'obs-ia-';
-const CACHE = PREFIX + 'pulso-v13';
+const CACHE = PREFIX + 'pulso-v14';
 const INDEX = new URL('index.html', self.registration.scope).href;
 const ASSETS = [
-  './index.html', './config/lectura.json', './assets/styles.css', './assets/app.js?v=13', './assets/pulso.js?v=13',
-  './assets/dashboard.css?v=13', './assets/dashboard.js?v=13',
+  './index.html', './config/lectura.json', './assets/styles.css', './assets/app.js?v=13', './assets/pulso.js?v=14',
+  './assets/dashboard.css?v=13', './assets/dashboard.js?v=14',
   './assets/observatorio.js?v=13', './assets/icon.svg', './manifest.webmanifest'
 ];
 
