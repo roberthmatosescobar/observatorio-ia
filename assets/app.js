@@ -866,8 +866,9 @@
           <li>Solo entran notas cuyo titular o extracto trata de inteligencia artificial. Se descartan avisos, convocatorias y temas ajenos.</li>
           <li>Cada nota se clasifica por eje, región, tipo (norma, estudio, caso, noticia) y área de gestión afectada.</li>
           <li>La relevancia combina tipo de fuente, tipo de nota, cercanía al Perú, áreas afectadas y antigüedad. Las notas repetidas en varios medios se agrupan.</li>
-          <li>Todas las notas relevantes y vigentes se incluyen en la edición. Si el medio no ofrece un extracto disponible, la ficha muestra «Sin resumen del medio».</li>
-          <li>Los enlaces del agregador se sustituyen cuando un índice público del mismo medio confirma el titular y la fecha.</li>
+          <li>Las notas de alta relevancia, Perú o regulación tienen 14 días de vigencia. Las de menor relevancia que solo llegan por Google News duran siete días. Las que tienen enlace directo conservan la ventana general de 14 días.</li>
+          <li>Si el medio no ofrece un extracto disponible, la ficha muestra «Sin resumen del medio».</li>
+          <li>Los enlaces del agregador se sustituyen si un índice público del mismo medio confirma el titular y la fecha. En los medios con índices adicionales hacemos hasta tres reintentos en las ediciones siguientes.</li>
           <li>Los plazos, el comparativo por país y los indicadores se verifican a mano, cada uno con su fuente.</li>
         </ul></section>
         <section class="card"><h3>Calidad de la última edición</h3>
@@ -878,7 +879,8 @@
             <div class="kpi"><b>${q.con_tipo_pct ?? '—'}%</b><span class="kpi__n">normas, estudios o casos</span></div>
           </div>
           ${exclusions ? `<h4>Admisión y agrupación</h4><ul class="checks">
-          <li>Excluidas por falta de resumen o enlace directo: ${exclusions.por_calidad_de_ficha}.</li>
+          <li>Excluidas por falta de resumen o por el porcentaje de enlaces: ${exclusions.por_calidad_de_ficha}.</li>
+          ${exclusions.vigencia_7_dias_agregador != null ? `<li>Vencidas a los siete días por baja relevancia y cobertura solo de Google News: ${exclusions.vigencia_7_dias_agregador}, ${exclusions.vigencia_7_dias_peru} del Perú.</li>` : ''}
           <li>Fuera de vigencia: ${exclusions.fuera_de_ventana}. Sin relevancia: ${exclusions.sin_relevancia}. Sin titular o URL: ${exclusions.sin_titular_o_enlace}.</li>
           <li>De fuentes retiradas: ${exclusions.fuente_retirada}. Agrupadas como cobertura de otra nota: ${exclusions.agrupadas_como_cobertura}.</li>
           <li>En índices web, ${exclusions.no_consultadas_por_limite_de_indice} enlaces quedaron fuera de la muestra de ocho por canal y ${exclusions.indice_sin_metadatos_publicables} páginas consultadas no aportaron metadatos publicables.</li>
