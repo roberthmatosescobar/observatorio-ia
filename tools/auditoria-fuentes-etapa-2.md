@@ -44,7 +44,7 @@ Corte original del 29 de noviembre, 330 noticias y 70 de 109 identificadores de 
 | IA en Español | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Retirada | La identidad del editor se confirmó. Se retira del recolector porque el RSS devolvió HTTP 403 desde GitHub Actions y el dominio previo no aportaba notas. |
 | AI News (Smol) | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Boletín especializado con publicaciones no diarias. |
 
-Las decisiones de corrección distinguen cambios implementados (Google DeepMind y NVIDIA) de verificaciones posteriores de canales. Ninguna fuente oficial ni ninguna fuente con evidencia insuficiente fue retirada. Para la edición actual se prefieren fichas con descripción y enlace al editor. El archivo conserva las notas admitidas que quedaron fuera de esa edición.
+Esta tabla recoge los resultados de la revisión y del primer corte con los canales nuevos. Se conservan las fuentes oficiales de baja frecuencia. Los canales retirados dejan de consultarse y el archivo mantiene sus notas históricas. La edición admite las notas por relevancia y vigencia, con independencia de que dispongan de extracto o enlace directo.
 
 
 
