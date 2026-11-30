@@ -48,7 +48,8 @@ def save(path, obj):
 
 
 def norm(text):
-    text = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode()
+    text = (text or "").replace("’", "'").replace("‘", "'")
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
     return " " + re.sub(r"\s+", " ", text.lower()) + " "
 
 
@@ -147,7 +148,7 @@ _RX = {}
 EXACT_MODEL_NAMES = {"gemini", "claude", "llama", "grok", "copilot", "chatgpt", "deepseek"}
 AMBIGUOUS_MODEL_NAMES = {"gemini", "claude", "llama"}
 MODEL_CONTEXT = re.compile(
-    r"\b(?:google gemini|anthropic(?:'s)? claude|claude (?:code|opus|sonnet|haiku)|"
+    r"\b(?:google gemini|gemini (?:en|in|on|for|para) android auto|anthropic(?:'s)? claude|claude (?:code|opus|sonnet|haiku)|"
     r"meta(?:'s)? llama|llama\.cpp|(?:gemini|claude|llama) (?:[0-9]+(?:\.[0-9]+)*|app|api|pro|flash|ultra|model|modelo))\b"
 )
 
@@ -367,7 +368,7 @@ def serial(it):
 
 
 def audit_archive(sources, tax, apply=False):
-    """Evalúa todos los meses con la misma regla de admisión que latest."""
+    """Aplica las reglas de relevancia vigentes sin reclasificar el archivo."""
     by_id = {src["id"]: src for src in sources}
     removed = []
     directory = os.path.join(DATA, "archive")
@@ -379,7 +380,11 @@ def audit_archive(sources, tax, apply=False):
         retained = []
         for item in archive["items"]:
             source = by_id.get(item.get("src"), {"kind": "historical"})
-            if not classify(item, source, tax):
+            trust_source = source.get("ai_only") and source["kind"] == "rss"
+            rejected = (excluded_sport(item, tax)
+                        or any_in(norm(item["t"]), ("horoscopo", "llama a votar"))
+                        or (not trust_source and not has_ai_context(item, tax)))
+            if rejected:
                 removed.append({"mes": filename[:-5], "id": item["id"],
                                 "fuente": item.get("f"), "titulo": item["t"]})
             else:

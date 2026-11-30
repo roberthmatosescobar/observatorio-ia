@@ -39,6 +39,8 @@ class RelevanceTest(unittest.TestCase):
     def test_genuine_ai_and_ambiguous_sport_terms(self):
         for title in [
             "Google Gemini amplía su plataforma para empresas",
+            "Esto es todo lo que puedes hacer con Gemini en Android Auto",
+            "AI’s growing pains and the opportunity to close economic divides",
             "Anthropic presenta Claude Sonnet en América Latina",
             "Meta Llama llega a nuevas plataformas",
             "Cómo sacar partido a la inteligencia artificial en un entorno universitario",
