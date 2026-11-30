@@ -29,7 +29,7 @@ def resolve_links(items, originals):
         key = title_key(row["t"])
         if host and host != "news.google.com" and len(key) >= 4 and row["d"]:
             index.setdefault((host, key), []).append(row)
-    resolved = 0
+    resolved = []
     for item in items:
         if publisher(item["u"]) != "news.google.com" or not item["d"]:
             continue
@@ -37,10 +37,12 @@ def resolve_links(items, originals):
         matches = [r for r in index.get(key, []) if abs(r["d"] - item["d"]) <= timedelta(hours=36)]
         urls = {urllib.parse.urlunsplit(urllib.parse.urlsplit(r["u"])._replace(fragment="")) for r in matches}
         if len(urls) == 1:
+            original = item["u"]
             item["u"] = urls.pop()
             item["s"] = item["s"] or next((r["s"] for r in matches if r["s"]), "")
             item["enlace_origen"] = "indice_publico"
-            resolved += 1
+            resolved.append({"id": item.get("id"), "medio": item["f"], "titular": item["t"],
+                             "agregador": original, "directo": item["u"]})
     return resolved
 
 
