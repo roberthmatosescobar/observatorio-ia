@@ -172,7 +172,14 @@
         "empleador*",
         "sunafil",
         "laboral*",
-        "contrato*"
+        "contrato*",
+        "draws faa probe",
+        "faa decision",
+        "court filing*",
+        "antitrust probe",
+        "export curb*",
+        "license requirement*",
+        "copyright lawsuit*"
       ]
     },
     "gobierno": {
@@ -236,7 +243,19 @@
         "salud mental",
         "wellbeing",
         "sabotage",
-        "sabotaje"
+        "sabotaje",
+        "antifraude",
+        "anti-fraud",
+        "training on your data",
+        "train on your data",
+        "training ai on your data",
+        "entrenar con tus datos",
+        "revenge porn",
+        "public records",
+        "registros publicos",
+        "phishing",
+        "spyware",
+        "data leakage"
       ]
     },
     "empresas": {
@@ -339,7 +358,19 @@
         "centros de datos",
         "neocloud*",
         "huang",
-        "ceo*"
+        "ceo*",
+        "financial research",
+        "drug discovery",
+        "drug candidate*",
+        "clinical drug trial*",
+        "clinical trial*",
+        "transform medicine",
+        "crecimiento empresarial",
+        "copilot for work",
+        "scales coding agents",
+        "automatizar tareas de trabajo",
+        "customer service automation",
+        "diagnostico medico"
       ]
     },
     "herramientas": {
@@ -406,8 +437,21 @@
     }
   },
   "exclude_sports": {
-    "terms": ["fútbol", "futbol", "liga 1", "goles", "Deportivo Géminis", "Alianza Lima", "Sporting Cristal", "selección peruana"],
-    "ambiguous": ["partido", "clásico", "Universitario"]
+    "terms": [
+      "fútbol",
+      "futbol",
+      "liga 1",
+      "goles",
+      "Deportivo Géminis",
+      "Alianza Lima",
+      "Sporting Cristal",
+      "selección peruana"
+    ],
+    "ambiguous": [
+      "partido",
+      "clásico",
+      "Universitario"
+    ]
   },
   "types": {
     "norma": [

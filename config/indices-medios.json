@@ -1,0 +1,51 @@
+{
+  "baenegocios.com": {
+    "inicio": "https://www.baenegocios.com/"
+  },
+  "lagaceta.com.ar": {
+    "inicio": "https://www.lagaceta.com.ar/"
+  },
+  "scmp.com": {
+    "inicio": "https://www.scmp.com/",
+    "indices": [
+      "https://www.scmp.com/rss/4/feed"
+    ]
+  },
+  "veredictum.cl": {
+    "inicio": "https://veredictum.cl/"
+  },
+  "fundssociety.com": {
+    "inicio": "https://fundssociety.com/"
+  },
+  "tvperu.gob.pe": {
+    "inicio": "https://tvperu.gob.pe/"
+  },
+  "elcolombiano.com": {
+    "inicio": "https://www.elcolombiano.com/",
+    "indices": [
+      "https://www.elcolombiano.com/rss/inicio.xml",
+      "https://www.elcolombiano.com/rss/Colombia.xml"
+    ]
+  },
+  "eluniversal.com.mx": {
+    "inicio": "https://www.eluniversal.com.mx/"
+  },
+  "tolimaonline.com": {
+    "inicio": "https://tolimaonline.com/"
+  },
+  "debate.com.mx": {
+    "inicio": "https://www.debate.com.mx/"
+  },
+  "somoselmedio.com": {
+    "inicio": "https://somoselmedio.com/"
+  },
+  "adnoticias.mx": {
+    "inicio": "https://adnoticias.mx/"
+  },
+  "nueva-ciudad.com.ar": {
+    "inicio": "https://nueva-ciudad.com.ar/"
+  },
+  "tallapolitica.com.mx": {
+    "inicio": "https://tallapolitica.com.mx/"
+  }
+}
