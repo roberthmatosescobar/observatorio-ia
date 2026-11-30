@@ -56,7 +56,7 @@ const server = createServer(async (req,res) => {
 await new Promise(resolve => server.listen(0,'127.0.0.1',resolve));
 const address = 'http://127.0.0.1:' + server.address().port;
 await mkdir('capturas-etapa-1',{recursive:true});
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.CHROMIUM_PATH ? {executablePath:process.env.CHROMIUM_PATH} : {});
 try {
   for (const [device,viewport] of Object.entries({escritorio:{width:1440,height:1140},iphone:{width:390,height:844}})) {
     for (const theme of ['light','dark']) {
@@ -71,7 +71,7 @@ try {
       },{date:now,theme});
       const page = await context.newPage();
       const errors = [];
-      page.on('pageerror',err=>errors.push(err.message));
+      page.on('pageerror',err=>{ errors.push(err.message); console.error(err); });
       let current = live;
       await page.route('**/data/pulso-editorial.json*',route=>route.fulfill({json:current}));
       await page.route('**/data/latest.json*',route=>route.fulfill({json:{...latest,updated:live.generatedAt,items:[note],count:1}}));
@@ -81,7 +81,7 @@ try {
         const scope = state === 'antes' ? 'antes' : 'despues';
         for (const [route,heading] of [['hoy','Panorama ejecutivo'],['pulso-semanal','Pulso semanal']]) {
           await page.goto(address+'/'+scope+'/?escenario='+state+'#/'+route);
-          await page.getByRole('heading',{name:heading,exact:true}).waitFor();
+          await page.getByRole('heading',{name:heading,exact:true}).waitFor({timeout:5000});
           const text = await page.locator('main').innerText();
           if (state === 'antes' && route === 'pulso-semanal') assert.match(text,/23 al 29 de noviembre/);
           if (state !== 'antes') {
@@ -106,5 +106,3 @@ try {
   await browser.close();
   await new Promise(resolve=>server.close(resolve));
 }
-
-
