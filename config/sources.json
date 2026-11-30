@@ -848,7 +848,8 @@
       "region": "INT",
       "tier": 2,
       "trust": "Especializada",
-      "max": 4
+      "max": 4,
+      "indice_preferido": "technologyreview.es"
     },
     {
       "id": "tldr-ai",
@@ -939,7 +940,8 @@
       "radar": "LATAM",
       "tier": 2,
       "trust": "Especializada",
-      "max": 4
+      "max": 4,
+      "indice_preferido": "iproup.com"
     },
     {
       "id": "startse",
@@ -1005,7 +1007,8 @@
       "radar": "LATAM",
       "tier": 2,
       "trust": "Especializada",
-      "max": 4
+      "max": 4,
+      "indice_preferido": "revistamercado.do"
     },
     {
       "id": "economy-bo",
