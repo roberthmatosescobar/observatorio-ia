@@ -373,5 +373,175 @@
   "fallos_seguidos": 0,
   "nombre": "Latent Space",
   "ultimo_error": ""
+ },
+ "cenia": {
+  "fallos_seguidos": 0,
+  "nombre": "CENIA",
+  "ultimo_error": ""
+ },
+ "impactotic": {
+  "fallos_seguidos": 0,
+  "nombre": "Impacto TIC",
+  "ultimo_error": ""
+ },
+ "iproup": {
+  "fallos_seguidos": 0,
+  "nombre": "iProUP",
+  "ultimo_error": ""
+ },
+ "startse": {
+  "fallos_seguidos": 0,
+  "nombre": "StartSe",
+  "ultimo_error": ""
+ },
+ "cuti": {
+  "fallos_seguidos": 0,
+  "nombre": "Cuti",
+  "ultimo_error": ""
+ },
+ "primicias": {
+  "fallos_seguidos": 0,
+  "nombre": "Primicias",
+  "ultimo_error": ""
+ },
+ "larepublica-cr": {
+  "fallos_seguidos": 0,
+  "nombre": "La República Costa Rica",
+  "ultimo_error": ""
+ },
+ "revista-mercado": {
+  "fallos_seguidos": 0,
+  "nombre": "Revista Mercado",
+  "ultimo_error": ""
+ },
+ "economy-bo": {
+  "fallos_seguidos": 0,
+  "nombre": "Economy Bolivia",
+  "ultimo_error": ""
+ },
+ "5dias-py": {
+  "fallos_seguidos": 0,
+  "nombre": "5Días Paraguay",
+  "ultimo_error": ""
+ },
+ "mila-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Mila",
+  "ultimo_error": ""
+ },
+ "sifted": {
+  "fallos_seguidos": 0,
+  "nombre": "Sifted",
+  "ultimo_error": ""
+ },
+ "eth-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "ETH AI Center",
+  "ultimo_error": ""
+ },
+ "turing-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "The Alan Turing Institute",
+  "ultimo_error": ""
+ },
+ "nikkei-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Nikkei Asia",
+  "ultimo_error": ""
+ },
+ "ai-singapore": {
+  "fallos_seguidos": 0,
+  "nombre": "AI Singapore",
+  "ultimo_error": ""
+ },
+ "riken-aip": {
+  "fallos_seguidos": 0,
+  "nombre": "RIKEN AIP",
+  "ultimo_error": ""
+ },
+ "techcabal-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "TechCabal",
+  "ultimo_error": ""
+ },
+ "techpoint-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Techpoint Africa",
+  "ultimo_error": ""
+ },
+ "disrupt-africa-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Disrupt Africa",
+  "ultimo_error": ""
+ },
+ "startup-daily-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Startup Daily",
+  "ultimo_error": ""
+ },
+ "csiro-data61": {
+  "fallos_seguidos": 0,
+  "nombre": "CSIRO Data61",
+  "ultimo_error": ""
+ },
+ "afr-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "Australian Financial Review",
+  "ultimo_error": ""
+ },
+ "import-ai": {
+  "fallos_seguidos": 1,
+  "nombre": "Import AI",
+  "ultimo_error": "403 Client Error: Forbidden for url: https://importai.substack.com/feed"
+ },
+ "monos-estocasticos": {
+  "fallos_seguidos": 0,
+  "nombre": "Monos Estocásticos",
+  "ultimo_error": ""
+ },
+ "contxto": {
+  "fallos_seguidos": 1,
+  "nombre": "Contxto",
+  "ultimo_error": "403 Client Error: Forbidden for url: https://contxto.substack.com/feed"
+ },
+ "chinai": {
+  "fallos_seguidos": 1,
+  "nombre": "ChinAI",
+  "ultimo_error": "403 Client Error: Forbidden for url: https://chinai.substack.com/feed"
+ },
+ "n8n-blog": {
+  "fallos_seguidos": 0,
+  "nombre": "n8n Blog",
+  "ultimo_error": ""
+ },
+ "langchain-blog": {
+  "fallos_seguidos": 0,
+  "nombre": "LangChain Blog",
+  "ultimo_error": ""
+ },
+ "simon-willison": {
+  "fallos_seguidos": 0,
+  "nombre": "Simon Willison",
+  "ultimo_error": ""
+ },
+ "mit-news-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "MIT News · IA",
+  "ultimo_error": ""
+ },
+ "ialtanto": {
+  "fallos_seguidos": 0,
+  "nombre": "IAltanto",
+  "ultimo_error": ""
+ },
+ "ia-en-espanol": {
+  "fallos_seguidos": 0,
+  "nombre": "IA en Español",
+  "ultimo_error": ""
+ },
+ "smol-ai": {
+  "fallos_seguidos": 0,
+  "nombre": "AI News (Smol)",
+  "ultimo_error": ""
  }
 }
