@@ -198,6 +198,7 @@
     const {notice,open} = readingAccess(it);
 
 
+    const missingSummary = !it.s ? '<span>Sin resumen del medio</span>' : '';
     const meta = [
       `<strong>${esc(it.f)}</strong>`,
       `<time datetime="${esc(it.d || '')}">${ago(it.d)}</time>`,
@@ -219,7 +220,7 @@
         <span class="dot" style="--axis-color:var(--ax-${axis})" title="${esc(AXES[axis])}"></span>
         <div class="story__body">
           <h3 class="story__title">${isNew(it) ? '<span class="new">Nuevo</span>' : ''}${title}</h3>
-          <div class="story__meta">${meta.slice(0, 2).join('<span class="sep">·</span>')}${others.length ? `<span class="sep">·</span><span>+${others.length} medios</span>` : ''}</div>
+          <div class="story__meta">${meta.slice(0, 2).join('<span class="sep">·</span>')}${others.length ? `<span class="sep">·</span><span>+${others.length} medios</span>` : ''}${missingSummary ? '<span class="sep">·</span>' + missingSummary : ''}</div>
         </div>
         ${actions}
       </article>`;
@@ -228,7 +229,7 @@
     return `<article class="story story--${size}${isRead ? ' is-read' : ''}" data-id="${esc(it.id)}">
       <p class="axis" style="--axis-color:var(--ax-${axis})">${AXIS_ICON[axis]}${esc(AXES[axis] || axis)}${isNew(it) ? '<span class="new">Nuevo</span>' : ''}</p>
       <h3 class="story__title">${title}</h3>
-      ${it.s ? `<p class="story__extract">${esc(it.s)}</p>` : ''}
+      ${it.s ? `<p class="story__extract">${esc(it.s)}</p>` : '<p class="note">Sin resumen del medio</p>'}
       ${areas}
       <div class="story__foot">
         <div class="story__meta">${meta.join('<span class="sep">·</span>')}</div>
@@ -297,7 +298,7 @@
       ${it.t_original && it.t_original !== it.t ? `<details class="part"><summary>Título original</summary><p>${esc(it.t_original)}</p></details>` : ''}
       ${readingLinks(it,true)}
       ${editorial && dashboard ? dashboard.readingBody(it, {...dashboardHelpers, editorial:lazy.editorial}) :
-        `<section class="part"><h3>Qué pasó</h3>${it.s ? `<p>${esc(it.s)}</p><p class="note">Extracto publicado por ${esc(it.f)}.</p>` : `<p class="note">${esc(it.f)} no publica un resumen en su canal. Abre la nota original para leerla completa.</p>`}</section>
+        `<section class="part"><h3>Qué pasó</h3>${it.s ? `<p>${esc(it.s)}</p><p class="note">Extracto publicado por ${esc(it.f)}.</p>` : `<p class="note">Sin resumen del medio. Puedes abrir la publicación original.</p>`}</section>
         <section class="part"><h3>Qué revisar en tu organización</h3><ul class="checks">${guide(it).map((g) => `<li>${esc(g)}</li>`).join('')}</ul><p class="note">Guía de revisión por tema.</p></section>`}
       <section class="part"><h3><span>3</span>Quién más lo cubre</h3>${others.length ? `<ul class="plain">${others.slice(0, 8).map((a) => `<li><a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.f)}</a></li>`).join('')}</ul>` : '<p class="note">Por ahora, solo este medio entre las fuentes del observatorio.</p>'}</section>
       <section class="part"><h3><span>4</span>Contexto</h3>${tagLinks(it) ? `<div class="tags">${tagLinks(it)}</div>` : ''}${rel.length ? `<div class="list list--compact">${rel.map((r) => story(r, 'compact')).join('')}</div>` : '<p class="note">Sin notas relacionadas en los últimos 14 días.</p>'}</section>
@@ -854,6 +855,7 @@
     const st = state.status || { sources: [] };
     const okMap = Object.fromEntries((st.sources || []).map((s) => [s.id, s]));
     const q = st.calidad || {};
+    const exclusions = st.exclusiones;
     const trustOf = (s) => s.trust || 'Según el medio';
     return `<p class="kicker">Cómo funciona</p>
       <h1 class="section-title">Método, fuentes y calidad</h1>
@@ -864,6 +866,8 @@
           <li>Solo entran notas cuyo titular o extracto trata de inteligencia artificial. Se descartan avisos, convocatorias y temas ajenos.</li>
           <li>Cada nota se clasifica por eje, región, tipo (norma, estudio, caso, noticia) y área de gestión afectada.</li>
           <li>La relevancia combina tipo de fuente, tipo de nota, cercanía al Perú, áreas afectadas y antigüedad. Las notas repetidas en varios medios se agrupan.</li>
+          <li>Todas las notas relevantes y vigentes se incluyen en la edición. Si el medio no ofrece un extracto disponible, la ficha muestra «Sin resumen del medio».</li>
+          <li>Los enlaces del agregador se sustituyen cuando un índice público del mismo medio confirma el titular y la fecha.</li>
           <li>Los plazos, el comparativo por país y los indicadores se verifican a mano, cada uno con su fuente.</li>
         </ul></section>
         <section class="card"><h3>Calidad de la última edición</h3>
@@ -873,6 +877,13 @@
             <div class="kpi"><b>${q.enlace_directo_pct ?? '—'}%</b><span class="kpi__n">con enlace directo al medio</span></div>
             <div class="kpi"><b>${q.con_tipo_pct ?? '—'}%</b><span class="kpi__n">normas, estudios o casos</span></div>
           </div>
+          ${exclusions ? `<h4>Admisión y agrupación</h4><ul class="checks">
+          <li>Excluidas por falta de resumen o enlace directo: ${exclusions.por_calidad_de_ficha}.</li>
+          <li>Fuera de vigencia: ${exclusions.fuera_de_ventana}. Sin relevancia: ${exclusions.sin_relevancia}. Sin titular o URL: ${exclusions.sin_titular_o_enlace}.</li>
+          <li>De fuentes retiradas: ${exclusions.fuente_retirada}. Agrupadas como cobertura de otra nota: ${exclusions.agrupadas_como_cobertura}.</li>
+          <li>En índices web, ${exclusions.no_consultadas_por_limite_de_indice} enlaces quedaron fuera de la muestra de ocho por canal y ${exclusions.indice_sin_metadatos_publicables} páginas consultadas no aportaron metadatos publicables.</li>
+          <li>Enlaces recuperados en esta actualización: ${q.enlaces_recuperados_en_corrida ?? 0}.</li>
+          </ul>` : ''}
           <p class="note">Las fichas indican si el medio puede pedir suscripción y muestran la versión abierta verificada cuando está disponible.</p>
         </section>
         <section class="card"><h3>Recíbelo sin entrar</h3>
@@ -1218,4 +1229,3 @@
   }
   boot();
 })();
-
