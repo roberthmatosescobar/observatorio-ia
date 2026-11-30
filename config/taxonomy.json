@@ -1,6 +1,10 @@
 {
   "_nota": "Reglas de clasificación. Todo se compara en minúsculas y sin tildes.",
   "ai_terms": [
+    "claude",
+    "llama",
+    "grok",
+    "deepseek",
     "inteligencia artificial",
     "ia",
     "ia generativa",
@@ -400,6 +404,10 @@
         "bid"
       ]
     }
+  },
+  "exclude_sports": {
+    "terms": ["fútbol", "futbol", "liga 1", "goles", "Deportivo Géminis", "Alianza Lima", "Sporting Cristal", "selección peruana"],
+    "ambiguous": ["partido", "clásico", "Universitario"]
   },
   "types": {
     "norma": [

@@ -1,0 +1,41 @@
+name: Verificar relevancia editorial
+on:
+  push:
+    branches: [pulso-ia-filtro-etapa-1]
+    paths: ['scripts/**','config/taxonomy.json','.github/workflows/verificar-relevancia.yml']
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install feedparser==6.0.11 requests==2.32.3
+      - run: python scripts/test_relevancia.py
+      - name: Verificar el filtro de selección automática
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import {generate} from './scripts/pulso-editorial.mjs';
+          const date = '2026-11-30T15:00:00Z';
+          const common = {d:date, f:'Fuente de prueba', u:'https://example.com/', src:'prueba'};
+          const items = [
+            {...common, id:'falso', t:'Deportivo Géminis ganó 3-0', score:100},
+            {...common, id:'real', t:'Google Gemini presenta un nuevo modelo', ai_relevant:true}
+          ];
+          const result = generate(Date.parse(date), {items}, {}, {}, []);
+          assert.deepEqual(result.selection.map(row=>row.id), ['real']);
+          assert.deepEqual(result.highlights.map(row=>row.id), ['real']);
+          NODE
+      - name: Revisar todo el archivo antes de publicar
+        run: |
+          python scripts/collect.py --auditar-archivo > auditoria-relevancia.json
+          cat auditoria-relevancia.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: auditoria-relevancia
+          path: auditoria-relevancia.json
+
