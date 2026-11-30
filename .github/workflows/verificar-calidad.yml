@@ -1,7 +1,10 @@
 name: Verificar calidad y diversidad editorial
 on:
+  pull_request:
+    branches: [main]
+    paths: ['assets/**','scripts/**','config/**','.github/workflows/verificar-calidad.yml']
   push:
-    branches: [pulso-ia-etapa-2]
+    branches: [pulso-ia-etapa-2-ajustes]
     paths: ['assets/**','scripts/**','config/**','.github/workflows/verificar-calidad.yml']
 permissions:
   contents: read
@@ -19,16 +22,25 @@ jobs:
         run: |
           PYTHONPATH=scripts python - <<'PY'
           import collect
+          from datetime import timedelta
+          from enlaces import resolve_links
           title = 'El titular que no debe repetirse en el resumen'
           assert collect.public_description('<meta content="Un resumen contrastable con apóstrofes, compras y efectos operativos." name="description">', title)
           assert not collect.public_description('<meta property="og:description" content="' + title + '">', title)
           items = []
           for i in range(80):
-              direct = i < 48
+              direct = i < 20
               items.append(dict(id=str(i),u='https://editor.test/a' if direct else 'https://news.google.com/a',s='Extracto' if direct else '',score=4,type='noticia',region='INT',d=collect.NOW))
-          edition = collect.current_edition(items,9.5)
+          edition = collect.current_edition(items)
           assert len(edition) == 80
-          assert sum(bool(item["s"]) for item in edition) == 48
+          assert sum(bool(item["s"]) for item in edition) == 20
+          raw = dict(t="Titular de prueba con inteligencia artificial", u="https://news.google.com/rss/articles/test", d=collect.NOW, s="", publisher_host="editor.test")
+          original = dict(raw, u="https://www.editor.test/noticia?q=id", s="Descripción del medio")
+          assert resolve_links([dict(raw)], [dict(original, d=collect.NOW-timedelta(days=3))]) == 0
+          assert resolve_links([dict(raw, publisher_host="otro.test")], [original]) == 0
+          assert resolve_links([dict(raw)], [original, dict(original, u="https://www.editor.test/otra")]) == 0
+          assert resolve_links([raw], [original]) == 1
+          assert raw["u"] == original["u"] and raw["s"] == original["s"]
           PY
       - name: Comprobar el máximo de dos artículos por medio
         run: |
@@ -46,5 +58,4 @@ jobs:
           assert.deepEqual(out.selection.map(i=>i.id), ['b','c','d']);
           assert.deepEqual(out.highlights.map(i=>i.id), ['b','c','d']);
           NODE
-      - run: node --check assets/dashboard.js && node --check assets/observatorio.js
-
+      - run: node --check assets/app.js && node --check assets/observatorio.js
