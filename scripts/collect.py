@@ -23,7 +23,7 @@ from collections import Counter
 import feedparser
 import requests
 
-from enlaces import MAX_LINK_ATTEMPTS, publisher, public_index, resolve_links, supplementary_indexes, title_key
+from enlaces import MAX_LINK_ATTEMPTS, publisher, public_index, resolve_links, fetch_publisher_indexes, supplementary_indexes, title_key
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -415,7 +415,30 @@ def current_edition(candidates, threshold=9.5, now=NOW):
                   key=lambda item: item["score"], reverse=True)
 
 
-def source_items(src):
+def source_items(src, tax, direct_index=None):
+    index_attempt = {}
+    if direct_index is not None:
+        rows, result = direct_index
+        direct_rows = [{**row, "f": src["name"]} for row in rows if row["t"] and row["u"]]
+        relevant = [row for row in direct_rows if row["d"] and timedelta() <= NOW - row["d"] <= timedelta(days=LATEST_DAYS)
+                    and classify(row, src, tax)]
+        index_attempt = {"indice_preferido": {**result, "relevantes": len(relevant),
+                                              "con_extracto": sum(bool(row["s"]) for row in relevant)}}
+        if relevant:
+            return direct_rows, {"canal": "indice_publico", **index_attempt}
+    attempts = []
+    for url in src.get("rss_preferido", []):
+        try:
+            direct_rows = [row for row in fetch_feed({**src, "kind": "rss", "url": url})
+                           if publisher(row["u"]) == publisher(url)]
+            recent = [row for row in direct_rows if row["d"] and timedelta() <= NOW - row["d"] <= timedelta(days=LATEST_DAYS)]
+            eligible = [row for row in recent if classify(row, src, tax)]
+            attempts.append({"url": url, "entradas": len(direct_rows), "relevantes": len(eligible),
+                             "con_extracto": sum(bool(row["s"]) for row in eligible)})
+            if eligible:
+                return direct_rows, {"canal": "rss", "rss_preferido": attempts}
+        except (requests.RequestException, ValueError) as error:
+            attempts.append({"url": url, "error": str(error)[:160]})
     if src["kind"] == "sitemap_elperuano":
         return fetch_elperuano(src), {}
     if src["kind"] == "indice_publico":
@@ -423,7 +446,9 @@ def source_items(src):
             extract = clean(value)
             return extract if len(extract) >= 40 and title_key(extract) != title_key(title) else ""
         return public_index(src, UA, clean, description, NOW)
-    return fetch_feed(src), {}
+    if attempts:
+        index_attempt["rss_preferido"] = attempts
+    return fetch_feed(src), index_attempt
 
 
 def serial(it):
@@ -473,6 +498,12 @@ def main():
     status = []
     collected = []
     originals_index = []
+    preferred_hosts = {src["indice_preferido"] for src in cfg["sources"] if src.get("indice_preferido")}
+    preferred_indexes = {host: publisher_indexes[host] for host in preferred_hosts if host in publisher_indexes}
+    preferred_rows, preferred_errors, preferred_stats = fetch_publisher_indexes(preferred_indexes, UA, clean, parse_date)
+    indexed = {host: ([row for row in preferred_rows if publisher(row["u"]) == host], stats)
+               for host, stats in preferred_stats.items()}
+    originals_index.extend(preferred_rows)
     exclusions = {"sin_titular_o_enlace": 0, "fuera_de_ventana": 0, "sin_relevancia": 0, "fuente_retirada": 0}
     prev = load(os.path.join(DATA, "candidatas.json"), None) or load(os.path.join(DATA, "latest.json"), {"items": []})
     previous_edition = load(os.path.join(DATA, "latest.json"), {"items": []})
@@ -481,8 +512,8 @@ def main():
     for src in cfg["sources"]:
         t0 = time.time()
         try:
-            raw, limits = source_items(src)
-            if src["kind"] != "gn":
+            raw, limits = source_items(src, tax, indexed.get(src.get("indice_preferido")))
+            if limits.get("canal", src["kind"]) != "gn":
                 originals_index.extend(item for item in raw if item["t"] and item["u"])
             n_in = 0
             for it in raw:
@@ -554,8 +585,8 @@ def main():
         seen.add(old["id"])
 
     recovered = resolve_links(collected, originals_index)
-    supplemental, index_errors = supplementary_indexes(collected, publisher_indexes, UA, clean, parse_date)
-    recovered.extend(resolve_links(collected, originals_index + supplemental, index_errors))
+    supplemental, index_errors, index_stats = supplementary_indexes(collected, {h: cfg for h, cfg in publisher_indexes.items() if h not in preferred_hosts}, UA, clean, parse_date)
+    recovered.extend(resolve_links(collected, originals_index + supplemental, {**preferred_errors, **index_errors}))
 
     meta_cache = load(os.path.join(DATA, "meta_cache.json"), {})
     collected.sort(key=lambda x: x["score"], reverse=True)
@@ -687,6 +718,7 @@ def main():
         "calidad": quality,
         "exclusiones": exclusions,
         "ejemplos_enlaces_recuperados": recovered[:10],
+        "indices_publicos_consultados": {**preferred_stats, **index_stats},
         "sources": status,
     })
     print(f"\n{len(items)} notas · {ok}/{len(status)} fuentes OK")

@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['assets/**','scripts/**','config/**','.github/workflows/verificar-calidad.yml']
   push:
-    branches: [pulso-ia-etapa-2-vigencia]
+    branches: [pulso-ia-etapa-2-canales]
     paths: ['assets/**','scripts/**','config/**','.github/workflows/verificar-calidad.yml']
 permissions:
   contents: read
@@ -46,6 +46,15 @@ jobs:
           assert collect.current_edition([ordinary]) == []
           for override in [dict(region="PE"), dict(type="norma"), dict(axes=["regulacion"]), dict(score=9.5), dict(u="https://editor.test/a"), dict(also=[dict(u="https://editor.test/b")])]:
               assert collect.current_edition([dict(ordinary, **override)])
+          from unittest.mock import patch
+          fake = dict(kind="gn", rss_preferido=["https://editor.test/feed"])
+          feed = [dict(t="Inteligencia artificial para empresas",u="https://editor.test/articulo",s="Extracto",d=collect.NOW)]
+          with patch.object(collect,"fetch_feed",return_value=feed), patch.object(collect,"classify",return_value={"type":"noticia"}):
+              rows, info = collect.source_items(fake,{})
+              assert rows == feed and info["canal"] == "rss" and info["rss_preferido"][0]["relevantes"] == 1
+          with patch.object(collect,"fetch_feed",side_effect=[[],feed]):
+              rows, info = collect.source_items(fake,{})
+              assert rows == feed and info["rss_preferido"][0]["relevantes"] == 0 and "canal" not in info
           PY
       - name: Comprobar el máximo de dos artículos por medio
         run: |
@@ -64,3 +73,31 @@ jobs:
           assert.deepEqual(out.highlights.map(i=>i.id), ['b','c','d']);
           NODE
       - run: node --check assets/app.js && node --check assets/observatorio.js
+      - name: Medir canales con una edición de prueba
+        if: github.event_name == 'pull_request' && github.head_ref == 'pulso-ia-etapa-2-canales'
+        timeout-minutes: 15
+        run: |
+          python scripts/collect.py
+          python - <<'PY'
+          import json
+          from collections import Counter
+          with open("data/latest.json", encoding="utf-8") as f:
+              edition = json.load(f)
+          with open("data/status.json", encoding="utf-8") as f:
+              status = json.load(f)
+          items = edition["items"]
+          target = ("decoder-ai", "venturebeat-ai", "scmp-ai", "nikkei-ai", "afr-ai",
+                    "iproup", "revista-mercado", "mit-tr-es", "larepublica-ia",
+                    "gestion", "gestion-economia", "gestion-ia", "elcomercio",
+                    "elcomercio-tec", "elcomercio-ia")
+          recovered = Counter(r["medio"] for r in status.get("ejemplos_enlaces_recuperados", []))
+          metrics = dict(actualizado=edition["updated"], notas=len(items),
+                         peru=sum(i["region"] == "PE" for i in items),
+                         extractos=sum(bool(i["s"]) for i in items),
+                         enlaces=sum("news.google.com" not in i["u"] for i in items),
+                         medios=len({i["f"] for i in items}))
+          print("METRICAS_PREVIA", json.dumps(metrics, ensure_ascii=False))
+          print("CANALES_PREVIA", json.dumps([s for s in status["sources"] if s["id"] in target], ensure_ascii=False))
+          print("INDICES_PREVIA", json.dumps(status.get("indices_publicos_consultados", {}), ensure_ascii=False))
+          print("RECUPERACION_PREVIA", json.dumps(dict(recovered), ensure_ascii=False))
+          PY
