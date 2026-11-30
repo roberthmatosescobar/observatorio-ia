@@ -25,28 +25,11 @@ import requests
 
 from enlaces import MAX_LINK_ATTEMPTS, publisher, public_index, resolve_links, fetch_publisher_indexes, supplementary_indexes, title_key
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data")
-LIMA = timezone(timedelta(hours=-5))
+from comunes import DATA, LIMA, ROOT, load, save
+
 NOW = datetime.now(timezone.utc)
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ObservatorioRoberthMatos/1.0; +https://github.com/roberthmatosescobar)"}
 LATEST_DAYS = 14
-
-
-def load(path, default=None):
-    try:
-        with open(path, encoding="utf-8") as f:
-            return json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        return default
-
-
-def save(path, obj):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    tmp = path + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=1)
-    os.replace(tmp, path)
 
 
 def norm(text):
@@ -487,11 +470,23 @@ def audit_archive(sources, tax, apply=False):
     return removed
 
 
+def general_media_allowed(item, source, policy):
+    """La admisión por dominio solo alcanza descubrimiento general de Google News."""
+    if source["id"] not in policy.get("consultas", ()) or direct(item):
+        return True
+    host = item.get("publisher_host") or ""
+    def matches(domain):
+        return host == domain or host.endswith("." + domain)
+    return (not any(matches(domain) for domain in policy["excluidos"])
+            and any(matches(domain) for domain in policy["admitidos"]))
+
+
 def main():
     cfg = load(os.path.join(ROOT, "config", "sources.json"))
     tax = load(os.path.join(ROOT, "config", "taxonomy.json"))
     reading = load(os.path.join(ROOT, "config", "lectura.json"), {})
     publisher_indexes = load(os.path.join(ROOT, "config", "indices-medios.json"), {})
+    media_policy = load(os.path.join(ROOT, "config", "medios-generales.json"), {})
     alerts = load(os.path.join(ROOT, "config", "alertas.json"), {})
     threshold = float(alerts.get("umbral", 9.5))
     originals = {row["abierto"]["url"]: row["original"] for row in reading.get("articulos", {}).values() if row.get("original") and row.get("abierto")}
@@ -505,6 +500,8 @@ def main():
                for host, stats in preferred_stats.items()}
     originals_index.extend(preferred_rows)
     exclusions = {"sin_titular_o_enlace": 0, "fuera_de_ventana": 0, "sin_relevancia": 0, "fuente_retirada": 0}
+    exclusions["medio_fuera_de_busqueda_general"] = 0
+    media_excluded = {}
     prev = load(os.path.join(DATA, "candidatas.json"), None) or load(os.path.join(DATA, "latest.json"), {"items": []})
     previous_edition = load(os.path.join(DATA, "latest.json"), {"items": []})
     published_ids = {item["id"] for item in previous_edition["items"]}
@@ -522,6 +519,11 @@ def main():
                     continue
                 if it["d"] and not timedelta() <= NOW - it["d"] <= timedelta(days=LATEST_DAYS):
                     exclusions["fuera_de_ventana"] += 1
+                    continue
+                if not general_media_allowed(it, src, media_policy):
+                    exclusions["medio_fuera_de_busqueda_general"] += 1
+                    if src.get("region") == "PE":
+                        media_excluded[it["u"]] = {"titulo": it["t"], "medio": it["f"]}
                     continue
                 c = classify(it, src, tax)
                 if not c:
@@ -570,6 +572,11 @@ def main():
         src_old = by_id.get(old.get("src"))
         if not src_old:
             exclusions["fuente_retirada"] += 1
+            continue
+        if not general_media_allowed(old, src_old, media_policy):
+            exclusions["medio_fuera_de_busqueda_general"] += 1
+            if old.get("region") == "PE":
+                media_excluded[old["u"]] = {"titulo": old["t"], "medio": old["f"]}
             continue
         c_old = classify(old, src_old, tax)
         if not c_old:
@@ -717,6 +724,7 @@ def main():
         "sources_total": len(status),
         "calidad": quality,
         "exclusiones": exclusions,
+        "exclusiones_medios_peru": list(media_excluded.values()),
         "ejemplos_enlaces_recuperados": recovered[:10],
         "indices_publicos_consultados": {**preferred_stats, **index_stats},
         "sources": status,
