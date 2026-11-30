@@ -85,18 +85,31 @@
   function sourceLibrary(d) {
     const groups=d.stage.references||[];
     const selected=groups.find(([id])=>id===d.query.grupo);
-    const visible=selected?[selected]:groups;
+    const query=String(d.query.q||'').trim().slice(0,100);
+    const searchTerms=d.fold(query).split(/\s+/).filter(Boolean);
+    const onlyFollowed=d.query.seguidas==='1';
+    const followed=stored('obs:seguimiento',{});
     const monitored=new Set(d.sources.map(source=>source.id));
-    return page('Fuentes y lecturas','Newsletters, análisis, fuentes primarias y directorios para consultar según lo que necesites.')+
-      tabs('#/lecturas',[['todas','Todas'],...groups.map(([id,label])=>[id,label])],selected?.[0]||'todas','grupo')+
-      visible.map(([id,label,rows])=>`<section class="source-section"><h2>${d.esc(label)}</h2>
-        ${id==='estrategia'?`<p class="stage-meta"><a href="#/noticias-clave?vista=semana&amp;formato=rapido">Revisar la semana en el Observatorio</a></p>`:''}<div class="source-library">
+    const visible=(selected?[selected]:groups).map(([id,label,rows])=>[id,label,rows.filter(([name,url,detail,sourceId])=>{
+      const searchable=d.fold([name,url,detail,label].join(' '));
+      return searchTerms.every(term=>searchable.includes(term)) && (!onlyFollowed || (sourceId && Object.hasOwn(followed,'fuente:'+sourceId)));
+    })]).filter(([, , rows])=>rows.length);
+    const count=visible.reduce((total,[, , rows])=>total+rows.length,0);
+    return page('Fuentes y lecturas')+
+      `<form class="source-search" data-source-search role="search" aria-label="Buscar en el catálogo de fuentes">
+        <label>Buscar fuente<input class="input" type="search" name="q" maxlength="100" value="${d.esc(query)}" placeholder="Ej. Chile, IA en español, MIT"></label>
+        <label>Categoría<select class="input" name="grupo"><option value="">Todas las categorías</option>${groups.map(([id,label])=>`<option value="${d.esc(id)}" ${selected?.[0]===id?'selected':''}>${d.esc(label)}</option>`).join('')}</select></label>
+        <label class="source-followed"><input type="checkbox" name="seguidas" value="1" ${onlyFollowed?'checked':''}> Solo las que sigo</label>
+        <button class="btn" type="submit">Buscar</button>
+        ${query||selected||onlyFollowed?'<a href="#/lecturas">Limpiar filtros</a>':''}
+      </form><p class="stage-meta" role="status">${count} ${count===1?'fuente':'fuentes'}</p>`+
+      (count?visible.map(([,label,rows])=>`<section class="source-section"><h2>${d.esc(label)}</h2><div class="source-library">
         ${rows.map(([name,url,detail,sourceId])=>`<article class="dash-card source-card">
           <h3><a href="${d.esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer">${d.esc(name)} ↗</a></h3>
           <p>${d.esc(detail)}</p>
           ${monitored.has(sourceId)?followButton('fuente:'+sourceId,name,d):''}
         </article>`).join('')}
-      </div></section>`).join('');
+      </div></section>`).join(''):empty(onlyFollowed?'No hay fuentes seguidas que coincidan. Revisa los filtros o abre el catálogo para seguir una fuente.':'No encontramos fuentes con esos filtros. Prueba otro término o categoría.'));
   }
 
   function quickNews(rows,d) {
@@ -170,6 +183,7 @@
   function cases(d) {
     const areas=['Legal','Finanzas','Administración','Tecnología'];
     return page('IA aplicada a la empresa','Flujos para probar con datos de ejemplo y revisión humana.')+
+      '<nav class="stage-tabs apply-start" aria-label="Recursos para aplicar IA"><a href="#/herramientas?vista=directorio">Buscar herramientas</a><a href="#/automatizacion">Ver automatizaciones</a><a href="#/comparador">Comparar modelos</a></nav>'+ 
       areas.map(area=>{
         const matching=(d.stage.cases||[]).filter(row=>row.area===area && (!d.query.caso||row.id===d.query.caso));
         return matching.length?`<section class="stage-case"><h2>${area}</h2><div class="module-grid">${matching.map(row=>`<article class="dash-card"><h3>${d.esc(row.title)}</h3><p>${d.esc(row.problem)}</p><ol>${row.steps.map(step=>`<li>${d.esc(step)}</li>`).join('')}</ol><p><strong>Herramientas</strong> ${d.esc(row.tools)}</p><p><strong>Control</strong> ${d.esc(row.control)}</p><p><strong>Métrica</strong> ${d.esc(row.metric)}</p></article>`).join('')}</div></section>`:'';
@@ -242,14 +256,15 @@
       (rows.length?`<div class="stage-stack">${rows.map((row,index)=>`<article class="dash-card"><p class="stage-meta">${d.esc(row.kind)}</p><h2>${d.esc(row.title)}</h2><p><a href="${d.esc(safeUrl(row.url))}" target="_blank" rel="noopener noreferrer">Fuente ↗</a></p><form data-stage-idea="${index}" class="stage-idea">${[['learned','Qué aprendí'],['apply','Cómo lo aplicaría'],['verify','Qué falta comprobar']].map(([id,label])=>`<label>${label}<textarea name="${id}" rows="2" maxlength="2500">${d.esc(row[id]||'')}</textarea></label>`).join('')}<button class="btn btn--ghost">Guardar mi lectura</button><span role="status"></span></form></article>`).join('')}</div>`:empty('Guarda una noticia, herramienta, libro o podcast para escribir tu lectura.'));
   }
 
-  function more(d) {
+  function more() {
     const groups=[
-      ['Seguir la actualidad',[['Fuentes y lecturas','lecturas'],['Radar global','radar'],['Regulación','regulacion'],['Plazos de IA en Perú','regulacion?tab=fechas'],['Alertas en el celular','alertas'],['Boletín','boletin']]],
-      ['Investigar y decidir',[['El libro de la semana','libros'],['Podcasts y YouTube','podcasts'],['Mi lectura para LinkedIn','ideas'],['Investigación','estudios'],['Mercado','mercado'],['Tendencias','tendencias'],['Archivo','archivo'],['Comparador','comparador'],['Informes','informe']]],
-      ['Aplicar IA',[['CAENE Intelligence','caene'],['Automatización','automatizacion'],['Beneficios educativos','beneficios'],['Personalización','preferencias'],['Método y fuentes','metodo']]]
+      ['Ponerme al día',[['Lectura rápida','noticias-clave?formato=rapido'],['Radar global','radar'],['Boletín','boletin'],['Briefing ejecutivo','briefing']]],
+      ['Tomar decisiones',[['Pulso semanal','pulso-semanal'],['Regulación','regulacion'],['Plazos de IA en Perú','regulacion?tab=fechas'],['Mercado','mercado'],['Tendencias','tendencias'],['Informes','informe']]],
+      ['Aplicar IA en mi trabajo',[['Casos prácticos','ia-aplicada'],['Modelos y lanzamientos','herramientas'],['Directorio de herramientas','herramientas?vista=directorio'],['Comparador de modelos','comparador'],['Automatización','automatizacion'],['CAENE Intelligence','caene'],['Beneficios educativos','beneficios']]],
+      ['Profundizar y guardar',[['Fuentes y lecturas','lecturas'],['Librero semanal','libros'],['Podcasts y YouTube','podcasts'],['Investigación','estudios'],['Archivo','archivo'],['Glosario','glosario'],['Ideas para LinkedIn','ideas']]],
+      ['Personalizar mi lectura',[['Temas y empresas que sigo','temas'],['Alertas en el celular','alertas'],['Preferencias','preferencias'],['Método y fuentes','metodo']]]
     ];
-    return page('Más','Recursos para seguir, investigar y aplicar IA.')+
-      `<div class="module-grid stage-more">${groups.map(([title,links])=>`<section class="dash-card"><h2>${title}</h2><ul>${links.map(([label,path])=>`<li><a href="#/${path}">${label}</a></li>`).join('')}</ul></section>`).join('')}</div>`;
+    return page('Explorar')+`<div class="module-grid stage-more">${groups.map(([title,links])=>`<section class="dash-card"><h2>${title}</h2><ul>${links.map(([label,path])=>`<li><a href="#/${path}">${label}</a></li>`).join('')}</ul></section>`).join('')}</div>`;
   }
 
   function home(d, coverage, icon) {
@@ -275,7 +290,7 @@
     ];
     const updated=state.latest.updated?`Actualizado ${esc(d.fmtDay(d.dayKey(state.latest.updated)))} · ${esc(d.fmtTime(state.latest.updated))} (Lima)`:'Primera edición en preparación';
     return `<div class="console-home">
-      <header class="console-heading"><div><h1>Panorama ejecutivo</h1><p>${updated}</p></div><div class="console-heading__actions">${action('Lectura rápida','#/noticias-clave?formato=rapido')}${action('Radar global','#/radar')}</div></header>
+      <header class="console-heading"><div><h1>Panorama ejecutivo</h1><p>${updated}</p></div><div class="console-heading__actions">${action('Lectura rápida','#/noticias-clave?formato=rapido')}${action('Pulso semanal','#/pulso-semanal')}</div></header>
       ${warning?`<aside class="stage-warning"><strong>Calendario regulatorio</strong><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(warning))}">${esc(warning.titulo)}</a> · ${esc(d.fmtDay(warning.fecha))}</p></aside>`:''}
       <div class="console-grid">
         <section class="dash-card console-news"><h2>${icon('news')} Noticias clave</h2><p class="dash-sub">Prioridades de las últimas 24 horas</p>
@@ -326,6 +341,12 @@
     });
     host.addEventListener('submit',event=>{
       const form=event.target;
+      if(form.matches('[data-source-search]')){
+        event.preventDefault();
+        const params=new URLSearchParams([...new FormData(form)].map(([key,value])=>[key,value.trim()]).filter(([,value])=>value));
+        location.hash='#/lecturas'+(params.size?'?'+params:'');
+        return;
+      }
       if(form.matches('[data-stage-idea]')){
         event.preventDefault();
         const rows=readIdeas(), row=rows[Number(form.dataset.stageIdea)];

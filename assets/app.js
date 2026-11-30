@@ -979,7 +979,7 @@
     archivo: viewArchivo, ideas: viewIdeas, 'ideas-original': viewIdeas, temas: viewTemas, tema: viewTema, area: viewArea, estudios: viewEstudios,
     glosario: viewGlosario, informe: viewInforme, metodo: viewMetodo, mas: viewMas
   };
-  const TITLES = { 'pulso-semanal': 'Análisis semanal', lecturas: 'Fuentes y lecturas', hoy: '', noticias: 'Noticias', regulacion: 'Regulación', tendencias: 'Tendencias', semana: 'La semana', archivo: 'Archivo', ideas: 'Mis ideas', temas: 'Temas', tema: 'Tema', area: 'Tu área', estudios: 'Estudios', glosario: 'Glosario', informe: 'Informe mensual', metodo: 'Cómo funciona', mas: 'Más' };
+  const TITLES = { 'pulso-semanal': 'Análisis semanal', lecturas: 'Fuentes y lecturas', hoy: '', noticias: 'Noticias', regulacion: 'Regulación', tendencias: 'Tendencias', semana: 'La semana', archivo: 'Archivo', ideas: 'Mis ideas', temas: 'Temas', tema: 'Tema', area: 'Tu área', estudios: 'Estudios', glosario: 'Glosario', informe: 'Informe mensual', metodo: 'Cómo funciona', mas: 'Explorar' };
   const NAV_OF = { tema: 'temas', estudios: 'mas', glosario: 'mas', archivo: 'mas', ideas: 'mas', metodo: 'mas' };
   async function openLinkedContent(query, hash) {
     if (query.ficha) {
@@ -1005,8 +1005,8 @@
     const nav = NAV_OF[route] || route;
     document.querySelectorAll('[data-route]').forEach((a) => a.setAttribute('aria-current', a.dataset.route === nav || a.dataset.route === route ? 'page' : 'false'));
     document.querySelectorAll('[data-dash-route]').forEach(a => a.setAttribute('aria-current', a.dataset.dashRoute === route || (route === 'edicion' && a.dataset.dashRoute === 'hoy') ? 'page' : 'false'));
-    const mobileRoute = ['noticias-clave','noticias','briefing','radar'].includes(route) ? 'noticias-clave' :
-      ['hoy','herramientas','ia-aplicada'].includes(route) ? route : 'mas';
+    const mobileGroups = {hoy:['hoy','edicion'], 'noticias-clave':['noticias-clave','noticias','briefing','radar','boletin'], 'pulso-semanal':['pulso-semanal','semana'], 'ia-aplicada':['ia-aplicada','herramientas','automatizacion','comparador','caene','beneficios']};
+    const mobileRoute = Object.keys(mobileGroups).find(group => mobileGroups[group].includes(route)) || 'mas';
     document.querySelectorAll('[data-stage-nav]').forEach(a => a.setAttribute('aria-current',a.dataset.stageNav===mobileRoute?'page':'false'));
     const html = await fn(arg ? decodeURIComponent(arg) : undefined);
     if (location.hash !== hash) return;
