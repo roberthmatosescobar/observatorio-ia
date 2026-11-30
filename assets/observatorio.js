@@ -72,7 +72,7 @@
     return `<article class="dash-card stage-note">
       <p class="stage-meta">${esc(regions[zone(item,d)])} · ${esc(themes[topic(item,d.fold)])} · ${esc(d.fmtDay(d.dayKey(item.d),{day:'numeric',month:'short'}))} · ${sourceKind}</p>
       <h2><a href="${noteLink(item,d)}">${esc(primary(d,item))}</a></h2>
-      ${editorial?.summary?`<p>${esc(editorial.summary)}</p>`:(item.s?`<p class="stage-context">${esc(item.s)}</p>`:'')}
+      ${editorial?.summary?`<p>${esc(editorial.summary)}</p>`:(item.s?`<p class="stage-context">${esc(item.s)}</p>`:'<p class="stage-meta">Sin resumen del medio</p>')}
       ${hint(d,item)?`<p class="stage-context"><strong>Qué revisar</strong> ${esc(hint(d,item))}</p>`:''}
       ${d.readingLinks(item)}
       <p class="stage-meta"><a href="${esc(safeUrl(item.u)||'#')}" target="_blank" rel="noopener noreferrer">${esc(item.f)} ↗</a>${independent.length?` · ${independent.length} coberturas adicionales en la ficha`:''}</p>${saveButton('noticia',primary(d,item),item.u,d)}
@@ -373,5 +373,3 @@
   const routes={'noticias-clave':news,lecturas:sourceLibrary,radar,'ia-aplicada':cases,libros:books,podcasts,ideas,mas:more,alertas:alerts};
   window.ObservatorioEtapa = { routes,home,releases,bind,tabs,openSave };
 })();
-
-

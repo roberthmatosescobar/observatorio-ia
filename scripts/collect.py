@@ -22,14 +22,14 @@ from datetime import datetime, timedelta, timezone
 import feedparser
 import requests
 
+from enlaces import publisher, public_index, resolve_links, title_key
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 LIMA = timezone(timedelta(hours=-5))
 NOW = datetime.now(timezone.utc)
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ObservatorioRoberthMatos/1.0; +https://github.com/roberthmatosescobar)"}
 LATEST_DAYS = 14
-GN_DAYS = 7
-MAX_LATEST = 400
 
 
 def load(path, default=None):
@@ -98,8 +98,10 @@ def fetch_feed(src):
         break
     r.raise_for_status()
     feed = feedparser.parse(r.content)
+    if not feed.version:
+        raise ValueError("La respuesta no es un RSS o Atom válido")
     items = []
-    for e in feed.entries[: src.get("max", 60)]:
+    for e in feed.entries:
         title = clean(e.get("title", ""), 300)
         outlet = src["name"]
         if src["kind"] == "gn":
@@ -111,17 +113,20 @@ def fetch_feed(src):
         summary = clean(e.get("summary", ""))
         if src["kind"] == "gn":
             summary = ""  # el extracto de Google News repite el título
-        items.append({
+        item = {
             "t": title,
             "u": e.get("link", ""),
             "d": parse_date(e),
             "s": summary,
             "f": outlet,
-        })
+        }
+        if src["kind"] == "gn":
+            item["publisher_host"] = publisher(srcinfo.get("href"))
+        items.append(item)
     return items
 
 
-def fetch_elperuano(src, tax):
+def fetch_elperuano(src):
     r = requests.get(src["url"], headers=UA, timeout=30)
     r.raise_for_status()
     root = ET.fromstring(r.content)
@@ -133,7 +138,7 @@ def fetch_elperuano(src, tax):
         title = url.findtext("news:news/news:title", default="", namespaces=ns)
         date = url.findtext("news:news/news:publication_date", default="", namespaces=ns) or \
             url.findtext("sm:lastmod", default="", namespaces=ns)
-        if not title or not is_ai(norm(title), tax):
+        if not title:
             continue
         try:
             d = datetime.fromisoformat(date.replace("Z", "+00:00"))
@@ -141,7 +146,7 @@ def fetch_elperuano(src, tax):
                 d = d.replace(tzinfo=LIMA)
         except ValueError:
             d = None
-        items.append({"t": clean(title, 300), "u": loc, "d": d, "s": "", "f": "El Peruano · Normas legales"})
+        items.append({"t": clean(title, 300), "u": loc, "d": d, "s": "", "f": src["name"]})
     return items
 
 
@@ -312,7 +317,7 @@ def cluster(items):
             direct_dup = "news.google.com" not in dup["u"]
             # La nota principal del grupo es la que trae enlace directo y extracto.
             if (direct_it and not direct_dup) or (it["s"] and not dup["s"] and direct_it >= direct_dup):
-                for key in ("t", "u", "s", "f", "trust", "lang"):
+                for key in ("t", "u", "s", "f", "trust", "lang", "enlace_origen"):
                     if key in it:
                         it_val, dup[key] = dup.get(key), it[key]
                         it[key] = it_val
@@ -388,41 +393,20 @@ def direct(item):
     return urllib.parse.urlparse(item["u"]).hostname not in {None, "news.google.com"}
 
 
-def apply_verified_link(item, verified):
-    match = verified.get(item["id"])
-    if (match and not direct(item) and item.get("f") == match["source"]
-            and norm(item["t"]) == norm(match["title"])):
-        item["u"] = match["url"]
+def current_edition(candidates):
+    """Incluye todas las notas admitidas por relevancia, vigencia y agrupación."""
+    return sorted(candidates, key=lambda item: item["score"], reverse=True)
 
 
-def current_edition(candidates, threshold):
-    """Prioriza fichas documentadas. El resto permanece en el archivo y en el conjunto de reintentos."""
-    def essential(item):
-        return (item["type"] == "norma" and item["region"] == "PE") or (
-            item["d"] and timedelta() <= NOW - item["d"] <= timedelta(hours=36)
-            and item["score"] >= threshold
-        )
-
-    chosen = [item for item in candidates if essential(item)]
-    used = {item["id"] for item in chosen}
-    candidates = [item for item in candidates if item["id"] not in used]
-    chosen.extend(item for item in candidates if direct(item) and item["s"])
-    chosen = chosen[:MAX_LATEST]
-    direct_count = sum(direct(item) for item in chosen)
-    extract_count = sum(bool(item["s"]) for item in chosen)
-    represented = {item.get("src") for item in chosen}
-    remaining = [item for item in candidates if not (direct(item) and item["s"])]
-    remaining.sort(key=lambda item: (item.get("src") in represented, not direct(item), -item["score"]))
-    for item in remaining:
-        total = len(chosen) + 1
-        if total > MAX_LATEST:
-            break
-        links = direct_count + direct(item)
-        extracts = extract_count + bool(item["s"])
-        if 5 * min(links, extracts) >= 3 * total:
-            chosen.append(item)
-            direct_count, extract_count = links, extracts
-    return sorted(chosen, key=lambda item: item["score"], reverse=True)
+def source_items(src):
+    if src["kind"] == "sitemap_elperuano":
+        return fetch_elperuano(src), {}
+    if src["kind"] == "indice_publico":
+        def description(value, title):
+            extract = clean(value)
+            return extract if len(extract) >= 40 and title_key(extract) != title_key(title) else ""
+        return public_index(src, UA, clean, description, NOW)
+    return fetch_feed(src), {}
 
 
 def serial(it):
@@ -465,26 +449,40 @@ def main():
     cfg = load(os.path.join(ROOT, "config", "sources.json"))
     tax = load(os.path.join(ROOT, "config", "taxonomy.json"))
     reading = load(os.path.join(ROOT, "config", "lectura.json"), {})
-    verified = load(os.path.join(ROOT, "config", "enlaces-verificados.json"), {})
     originals = {row["abierto"]["url"]: row["original"] for row in reading.get("articulos", {}).values() if row.get("original") and row.get("abierto")}
     status = []
     collected = []
+    originals_index = []
+    exclusions = {"sin_titular_o_enlace": 0, "fuera_de_ventana": 0, "sin_relevancia": 0, "fuente_retirada": 0}
+    prev = load(os.path.join(DATA, "candidatas.json"), None) or load(os.path.join(DATA, "latest.json"), {"items": []})
+    previous = {item["id"]: item for item in prev["items"]}
     for src in cfg["sources"]:
         t0 = time.time()
         try:
-            raw = fetch_elperuano(src, tax) if src["kind"] == "sitemap_elperuano" else fetch_feed(src)
+            raw, limits = source_items(src)
+            if src["kind"] != "gn":
+                originals_index.extend(item for item in raw if item["t"] and item["u"])
             n_in = 0
             for it in raw:
                 if not it["t"] or not it["u"]:
+                    exclusions["sin_titular_o_enlace"] += 1
                     continue
-                if it["d"] and NOW - it["d"] > timedelta(days=LATEST_DAYS):
+                if it["d"] and not timedelta() <= NOW - it["d"] <= timedelta(days=LATEST_DAYS):
+                    exclusions["fuera_de_ventana"] += 1
                     continue
                 c = classify(it, src, tax)
                 if not c:
+                    exclusions["sin_relevancia"] += 1
                     continue
                 it.update(c)
                 it["id"] = hashlib.sha1((it["u"] or it["t"]).encode()).hexdigest()[:12]
-                apply_verified_link(it, verified)
+                old = previous.get(it["id"])
+                if old and title_key(it["t"]) == title_key(old["t"]) and direct(old):
+                    if not direct(it):
+                        it["u"] = old["u"]
+                        it["enlace_origen"] = old.get("enlace_origen", "historico")
+                    if it["u"] == old["u"] and not it["s"]:
+                        it["s"] = old.get("s", "")
                 it["src"] = src["id"]
                 it["tier"] = src.get("tier", 1)
                 it["trust"] = src.get("trust") or outlet_trust(it["f"], "", tax)
@@ -492,7 +490,7 @@ def main():
                 collected.append(it)
                 n_in += 1
             status.append({"id": src["id"], "name": src["name"], "ok": True, "items": n_in,
-                           "secs": round(time.time() - t0, 1)})
+                           "entradas": len(raw), "canal": src["kind"], **limits, "secs": round(time.time() - t0, 1)})
             print(f"OK  {src['id']:<24} {n_in:>3}")
         except Exception as exc:  # noqa: BLE001
             status.append({"id": src["id"], "name": src["name"], "ok": False, "error": str(exc)[:160]})
@@ -500,24 +498,27 @@ def main():
         time.sleep(2.0 if src["kind"] == "gn" else 0.5)
 
     # Mezclar con lo ya publicado (para no perder notas de fuentes que fallaron hoy)
-    prev = load(os.path.join(DATA, "candidatas.json"), None) or load(os.path.join(DATA, "latest.json"), {"items": []})
+
     seen = {it["id"] for it in collected}
     by_id = {s["id"]: s for s in cfg["sources"]}
     for old in prev.get("items", []):
-        apply_verified_link(old, verified)
         original = originals.get(old.get("u")) if old.get("lectura") else None
         if original:
             old.update(u=original["url"], f=original["fuente"])
             old.pop("lectura", None)
         d = datetime.fromisoformat(old["d"]) if old.get("d") else None
-        if old["id"] in seen or (d and NOW - d > timedelta(days=LATEST_DAYS)):
+        if old["id"] in seen:
+            continue
+        if d and not timedelta() <= NOW - d <= timedelta(days=LATEST_DAYS):
+            exclusions["fuera_de_ventana"] += 1
             continue
         src_old = by_id.get(old.get("src"))
-        via_gn = "news.google.com" in old.get("u", "")
-        if src_old and via_gn and (src_old["kind"] != "gn" or (d and NOW - d > timedelta(days=GN_DAYS))):
-            continue  # las notas sin enlace directo se guardan menos tiempo
-        c_old = classify(old, src_old, tax) if src_old else None
+        if not src_old:
+            exclusions["fuente_retirada"] += 1
+            continue
+        c_old = classify(old, src_old, tax)
         if not c_old:
+            exclusions["sin_relevancia"] += 1
             continue
         old.update(c_old)
         old["d"] = d
@@ -528,16 +529,7 @@ def main():
         collected.append(old)
         seen.add(old["id"])
 
-    # Tope por fuente también para lo heredado de corridas anteriores
-    per_src = {}
-    capped = []
-    for it in sorted(collected, key=lambda x: x["d"] or NOW, reverse=True):
-        cap = by_id.get(it.get("src"), {}).get("max")
-        per_src[it.get("src")] = per_src.get(it.get("src"), 0) + 1
-        if cap and per_src[it.get("src")] > cap * 1.5:
-            continue
-        capped.append(it)
-    collected = capped
+    recovered = resolve_links(collected, originals_index)
 
     meta_cache = load(os.path.join(DATA, "meta_cache.json"), {})
     collected.sort(key=lambda x: x["score"], reverse=True)
@@ -545,11 +537,14 @@ def main():
     save(os.path.join(DATA, "meta_cache.json"), dict(list(meta_cache.items())[-4000:]))
     items = cluster(collected)
     items.sort(key=lambda x: x["score"], reverse=True)
-    candidates = items[:MAX_LATEST]
+    candidates = items
     for item in candidates:
         item["ai_relevant"] = has_ai_context(item, tax)
-    alert_cfg = load(os.path.join(ROOT, "config", "alertas.json"), {})
-    items = current_edition(candidates, float(alert_cfg.get("umbral", 9.5)))
+    items = current_edition(candidates)
+    exclusions["no_consultadas_por_limite_de_indice"] = sum(s.get("no_consultadas_por_limite_de_indice", 0) for s in status)
+    exclusions["indice_sin_metadatos_publicables"] = sum(s.get("sin_metadatos_publicables", 0) for s in status)
+    exclusions["agrupadas_como_cobertura"] = len(collected) - len(items)
+    exclusions["por_calidad_de_ficha"] = 0
 
     updated = NOW.astimezone(LIMA)
     save(os.path.join(DATA, "candidatas.json"), {"updated": updated.isoformat(), "items": [serial(i) for i in candidates]})
@@ -597,7 +592,8 @@ def main():
         old_entry = next((entry for entry in arch["items"] if entry["id"] == it["id"]), None)
         if old_entry is not None:
             before = (old_entry.get("u"), old_entry.get("s"))
-            apply_verified_link(old_entry, verified)
+            if direct(it) and not direct(old_entry) and title_key(it["t"]) == title_key(old_entry["t"]):
+                old_entry["u"] = it["u"]
             if it["s"] and not old_entry.get("s") and it["u"] == old_entry["u"]:
                 old_entry["s"] = it["s"]
             if (old_entry.get("u"), old_entry.get("s")) != before:
@@ -623,12 +619,32 @@ def main():
         "candidatas_con_extracto": sum(bool(i["s"]) for i in candidates),
         "candidatas_enlace_directo": sum(direct(i) for i in candidates),
         "extractos_consultados": n_meta,
+        "enlaces_recuperados_en_corrida": recovered,
+        "recuperadas_publicadas": sum(i.get("enlace_origen") == "indice_publico" for i in items),
+        "nuevas": sum(i["id"] not in previous for i in items),
+        "nuevas_con_enlace_directo": sum(i["id"] not in previous and direct(i) for i in items),
+        "nuevas_recuperadas_en_indice": sum(i["id"] not in previous and i.get("enlace_origen") == "indice_publico" for i in items),
     }
+    day = updated.date().isoformat()
+    journal_path = os.path.join(DATA, "calidad-diaria.json")
+    journal = load(journal_path, {})
+    edition_snapshot = {"actualizado": updated.isoformat(), "notas": len(items),
+                        "con_extracto": sum(bool(i["s"]) for i in items),
+                        "enlace_directo": sum(direct(i) for i in items),
+                        "norma_estudio_caso": sum(i["type"] in {"norma", "estudio", "caso"} for i in items),
+                        "fuentes_con_notas": len({i["src"] for i in items}),
+                        "fuentes_activas": len(status), "fuentes_respondiendo": ok,
+                        "notas_publicadas_ultimas_72h": sum(i["d"] is not None and NOW - i["d"] <= timedelta(hours=72) for i in items),
+                        "directas_publicadas_ultimas_72h": sum(i["d"] is not None and NOW - i["d"] <= timedelta(hours=72) and direct(i) for i in items),
+                        **{k: quality[k] for k in ("nuevas", "nuevas_con_enlace_directo", "nuevas_recuperadas_en_indice", "recuperadas_publicadas", "enlaces_recuperados_en_corrida")}}
+    journal[day] = edition_snapshot
+    save(journal_path, dict(sorted(journal.items())[-60:]))
     save(os.path.join(DATA, "status.json"), {
         "updated": updated.isoformat(),
         "sources_ok": ok,
         "sources_total": len(status),
         "calidad": quality,
+        "exclusiones": exclusions,
         "sources": status,
     })
     print(f"\n{len(items)} notas · {ok}/{len(status)} fuentes OK")
@@ -642,5 +658,3 @@ if __name__ == "__main__":
         print(json.dumps(audit_archive(cfg["sources"], taxonomy), ensure_ascii=False, indent=2))
     else:
         sys.exit(main())
-
-

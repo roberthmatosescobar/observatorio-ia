@@ -14,13 +14,15 @@
     {
       "id": "andina",
       "name": "Andina",
-      "kind": "rss",
-      "url": "https://andina.pe/agencia/rss/3.xml",
+      "kind": "indice_publico",
       "region": "PE",
       "tier": 3,
       "trust": "Oficial",
       "ai_only": false,
-      "lang": "es"
+      "lang": "es",
+      "indice_publico": "https://andina.pe/agencia/seccion-cienciatecnologia-41.aspx",
+      "patron_nota": "/agencia/noticia-[^/]+\\.aspx",
+      "homepage": "https://andina.pe/agencia/seccion-cienciatecnologia-41.aspx"
     },
     {
       "id": "elcomercio",
@@ -48,12 +50,13 @@
       "id": "gestion",
       "name": "Gestión",
       "kind": "rss",
-      "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
+      "url": "https://gestion.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
       "region": "PE",
       "tier": 2,
       "trust": "Prensa de negocios",
       "ai_only": false,
-      "lang": "es"
+      "lang": "es",
+      "homepage": "https://gestion.pe/rss/"
     },
     {
       "id": "gestion-economia",
@@ -255,18 +258,6 @@
       "axis": "empresas"
     },
     {
-      "id": "mit-sloan",
-      "name": "MIT Sloan Management Review",
-      "kind": "rss",
-      "url": "https://sloanreview.mit.edu/feed/",
-      "region": "INT",
-      "tier": 2,
-      "trust": "Análisis",
-      "ai_only": false,
-      "lang": "en",
-      "axis": "empresas"
-    },
-    {
       "id": "techcrunch-ai",
       "name": "TechCrunch",
       "kind": "rss",
@@ -399,11 +390,12 @@
       "id": "semanaeconomica-ia",
       "name": "Semana Económica",
       "kind": "gn",
-      "q": "\"inteligencia artificial\" site:semanaeconomica.com",
+      "q": "site:semanaeconomica.com (\"inteligencia artificial\" OR \"machine learning\" OR ChatGPT OR \"IA generativa\")",
       "region": "PE",
       "tier": 2,
-      "ai_only": true,
-      "trust": "Prensa de negocios"
+      "ai_only": false,
+      "trust": "Prensa de negocios",
+      "homepage": "https://www.semanaeconomica.com/"
     },
     {
       "id": "rpp-ia",
@@ -450,11 +442,12 @@
       "id": "americaeconomia-ia",
       "name": "América Economía",
       "kind": "gn",
-      "q": "\"inteligencia artificial\" site:americaeconomia.com",
+      "q": "site:americaeconomia.com (\"inteligencia artificial\" OR \"machine learning\" OR ChatGPT OR \"IA generativa\")",
       "region": "LATAM",
       "tier": 2,
-      "ai_only": true,
-      "trust": "Prensa de negocios"
+      "ai_only": false,
+      "trust": "Prensa de negocios",
+      "homepage": "https://www.americaeconomia.com/"
     },
     {
       "id": "latam-regulacion-ia",
@@ -517,14 +510,16 @@
     {
       "id": "gartner-ai",
       "name": "Gartner",
-      "kind": "gn",
-      "q": "\"AI\" site:gartner.com/en/newsroom",
+      "kind": "indice_publico",
       "region": "INT",
       "tier": 2,
       "ai_only": true,
       "lang": "en",
       "trust": "Análisis",
-      "axis": "empresas"
+      "axis": "empresas",
+      "indice_publico": "https://www.gartner.com/en/newsroom",
+      "patron_nota": "/en/newsroom/press-releases/[^/]+/?",
+      "homepage": "https://www.gartner.com/en/newsroom"
     },
     {
       "id": "hbr-ai",
@@ -555,15 +550,17 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "kind": "gn",
-      "q": "site:anthropic.com/news Claude OR AI",
+      "kind": "indice_publico",
       "homepage": "https://www.anthropic.com/news",
       "region": "INT",
       "tier": 1,
       "trust": "Empresa (fuente primaria)",
       "lang": "en",
       "axis": "herramientas",
-      "max": 5
+      "max": 5,
+      "indice_publico": "https://www.anthropic.com/news",
+      "patron_nota": "/news/[^/]+/?",
+      "ai_only": true
     },
     {
       "id": "deepmind",
@@ -608,15 +605,17 @@
     {
       "id": "meta-ai",
       "name": "Meta AI",
-      "kind": "gn",
-      "q": "site:ai.meta.com/blog Meta OR Llama",
-      "homepage": "https://ai.meta.com/blog/",
+      "kind": "indice_publico",
+      "homepage": "https://about.fb.com/news/",
       "region": "INT",
       "tier": 1,
       "trust": "Empresa (fuente primaria)",
       "lang": "en",
       "axis": "herramientas",
-      "max": 5
+      "max": 5,
+      "indice_publico": "https://about.fb.com/news/",
+      "patron_nota": "/news/20[0-9]{2}/[0-9]{2}/[^/]+/?",
+      "ai_only": false
     },
     {
       "id": "deepseek",
@@ -635,8 +634,7 @@
     {
       "id": "mistral-ai",
       "name": "Mistral AI",
-      "kind": "gn",
-      "q": "site:mistral.ai/news Mistral",
+      "kind": "rss",
       "homepage": "https://mistral.ai/news/",
       "region": "INT",
       "tier": 1,
@@ -644,7 +642,9 @@
       "lang": "en",
       "axis": "herramientas",
       "max": 5,
-      "radar": "EU"
+      "radar": "EU",
+      "url": "https://mistral.ai/news/rss",
+      "ai_only": true
     },
     {
       "id": "rundown-ai",
@@ -697,7 +697,7 @@
       "trust": "Especializada",
       "lang": "es",
       "axis": "herramientas",
-      "max": 5
+      "ai_only": false
     },
     {
       "id": "artificial-analysis",
@@ -750,7 +750,6 @@
       "trust": "Repositorio de prepublicaciones",
       "lang": "en",
       "axis": "herramientas",
-      "max": 6,
       "type": "estudio",
       "ai_only": true
     },
@@ -987,15 +986,16 @@
     {
       "id": "larepublica-cr",
       "name": "La República Costa Rica",
-      "homepage": "https://www.larepublica.net/",
-      "kind": "gn",
-      "q": "site:larepublica.net \"inteligencia artificial\"",
+      "homepage": "https://www.larepublica.net/tag/inteligencia-artificial/",
+      "kind": "indice_publico",
       "lang": "es",
       "region": "LATAM",
       "radar": "LATAM",
       "tier": 2,
       "trust": "Especializada",
-      "max": 4
+      "max": 4,
+      "indice_publico": "https://www.larepublica.net/tag/inteligencia-artificial/",
+      "patron_nota": "/(?:noticia/)?[a-z0-9]+(?:-[a-z0-9]+){3,}/?"
     },
     {
       "id": "revista-mercado",
@@ -1209,14 +1209,15 @@
       "id": "import-ai",
       "name": "Import AI",
       "homepage": "https://importai.substack.com/",
-      "kind": "gn",
+      "kind": "rss",
       "lang": "en",
       "region": "INT",
       "radar": "WORLD",
       "tier": 2,
       "trust": "Especializada",
       "max": 5,
-      "q": "site:importai.substack.com"
+      "url": "https://importai.substack.com/feed",
+      "ai_only": true
     },
     {
       "id": "monos-estocasticos",
@@ -1235,27 +1236,28 @@
       "id": "contxto",
       "name": "Contxto",
       "homepage": "https://contxto.substack.com/newsletters",
-      "kind": "gn",
+      "kind": "rss",
       "lang": "es",
       "region": "LATAM",
       "radar": "LATAM",
       "tier": 2,
       "trust": "Especializada",
       "max": 5,
-      "q": "site:contxto.substack.com"
+      "url": "https://contxto.substack.com/feed"
     },
     {
       "id": "chinai",
       "name": "ChinAI",
       "homepage": "https://chinai.substack.com/",
-      "kind": "gn",
+      "kind": "rss",
       "lang": "en",
       "region": "INT",
       "radar": "ASIA",
       "tier": 2,
       "trust": "Especializada",
       "max": 5,
-      "q": "site:chinai.substack.com"
+      "url": "https://chinai.substack.com/feed",
+      "ai_only": true
     },
     {
       "id": "n8n-blog",
@@ -1273,15 +1275,17 @@
     {
       "id": "langchain-blog",
       "name": "LangChain Blog",
-      "url": "https://blog.langchain.com/rss/",
-      "homepage": "https://blog.langchain.com/",
-      "kind": "rss",
+      "homepage": "https://www.langchain.com/blog",
+      "kind": "indice_publico",
       "lang": "en",
       "region": "INT",
       "radar": "WORLD",
       "tier": 2,
       "trust": "Especializada",
-      "max": 5
+      "max": 5,
+      "indice_publico": "https://www.langchain.com/blog",
+      "patron_nota": "/blog/[^/]+/?",
+      "ai_only": true
     },
     {
       "id": "simon-willison",
@@ -1325,13 +1329,14 @@
       "id": "ia-en-espanol",
       "name": "IA en Español",
       "homepage": "https://iaenespanol.club/",
-      "kind": "gn",
-      "q": "site:iaenespanol.club",
+      "kind": "rss",
       "lang": "es",
       "region": "INT",
       "tier": 2,
       "trust": "Especializada",
-      "max": 4
+      "max": 4,
+      "url": "https://aplicacionesai.substack.com/feed",
+      "ai_only": true
     },
     {
       "id": "smol-ai",
@@ -1347,4 +1352,3 @@
     }
   ]
 }
-

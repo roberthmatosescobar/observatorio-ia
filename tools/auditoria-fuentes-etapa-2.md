@@ -5,24 +5,24 @@ Corte original del 29 de noviembre, 330 noticias y 70 de 109 identificadores de 
 | Fuente | Motivo observado | Decisión | Razón |
 |---|---|---|---|
 | El Peruano · Normas legales | El sitemap respondió con cero notas admitidas en ese corte. | Mantener | Registro oficial de normas, cuya publicación depende de nuevas disposiciones. |
-| Andina | El RSS respondió con cero notas admitidas en ese corte. | Corregir | Mantener el canal oficial y comprobar una sección oficial más específica. El canal actual respondió pero no aportó notas elegibles. |
-| Gestión | El RSS respondió con cero notas admitidas en ese corte. | Corregir | Contrastar el RSS directo con la consulta indexada y rescatar enlaces del editor cuando coincidan por título. |
+| Andina | El RSS respondió con cero notas admitidas en ese corte. | Corregida | Sección oficial Ciencia y Tecnología, con enlaces y metadatos públicos. Conserva cobertura oficial. |
+| Gestión | El RSS respondió con cero notas admitidas en ese corte. | Corregida | RSS de Tecnología publicado en el directorio RSS del medio. |
 | NIST | El RSS respondió con cero notas admitidas en ese corte. | Mantener | Estándares y guías oficiales de IA con publicación irregular. |
-| MIT Sloan Management Review | El RSS respondió con cero notas admitidas en ese corte. | Corregir | Comprobar entrada y fechas del feed de análisis. Mantener extractos públicos y el enlace del editor. |
-| Semana Económica | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Probar una consulta institucional más amplia y validar cómo el medio publica sus enlaces. |
-| América Economía | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Revisar cobertura regional y comparar las variantes en español y portugués. |
+| MIT Sloan Management Review | El RSS respondió con cero notas admitidas en ese corte. | Retirada | MIT Sloan anunció el cierre de la etapa editorial regular en noviembre de 2026. Se retira el RSS anterior del refresco y se conserva el archivo. La nueva publicación requiere su propio canal confirmado. |
+| Semana Económica | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | Consulta al dominio del medio con varios términos explícitos de IA. El filtro editorial descarta resultados sin contexto de IA. |
+| América Economía | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | Consulta al dominio del medio con varios términos de IA y validación temática antes de publicar. |
 | UNESCO | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Informes y recomendaciones institucionales que no tienen frecuencia diaria. |
 | Stanford HAI | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Investigación académica y AI Index. |
-| Gartner | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Restringir a novedades y estudios públicos del editor. Mantener solo referencias que pueda comprobar. |
-| Anthropic | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Priorizar avisos de la página oficial. El buscador actual queda como descubrimiento hasta validar un canal público estable. |
-| Google DeepMind | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Migrado a su RSS de blog para recibir título, fecha y enlace directo del proveedor. |
-| NVIDIA | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Migrado al RSS de la sala de prensa con filtro de IA. |
-| Meta AI | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Revisar las variantes del dominio oficial de anuncios y su fecha de publicación. |
+| Gartner | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | Sala de prensa del editor, limitada a comunicados con título y fecha públicos. |
+| Anthropic | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | Sala de prensa oficial como índice de enlaces directos, con validación de título y fecha. |
+| Google DeepMind | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | RSS del blog oficial. |
+| NVIDIA | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | RSS de la sala de prensa oficial con filtro temático. |
+| Meta AI | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | Sala de prensa pública de Meta, con filtro de IA y fecha de publicación. |
 | DeepSeek | 1 notas principales en el corte de contraste (gn). | Mantener | Fuente primaria de lanzamientos, con publicaciones no diarias. |
-| Mistral AI | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Comprobar el dominio y las rutas del centro de noticias. Mantener seguimiento de anuncios primarios. |
-| Genbeta | El RSS respondió con cero notas admitidas en ese corte. | Corregir | El RSS directo existe. Revisar el recorte de cinco entradas antes de declarar falta de contenido. |
+| Mistral AI | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | RSS del centro de noticias de Mistral. |
+| Genbeta | El RSS respondió con cero notas admitidas en ese corte. | Corregida | Se eliminó el recorte de cinco entradas del RSS antes del filtro temático. |
 | Artificial Analysis | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Referencia para benchmarks de modelos cuando publica novedades fechadas. |
-| arXiv · Artificial Intelligence | El RSS respondió con cero notas admitidas en ese corte. | Corregir | Conservar el repositorio científico. Validar fecha de publicación, tipo preprint y límite del RSS cs.AI. |
+| arXiv · Artificial Intelligence | El RSS respondió con cero notas admitidas en ese corte. | Corregida | Se procesa el RSS cs.AI completo antes del filtro temporal. Se conserva el tipo estudio como repositorio de prepublicaciones. |
 | IMDA Singapur | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Autoridad de Singapur para iniciativas y gobernanza digital. |
 | CNPq Brasil | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Canal brasileño oficial de investigación y convocatorias relevantes. |
 | Comisión Europea · IA | 3 entradas admitidas en la consulta, ninguna como nota principal (gn). | Mantener | La Comisión Europea responde. En el último corte recuperó entradas pero ninguna llegó a ser nota principal. |
@@ -30,19 +30,28 @@ Corte original del 29 de noviembre, 330 noticias y 70 de 109 identificadores de 
 | One Useful Thing | El RSS respondió con cero notas admitidas en ese corte. | Mantener | Análisis de IA aplicada que se publica de forma periódica. |
 | StartSe | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Perspectiva empresarial de Brasil en portugués. |
 | Cuti | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Cobertura institucional del sector tecnológico de Uruguay. |
-| La República Costa Rica | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Separar el medio costarricense de sus homónimos. Conservar cobertura local. |
+| La República Costa Rica | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | Índice del propio editor costarricense, en la etiqueta Inteligencia Artificial. |
 | Mila | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Fuente académica de investigación en IA. |
 | ETH AI Center | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Investigación académica y publicaciones institucionales. |
 | The Alan Turing Institute | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Centro académico con estudios y evidencia pública. |
 | AI Singapore | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Cobertura institucional de programas y adopción de IA. |
 | Australian Financial Review | 1 notas principales en el corte de contraste (gn). | Mantener | Cobertura regional de negocios en Oceanía. Mantener enlaces y metadatos públicos. |
-| Import AI | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Revisar fechas del índice público y cobertura de la consulta. Mantener el boletín de investigación. |
+| Import AI | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | RSS público del autor en Substack. |
 | Monos Estocásticos | El RSS respondió con cero notas admitidas en ese corte. | Mantener | Análisis especializado en español con cadencia de boletín. |
-| Contxto | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Validar el índice público y la regularidad editorial de la cobertura regional. |
-| ChinAI | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Verificar las fechas recuperadas del índice público y la cobertura de sus entradas. |
-| LangChain Blog | El RSS respondió con cero notas admitidas en ese corte. | Corregir | El sitio editorial vigente está en langchain.com/blog. Verificar un feed oficial compatible antes de cambiar la configuración. |
-| IA en Español | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregir | Confirmar identidad del editor y dominio de la publicación antes de cambiar la consulta. |
+| Contxto | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | RSS del boletín oficial, con filtro temático. Una edición fuera de la ventana queda en el archivo. |
+| ChinAI | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | RSS público del boletín en Substack. |
+| LangChain Blog | El RSS respondió con cero notas admitidas en ese corte. | Corregida | Índice editorial vigente en LangChain, con enlaces y metadatos públicos. |
+| IA en Español | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Corregida | RSS de aplicacionesai.substack.com. La página del boletín confirma la identidad con el contacto publicado en iaenespanol.club. |
 | AI News (Smol) | La búsqueda indexada respondió con cero notas admitidas en ese corte. | Mantener | Boletín especializado con publicaciones no diarias. |
 
 Las decisiones de corrección distinguen cambios implementados (Google DeepMind y NVIDIA) de verificaciones posteriores de canales. Ninguna fuente oficial ni ninguna fuente con evidencia insuficiente fue retirada. Para la edición actual se prefieren fichas con descripción y enlace al editor. El archivo conserva las notas admitidas que quedaron fuera de esa edición.
 
+
+
+## Cómo verificar el resultado del canal
+
+La decisión de la tabla registra el cambio aplicado al canal. Los campos `ok`, `canal`, `entradas` e `items` de [status.json](../data/status.json) distinguen respuesta válida, entradas obtenidas y notas admitidas. Las fuentes oficiales con poca frecuencia permanecen activas.
+
+- [Directorio RSS de Gestión](https://gestion.pe/rss/)
+- [Comunicado de MIT Sloan](https://mitsloan.mit.edu/press/update-mit-sloan-management-review)
+- [Página del boletín IA en Español](https://aplicacionesai.substack.com/about)
