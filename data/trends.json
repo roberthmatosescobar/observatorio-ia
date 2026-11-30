@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:05:52.292672+00:00",
+ "updated": "2026-11-30T14:06:40.191895+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-12",
@@ -18,8 +18,8 @@
   0,
   7,
   235,
-  659,
-  51
+  678,
+  72
  ],
  "semanas_comparables": [],
  "ejes": {
@@ -30,8 +30,8 @@
    0,
    0,
    35,
-   102,
-   16
+   109,
+   20
   ],
   "gobierno": [
    0,
@@ -39,9 +39,9 @@
    0,
    0,
    2,
-   32,
-   91,
-   9
+   33,
+   99,
+   12
   ],
   "empresas": [
    0,
@@ -49,9 +49,9 @@
    0,
    0,
    2,
-   73,
-   264,
-   24
+   75,
+   275,
+   33
   ],
   "herramientas": [
    0,
@@ -59,9 +59,9 @@
    0,
    0,
    5,
-   104,
+   103,
    291,
-   26
+   34
   ],
   "latam": [
    0,
@@ -70,15 +70,15 @@
    0,
    1,
    90,
-   253,
-   10
+   267,
+   15
   ]
  },
  "temas_suben": [
   {
    "id": "derechos-autor",
    "nombre": "Propiedad intelectual",
-   "actual": 1,
+   "actual": 2,
    "anterior": 3,
    "serie": [
     0,
@@ -88,14 +88,30 @@
     0,
     0,
     3,
-    1
+    2
+   ]
+  },
+  {
+   "id": "salud",
+   "nombre": "Salud",
+   "actual": 2,
+   "anterior": 6,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    6,
+    2
    ]
   },
   {
    "id": "energia",
    "nombre": "Energía y agua",
    "actual": 1,
-   "anterior": 4,
+   "anterior": 5,
    "serie": [
     0,
     0,
@@ -103,7 +119,7 @@
     0,
     0,
     2,
-    4,
+    5,
     1
    ]
   },
@@ -124,26 +140,10 @@
    ]
   },
   {
-   "id": "salud",
-   "nombre": "Salud",
-   "actual": 1,
-   "anterior": 6,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    6,
-    1
-   ]
-  },
-  {
    "id": "mineria",
    "nombre": "Minería e industria",
-   "actual": 3,
-   "anterior": 14,
+   "actual": 5,
+   "anterior": 17,
    "serie": [
     0,
     0,
@@ -151,15 +151,15 @@
     0,
     0,
     3,
-    14,
-    3
+    17,
+    5
    ]
   },
   {
    "id": "educacion",
    "nombre": "Educación",
-   "actual": 0,
-   "anterior": 15,
+   "actual": 1,
+   "anterior": 16,
    "serie": [
     0,
     0,
@@ -167,15 +167,15 @@
     0,
     1,
     5,
-    15,
-    0
+    16,
+    1
    ]
   },
   {
    "id": "banca",
    "nombre": "Banca, finanzas y seguros",
    "actual": 2,
-   "anterior": 21,
+   "anterior": 22,
    "serie": [
     0,
     0,
@@ -183,14 +183,14 @@
     0,
     0,
     6,
-    21,
+    22,
     2
    ]
   },
   {
    "id": "empleo",
    "nombre": "Empleo y talento",
-   "actual": 2,
+   "actual": 3,
    "anterior": 25,
    "serie": [
     0,
@@ -200,7 +200,7 @@
     1,
     9,
     25,
-    2
+    3
    ]
   }
  ],
@@ -208,7 +208,7 @@
   {
    "id": "amazon",
    "nombre": "Amazon",
-   "actual": 1,
+   "actual": 4,
    "anterior": 6,
    "serie": [
     0,
@@ -218,14 +218,14 @@
     0,
     1,
     6,
-    1
+    4
    ]
   },
   {
    "id": "apple",
    "nombre": "Apple",
    "actual": 0,
-   "anterior": 5,
+   "anterior": 6,
    "serie": [
     0,
     0,
@@ -233,7 +233,7 @@
     0,
     0,
     0,
-    5,
+    6,
     0
    ]
   },
@@ -256,7 +256,7 @@
   {
    "id": "microsoft",
    "nombre": "Microsoft",
-   "actual": 0,
+   "actual": 1,
    "anterior": 11,
    "serie": [
     0,
@@ -266,14 +266,14 @@
     0,
     2,
     11,
-    0
+    1
    ]
   },
   {
    "id": "meta",
    "nombre": "Meta",
    "actual": 1,
-   "anterior": 17,
+   "anterior": 18,
    "serie": [
     0,
     0,
@@ -281,14 +281,14 @@
     0,
     0,
     3,
-    17,
+    18,
     1
    ]
   },
   {
    "id": "google",
    "nombre": "Google",
-   "actual": 2,
+   "actual": 3,
    "anterior": 30,
    "serie": [
     0,
@@ -298,7 +298,7 @@
     0,
     18,
     30,
-    2
+    3
    ]
   },
   {
@@ -336,67 +336,67 @@
  ],
  "punto_ciego": [
   {
+   "id": "derechos-autor",
+   "nombre": "Propiedad intelectual",
+   "mundo": 4,
+   "peru": 0
+  },
+  {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "mundo": 65,
+   "mundo": 66,
    "peru": 4
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "mundo": 59,
+   "mundo": 60,
    "peru": 7
-  },
-  {
-   "id": "regulacion-ia",
-   "nombre": "Leyes y regulación de IA",
-   "mundo": 29,
-   "peru": 6
   },
   {
    "id": "salud",
    "nombre": "Salud",
-   "mundo": 8,
+   "mundo": 9,
    "peru": 2
+  },
+  {
+   "id": "regulacion-ia",
+   "nombre": "Leyes y regulación de IA",
+   "mundo": 31,
+   "peru": 7
   },
   {
    "id": "datos-personales",
    "nombre": "Datos personales y privacidad",
    "mundo": 4,
    "peru": 1
-  },
-  {
-   "id": "banca",
-   "nombre": "Banca, finanzas y seguros",
-   "mundo": 15,
-   "peru": 4
   }
  ],
  "conteo_temas": {
-  "agentes": 79,
-  "regulacion-ia": 53,
-  "empleo": 37,
-  "banca": 29,
-  "chips": 80,
-  "ciberseguridad": 40,
+  "agentes": 81,
+  "regulacion-ia": 57,
+  "empleo": 38,
+  "banca": 30,
+  "chips": 81,
+  "ciberseguridad": 43,
   "mercados": 86,
-  "salud": 11,
-  "educacion": 21,
+  "salud": 12,
+  "educacion": 23,
   "datos-personales": 5,
-  "derechos-autor": 4,
+  "derechos-autor": 5,
   "sector-publico": 8,
-  "energia": 7,
-  "mineria": 20
+  "energia": 8,
+  "mineria": 25
  },
  "conteo_entidades": {
-  "openai": 80,
-  "anthropic": 74,
-  "google": 50,
-  "microsoft": 13,
+  "openai": 82,
+  "anthropic": 75,
+  "google": 51,
+  "microsoft": 14,
   "nvidia": 60,
-  "meta": 21,
-  "amazon": 8,
-  "apple": 5,
+  "meta": 22,
+  "amazon": 11,
+  "apple": 6,
   "ue": 9,
   "china": 42,
   "pcm": 2,
