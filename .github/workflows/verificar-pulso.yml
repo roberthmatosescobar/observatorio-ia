@@ -1,0 +1,34 @@
+name: Verificar transición editorial de Pulso IA
+on:
+  push:
+    branches: [pulso-ia-etapa-1]
+    paths: ['assets/**', 'scripts/**', 'tools/probar-pulso.mjs', '.github/workflows/verificar-pulso.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar Chromium
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Simular el lunes 7 de diciembre
+        run: |
+          git fetch origin main
+          git worktree add --detach "$RUNNER_TEMP/pulso-antes" FETCH_HEAD
+          node tools/probar-pulso.mjs "$RUNNER_TEMP/pulso-antes"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: capturas-etapa-1
+          path: capturas-etapa-1/
+
