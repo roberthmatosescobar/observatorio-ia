@@ -34,6 +34,7 @@ function note(item, translations) {
 function sortedNotes(items, translations, now, maxAge) {
   const unique = new Map();
   for (const item of items) {
+    if (item.ai_relevant !== true) continue;
     const elapsed = now - Date.parse(item.d);
     if (!(elapsed >= 0 && elapsed < maxAge) || unique.has(item.id)) continue;
     const row = note(item, translations);
@@ -101,7 +102,7 @@ function gh(...args) {
 function list(path) {
   return JSON.parse(gh('api','--paginate','--slurp',path)).flat();
 }
-function review(data, repo, now) {
+function review(data, repo, now, relevant) {
   const owner = repo.split('/')[0];
   const title = 'Revisión editorial · Pulso semanal · ' + data.week;
   let issue = data.issue;
@@ -132,6 +133,9 @@ function review(data, repo, now) {
     }
   }
   if (!issue) return;
+  // Apply the current admission rule to notes retained from an earlier issue.
+  issue = {...issue, notes:issue.notes.filter(note =>
+    relevant.has(note.id))};
   data.issue = issue;
   const comments = list('repos/' + repo + '/issues/' + issue.number + '/comments?per_page=100');
   const confirmed = comments.map(comment => approval(comment,issue,data.week,owner,now)).filter(Boolean)
@@ -141,10 +145,13 @@ function review(data, repo, now) {
 function main() {
   const now = Date.now();
   const path = 'data/pulso-editorial.json';
-  const data = generate(now, read('data/latest.json'), read('data/week.json',{}),
-    read('data/traducciones.json',{}), read('config/sources.json').sources, read(path,{}));
+  const latest = read('data/latest.json');
+  const previous = read(path,{});
+  const data = generate(now, latest, read('data/week.json',{}),
+    read('data/traducciones.json',{}), read('config/sources.json').sources, previous);
+  const relevant = new Set(latest.items.filter(item => item.ai_relevant === true).map(item => item.id));
   if (process.env.GH_TOKEN && process.env.GITHUB_REPOSITORY) {
-    try { review(data,process.env.GITHUB_REPOSITORY,now); }
+    try { review(data,process.env.GITHUB_REPOSITORY,now,relevant); }
     catch (error) {
       console.warn('::warning::La revisión editorial no respondió. Se publicará la selección automática.');
       console.warn(error.message.split('\n')[0]);
@@ -153,4 +160,5 @@ function main() {
   writeFileSync(path, JSON.stringify(data,null,2) + '\n');
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();
+
 

@@ -144,14 +144,22 @@ def fetch_elperuano(src, tax):
 
 
 _RX = {}
+EXACT_MODEL_NAMES = {"gemini", "claude", "llama", "grok", "copilot", "chatgpt", "deepseek"}
+AMBIGUOUS_MODEL_NAMES = {"gemini", "claude", "llama"}
+MODEL_CONTEXT = re.compile(
+    r"\b(?:google gemini|anthropic(?:'s)? claude|claude (?:code|opus|sonnet|haiku)|"
+    r"meta(?:'s)? llama|llama\.cpp|(?:gemini|claude|llama) (?:[0-9]+(?:\.[0-9]+)*|app|api|pro|flash|ultra|model|modelo))\b"
+)
 
 
 def has(n, term):
-    """Coincidencia por inicio de palabra; los términos cortos (ia, ai, ley) exigen palabra completa."""
+    """Admite raíces explícitas y plurales, excepto en marcas y términos cortos."""
     rx = _RX.get(term)
     if rx is None:
         t = norm(term).strip()
-        if t.endswith("*"):  # raíz: coincide con cualquier terminación
+        if t.rstrip("*") in EXACT_MODEL_NAMES or t in {"ia", "ai", "ley"}:
+            body, tail = t.rstrip("*"), r"(?![a-z0-9])"
+        elif t.endswith("*"):  # raíz: coincide con cualquier terminación
             body, tail = t[:-1], ""
         else:  # palabra completa, admite plural
             body, tail = t, r"(?:s|es)?(?![a-z0-9])"
@@ -164,14 +172,28 @@ def any_in(n, terms):
 
 
 def is_ai(n, tax):
-    return any_in(n, tax["ai_terms"])
+    return bool(MODEL_CONTEXT.search(n)) or any(
+        has(n, term) for term in tax["ai_terms"] if term not in AMBIGUOUS_MODEL_NAMES
+    )
+
+
+def has_ai_context(item, tax):
+    return is_ai(norm(item["t"]), tax) or is_ai(norm(item.get("s", "")), tax)
+
+
+def excluded_sport(item, tax):
+    title = norm(item["t"])
+    sports = tax.get("exclude_sports", {})
+    return any_in(title, sports.get("terms", ())) or (
+        any_in(title, sports.get("ambiguous", ())) and not has_ai_context(item, tax)
+    )
 
 
 AXIS_PRIORITY = ["regulacion", "gobierno", "empresas", "herramientas"]
 PCT = re.compile(r"\d+(?:[.,]\d+)?\s?%")
 
 
-POLITICAL_COVERAGE = ("campana electoral", "campanas electorales", "partido politico", "partidos politicos",
+POLITICAL_COVERAGE = ("llama a votar", "campana electoral", "campanas electorales", "partido politico", "partidos politicos",
                       "propaganda electoral", "mitin electoral", "sondeo electoral", "election campaign",
                       "political party", "political parties", "campaign rally", "campanha eleitoral",
                       "propaganda eleitoral")
@@ -188,7 +210,7 @@ def excluded_editorial(item):
 
 
 def classify(item, src, tax):
-    if excluded_editorial(item):
+    if excluded_editorial(item) or excluded_sport(item, tax):
         return None
     n = norm(item["t"] + " " + item["s"])
     if any_in(n, tax["exclude"]) or len(item["t"].split()) < tax.get("min_title_words", 0):
@@ -196,11 +218,9 @@ def classify(item, src, tax):
     # Las búsquedas de Google News devuelven notas que solo mencionan la IA de pasada:
     # se exige que el titular (o el extracto, si existe) hable de IA.
     trust_source = src.get("ai_only") and src["kind"] == "rss"
-    if not trust_source:
-        in_title = is_ai(norm(item["t"]), tax)
-        in_body = sum(1 for t in tax["ai_terms"] if has(norm(item["s"]), t))
-        if not (in_title or in_body >= 2):
-            return None
+    ai_relevant = has_ai_context(item, tax)
+    if not trust_source and not ai_relevant:
+        return None
     hits = {k: sum(1 for t in v["terms"] if has(n, t)) for k, v in tax["axes"].items()}
     region = src.get("region", "INT")
     if region in ("PE", "LATAM") and any_in(n, tax["region_terms"]["INT"]) and not any_in(n, tax["region_terms"]["PE"]):
@@ -246,7 +266,7 @@ def classify(item, src, tax):
         axes.insert(0, hint)
     if not axes:
         axes = ["empresas"] if areas else ["herramientas"]
-    return {"axes": axes, "region": region, "type": typ, "areas": areas}
+    return {"axes": axes, "region": region, "type": typ, "areas": areas, "ai_relevant": ai_relevant}
 
 
 def score(item, src):
@@ -344,6 +364,32 @@ def serial(it):
     out = dict(it)
     out["d"] = it["d"].isoformat() if it["d"] else None
     return out
+
+
+def audit_archive(sources, tax, apply=False):
+    """Evalúa todos los meses con la misma regla de admisión que latest."""
+    by_id = {src["id"]: src for src in sources}
+    removed = []
+    directory = os.path.join(DATA, "archive")
+    for filename in sorted(os.listdir(directory)):
+        if not re.fullmatch(r"[0-9]{4}-[0-9]{2}\.json", filename):
+            continue
+        path = os.path.join(directory, filename)
+        archive = load(path)
+        retained = []
+        for item in archive["items"]:
+            source = by_id.get(item.get("src"), {"kind": "historical"})
+            if not classify(item, source, tax):
+                removed.append({"mes": filename[:-5], "id": item["id"],
+                                "fuente": item.get("f"), "titulo": item["t"]})
+            else:
+                retained.append(item)
+        if apply and len(retained) != len(archive["items"]):
+            archive["items"] = retained
+            if "count" in archive:
+                archive["count"] = len(retained)
+            save(path, archive)
+    return removed
 
 
 def main():
@@ -458,7 +504,13 @@ def main():
         "items": [serial(i) for i in picked],
     })
 
-    # Archivo mensual (nada se pierde)
+    # Revisar los registros históricos con las reglas vigentes antes de añadir nuevas notas.
+    removed = audit_archive(cfg["sources"], tax, apply=True)
+    print(f"Archivo: {len(removed)} notas retiradas por relevancia")
+    for item in removed:
+        print(json.dumps(item, ensure_ascii=False))
+
+    # Archivo mensual
     for it in items:
         if not it["d"]:
             continue
@@ -497,4 +549,10 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    if sys.argv[1:] == ["--auditar-archivo"]:
+        cfg = load(os.path.join(ROOT, "config", "sources.json"))
+        taxonomy = load(os.path.join(ROOT, "config", "taxonomy.json"))
+        print(json.dumps(audit_archive(cfg["sources"], taxonomy), ensure_ascii=False, indent=2))
+    else:
+        sys.exit(main())
+
