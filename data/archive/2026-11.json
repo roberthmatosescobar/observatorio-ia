@@ -85,7 +85,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.93,
+   "score": 3.92,
    "temas": [
     "chips"
    ],
@@ -226,7 +226,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.76,
+   "score": 3.75,
    "temas": [
     "mercados"
    ],
@@ -249,7 +249,7 @@
    "src": "elcomercio-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.7,
+   "score": 5.69,
    "temas": [],
    "ent": []
   },
@@ -354,7 +354,7 @@
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 6.48,
+   "score": 6.47,
    "temas": [
     "empleo"
    ],
@@ -401,7 +401,7 @@
    "src": "bloomberglinea",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 6.55,
+   "score": 6.54,
    "temas": [
     "mercados"
    ],
@@ -710,7 +710,7 @@
    "src": "mit-tr-es",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.26,
+   "score": 4.25,
    "temas": [],
    "ent": []
   },
@@ -802,7 +802,7 @@
    "src": "ialtanto",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.18,
+   "score": 3.17,
    "temas": [],
    "ent": [
     "openai"
@@ -966,7 +966,7 @@
    "src": "elcomercio-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.08,
+   "score": 5.07,
    "temas": [
     "ciberseguridad"
    ],
@@ -1009,7 +1009,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.85,
+   "score": 3.84,
    "temas": [
     "mineria"
    ],
@@ -1033,7 +1033,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.75,
+   "score": 3.74,
    "temas": [],
    "ent": []
   },
@@ -1124,7 +1124,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.78,
+   "score": 4.77,
    "temas": [
     "ciberseguridad"
    ],
@@ -1323,7 +1323,7 @@
    "id": "97f4aa4edd39",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 4.6,
+   "score": 4.59,
    "temas": [],
    "ent": []
   },
@@ -1342,7 +1342,7 @@
    "id": "cbcb9e589ac4",
    "src": "ft-ai",
    "tier": 2,
-   "score": 2.8,
+   "score": 2.79,
    "temas": [],
    "ent": []
   },
@@ -1363,7 +1363,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.6,
+   "score": 4.59,
    "temas": [
     "salud"
    ],
@@ -1410,7 +1410,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.15,
+   "score": 3.14,
    "temas": [
     "banca"
    ],
@@ -1517,7 +1517,7 @@
    "id": "d2b905e17da6",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.69,
+   "score": 3.68,
    "temas": [
     "mineria"
    ],
@@ -1624,6 +1624,26 @@
    ]
   },
   {
+   "t": "El 57% de los argentinos no quiere que la inteligencia artificial pague por ellos",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYkJXUzBqQi10YkgzNlF3YlMyNzBFU0Yzb3dvb1EtY3BFaWx6LVRQVFREMDlHSDNUUnZ5enpNLXJMREZmWXlrRkd3THBwSm9GbC14dU5lME1hWXBYMHY2amQ0b3Z4YUs4Vjd4VjNmVlptMG1tX256enVUbUozYUJqTkJfdXJybDB5Z1RlbzVYcHBwM25OV2hDWUZPMFU0dFcxQm9RdER5OF9QcFlJVW9zckY4dXl1dWl2MThUQ2dPX3N5djR30gHKAUFVX3lxTFB6SnYxbWRndXMybl9zaDNvaGoxOU5WVDRRT0tEcmlIRXBlNVNTX2R5RTdYU09GTGNHcWNGMktEaXV2c3dpLTBvWElieFFwVmVZbDFkZGZIX0FFU2NZdVl2WHRTMksyLVBvMlFTYS1oQ1NOUXY3VUxMZ0g0Y05fSWQ0YUlIX0pMNlgwOExMLV9GUlNvdFdzTF9Mc25VbVJZd0tnVzI5Ym10YVJUOEpJaGZhWXg1ZVBLWDlOMnZvSVI5eGJqV0RlQ3lBNnc?oc=5",
+   "d": "2026-11-27T22:46:30+00:00",
+   "s": "",
+   "f": "iProUP",
+   "axes": [
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "estudio",
+   "areas": [],
+   "id": "7e2d78afccad",
+   "src": "iproup",
+   "tier": 2,
+   "trust": "Especializada",
+   "score": 4.72,
+   "temas": [],
+   "ent": []
+  },
+  {
    "t": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
    "u": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
    "d": "2026-11-27T22:19:18+00:00",
@@ -1662,6 +1682,31 @@
    "tier": 1,
    "score": 3.49,
    "temas": [],
+   "ent": []
+  },
+  {
+   "t": "Lanzan un sistema antifraude para saber quién está detrás de cada agente de IA",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGlicmJHbTRRSkl0em5zVXRnamNiVm85Vm5rc2JrbG9wVDdIMGdGZHpOZHRuQ19ic1QxTllkcm5XVU5SSGt6ejNvYy1md0FNczJ4aUpoZlZfSnc3NlZxWF80cXlkQnBhLVhhOWFXSnIzRl90RnZhaG1XZDhfWkhVd1F0S0t2dDc1MlhqUGhlbHNjLU5ZVUZzWGs1R0RGb0pUaURCNWZhT3M4YVNpZVh0aTVLd3lSY0N0U1p5LU5hbUpGd9IBxwFBVV95cUxPSE84cnJFQTl6X3FrWnU0V2JTblpXQU1HeUJleEtDSDdEa2dVWW4yaVhFZDdMNFdrWXh4UFFqRE5iWWlLb2ZEV29VRGRpbXlKem9ybUJyNnBFX2gxQ29ydDZTWjJ0VnJadk5VNTE4Y1hseGZQWmNhZm1nSzFLNElfTkxadXJWS1pEbkhtMkRaR05wVG1JZk9WeU4tUl9Ia1RfLU9SMnk5ZDFOZmdMMzZvUFNlTmYxM1JmZVowdVBWaTJBYmxpeXp3?oc=5",
+   "d": "2026-11-27T21:15:00+00:00",
+   "s": "",
+   "f": "iProUP",
+   "axes": [
+    "herramientas",
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "caso",
+   "areas": [
+    "Tecnología"
+   ],
+   "id": "8d8d6836596f",
+   "src": "iproup",
+   "tier": 2,
+   "trust": "Especializada",
+   "score": 4.88,
+   "temas": [
+    "agentes"
+   ],
    "ent": []
   },
   {
@@ -1727,7 +1772,7 @@
    "id": "fd3f1c1058a8",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 5.27,
+   "score": 5.26,
    "temas": [],
    "ent": [
     "google"
@@ -1854,7 +1899,7 @@
    "src": "venturebeat-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.53,
+   "score": 2.52,
    "temas": [],
    "ent": []
   },
@@ -2163,7 +2208,7 @@
    "id": "8abc3d4dc841",
    "src": "elperuano-ia",
    "tier": 3,
-   "score": 7.85,
+   "score": 7.84,
    "temas": [
     "empleo"
    ],
@@ -2186,7 +2231,7 @@
    "id": "e68e200b803c",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 5.25,
+   "score": 5.24,
    "temas": [],
    "ent": []
   },
@@ -2239,7 +2284,7 @@
    "src": "dplnews",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.74,
+   "score": 4.73,
    "temas": [],
    "ent": [
     "google"
@@ -2379,7 +2424,7 @@
    "id": "5e4dbe9b81f5",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 5.22,
+   "score": 5.21,
    "temas": [
     "educacion"
    ],
@@ -2406,7 +2451,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.12,
+   "score": 4.11,
    "temas": [
     "chips",
     "energia"
@@ -2664,7 +2709,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 1.34,
+   "score": 1.33,
    "temas": [],
    "ent": [
     "china"
@@ -2707,7 +2752,7 @@
    "src": "sifted",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.03,
+   "score": 4.02,
    "temas": [],
    "ent": []
   },
@@ -2793,7 +2838,7 @@
    "id": "28671af81d46",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 4.97,
+   "score": 4.96,
    "temas": [],
    "ent": []
   },
@@ -2949,7 +2994,7 @@
    "id": "e14cba0f5d37",
    "src": "reuters-ai",
    "tier": 2,
-   "score": 2.19,
+   "score": 2.18,
    "temas": [],
    "ent": []
   },
@@ -2969,7 +3014,7 @@
    "src": "nikkei-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.18,
+   "score": 2.17,
    "temas": [],
    "ent": [
     "china"
@@ -3036,7 +3081,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.16,
+   "score": 1.15,
    "temas": [],
    "ent": [
     "china"
@@ -3058,7 +3103,7 @@
    "src": "disrupt-africa-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.16,
+   "score": 3.15,
    "temas": [],
    "ent": []
   },
@@ -6151,6 +6196,33 @@
    "score": 2.0,
    "temas": [],
    "ent": []
+  },
+  {
+   "t": "Burbuja de la inteligencia artificial: ¿son sostenibles las valoraciones de Nvidia y Anthropic?",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44eXVvaGdpSmI0NTBzaFB6Y3JJY0NUTldudUM5WEt0M1NLMDNHT0c5QzR3X3dzOThqR01TbGROTlU2RzdjSUphS1Eyc0Y2Z2t6NmZZZWN1M1QyNUFVajZfam43Q3VHR2JPQ2xKR3lELXlSd0w3NlE?oc=5",
+   "d": "2026-11-25T13:50:13+00:00",
+   "s": "",
+   "f": "Revista Mercado",
+   "axes": [
+    "herramientas",
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "noticia",
+   "areas": [],
+   "id": "2107e5faabff",
+   "src": "revista-mercado",
+   "tier": 2,
+   "trust": "Especializada",
+   "score": 2.6,
+   "temas": [
+    "chips",
+    "mercados"
+   ],
+   "ent": [
+    "anthropic",
+    "nvidia"
+   ]
   },
   {
    "t": "The Download: la IA satura los registros públicos y la lucha contra los incendios para proteger el permafrost",
