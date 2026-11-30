@@ -43,8 +43,8 @@
   "status": 200,
   "n": 100,
   "with_summary": 91,
-  "newest": "2026-11-30T05:16:02",
-  "sample": "Temblor en Chile hoy, domingo 29 de noviembre: epicentro y magnitud según report",
+  "newest": "2026-11-30T05:45:09",
+  "sample": "Lluvias en Perú por El Niño: EN VIVO: pronósticos de precipitaciones y reportes ",
   "ai_hits": 1
  },
  {
@@ -108,9 +108,9 @@
   "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
   "status": 200,
   "n": 100,
-  "with_summary": 81,
-  "newest": "2026-11-30T05:17:28",
-  "sample": "Los votantes españoles destituyen a Pedro Sánchez del poder",
+  "with_summary": 78,
+  "newest": "2026-11-30T05:48:25",
+  "sample": "Ganadores y perdedores de una elección histórica en España: giro a la derecha co",
   "ai_hits": 1
  },
  {
@@ -119,8 +119,8 @@
   "status": 200,
   "n": 60,
   "with_summary": 100,
-  "newest": "2026-11-30T05:17:27",
-  "sample": "Un terremoto de magnitud 7,4 sacude las islas Aleutianas, en Alaska (EE. UU.)",
+  "newest": "2026-11-30T05:34:32",
+  "sample": "Arequipa: tres muertos y 13 heridos deja choque entre bus y auto en la vía Costa",
   "ai_hits": 0
  },
  {
@@ -278,8 +278,7 @@
  {
   "name": "unesco",
   "url": "https://www.unesco.org/en/rss.xml",
-  "status": 404,
-  "n": 0
+  "error": "HTTPSConnectionPool(host='www.unesco.org', port=443): Read timed out. (read timeout=20)"
  },
  {
   "name": "nist",
@@ -384,9 +383,9 @@
   "status": 200,
   "n": 50,
   "with_summary": 100,
-  "newest": "2026-11-27T00:00:00",
-  "sample": "A blueprint for the United Kingdom’s next era of growth",
-  "ai_hits": 20
+  "newest": "2026-11-30T00:00:00",
+  "sample": "State of Fashion 2027: Designing the next wave of growth",
+  "ai_hits": 21
  },
  {
   "name": "gartner",
