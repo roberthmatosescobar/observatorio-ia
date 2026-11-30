@@ -273,4 +273,7 @@ def supplementary_indexes(items, publishers, user_agent, clean, parse_date):
 
     with ThreadPoolExecutor(max_workers=6) as workers:
         results = list(workers.map(fetch_host, by_host.items()))
-    return [row for _, rows, _ in results for row in rows], {host: reason for host, rows, reason in results if not rows}
+    return ([row for _, rows, _ in results for row in rows],
+            {host: reason for host, rows, reason in results if not rows},
+            {host: {"entradas": len(rows), "estado": "consultado" if rows else reason}
+             for host, rows, reason in results})

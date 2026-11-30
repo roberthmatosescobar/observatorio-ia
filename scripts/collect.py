@@ -415,7 +415,20 @@ def current_edition(candidates, threshold=9.5, now=NOW):
                   key=lambda item: item["score"], reverse=True)
 
 
-def source_items(src):
+def source_items(src, tax):
+    attempts = []
+    for url in src.get("rss_preferido", []):
+        try:
+            direct_rows = [row for row in fetch_feed({**src, "kind": "rss", "url": url})
+                           if publisher(row["u"]) == publisher(url)]
+            recent = [row for row in direct_rows if row["d"] and timedelta() <= NOW - row["d"] <= timedelta(days=LATEST_DAYS)]
+            eligible = [row for row in recent if classify(row, src, tax)]
+            attempts.append({"url": url, "entradas": len(direct_rows), "relevantes": len(eligible),
+                             "con_extracto": sum(bool(row["s"]) for row in eligible)})
+            if eligible:
+                return direct_rows, {"canal": "rss", "rss_preferido": attempts}
+        except (requests.RequestException, ValueError) as error:
+            attempts.append({"url": url, "error": str(error)[:160]})
     if src["kind"] == "sitemap_elperuano":
         return fetch_elperuano(src), {}
     if src["kind"] == "indice_publico":
@@ -423,7 +436,7 @@ def source_items(src):
             extract = clean(value)
             return extract if len(extract) >= 40 and title_key(extract) != title_key(title) else ""
         return public_index(src, UA, clean, description, NOW)
-    return fetch_feed(src), {}
+    return fetch_feed(src), {"rss_preferido": attempts} if attempts else {}
 
 
 def serial(it):
@@ -481,8 +494,8 @@ def main():
     for src in cfg["sources"]:
         t0 = time.time()
         try:
-            raw, limits = source_items(src)
-            if src["kind"] != "gn":
+            raw, limits = source_items(src, tax)
+            if limits.get("canal", src["kind"]) != "gn":
                 originals_index.extend(item for item in raw if item["t"] and item["u"])
             n_in = 0
             for it in raw:
@@ -554,7 +567,7 @@ def main():
         seen.add(old["id"])
 
     recovered = resolve_links(collected, originals_index)
-    supplemental, index_errors = supplementary_indexes(collected, publisher_indexes, UA, clean, parse_date)
+    supplemental, index_errors, index_stats = supplementary_indexes(collected, publisher_indexes, UA, clean, parse_date)
     recovered.extend(resolve_links(collected, originals_index + supplemental, index_errors))
 
     meta_cache = load(os.path.join(DATA, "meta_cache.json"), {})
@@ -687,6 +700,7 @@ def main():
         "calidad": quality,
         "exclusiones": exclusions,
         "ejemplos_enlaces_recuperados": recovered[:10],
+        "indices_publicos_consultados": index_stats,
         "sources": status,
     })
     print(f"\n{len(items)} notas · {ok}/{len(status)} fuentes OK")
