@@ -3,6 +3,7 @@ canal RSS propio y salud de las fuentes.
 
 Se ejecuta después de collect.py y prepara los datos para su publicación.
 """
+import hashlib
 import json
 import os
 import sys
@@ -160,11 +161,30 @@ def main():
     counts_t = {t["id"]: sum(1 for i in items if t["id"] in i.get("temas", [])) for t in defs["temas"]}
     counts_e = {e["id"]: sum(1 for i in items if e["id"] in i.get("ent", [])) for e in defs["entidades"]}
 
+    coverage_path = os.path.join(DATA, "cobertura-diaria.json")
+    checks = load(coverage_path, {})
+    health_today = load(os.path.join(DATA, "status.json"), {})
+    date_today = NOW.astimezone(LIMA).date()
+    if health_today.get("sources_total") and health_today.get("sources_ok") == health_today["sources_total"]:
+        config = b"pulso-quality-v2"
+        for filename in ("sources.json", "taxonomy.json"):
+            with open(os.path.join(ROOT, "config", filename), "rb") as stream:
+                config += stream.read()
+        checks[date_today.isoformat()] = hashlib.sha256(config).hexdigest()
+    checks = {day: key for day, key in checks.items() if day >= (date_today - timedelta(days=65)).isoformat()}
+    save(coverage_path, checks)
+    comparable = []
+    for offset in (4, 3, 2, 1):
+        start = this_week - timedelta(weeks=offset)
+        signatures = [checks.get((start + timedelta(days=i)).isoformat()) for i in range(7)]
+        comparable.extend(signatures)
+    coverage_ready = len(set(comparable)) == 1 and None not in comparable
     save(os.path.join(DATA, "trends.json"), {
         "updated": NOW.isoformat(),
         "desde": first_data.astimezone(LIMA).date().isoformat(),
         "semanas": [w.isoformat() for w in weeks],
         "total": total,
+        "semanas_comparables": [w.isoformat() for w in weeks[-5:-1]] if coverage_ready else [],
         "ejes": series,
         "temas_suben": movers(topic_w, tnames)[:8],
         "entidades_suben": movers(ent_w, enames)[:8],
@@ -217,3 +237,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
