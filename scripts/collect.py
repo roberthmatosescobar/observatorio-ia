@@ -18,11 +18,12 @@ import unicodedata
 import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from collections import Counter
 
 import feedparser
 import requests
 
-from enlaces import publisher, public_index, resolve_links, title_key
+from enlaces import MAX_LINK_ATTEMPTS, publisher, public_index, resolve_links, supplementary_indexes, title_key
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -323,7 +324,7 @@ def cluster(items):
             direct_dup = "news.google.com" not in dup["u"]
             # La nota principal del grupo es la que trae enlace directo y extracto.
             if (direct_it and not direct_dup) or (it["s"] and not dup["s"] and direct_it >= direct_dup):
-                for key in ("t", "u", "s", "f", "trust", "lang", "enlace_origen"):
+                for key in ("t", "u", "s", "f", "trust", "lang", "enlace_origen", "publisher_host", "intentos_enlace", "enlace_pendiente_motivo"):
                     it_val, dup[key] = dup.get(key), it.get(key)
                     it[key] = it_val
             if it.get("enlace_origen") == "indice_publico" and it["u"] == dup["u"]:
@@ -400,9 +401,18 @@ def direct(item):
     return urllib.parse.urlparse(item["u"]).hostname not in {None, "news.google.com"}
 
 
-def current_edition(candidates):
-    """Incluye todas las notas admitidas por relevancia, vigencia y agrupación."""
-    return sorted(candidates, key=lambda item: item["score"], reverse=True)
+def expired_low_priority(item, threshold, now):
+    protected = (item["region"] == "PE" or item["type"] == "norma"
+                 or "regulacion" in item.get("axes", []) or item["score"] >= threshold)
+    direct_alternate = any(direct(alternate) for alternate in item.get("also", []))
+    return (not protected and not direct(item) and not direct_alternate and item["d"] is not None
+            and now - item["d"] > timedelta(days=7))
+
+
+def current_edition(candidates, threshold=9.5, now=NOW):
+    """Aplica la vigencia por relevancia. El extracto no afecta la admisión."""
+    return sorted((item for item in candidates if not expired_low_priority(item, threshold, now)),
+                  key=lambda item: item["score"], reverse=True)
 
 
 def source_items(src):
@@ -456,12 +466,17 @@ def main():
     cfg = load(os.path.join(ROOT, "config", "sources.json"))
     tax = load(os.path.join(ROOT, "config", "taxonomy.json"))
     reading = load(os.path.join(ROOT, "config", "lectura.json"), {})
+    publisher_indexes = load(os.path.join(ROOT, "config", "indices-medios.json"), {})
+    alerts = load(os.path.join(ROOT, "config", "alertas.json"), {})
+    threshold = float(alerts.get("umbral", 9.5))
     originals = {row["abierto"]["url"]: row["original"] for row in reading.get("articulos", {}).values() if row.get("original") and row.get("abierto")}
     status = []
     collected = []
     originals_index = []
     exclusions = {"sin_titular_o_enlace": 0, "fuera_de_ventana": 0, "sin_relevancia": 0, "fuente_retirada": 0}
     prev = load(os.path.join(DATA, "candidatas.json"), None) or load(os.path.join(DATA, "latest.json"), {"items": []})
+    previous_edition = load(os.path.join(DATA, "latest.json"), {"items": []})
+    published_ids = {item["id"] for item in previous_edition["items"]}
     previous = {item["id"]: item for item in prev["items"]}
     for src in cfg["sources"]:
         t0 = time.time()
@@ -484,6 +499,8 @@ def main():
                 it.update(c)
                 it["id"] = hashlib.sha1((it["u"] or it["t"]).encode()).hexdigest()[:12]
                 old = previous.get(it["id"])
+                if old and old.get("intentos_enlace"):
+                    it["intentos_enlace"] = old["intentos_enlace"]
                 if old and title_key(it["t"]) == title_key(old["t"]) and direct(old):
                     if not direct(it):
                         it["u"] = old["u"]
@@ -537,6 +554,8 @@ def main():
         seen.add(old["id"])
 
     recovered = resolve_links(collected, originals_index)
+    supplemental, index_errors = supplementary_indexes(collected, publisher_indexes, UA, clean, parse_date)
+    recovered.extend(resolve_links(collected, originals_index + supplemental, index_errors))
 
     meta_cache = load(os.path.join(DATA, "meta_cache.json"), {})
     collected.sort(key=lambda x: x["score"], reverse=True)
@@ -547,10 +566,15 @@ def main():
     candidates = items
     for item in candidates:
         item["ai_relevant"] = has_ai_context(item, tax)
-    items = current_edition(candidates)
+    items = current_edition(candidates, threshold)
+    exclusions["vigencia_7_dias_agregador"] = len(candidates) - len(items)
+    exclusions["vigencia_7_dias_peru"] = sum(i["region"] == "PE" and expired_low_priority(i, threshold, NOW) for i in candidates)
+    newly_published = [i for i in items if i["id"] not in published_ids]
+    pending_links = [i for i in items if not direct(i)]
+    technology = [i for i in items if i["axes"][0] == "herramientas"]
     exclusions["no_consultadas_por_limite_de_indice"] = sum(s.get("no_consultadas_por_limite_de_indice", 0) for s in status)
     exclusions["indice_sin_metadatos_publicables"] = sum(s.get("sin_metadatos_publicables", 0) for s in status)
-    exclusions["agrupadas_como_cobertura"] = len(collected) - len(items)
+    exclusions["agrupadas_como_cobertura"] = len(collected) - len(candidates)
     exclusions["por_calidad_de_ficha"] = 0
 
     updated = NOW.astimezone(LIMA)
@@ -628,9 +652,16 @@ def main():
         "extractos_consultados": n_meta,
         "enlaces_recuperados_en_corrida": len(recovered),
         "recuperadas_publicadas": sum(i.get("enlace_origen") == "indice_publico" for i in items),
-        "nuevas": sum(i["id"] not in previous for i in items),
-        "nuevas_con_enlace_directo": sum(i["id"] not in previous and direct(i) for i in items),
-        "nuevas_recuperadas_en_indice": sum(i["id"] not in previous and i.get("enlace_origen") == "indice_publico" for i in items),
+        "nuevas": len(newly_published),
+        "nuevas_con_enlace_directo": sum(direct(i) for i in newly_published),
+        "nuevas_recuperadas_en_indice": sum(i.get("enlace_origen") == "indice_publico" for i in newly_published),
+        "recuperadas_despues_del_primer_intento": sum(i["intentos_previos"] >= 2 or (i["intentos_previos"] and i["id"] in published_ids) for i in recovered),
+        "nuevas_sin_enlace_motivos": dict(Counter(i.get("enlace_pendiente_motivo") or "sin_datos_para_vincular" for i in newly_published if not direct(i))),
+        "sin_enlace_motivos": dict(Counter(i.get("enlace_pendiente_motivo") or "sin_datos_para_vincular" for i in pending_links)),
+        "en_reintento_suplementario": sum(i.get("publisher_host") in publisher_indexes and i.get("intentos_enlace", 0) < MAX_LINK_ATTEMPTS for i in pending_links),
+        "tecnologia_y_modelos": {"total": len(technology), "por_tipo": dict(Counter(i["type"] for i in technology)),
+                                 "principales_fuentes": dict(Counter(i["f"] for i in technology).most_common(10))},
+        "peru": sum(i["region"] == "PE" for i in items),
     }
     day = updated.date().isoformat()
     journal_path = os.path.join(DATA, "calidad-diaria.json")
@@ -641,6 +672,9 @@ def main():
                         "norma_estudio_caso": sum(i["type"] in {"norma", "estudio", "caso"} for i in items),
                         "fuentes_con_notas": len({i["src"] for i in items}),
                         "fuentes_activas": len(status), "fuentes_respondiendo": ok,
+                        "notas_peru": quality["peru"], "vigencia_7_dias_agregador": exclusions["vigencia_7_dias_agregador"],
+                        "tecnologia_y_modelos": len(technology), "nuevas_sin_enlace_motivos": quality["nuevas_sin_enlace_motivos"],
+                        "recuperadas_despues_del_primer_intento": quality["recuperadas_despues_del_primer_intento"],
                         "notas_publicadas_ultimas_72h": sum(i["d"] is not None and NOW - i["d"] <= timedelta(hours=72) for i in items),
                         "directas_publicadas_ultimas_72h": sum(i["d"] is not None and NOW - i["d"] <= timedelta(hours=72) and direct(i) for i in items),
                         **{k: quality[k] for k in ("nuevas", "nuevas_con_enlace_directo", "nuevas_recuperadas_en_indice", "recuperadas_publicadas", "enlaces_recuperados_en_corrida")}}
