@@ -1207,15 +1207,15 @@
     {
       "id": "import-ai",
       "name": "Import AI",
-      "url": "https://importai.substack.com/feed",
       "homepage": "https://importai.substack.com/",
-      "kind": "rss",
+      "kind": "gn",
       "lang": "en",
       "region": "INT",
       "radar": "WORLD",
       "tier": 2,
       "trust": "Especializada",
-      "max": 5
+      "max": 5,
+      "q": "site:importai.substack.com"
     },
     {
       "id": "monos-estocasticos",
@@ -1233,28 +1233,28 @@
     {
       "id": "contxto",
       "name": "Contxto",
-      "url": "https://contxto.substack.com/feed",
       "homepage": "https://contxto.substack.com/newsletters",
-      "kind": "rss",
+      "kind": "gn",
       "lang": "es",
       "region": "LATAM",
       "radar": "LATAM",
       "tier": 2,
       "trust": "Especializada",
-      "max": 5
+      "max": 5,
+      "q": "site:contxto.substack.com"
     },
     {
       "id": "chinai",
       "name": "ChinAI",
-      "url": "https://chinai.substack.com/feed",
       "homepage": "https://chinai.substack.com/",
-      "kind": "rss",
+      "kind": "gn",
       "lang": "en",
       "region": "INT",
       "radar": "ASIA",
       "tier": 2,
       "trust": "Especializada",
-      "max": 5
+      "max": 5,
+      "q": "site:chinai.substack.com"
     },
     {
       "id": "n8n-blog",
