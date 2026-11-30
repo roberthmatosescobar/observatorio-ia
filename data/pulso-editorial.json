@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T12:54:16.431Z",
+  "generatedAt": "2026-11-30T13:05:57.207Z",
   "week": "2026-11-30",
   "windowFrom": "2026-11-23",
   "windowTo": "2026-11-30",
@@ -38,14 +38,6 @@
       "original": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores"
     },
     {
-      "id": "664b0c69531b",
-      "title": "Pronóstico de carga a corto plazo con arreglo a los requisitos de la Ley UE-AI en entornos de seguridad: Resultados de un desafío en vivo de 41 días sobre la carga agregada de transmisión-grid",
-      "source": "arXiv · Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2608.05018",
-      "date": "2026-11-30T05:00:00+00:00",
-      "original": "Short-term load forecasting under EU-AI Act Requirements in Safety-Critical Environments: Results from a 41-day live challenge on the aggregated German transmission-grid load"
-    },
-    {
       "id": "263715799287",
       "title": "¿Depilar la máquina, facturar a la víctima? Cómo los Jurantes Mock reasignan falla de los sistemas de IA generativos y responden a los acantilados de responsabilidad en Tort",
       "source": "arXiv · Artificial Intelligence",
@@ -60,6 +52,14 @@
       "url": "https://elpais.com/ciencia/2026-11-30/la-mayor-revista-cientifica-del-mundo-dispara-las-alarmas-50000-estudios-al-ano-chapuzas-con-ia-y-cientos-de-millones-de-euros-ingresados.html",
       "date": "2026-11-30T04:30:01+00:00",
       "original": "La mayor revista científica del mundo dispara las alarmas: 50.000 estudios al año, chapuzas con IA y cientos de millones de euros ingresados"
+    },
+    {
+      "id": "44a86763d0a6",
+      "title": "Why Policy Prompts are not enough: Learning Decision Playbooks for Fair and Auditable LLM Governance",
+      "source": "arXiv · Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2611.36355",
+      "date": "2026-11-30T05:00:00+00:00",
+      "original": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance"
     },
     {
       "id": "b38a5c8d876d",
@@ -96,14 +96,6 @@
       "original": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA"
     },
     {
-      "id": "664b0c69531b",
-      "title": "Pronóstico de carga a corto plazo con arreglo a los requisitos de la Ley UE-AI en entornos de seguridad: Resultados de un desafío en vivo de 41 días sobre la carga agregada de transmisión-grid",
-      "source": "arXiv · Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2608.05018",
-      "date": "2026-11-30T05:00:00+00:00",
-      "original": "Short-term load forecasting under EU-AI Act Requirements in Safety-Critical Environments: Results from a 41-day live challenge on the aggregated German transmission-grid load"
-    },
-    {
       "id": "263715799287",
       "title": "¿Depilar la máquina, facturar a la víctima? Cómo los Jurantes Mock reasignan falla de los sistemas de IA generativos y responden a los acantilados de responsabilidad en Tort",
       "source": "arXiv · Artificial Intelligence",
@@ -118,6 +110,14 @@
       "url": "https://elpais.com/ciencia/2026-11-30/la-mayor-revista-cientifica-del-mundo-dispara-las-alarmas-50000-estudios-al-ano-chapuzas-con-ia-y-cientos-de-millones-de-euros-ingresados.html",
       "date": "2026-11-30T04:30:01+00:00",
       "original": "La mayor revista científica del mundo dispara las alarmas: 50.000 estudios al año, chapuzas con IA y cientos de millones de euros ingresados"
+    },
+    {
+      "id": "44a86763d0a6",
+      "title": "Why Policy Prompts are not enough: Learning Decision Playbooks for Fair and Auditable LLM Governance",
+      "source": "arXiv · Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2611.36355",
+      "date": "2026-11-30T05:00:00+00:00",
+      "original": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance"
     },
     {
       "id": "a7b8d503ff15",
@@ -258,14 +258,6 @@
         "original": "El 57% de los argentinos no quiere que la inteligencia artificial pague por ellos"
       },
       {
-        "id": "664b0c69531b",
-        "title": "Pronóstico de carga a corto plazo con arreglo a los requisitos de la Ley UE-AI en entornos de seguridad: Resultados de un desafío en vivo de 41 días sobre la carga agregada de transmisión-grid",
-        "source": "arXiv · Artificial Intelligence",
-        "url": "https://arxiv.org/abs/2608.05018",
-        "date": "2026-11-30T05:00:00+00:00",
-        "original": "Short-term load forecasting under EU-AI Act Requirements in Safety-Critical Environments: Results from a 41-day live challenge on the aggregated German transmission-grid load"
-      },
-      {
         "id": "263715799287",
         "title": "¿Depilar la máquina, facturar a la víctima? Cómo los Jurantes Mock reasignan falla de los sistemas de IA generativos y responden a los acantilados de responsabilidad en Tort",
         "source": "arXiv · Artificial Intelligence",
@@ -288,6 +280,14 @@
         "url": "https://oecd.ai/en/incidents/2026-11-26-ec3e",
         "date": "2026-11-26T08:00:00+00:00",
         "original": "Artists Abandon Meta Platforms Over AI-Generated Art Theft and Policy Concerns"
+      },
+      {
+        "id": "44a86763d0a6",
+        "title": "Why Policy Prompts are not enough: Learning Decision Playbooks for Fair and Auditable LLM Governance",
+        "source": "arXiv · Artificial Intelligence",
+        "url": "https://arxiv.org/abs/2611.36355",
+        "date": "2026-11-30T05:00:00+00:00",
+        "original": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance"
       }
     ]
   }
