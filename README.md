@@ -1,4 +1,4 @@
-# Observatorio de IA 2.0 · Executive Intelligence
+# Pulso IA · Executive Intelligence
 
 La inteligencia artificial que importa a quien dirige una organización: regulación, gobierno y riesgo, casos en empresas y estudios, del Perú, Latinoamérica y el mundo.
 
@@ -27,3 +27,19 @@ El tema actual sigue configurado en `config/alertas.json` para la suscripción p
 ## Contenido de terceros
 
 El observatorio muestra titulares y extractos breves con enlace a la fuente original. El contenido pertenece a cada medio.
+
+## Mantenimiento
+
+La [guía de decisiones](docs/CRITERIOS.md) fija los criterios editoriales, las métricas y las condiciones de publicación. El [diagnóstico de consolidación](docs/CONSOLIDACION.md) describe la estructura del sitio y las compatibilidades.
+
+| Responsable | Datos o interfaz que produce | Consumidor |
+| --- | --- | --- |
+| `scripts/collect.py` y `scripts/enlaces.py` | `data/latest.json`, `week.json`, `status.json` y archivo mensual | Portada, Noticias, Semana, Archivo, Búsqueda y Cómo funciona |
+| `scripts/insights.py` | Temas, tendencias e indicadores en `data/`, `feed.xml` y `boletin.xml` | Temas, Tendencias, Informe, Briefing y lectores RSS |
+| `scripts/traducir.py` | `data/traducciones.json` con títulos y extractos traducidos | Listas y fichas |
+| `scripts/pulso-editorial.mjs` | `data/pulso-editorial.json`, borrador y registro de la aprobación | Portada, Pulso semanal y lanzamientos |
+| `scripts/alertas.py` | Registro de envíos aceptados y mensajes ntfy | Alertas del celular |
+
+Para aprobar una edición, Roberth comenta en el issue semanal con `APROBAR AAAA-MM-DD` y una fila por nota con `Área | id | Qué revisar | Acción propuesta`. La fecha es la del lunes de la edición. La Action verifica el propietario, la fecha y que el identificador se encuentre en el borrador. Hasta entonces la web presenta la selección automática vigente.
+
+Para dar de alta o retirar una fuente, modifica su entrada en `config/sources.json`. Valida el formato y la procedencia con el flujo **Probar fuentes**. Si el medio tiene un índice permitido para recuperar enlaces, configúralo en `config/indices-medios.json`. El filtro por dominio de `config/medios-generales.json` solo se aplica a las tres consultas generales que declara ese archivo. Consulta la [auditoría de fuentes](tools/auditoria-fuentes-etapa-2.md).

@@ -2,3 +2,6 @@ __pycache__/
 *.tmp
 .DS_Store
 salud_alerta.txt
+node_modules/
+capturas-consolidacion/
+capturas-etapa-1/
