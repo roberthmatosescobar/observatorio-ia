@@ -185,7 +185,10 @@ def supplementary_indexes(items, publishers, user_agent, clean, parse_date):
         attempts.setdefault(item["id"], item.get("intentos_enlace", 0) + 1)
         item["intentos_enlace"] = attempts[item["id"]]
         by_host[host] = publishers[host]
+    return fetch_publisher_indexes(by_host, user_agent, clean, parse_date)
 
+
+def fetch_publisher_indexes(by_host, user_agent, clean, parse_date):
     def fetch_host(entry):
         host, settings = entry
         home = settings["inicio"]
