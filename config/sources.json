@@ -50,7 +50,7 @@
       "id": "gestion",
       "name": "Gestión",
       "kind": "rss",
-      "url": "https://gestion.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
+      "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
       "region": "PE",
       "tier": 2,
       "trust": "Prensa de negocios",
@@ -506,20 +506,6 @@
       "lang": "en",
       "trust": "Agencia internacional",
       "max": 20
-    },
-    {
-      "id": "gartner-ai",
-      "name": "Gartner",
-      "kind": "indice_publico",
-      "region": "INT",
-      "tier": 2,
-      "ai_only": true,
-      "lang": "en",
-      "trust": "Análisis",
-      "axis": "empresas",
-      "indice_publico": "https://www.gartner.com/en/newsroom",
-      "patron_nota": "/en/newsroom/press-releases/[^/]+/?",
-      "homepage": "https://www.gartner.com/en/newsroom"
     },
     {
       "id": "hbr-ai",
@@ -1206,20 +1192,6 @@
       "max": 4
     },
     {
-      "id": "import-ai",
-      "name": "Import AI",
-      "homepage": "https://importai.substack.com/",
-      "kind": "rss",
-      "lang": "en",
-      "region": "INT",
-      "radar": "WORLD",
-      "tier": 2,
-      "trust": "Especializada",
-      "max": 5,
-      "url": "https://importai.substack.com/feed",
-      "ai_only": true
-    },
-    {
       "id": "monos-estocasticos",
       "name": "Monos Estocásticos",
       "url": "https://www.monosestocasticos.com/feed",
@@ -1231,33 +1203,6 @@
       "tier": 2,
       "trust": "Especializada",
       "max": 5
-    },
-    {
-      "id": "contxto",
-      "name": "Contxto",
-      "homepage": "https://contxto.substack.com/newsletters",
-      "kind": "rss",
-      "lang": "es",
-      "region": "LATAM",
-      "radar": "LATAM",
-      "tier": 2,
-      "trust": "Especializada",
-      "max": 5,
-      "url": "https://contxto.substack.com/feed"
-    },
-    {
-      "id": "chinai",
-      "name": "ChinAI",
-      "homepage": "https://chinai.substack.com/",
-      "kind": "rss",
-      "lang": "en",
-      "region": "INT",
-      "radar": "ASIA",
-      "tier": 2,
-      "trust": "Especializada",
-      "max": 5,
-      "url": "https://chinai.substack.com/feed",
-      "ai_only": true
     },
     {
       "id": "n8n-blog",
@@ -1324,19 +1269,6 @@
       "tier": 2,
       "trust": "Especializada",
       "max": 4
-    },
-    {
-      "id": "ia-en-espanol",
-      "name": "IA en Español",
-      "homepage": "https://iaenespanol.club/",
-      "kind": "rss",
-      "lang": "es",
-      "region": "INT",
-      "tier": 2,
-      "trust": "Especializada",
-      "max": 4,
-      "url": "https://aplicacionesai.substack.com/feed",
-      "ai_only": true
     },
     {
       "id": "smol-ai",
