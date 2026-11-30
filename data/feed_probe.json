@@ -5,8 +5,8 @@
   "status": 200,
   "n": 20,
   "with_summary": 100,
-  "newest": "2026-11-29T11:00:01",
-  "sample": "Ola de calor en Perú: Senamhi prevé que la temperatura llegará a 37 °C en la cos",
+  "newest": "2026-11-30T03:36:29",
+  "sample": "Ministro Vinelli: Gobierno está presente en Piura y atiende directamente a la po",
   "ai_hits": 0
  },
  {
@@ -21,8 +21,8 @@
   "status": 200,
   "n": 20,
   "with_summary": 100,
-  "newest": "2026-11-29T11:00:01",
-  "sample": "Ola de calor en Perú: Senamhi prevé que la temperatura llegará a 37 °C en la cos",
+  "newest": "2026-11-30T03:36:29",
+  "sample": "Ministro Vinelli: Gobierno está presente en Piura y atiende directamente a la po",
   "ai_hits": 0
  },
  {
@@ -43,18 +43,18 @@
   "status": 200,
   "n": 100,
   "with_summary": 91,
-  "newest": "2026-11-29T11:00:01",
-  "sample": "Canal DGO y DirecTV online: dónde transmiten, Barcelona vs. La Coruña por la jor",
+  "newest": "2026-11-30T05:16:02",
+  "sample": "Temblor en Chile hoy, domingo 29 de noviembre: epicentro y magnitud según report",
   "ai_hits": 1
  },
  {
   "name": "elcomercio-tec",
   "url": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
   "status": 200,
-  "n": 17,
-  "with_summary": 82,
-  "newest": "2026-11-29T01:55:00",
-  "sample": "Instagram niega el uso del micrófono para escuchar conversaciones y mostrar anun",
+  "n": 10,
+  "with_summary": 70,
+  "newest": "2026-11-29T13:28:26",
+  "sample": "El balance final de la COP 31: qué avanzó y qué retrocedió en la lucha contra la",
   "ai_hits": 3
  },
  {
@@ -63,9 +63,9 @@
   "status": 200,
   "n": 100,
   "with_summary": 96,
-  "newest": "2026-11-29T11:05:27",
-  "sample": "¿Quién va ganando las elecciones generales del 29N en España 2026 EN VIVO hoy? R",
-  "ai_hits": 2
+  "newest": "2026-11-30T05:00:00",
+  "sample": "¿El Niño “marchita” la floricultura? 3 golpes y datos desfasados que agravan el ",
+  "ai_hits": 1
  },
  {
   "name": "gestion-tec",
@@ -77,20 +77,20 @@
   "name": "gestion-economia",
   "url": "https://gestion.pe/arc/outboundfeeds/rss/category/economia/?outputType=xml",
   "status": 200,
-  "n": 67,
-  "with_summary": 91,
-  "newest": "2026-11-29T10:46:00",
-  "sample": "Tumi Robotics proyecta triplicar sus ingresos en 2026 y crecer en Perú, Chile y ",
-  "ai_hits": 1
+  "n": 38,
+  "with_summary": 95,
+  "newest": "2026-11-30T05:00:00",
+  "sample": "¿El Niño “marchita” la floricultura? 3 golpes y datos desfasados que agravan el ",
+  "ai_hits": 0
  },
  {
   "name": "infobae-peru",
   "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
   "status": 200,
   "n": 100,
-  "with_summary": 98,
-  "newest": "2026-11-29T11:00:01",
-  "sample": "A qué hora juega Universitario vs Sport Huancayo HOY: partido por semifinal ida ",
+  "with_summary": 99,
+  "newest": "2026-11-30T03:47:21",
+  "sample": "“Eres mi inspiración”: el emotivo mensaje de Magaly Medina tras la graduación de",
   "ai_hits": 1
  },
  {
@@ -99,28 +99,28 @@
   "status": 200,
   "n": 100,
   "with_summary": 100,
-  "newest": "2026-11-29T11:00:01",
-  "sample": "Qué es el fraude agéntico y por qué está robando la identidad en segundos",
-  "ai_hits": 20
+  "newest": "2026-11-30T03:31:33",
+  "sample": "Las 5 aplicaciones que descargan el celular aunque estén cerradas",
+  "ai_hits": 18
  },
  {
   "name": "infobae-america",
   "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
   "status": 200,
   "n": 100,
-  "with_summary": 35,
-  "newest": "2026-11-29T11:08:08",
-  "sample": "El motivo por el que los reyes Felipe y Letizia no irán a votar este 29-N: la cu",
-  "ai_hits": 2
+  "with_summary": 81,
+  "newest": "2026-11-30T05:17:28",
+  "sample": "Los votantes españoles destituyen a Pedro Sánchez del poder",
+  "ai_hits": 1
  },
  {
   "name": "rpp",
   "url": "https://rpp.pe/rss",
   "status": 200,
   "n": 60,
-  "with_summary": 98,
-  "newest": "2026-11-29T09:00:45",
-  "sample": "SENAMHI: Pronóstico del clima hoy domingo 29 de noviembre 2026",
+  "with_summary": 100,
+  "newest": "2026-11-30T05:17:27",
+  "sample": "Un terremoto de magnitud 7,4 sacude las islas Aleutianas, en Alaska (EE. UU.)",
   "ai_hits": 0
  },
  {
@@ -154,7 +154,7 @@
   "n": 100,
   "with_summary": 100,
   "newest": "2026-11-29T11:00:01",
-  "sample": "A qué hora abren y cierran las urnas hoy 29 de noviembre en las elecciones 2026 ",
+  "sample": "Por cada trabajador que recibe el salario mínimo en Colombia, hay 11 que ganan m",
   "ai_hits": 5
  },
  {
@@ -163,8 +163,8 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-29T01:11:11",
-  "sample": "DPL News Weekly",
+  "newest": "2026-11-30T00:52:33",
+  "sample": "DPL Spotlight Política Digital Weekly",
   "ai_hits": 2
  },
  {
@@ -185,19 +185,19 @@
   "status": 200,
   "n": 22,
   "with_summary": 100,
-  "newest": "2026-11-28T04:30:01",
-  "sample": "Una avalancha de robots humanoides chinos en busca de empleo para hacer la colad",
+  "newest": "2026-11-30T04:30:01",
+  "sample": "La tecnología de la guerra ‘low cost’ trastorna el poder disuasorio de los Estad",
   "ai_hits": 4
  },
  {
   "name": "elpais-america",
   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
   "status": 200,
-  "n": 112,
-  "with_summary": 99,
-  "newest": "2026-11-29T05:10:54",
-  "sample": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encu",
-  "ai_hits": 4
+  "n": 114,
+  "with_summary": 98,
+  "newest": "2026-11-30T05:11:38",
+  "sample": "España vira a la derecha y el PP podrá gobernar gracias a la subida de Vox",
+  "ai_hits": 5
  },
  {
   "name": "xataka",
@@ -205,9 +205,9 @@
   "status": 200,
   "n": 30,
   "with_summary": 100,
-  "newest": "2026-11-29T11:02:22",
-  "sample": "Llevo años usando KeePassXC como gestor de contraseñas. El hackeo de 1Password m",
-  "ai_hits": 8
+  "newest": "2026-11-29T20:00:29",
+  "sample": "España y Francia avanzan en la ingeniería de un gasoducto submarino de 380 kilóm",
+  "ai_hits": 11
  },
  {
   "name": "xataka-ia",
@@ -215,8 +215,8 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-28T11:00:00",
-  "sample": "En silencio, China ya hace casi una de cada once memorias DRAM del mundo: la IA ",
+  "newest": "2026-11-29T13:00:27",
+  "sample": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y",
   "ai_hits": 10
  },
  {
@@ -225,9 +225,9 @@
   "status": 200,
   "n": 50,
   "with_summary": 100,
-  "newest": "2026-11-28T16:30:00",
-  "sample": "Cuando los adultos mayores están en la mira de los estafadores por internet",
-  "ai_hits": 11
+  "newest": "2026-11-30T01:36:20",
+  "sample": "Un millonario emiratí quiere hacer un hotel frente al famoso glaciar Perito More",
+  "ai_hits": 10
  },
  {
   "name": "cepal",
@@ -313,9 +313,9 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-28T18:54:58",
-  "sample": "Samsung is testing a feature that changes the angle of photos you’ve already tak",
-  "ai_hits": 7
+  "newest": "2026-11-29T21:43:48",
+  "sample": "Jensen Huang scheduled to testify before Congress this week",
+  "ai_hits": 6
  },
  {
   "name": "techcrunch-ai",
@@ -323,9 +323,9 @@
   "status": 200,
   "n": 20,
   "with_summary": 100,
-  "newest": "2026-11-28T20:45:00",
-  "sample": "Anthropic denies that Claude is ‘trained to sabotage work’",
-  "ai_hits": 12
+  "newest": "2026-11-29T21:54:57",
+  "sample": "From smart contact lenses to smart bandages, tech is getting closer to the human",
+  "ai_hits": 10
  },
  {
   "name": "venturebeat-ai",
@@ -359,8 +359,8 @@
   "status": 200,
   "n": 25,
   "with_summary": 100,
-  "newest": "2026-11-29T05:01:08",
-  "sample": "AI disruption prompts US law firms to delay private equity deals",
+  "newest": "2026-11-30T04:58:39",
+  "sample": "Tech stocks climb as South Korea readies $15bn backstop fund",
   "ai_hits": 23
  },
  {
@@ -488,8 +488,8 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-29T11:00:38",
-  "sample": "Mercado de cosméticos crece 8 % en tercer trimestre y China desplaza a Colombia ",
+  "newest": "2026-11-29T20:17:16",
+  "sample": "No hay peor enemigo del empleo juvenil que impedir que los jóvenes trabajen",
   "ai_hits": 2
  },
  {
