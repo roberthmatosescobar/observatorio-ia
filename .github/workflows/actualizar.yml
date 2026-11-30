@@ -49,6 +49,10 @@ jobs:
           python scripts/traducir.py
       - name: Temas, tendencias y canal RSS
         run: python scripts/insights.py
+      - name: Generar selección, destacadas y catálogo de modelos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/pulso-editorial.mjs
       - name: Avisar si una fuente lleva un día sin responder
         if: hashFiles('salud_alerta.txt') != ''
         env:
@@ -122,3 +126,4 @@ jobs:
       - name: Informar un fallo en alertas
         if: always() && steps.avisos.outcome == 'failure'
         run: exit 1
+
