@@ -43,8 +43,8 @@
   "status": 200,
   "n": 100,
   "with_summary": 91,
-  "newest": "2026-11-30T05:45:09",
-  "sample": "Lluvias en Perú por El Niño: EN VIVO: pronósticos de precipitaciones y reportes ",
+  "newest": "2026-11-30T06:08:35",
+  "sample": "Lluvias en Perú por El Niño: EN VIVO: pronósticos y reportes para Tumbes y Piura",
   "ai_hits": 1
  },
  {
@@ -63,8 +63,8 @@
   "status": 200,
   "n": 100,
   "with_summary": 96,
-  "newest": "2026-11-30T05:00:00",
-  "sample": "¿El Niño “marchita” la floricultura? 3 golpes y datos desfasados que agravan el ",
+  "newest": "2026-11-30T06:00:00",
+  "sample": "Chats y audios sin autorización: ¿pueden servir como pruebas contra una empresa?",
   "ai_hits": 1
  },
  {
@@ -79,8 +79,8 @@
   "status": 200,
   "n": 38,
   "with_summary": 95,
-  "newest": "2026-11-30T05:00:00",
-  "sample": "¿El Niño “marchita” la floricultura? 3 golpes y datos desfasados que agravan el ",
+  "newest": "2026-11-30T06:00:00",
+  "sample": "Chats y audios sin autorización: ¿pueden servir como pruebas contra una empresa?",
   "ai_hits": 0
  },
  {
@@ -89,8 +89,8 @@
   "status": 200,
   "n": 100,
   "with_summary": 99,
-  "newest": "2026-11-30T03:47:21",
-  "sample": "“Eres mi inspiración”: el emotivo mensaje de Magaly Medina tras la graduación de",
+  "newest": "2026-11-30T05:46:13",
+  "sample": "Resultados ganadores del Gana Diario de este domingo 29 de noviembre",
   "ai_hits": 1
  },
  {
@@ -108,9 +108,9 @@
   "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
   "status": 200,
   "n": 100,
-  "with_summary": 78,
-  "newest": "2026-11-30T05:48:25",
-  "sample": "Ganadores y perdedores de una elección histórica en España: giro a la derecha co",
+  "with_summary": 76,
+  "newest": "2026-11-30T06:05:25",
+  "sample": "El Gobierno capitalizó la victoria de Feijóo y Abascal en España y Milei busca m",
   "ai_hits": 1
  },
  {
@@ -119,8 +119,8 @@
   "status": 200,
   "n": 60,
   "with_summary": 100,
-  "newest": "2026-11-30T05:34:32",
-  "sample": "Arequipa: tres muertos y 13 heridos deja choque entre bus y auto en la vía Costa",
+  "newest": "2026-11-30T05:49:20",
+  "sample": "Buses actuales del Metropolitano no tendrán aire acondicionado: ATU anuncia que ",
   "ai_hits": 0
  },
  {
@@ -278,7 +278,8 @@
  {
   "name": "unesco",
   "url": "https://www.unesco.org/en/rss.xml",
-  "error": "HTTPSConnectionPool(host='www.unesco.org', port=443): Read timed out. (read timeout=20)"
+  "status": 503,
+  "n": 0
  },
  {
   "name": "nist",
