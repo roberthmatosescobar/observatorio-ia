@@ -5,8 +5,8 @@
   "status": 200,
   "n": 20,
   "with_summary": 100,
-  "newest": "2026-11-30T03:36:29",
-  "sample": "Ministro Vinelli: Gobierno está presente en Piura y atiende directamente a la po",
+  "newest": "2026-11-30T12:41:24",
+  "sample": "Inversión minera registró US$ 5,523 millones entre enero y setiembre del 2026",
   "ai_hits": 0
  },
  {
@@ -21,8 +21,8 @@
   "status": 200,
   "n": 20,
   "with_summary": 100,
-  "newest": "2026-11-30T03:36:29",
-  "sample": "Ministro Vinelli: Gobierno está presente en Piura y atiende directamente a la po",
+  "newest": "2026-11-30T12:41:24",
+  "sample": "Inversión minera registró US$ 5,523 millones entre enero y setiembre del 2026",
   "ai_hits": 0
  },
  {
@@ -42,10 +42,10 @@
   "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
   "status": 200,
   "n": 100,
-  "with_summary": 91,
-  "newest": "2026-11-30T06:08:35",
-  "sample": "Lluvias en Perú por El Niño: EN VIVO: pronósticos y reportes para Tumbes y Piura",
-  "ai_hits": 1
+  "with_summary": 93,
+  "newest": "2026-11-30T12:33:09",
+  "sample": "Vox será “una fuerza determinante” en España, asegura su líder Santiago Abascal",
+  "ai_hits": 2
  },
  {
   "name": "elcomercio-tec",
@@ -63,8 +63,8 @@
   "status": 200,
   "n": 100,
   "with_summary": 96,
-  "newest": "2026-11-30T06:00:00",
-  "sample": "Chats y audios sin autorización: ¿pueden servir como pruebas contra una empresa?",
+  "newest": "2026-11-30T12:30:04",
+  "sample": "BonoMype: publican lista de más de 94 mil microempresas para proteger el empleo ",
   "ai_hits": 1
  },
  {
@@ -77,10 +77,10 @@
   "name": "gestion-economia",
   "url": "https://gestion.pe/arc/outboundfeeds/rss/category/economia/?outputType=xml",
   "status": 200,
-  "n": 38,
+  "n": 43,
   "with_summary": 95,
-  "newest": "2026-11-30T06:00:00",
-  "sample": "Chats y audios sin autorización: ¿pueden servir como pruebas contra una empresa?",
+  "newest": "2026-11-30T12:30:04",
+  "sample": "BonoMype: publican lista de más de 94 mil microempresas para proteger el empleo ",
   "ai_hits": 0
  },
  {
@@ -89,8 +89,8 @@
   "status": 200,
   "n": 100,
   "with_summary": 99,
-  "newest": "2026-11-30T05:46:13",
-  "sample": "Resultados ganadores del Gana Diario de este domingo 29 de noviembre",
+  "newest": "2026-11-30T12:37:46",
+  "sample": "Temblor HOY en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del lun",
   "ai_hits": 1
  },
  {
@@ -99,19 +99,19 @@
   "status": 200,
   "n": 100,
   "with_summary": 100,
-  "newest": "2026-11-30T03:31:33",
-  "sample": "Las 5 aplicaciones que descargan el celular aunque estén cerradas",
-  "ai_hits": 18
+  "newest": "2026-11-30T12:20:47",
+  "sample": "Cómo usar Gemini en CarPlay para hablar con la IA de Google mientras se conduce",
+  "ai_hits": 21
  },
  {
   "name": "infobae-america",
   "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
   "status": 200,
   "n": 100,
-  "with_summary": 76,
-  "newest": "2026-11-30T06:05:25",
-  "sample": "El Gobierno capitalizó la victoria de Feijóo y Abascal en España y Milei busca m",
-  "ai_hits": 1
+  "with_summary": 43,
+  "newest": "2026-11-30T12:36:48",
+  "sample": "Entrenador que fue rehen durante el secuestro masivo en el Éxito de Cartagena de",
+  "ai_hits": 3
  },
  {
   "name": "rpp",
@@ -119,8 +119,8 @@
   "status": 200,
   "n": 60,
   "with_summary": 100,
-  "newest": "2026-11-30T05:49:20",
-  "sample": "Buses actuales del Metropolitano no tendrán aire acondicionado: ATU anuncia que ",
+  "newest": "2026-11-30T12:35:10",
+  "sample": "“La magia está intacta”: Flor Bertotti volvió a enamorar al público peruano con ",
   "ai_hits": 0
  },
  {
@@ -153,9 +153,9 @@
   "status": 200,
   "n": 100,
   "with_summary": 100,
-  "newest": "2026-11-29T11:00:01",
-  "sample": "Por cada trabajador que recibe el salario mínimo en Colombia, hay 11 que ganan m",
-  "ai_hits": 5
+  "newest": "2026-11-30T10:00:00",
+  "sample": "Subida del dólar en Colombia es más una oportunidad para vender que para comprar",
+  "ai_hits": 6
  },
  {
   "name": "dplnews",
@@ -193,11 +193,11 @@
   "name": "elpais-america",
   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
   "status": 200,
-  "n": 114,
+  "n": 113,
   "with_summary": 98,
-  "newest": "2026-11-30T05:11:38",
-  "sample": "España vira a la derecha y el PP podrá gobernar gracias a la subida de Vox",
-  "ai_hits": 5
+  "newest": "2026-11-30T12:26:31",
+  "sample": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29",
+  "ai_hits": 6
  },
  {
   "name": "xataka",
@@ -205,9 +205,9 @@
   "status": 200,
   "n": 30,
   "with_summary": 100,
-  "newest": "2026-11-29T20:00:29",
-  "sample": "España y Francia avanzan en la ingeniería de un gasoducto submarino de 380 kilóm",
-  "ai_hits": 11
+  "newest": "2026-11-30T12:36:57",
+  "sample": "El nuevo descodificador de Movistar Plus se queda sin secretos: más pequeño, más",
+  "ai_hits": 12
  },
  {
   "name": "xataka-ia",
@@ -215,8 +215,8 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-29T13:00:27",
-  "sample": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y",
+  "newest": "2026-11-30T12:00:25",
+  "sample": "Gemini 4 ha dado un salto enorme en calidad. Google reconoce parte del secreto: ",
   "ai_hits": 10
  },
  {
@@ -271,15 +271,14 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-25T07:52:00",
-  "sample": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen",
-  "ai_hits": 5
+  "newest": "2026-11-30T08:11:00",
+  "sample": "Commission accepts Meta’s commitments under the DSA to simplify reporting illega",
+  "ai_hits": 4
  },
  {
   "name": "unesco",
   "url": "https://www.unesco.org/en/rss.xml",
-  "status": 503,
-  "n": 0
+  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  },
  {
   "name": "nist",
@@ -303,9 +302,9 @@
   "status": 200,
   "n": 10,
   "with_summary": 90,
-  "newest": "2026-11-25T10:00:00",
-  "sample": "AI is straining America’s open records systems",
-  "ai_hits": 8
+  "newest": "2026-11-30T10:00:00",
+  "sample": "AI learns from us. How can we learn from AI?",
+  "ai_hits": 9
  },
  {
   "name": "theverge-ai",
@@ -339,9 +338,9 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-27T07:00:00",
-  "sample": "A New Breed of Chip Runs AI Models Using Waves of Light",
-  "ai_hits": 5
+  "newest": "2026-11-30T08:00:00",
+  "sample": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+  "ai_hits": 7
  },
  {
   "name": "arstechnica-ai",
@@ -358,9 +357,9 @@
   "url": "https://www.ft.com/artificial-intelligence?format=rss",
   "status": 200,
   "n": 25,
-  "with_summary": 100,
-  "newest": "2026-11-30T04:58:39",
-  "sample": "Tech stocks climb as South Korea readies $15bn backstop fund",
+  "with_summary": 96,
+  "newest": "2026-11-30T10:39:29",
+  "sample": "US tech stocks set to rise at end of bruising month",
   "ai_hits": 23
  },
  {
@@ -488,8 +487,8 @@
   "status": 200,
   "n": 10,
   "with_summary": 100,
-  "newest": "2026-11-29T20:17:16",
-  "sample": "No hay peor enemigo del empleo juvenil que impedir que los jóvenes trabajen",
+  "newest": "2026-11-30T12:00:27",
+  "sample": "Conservación obligatoria de la documentación laboral",
   "ai_hits": 2
  },
  {
