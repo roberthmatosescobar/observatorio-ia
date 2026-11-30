@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:23:52.948462-05:00",
+ "updated": "2026-11-29T19:58:29.191927-05:00",
  "from": "2026-11-22",
  "to": "2026-11-29",
  "items": [
@@ -53,24 +53,23 @@
    "also": []
   },
   {
-   "t": "Ciberataques: ¿quién asume las pérdidas económicas de las empresas?",
-   "u": "https://gestion.pe/economia/empresas/ciberataques-quien-asume-las-perdidas-economicas-de-las-empresas-noticia/",
-   "d": "2026-11-28T02:05:18+00:00",
-   "s": "Los ciberataques y los riesgos asociados con la inteligencia artificial (IA) se perfilan como una amenaza creciente para las empresas.",
-   "f": "Gestión Economía",
+   "t": "Google detectó hackers que usan IA para fabricar ataques a partir de las actualizaciones de seguridad",
+   "u": "https://www.infobae.com/tecno/2026/11/30/google-detecto-hackers-que-usan-ia-para-fabricar-ataques-a-partir-de-las-actualizaciones-de-seguridad/",
+   "d": "2026-11-30T00:55:56+00:00",
+   "s": "Un servidor expuesto reveló un sistema que compara versiones de un programa, escribe el código dañino y lo ejecuta sin intervención humana, según el informe",
+   "f": "Infobae Tecno",
    "axes": [
     "gobierno",
-    "empresas",
     "latam"
    ],
-   "region": "PE",
-   "type": "noticia",
+   "region": "LATAM",
+   "type": "estudio",
    "areas": [],
-   "id": "d6bd83a494c6",
-   "src": "gestion-economia",
-   "tier": 2,
-   "trust": "Prensa de negocios",
-   "score": 5.51,
+   "id": "87aea7ca8a52",
+   "src": "infobae-tec",
+   "tier": 1,
+   "trust": "Prensa general",
+   "score": 5.9,
    "also": []
   }
  ]
