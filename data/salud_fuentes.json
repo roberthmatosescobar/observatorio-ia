@@ -225,9 +225,9 @@
   "ultimo_error": ""
  },
  "gartner-ai": {
-  "fallos_seguidos": 0,
+  "fallos_seguidos": 1,
   "nombre": "Gartner",
-  "ultimo_error": ""
+  "ultimo_error": "403 Client Error: Forbidden for url: https://www.gartner.com/en/newsroom"
  },
  "hbr-ai": {
   "fallos_seguidos": 0,
@@ -490,9 +490,9 @@
   "ultimo_error": ""
  },
  "import-ai": {
-  "fallos_seguidos": 0,
+  "fallos_seguidos": 1,
   "nombre": "Import AI",
-  "ultimo_error": ""
+  "ultimo_error": "403 Client Error: Forbidden for url: https://importai.substack.com/feed"
  },
  "monos-estocasticos": {
   "fallos_seguidos": 0,
@@ -500,14 +500,14 @@
   "ultimo_error": ""
  },
  "contxto": {
-  "fallos_seguidos": 0,
+  "fallos_seguidos": 1,
   "nombre": "Contxto",
-  "ultimo_error": ""
+  "ultimo_error": "403 Client Error: Forbidden for url: https://contxto.substack.com/feed"
  },
  "chinai": {
-  "fallos_seguidos": 0,
+  "fallos_seguidos": 1,
   "nombre": "ChinAI",
-  "ultimo_error": ""
+  "ultimo_error": "403 Client Error: Forbidden for url: https://chinai.substack.com/feed"
  },
  "n8n-blog": {
   "fallos_seguidos": 0,
@@ -535,9 +535,9 @@
   "ultimo_error": ""
  },
  "ia-en-espanol": {
-  "fallos_seguidos": 0,
+  "fallos_seguidos": 1,
   "nombre": "IA en Español",
-  "ultimo_error": ""
+  "ultimo_error": "403 Client Error: Forbidden for url: https://aplicacionesai.substack.com/feed"
  },
  "smol-ai": {
   "fallos_seguidos": 0,

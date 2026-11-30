@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T11:33:08.868Z",
+  "generatedAt": "2026-11-30T12:54:16.431Z",
   "week": "2026-11-30",
   "windowFrom": "2026-11-23",
   "windowTo": "2026-11-30",
@@ -38,6 +38,22 @@
       "original": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores"
     },
     {
+      "id": "664b0c69531b",
+      "title": "Pronóstico de carga a corto plazo con arreglo a los requisitos de la Ley UE-AI en entornos de seguridad: Resultados de un desafío en vivo de 41 días sobre la carga agregada de transmisión-grid",
+      "source": "arXiv · Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2608.05018",
+      "date": "2026-11-30T05:00:00+00:00",
+      "original": "Short-term load forecasting under EU-AI Act Requirements in Safety-Critical Environments: Results from a 41-day live challenge on the aggregated German transmission-grid load"
+    },
+    {
+      "id": "263715799287",
+      "title": "¿Depilar la máquina, facturar a la víctima? Cómo los Jurantes Mock reasignan falla de los sistemas de IA generativos y responden a los acantilados de responsabilidad en Tort",
+      "source": "arXiv · Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2611.32188",
+      "date": "2026-11-30T05:00:00+00:00",
+      "original": "Blaming the Machine, Billing the Victim? How Mock Jurors Reassign Fault from Generative AI Systems and Respond to Liability Cliffs in Tort"
+    },
+    {
       "id": "89dfb82ad32c",
       "title": "La mayor revista científica del mundo dispara las alarmas: 50.000 estudios al año, chapuzas con IA y cientos de millones de euros ingresados",
       "source": "El País América",
@@ -46,44 +62,28 @@
       "original": "La mayor revista científica del mundo dispara las alarmas: 50.000 estudios al año, chapuzas con IA y cientos de millones de euros ingresados"
     },
     {
+      "id": "b38a5c8d876d",
+      "title": "Cómo puedes protegerte contra los fraudes digitales, según un experto de Visa",
+      "source": "Wired en español",
+      "url": "https://es.wired.com/articulos/como-puedes-protegerte-contra-los-fraudes-digitales-segun-un-experto-de-visa",
+      "date": "2026-11-26T19:42:13+00:00",
+      "original": "Cómo puedes protegerte contra los fraudes digitales, según un experto de Visa"
+    },
+    {
+      "id": "08e8c8ec3dcc",
+      "title": "Artistas Abandon Meta Platforms Over AI-Generated Art Theft and Policy Concerns",
+      "source": "OECD AI Policy Observatory",
+      "url": "https://oecd.ai/en/incidents/2026-11-26-ec3e",
+      "date": "2026-11-26T08:00:00+00:00",
+      "original": "Artists Abandon Meta Platforms Over AI-Generated Art Theft and Policy Concerns"
+    },
+    {
       "id": "da2cb28db0e1",
       "title": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial",
       "source": "Cámara de Comercio de Lima",
       "url": "https://lacamara.pe/google-cloud-summit-peru-nuevas-soluciones-de-ia-buscan-acelerar-la-transformacion-empresarial-ccl-asociados/",
       "date": "2026-11-27T20:44:46+00:00",
       "original": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial"
-    },
-    {
-      "id": "293932774782",
-      "title": "¿Por qué hay dudas sobre la IA en los mercados? Esto ve un gigante de la gestión de fondos",
-      "source": "Bloomberg Línea",
-      "url": "https://www.bloomberglinea.com/mercados/por-que-hay-dudas-sobre-la-ia-en-los-mercadosesto-ve-un-gigante-de-la-gestion-de-fondos/",
-      "date": "2026-11-29T08:00:00+00:00",
-      "original": "¿Por qué hay dudas sobre la IA en los mercados? Esto ve un gigante de la gestión de fondos"
-    },
-    {
-      "id": "a9b29f34d1b5",
-      "title": "David Polak (Capital Group): “El gran riesgo para los mercados no es la IA sino una subida de impuestos”",
-      "source": "El País América",
-      "url": "https://cincodias.elpais.com/fondos-y-planes/2026-11-29/david-polok-capital-group-el-gran-riesgo-para-los-mercados-no-es-la-ia-sino-una-subida-de-impuestos.html",
-      "date": "2026-11-29T04:30:00+00:00",
-      "original": "David Polak (Capital Group): “El gran riesgo para los mercados no es la IA sino una subida de impuestos”"
-    },
-    {
-      "id": "7e2d78afccad",
-      "title": "El 57% de los argentinos no quiere que la inteligencia artificial pague por ellos",
-      "source": "iProUP",
-      "url": "https://www.iproup.com/economia-digital/73433-el-57-de-los-argentinos-no-quiere-que-la-inteligencia-artificial-pague-por-ellos",
-      "date": "2026-11-27T22:46:30+00:00",
-      "original": "El 57% de los argentinos no quiere que la inteligencia artificial pague por ellos"
-    },
-    {
-      "id": "722a6f08e4aa",
-      "title": "Los usuarios apenas distinguen las publicaciones políticas creadas por IA de las escritas por humanos",
-      "source": "El Comercio Tecnología",
-      "url": "https://elcomercio.pe/tecnologia/actualidad/los-usuarios-apenas-distinguen-las-publicaciones-politicas-creadas-por-ia-de-las-escritas-por-humanos-noticia/",
-      "date": "2026-11-28T23:33:00+00:00",
-      "original": "Los usuarios apenas distinguen las publicaciones políticas creadas por IA de las escritas por humanos"
     }
   ],
   "highlights": [
@@ -96,6 +96,22 @@
       "original": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA"
     },
     {
+      "id": "664b0c69531b",
+      "title": "Pronóstico de carga a corto plazo con arreglo a los requisitos de la Ley UE-AI en entornos de seguridad: Resultados de un desafío en vivo de 41 días sobre la carga agregada de transmisión-grid",
+      "source": "arXiv · Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2608.05018",
+      "date": "2026-11-30T05:00:00+00:00",
+      "original": "Short-term load forecasting under EU-AI Act Requirements in Safety-Critical Environments: Results from a 41-day live challenge on the aggregated German transmission-grid load"
+    },
+    {
+      "id": "263715799287",
+      "title": "¿Depilar la máquina, facturar a la víctima? Cómo los Jurantes Mock reasignan falla de los sistemas de IA generativos y responden a los acantilados de responsabilidad en Tort",
+      "source": "arXiv · Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2611.32188",
+      "date": "2026-11-30T05:00:00+00:00",
+      "original": "Blaming the Machine, Billing the Victim? How Mock Jurors Reassign Fault from Generative AI Systems and Respond to Liability Cliffs in Tort"
+    },
+    {
       "id": "89dfb82ad32c",
       "title": "La mayor revista científica del mundo dispara las alarmas: 50.000 estudios al año, chapuzas con IA y cientos de millones de euros ingresados",
       "source": "El País América",
@@ -104,28 +120,12 @@
       "original": "La mayor revista científica del mundo dispara las alarmas: 50.000 estudios al año, chapuzas con IA y cientos de millones de euros ingresados"
     },
     {
-      "id": "21ac778dc9bb",
-      "title": "¿Tu empresa sabe qué herramientas de IA utilizan sus trabajadores? Cinco medidas para evitar riesgos",
-      "source": "Business Empresarial",
-      "url": "https://www.businessempresarial.com.pe/tu-empresa-sabe-que-herramientas-de-ia-utilizan-sus-trabajadores-cinco-medidas-para-evitar-riesgos/",
-      "date": "2026-11-29T12:44:00+00:00",
-      "original": "¿Tu empresa sabe qué herramientas de IA utilizan sus trabajadores? Cinco medidas para evitar riesgos"
-    },
-    {
-      "id": "fb2a583e0591",
-      "title": "La IA se abre paso en Iberoamérica: Chile, Brasil y Uruguay lideran, pero la regulación sigue muy retrasada",
-      "source": "El Debate",
-      "url": "https://www.eldebate.com/internacional/iberoamerica/20261130/ia-abre-paso-iberoamerica-chile-brasil-uruguay-lideran-regulacion-sigue-retrasada_486461.html",
-      "date": "2026-11-30T03:30:00+00:00",
-      "original": "La IA se abre paso en Iberoamérica: Chile, Brasil y Uruguay lideran, pero la regulación sigue muy retrasada"
-    },
-    {
-      "id": "a7f63c9049c5",
-      "title": "El amor en tiempos de inteligencia artificial: ¿estamos dejando que las máquinas ‘amen’ por nosotros?",
-      "source": "El Comercio Tecnología",
-      "url": "https://elcomercio.pe/eldominical/actualidad/el-amor-en-tiempos-de-inteligencia-artificial-estamos-dejando-que-las-maquinas-amen-por-nosotros-noticia/",
-      "date": "2026-11-29T13:28:26+00:00",
-      "original": "El amor en tiempos de inteligencia artificial: ¿estamos dejando que las máquinas ‘amen’ por nosotros?"
+      "id": "a7b8d503ff15",
+      "title": "Anthropic cerró su primera semana en bolsa con acciones 11% sobre su precio de salida",
+      "source": "Infobae Tecno",
+      "url": "https://www.infobae.com/tecno/2026/11/30/anthropic-cerro-su-primera-semana-en-bolsa-con-acciones-11-sobre-su-precio-de-salida/",
+      "date": "2026-11-30T12:01:59+00:00",
+      "original": "Anthropic cerró su primera semana en bolsa con acciones 11% sobre su precio de salida"
     }
   ],
   "models": [
@@ -256,6 +256,38 @@
         "url": "https://www.iproup.com/economia-digital/73433-el-57-de-los-argentinos-no-quiere-que-la-inteligencia-artificial-pague-por-ellos",
         "date": "2026-11-27T22:46:30+00:00",
         "original": "El 57% de los argentinos no quiere que la inteligencia artificial pague por ellos"
+      },
+      {
+        "id": "664b0c69531b",
+        "title": "Pronóstico de carga a corto plazo con arreglo a los requisitos de la Ley UE-AI en entornos de seguridad: Resultados de un desafío en vivo de 41 días sobre la carga agregada de transmisión-grid",
+        "source": "arXiv · Artificial Intelligence",
+        "url": "https://arxiv.org/abs/2608.05018",
+        "date": "2026-11-30T05:00:00+00:00",
+        "original": "Short-term load forecasting under EU-AI Act Requirements in Safety-Critical Environments: Results from a 41-day live challenge on the aggregated German transmission-grid load"
+      },
+      {
+        "id": "263715799287",
+        "title": "¿Depilar la máquina, facturar a la víctima? Cómo los Jurantes Mock reasignan falla de los sistemas de IA generativos y responden a los acantilados de responsabilidad en Tort",
+        "source": "arXiv · Artificial Intelligence",
+        "url": "https://arxiv.org/abs/2611.32188",
+        "date": "2026-11-30T05:00:00+00:00",
+        "original": "Blaming the Machine, Billing the Victim? How Mock Jurors Reassign Fault from Generative AI Systems and Respond to Liability Cliffs in Tort"
+      },
+      {
+        "id": "b38a5c8d876d",
+        "title": "Cómo puedes protegerte contra los fraudes digitales, según un experto de Visa",
+        "source": "Wired en español",
+        "url": "https://es.wired.com/articulos/como-puedes-protegerte-contra-los-fraudes-digitales-segun-un-experto-de-visa",
+        "date": "2026-11-26T19:42:13+00:00",
+        "original": "Cómo puedes protegerte contra los fraudes digitales, según un experto de Visa"
+      },
+      {
+        "id": "08e8c8ec3dcc",
+        "title": "Artistas Abandon Meta Platforms Over AI-Generated Art Theft and Policy Concerns",
+        "source": "OECD AI Policy Observatory",
+        "url": "https://oecd.ai/en/incidents/2026-11-26-ec3e",
+        "date": "2026-11-26T08:00:00+00:00",
+        "original": "Artists Abandon Meta Platforms Over AI-Generated Art Theft and Policy Concerns"
       }
     ]
   }

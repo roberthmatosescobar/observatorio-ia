@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:28:13.003731-05:00",
+ "updated": "2026-11-30T07:42:17.874991-05:00",
  "from": "2026-11-23",
  "to": "2026-11-30",
  "items": [
@@ -26,7 +26,7 @@
    "src": "bloomberglinea",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 10.23,
+   "score": 10.2,
    "also": []
   },
   {
@@ -56,27 +56,27 @@
    "also": []
   },
   {
-   "t": "El 57% de los argentinos no quiere que la inteligencia artificial pague por ellos",
-   "u": "https://www.iproup.com/economia-digital/73433-el-57-de-los-argentinos-no-quiere-que-la-inteligencia-artificial-pague-por-ellos",
-   "d": "2026-11-27T22:46:30+00:00",
-   "s": "Un estudio revela que el 57% rechaza que una IA ejecute pagos sin autorización. Las billeteras virtuales lideran la confianza de los usuarios.",
-   "f": "iProUP",
+   "t": "Censoring-Aware In-Context Learning for Generalized Supplier Lead Time Estimation in Supply Chain Planning",
+   "u": "https://arxiv.org/abs/2607.18530",
+   "d": "2026-11-30T05:00:00+00:00",
+   "s": "arXiv:2607.18530v2 Announce Type: replace-cross Abstract: Supplier lead time forecasting is a central input to material requirements planning, inventory optimization, and supply chain risk management. Industrial lead time data are naturally right-censored: when forecasts are needed, some orders have not yet arrived.…",
+   "f": "arXiv · Artificial Intelligence",
    "axes": [
     "gobierno",
-    "empresas",
-    "latam"
+    "empresas"
    ],
-   "region": "LATAM",
+   "region": "INT",
    "type": "estudio",
-   "areas": [],
-   "ai_relevant": true,
-   "id": "7e2d78afccad",
-   "src": "iproup",
-   "tier": 2,
-   "trust": "Especializada",
-   "score": 6.21,
-   "temas": [],
-   "ent": [],
+   "areas": [
+    "Administración",
+    "Tecnología"
+   ],
+   "ai_relevant": false,
+   "id": "ed9ebe78d3c6",
+   "src": "arxiv-ai",
+   "tier": 1,
+   "trust": "Repositorio de prepublicaciones",
+   "score": 7.49,
    "also": []
   }
  ]
