@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['assets/**','scripts/**','config/**','.github/workflows/verificar-calidad.yml']
   push:
-    branches: [pulso-ia-etapa-2-ajustes]
+    branches: [pulso-ia-etapa-2-cierre]
     paths: ['assets/**','scripts/**','config/**','.github/workflows/verificar-calidad.yml']
 permissions:
   contents: read
@@ -34,12 +34,12 @@ jobs:
           edition = collect.current_edition(items)
           assert len(edition) == 80
           assert sum(bool(item["s"]) for item in edition) == 20
-          raw = dict(t="Titular de prueba con inteligencia artificial", u="https://news.google.com/rss/articles/test", d=collect.NOW, s="", publisher_host="editor.test")
+          raw = dict(t="Titular de prueba con inteligencia artificial", u="https://news.google.com/rss/articles/test", d=collect.NOW, s="", f="Editor", publisher_host="editor.test")
           original = dict(raw, u="https://www.editor.test/noticia?q=id", s="Descripción del medio")
-          assert resolve_links([dict(raw)], [dict(original, d=collect.NOW-timedelta(days=3))]) == 0
-          assert resolve_links([dict(raw, publisher_host="otro.test")], [original]) == 0
-          assert resolve_links([dict(raw)], [original, dict(original, u="https://www.editor.test/otra")]) == 0
-          assert resolve_links([raw], [original]) == 1
+          assert resolve_links([dict(raw)], [dict(original, d=collect.NOW-timedelta(days=3))]) == []
+          assert resolve_links([dict(raw, publisher_host="otro.test")], [original]) == []
+          assert resolve_links([dict(raw)], [original, dict(original, u="https://www.editor.test/otra")]) == []
+          assert len(resolve_links([raw], [original])) == 1
           assert raw["u"] == original["u"] and raw["s"] == original["s"]
           PY
       - name: Comprobar el máximo de dos artículos por medio
