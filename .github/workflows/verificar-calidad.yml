@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['assets/**','scripts/**','config/**','.github/workflows/verificar-calidad.yml']
   push:
-    branches: [pulso-ia-etapa-2-cierre]
+    branches: [pulso-ia-etapa-2-vigencia]
     paths: ['assets/**','scripts/**','config/**','.github/workflows/verificar-calidad.yml']
 permissions:
   contents: read
@@ -41,6 +41,11 @@ jobs:
           assert resolve_links([dict(raw)], [original, dict(original, u="https://www.editor.test/otra")]) == []
           assert len(resolve_links([raw], [original])) == 1
           assert raw["u"] == original["u"] and raw["s"] == original["s"]
+          eight_days = collect.NOW - timedelta(days=8)
+          ordinary = dict(raw, id="low", u="https://news.google.com/a", d=eight_days, score=4, type="noticia", region="INT", axes=["herramientas"])
+          assert collect.current_edition([ordinary]) == []
+          for override in [dict(region="PE"), dict(type="norma"), dict(axes=["regulacion"]), dict(score=9.5), dict(u="https://editor.test/a"), dict(also=[dict(u="https://editor.test/b")])]:
+              assert collect.current_edition([dict(ordinary, **override)])
           PY
       - name: Comprobar el máximo de dos artículos por medio
         run: |
