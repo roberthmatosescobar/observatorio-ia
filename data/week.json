@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:25:18.615058-05:00",
+ "updated": "2026-11-30T00:50:08.463539-05:00",
  "from": "2026-11-23",
  "to": "2026-11-30",
  "items": [
@@ -21,6 +21,7 @@
     "Legal",
     "Administración"
    ],
+   "ai_relevant": true,
    "id": "fe52151e7c13",
    "src": "enfoque-derecho",
    "tier": 2,
@@ -45,6 +46,7 @@
     "Legal",
     "Finanzas"
    ],
+   "ai_relevant": true,
    "id": "852d015c5d92",
    "src": "elperuano-ia",
    "tier": 3,
@@ -65,11 +67,12 @@
    "region": "LATAM",
    "type": "estudio",
    "areas": [],
+   "ai_relevant": true,
    "id": "87aea7ca8a52",
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.78,
+   "score": 5.76,
    "also": []
   }
  ]
