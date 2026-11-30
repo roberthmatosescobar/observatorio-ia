@@ -1,0 +1,50 @@
+name: Verificar calidad y diversidad editorial
+on:
+  push:
+    branches: [pulso-ia-etapa-2]
+    paths: ['assets/**','scripts/**','config/**','.github/workflows/verificar-calidad.yml']
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install feedparser==6.0.11 requests==2.32.3
+      - run: python scripts/test_relevancia.py
+      - name: Comprobar metadatos públicos y cobertura editorial
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import collect
+          title = 'El titular que no debe repetirse en el resumen'
+          assert collect.public_description('<meta content="Un resumen contrastable con apóstrofes, compras y efectos operativos." name="description">', title)
+          assert not collect.public_description('<meta property="og:description" content="' + title + '">', title)
+          items = []
+          for i in range(80):
+              direct = i < 48
+              items.append(dict(id=str(i),u='https://editor.test/a' if direct else 'https://news.google.com/a',s='Extracto' if direct else '',score=4,type='noticia',region='INT',d=collect.NOW))
+          edition = collect.current_edition(items,9.5)
+          assert len(edition) == 80
+          assert sum(bool(item["s"]) for item in edition) == 48
+          PY
+      - name: Comprobar el máximo de dos artículos por medio
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import {generate} from './scripts/pulso-editorial.mjs';
+          const d = '2026-11-30T13:00:00Z';
+          const items = [
+            {id:'a',f:'El Peruano',u:'https://news.google.com/a',s:'',score:10},
+            {id:'b',f:'El Peruano',u:'https://elperuano.pe/b',s:'Extracto',score:7},
+            {id:'c',f:'El Peruano · Normas legales',u:'https://elperuano.pe/c',s:'Extracto',score:6},
+            {id:'d',f:'Andina',u:'https://andina.pe/d',s:'Extracto',score:4}
+          ].map(item => ({...item,t:'Titular de IA',d,ai_relevant:true}));
+          const out = generate(Date.parse(d),{items},{},{},[]);
+          assert.deepEqual(out.selection.map(i=>i.id), ['b','c','d']);
+          assert.deepEqual(out.highlights.map(i=>i.id), ['b','c','d']);
+          NODE
+      - run: node --check assets/dashboard.js && node --check assets/observatorio.js
+
