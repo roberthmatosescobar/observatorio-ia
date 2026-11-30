@@ -1,15 +1,14 @@
-name: Verificar transición editorial de Pulso IA
+name: Verificar Pulso IA
 on:
   push:
-    branches: [pulso-ia-etapa-1]
-    paths: ['assets/**', 'scripts/**', 'tools/probar-pulso.mjs', '.github/workflows/verificar-pulso.yml']
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  verificar:
+  regresiones:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -17,16 +16,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Preparar Chromium
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install feedparser requests
+      - run: python scripts/test_relevancia.py
+      - run: npm install --no-save --package-lock=false playwright@1.58.2 axe-core@4.11.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tools/probar-pulso.mjs
+      - name: Auditar y capturar el antes y el después
         run: |
-          npm install --no-save --package-lock=false playwright@1.58.2
-          npx playwright install --with-deps chromium
-      - name: Simular el lunes 7 de diciembre
-        run: |
-          git worktree add --detach "$RUNNER_TEMP/pulso-antes" 4d5d1ecdbd12b26c68477d37371d6140e58494a2
-          node tools/probar-pulso.mjs "$RUNNER_TEMP/pulso-antes"
+          git worktree add --detach "$RUNNER_TEMP/pulso-antes" 1220194fd1fbf7cea1d523b043ece4dc147c916e
+          node tools/auditar-web.mjs "$RUNNER_TEMP/pulso-antes"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: capturas-etapa-1
-          path: capturas-etapa-1/
+          name: verificacion-pulso
+          path: |
+            capturas-consolidacion/
+            capturas-etapa-1/
