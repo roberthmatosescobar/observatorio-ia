@@ -16,7 +16,7 @@ const note = {
   ...latest.items.find(row => row.src === 'openai'),
   id:'abcdef123456', t:'OpenAI lanza un nuevo modelo (simulación)',
   f:'OpenAI · Simulación', src:'openai', u:'https://openai.com/',
-  d:'2026-12-07T12:00:00Z', score:90
+  d:'2026-12-07T12:00:00Z', score:90, ai_relevant:true
 };
 const live = generate(now,{items:[note]}, {}, {}, sources.sources);
 assert.equal(live.week,'2026-12-07');
@@ -106,4 +106,5 @@ try {
   await browser.close();
   await new Promise(resolve=>server.close(resolve));
 }
+
 
