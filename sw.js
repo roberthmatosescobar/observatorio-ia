@@ -5,7 +5,7 @@ const INDEX = new URL('index.html', self.registration.scope).href;
 const ASSETS = [
   './index.html', './config/lectura.json', './assets/styles.css', './assets/app.js?v=12', './assets/pulso.js?v=12',
   './assets/dashboard.css?v=11', './assets/dashboard.js?v=11',
-  './assets/observatorio.js?v=11', './assets/icon.svg', './manifest.webmanifest'
+  './assets/observatorio.js?v=12', './assets/icon.svg', './manifest.webmanifest'
 ];
 
 self.addEventListener('install', event => {
