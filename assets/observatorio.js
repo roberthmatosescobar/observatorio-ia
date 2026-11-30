@@ -1,14 +1,16 @@
 (() => {
   'use strict';
   const regions = {
-    PE: 'Perú', LATAM: 'América Latina', US: 'Estados Unidos', ASIA: 'Asia', EU: 'Europa', WORLD: 'Global'
+    PE: 'Perú', LATAM: 'América Latina', US: 'Norteamérica', ASIA: 'Asia', EU: 'Europa', AF: 'África', OC: 'Oceanía', WORLD: 'Global'
   };
   const geography = [
     ['PE', /\b(peru|peruvian|peruano\w*|lima)\b/],
     ['LATAM', /\b(latam|latin america|america latina|brasil|brazil|mexico|chile|colombia|argentina|ecuador|uruguay|bolivia|costa rica)\b/],
-    ['US', /\b(estados unidos|ee\.?\s*uu|united states|u\.s\.|us-based|washington|white house|silicon valley)\b/],
+    ['US', /\b(estados unidos|ee\.?\s*uu|united states|u\.s\.|canada|canadiense|canadian|us-based|washington|white house|silicon valley)\b/],
     ['ASIA', /\b(asia|china|chinese|japon|japan|corea|korea|india|singapur|singapore|taiwan|vietnam|indonesia|malasia|malaysia)\b/],
     ['EU', /\b(europa|europe\w*|ue|eu|united kingdom|reino unido|alemania|germany|francia|france|espana|spain|bruselas|brussels|italia|italy|netherlands)\b/]
+    ,['AF', /\b(africa|africanw*|kenya|nigeria|sudafrica|south africa|egipto|egypt|ruanda|rwanda|marruecos|morocco)\b/],
+    ['OC', /\b(oceania|australia|australianw*|new zealand|nueva zelanda)\b/]
   ];
   const themes = {
     modelos: 'Modelos', investigacion: 'Investigación', negocios: 'Negocios', regulacion: 'Regulación', riesgos: 'Riesgos e incidentes'

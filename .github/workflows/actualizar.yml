@@ -23,7 +23,7 @@ jobs:
   actualizar:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,6 +33,20 @@ jobs:
         run: pip install feedparser==6.0.11 requests==2.32.3
       - name: Recolectar y clasificar
         run: python scripts/collect.py
+      - name: Caché de modelos de traducción
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/argos-translate/packages
+          key: argos-en-es-pt-en-v1
+      - name: Traducir títulos y extractos
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          ARGOS_CHUNK_TYPE: MINISBD
+          ARGOS_DEVICE_TYPE: cpu
+        run: |
+          pip install argostranslate==1.11.0 langid==1.1.6
+          python scripts/traducir.py
       - name: Temas, tendencias y canal RSS
         run: python scripts/insights.py
       - name: Avisar si una fuente lleva un día sin responder

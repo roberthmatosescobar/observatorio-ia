@@ -84,8 +84,20 @@
     if (!(key in lazy)) { try { lazy[key] = await getJSON(path); } catch (e) { lazy[key] = fallback; } }
     return lazy[key];
   }
+  function spanishItems(items) {
+    return (items || []).map(item => {
+      const reviewed = lazy.editorial?.[item.id];
+      const translated = lazy.traducciones?.[item.id];
+      const title = reviewed?.title || translated?.t || item.t;
+      const extract = reviewed?.summary || translated?.s || item.s;
+      if (title === item.t && extract === item.s) return item;
+      return {...item, t:title, s:extract, t_original:item.t_original || item.t,
+        traduccionAutomatica: Boolean(translated && !reviewed)};
+    });
+  }
+
   async function loadMonth(m) {
-    if (m && !state.archive[m]) { try { state.archive[m] = await getJSON(`data/archive/${m}.json`); } catch (e) { state.archive[m] = { items: [] }; } }
+    if (m && !state.archive[m]) { try { const archive = await getJSON(`data/archive/${m}.json`); state.archive[m] = {...archive, items:spanishItems(archive.items)}; } catch (e) { state.archive[m] = { items: [] }; } }
     return state.archive[m] || { items: [] };
   }
   async function allItems() {
@@ -281,6 +293,8 @@
       <p class="axis" style="--axis-color:var(--ax-${axis})">${AXIS_ICON[axis]}${esc(AXES[axis])}</p>
       <h2 class="sheet__title" id="fichaTitle">${esc(editorial?.title || it.t)}</h2>
       <p class="story__meta"><strong>${esc(it.f)}</strong>${it.trust ? `<span class="sep">·</span><span class="trust${/Oficial|Organismo/.test(it.trust) ? ' trust--official' : ''}">${esc(it.trust)}</span>` : ''}<span class="sep">·</span>${esc(fmtDate(it.d, { day: 'numeric', month: 'long', year: 'numeric' }))}<span class="sep">·</span>${esc(TYPES[it.type] || 'Noticia')}<span class="sep">·</span>${esc(REGIONS[it.region] || 'Mundo')}</p>
+      ${it.traduccionAutomatica ? `<p class="stage-meta">Traducción automática del título y del extracto disponible.</p>` : ''}
+      ${it.t_original && it.t_original !== it.t ? `<details class="part"><summary>Título original</summary><p>${esc(it.t_original)}</p></details>` : ''}
       ${readingLinks(it,true)}
       ${editorial && dashboard ? dashboard.readingBody(it, {...dashboardHelpers, editorial:lazy.editorial}) :
         `<section class="part"><h3>Qué pasó</h3>${it.s ? `<p>${esc(it.s)}</p><p class="note">Extracto publicado por ${esc(it.f)}.</p>` : `<p class="note">${esc(it.f)} no publica un resumen en su canal. Abre la nota original para leerla completa.</p>`}</section>
@@ -965,7 +979,7 @@
     archivo: viewArchivo, ideas: viewIdeas, 'ideas-original': viewIdeas, temas: viewTemas, tema: viewTema, area: viewArea, estudios: viewEstudios,
     glosario: viewGlosario, informe: viewInforme, metodo: viewMetodo, mas: viewMas
   };
-  const TITLES = { hoy: '', noticias: 'Noticias', regulacion: 'Regulación', tendencias: 'Tendencias', semana: 'La semana', archivo: 'Archivo', ideas: 'Mis ideas', temas: 'Temas', tema: 'Tema', area: 'Tu área', estudios: 'Estudios', glosario: 'Glosario', informe: 'Informe mensual', metodo: 'Cómo funciona', mas: 'Más' };
+  const TITLES = { 'pulso-semanal': 'Análisis semanal', lecturas: 'Fuentes y lecturas', hoy: '', noticias: 'Noticias', regulacion: 'Regulación', tendencias: 'Tendencias', semana: 'La semana', archivo: 'Archivo', ideas: 'Mis ideas', temas: 'Temas', tema: 'Tema', area: 'Tu área', estudios: 'Estudios', glosario: 'Glosario', informe: 'Informe mensual', metodo: 'Cómo funciona', mas: 'Más' };
   const NAV_OF = { tema: 'temas', estudios: 'mas', glosario: 'mas', archivo: 'mas', ideas: 'mas', metodo: 'mas' };
   async function openLinkedContent(query, hash) {
     if (query.ficha) {
@@ -997,7 +1011,7 @@
     const html = await fn(arg ? decodeURIComponent(arg) : undefined);
     if (location.hash !== hash) return;
     main.innerHTML = html;
-    document.title = (TITLES[route] ? TITLES[route] + ' · ' : '') + 'Observatorio de IA 2.0 · Executive Intelligence';
+    document.title = (TITLES[route] ? TITLES[route] + ' · ' : '') + 'Pulso IA · Inteligencia empresarial';
     updateIdeasBadge();
     await openLinkedContent(parseQuery(), hash);
   }
@@ -1178,7 +1192,9 @@
       state.latest = { items: [], updated: null };
     }
     await Promise.all([need('intel', 'data/inteligencia.json', { fechas: [], paises: [], indicadores: [] }), need('trends', 'data/trends.json', null), need('temas', 'config/temas.json', { temas: [], entidades: [] }), need('editorial', 'data/briefing-editorial.json', {})]);
-    await Promise.all([need('etapa','data/observatorio.json',{}),need('sourceConfig','config/sources.json',{}),need('alertConfig','config/alertas.json',{}),need('lectura','config/lectura.json',{})]);
+    await Promise.all([need('etapa','data/observatorio.json',{}),need('sourceConfig','config/sources.json',{}),need('alertConfig','config/alertas.json',{}),need('lectura','config/lectura.json',{}),need('traducciones','data/traducciones.json',{})]);
+    state.latest.items = spanishItems(state.latest.items);
+    if (state.week) state.week.items = spanishItems(state.week.items);
     $('#editionDate').textContent = cap(new Date().toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: TZ }));
     if (state.latest.updated) {
       const s = state.status;
