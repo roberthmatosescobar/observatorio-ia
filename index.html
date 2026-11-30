@@ -16,7 +16,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="stylesheet" href="assets/dashboard.css?v=13">
 <script>try{var t=localStorage.getItem('obs:theme');document.documentElement.dataset.theme=t||'dark';}catch(e){}</script>
 </head>
 <body>
@@ -76,7 +75,7 @@
 
 <nav class="stage-nav" aria-label="Navegación principal">
   <a href="#/hoy" data-stage-nav="hoy">Inicio</a>
-  <a href="#/noticias-clave" data-stage-nav="noticias-clave">Noticias</a>
+  <a href="#/noticias-clave" data-stage-nav="noticias">Noticias</a>
   <a href="#/pulso-semanal" data-stage-nav="pulso-semanal">Semana</a>
   <a href="#/ia-aplicada" data-stage-nav="ia-aplicada">Aplicar</a>
   <a href="#/mas" data-stage-nav="mas">Explorar</a>
@@ -114,9 +113,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-<script src="assets/dashboard.js?v=16" defer></script>
-<script src="assets/observatorio.js?v=17" defer></script>
-<script src="assets/pulso.js?v=15" defer></script>
-<script src="assets/app.js?v=17" defer></script>
+<script type="module" src="assets/app.js"></script>
 </body>
 </html>

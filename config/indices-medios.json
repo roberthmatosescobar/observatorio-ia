@@ -5,12 +5,6 @@
   "lagaceta.com.ar": {
     "inicio": "https://www.lagaceta.com.ar/"
   },
-  "scmp.com": {
-    "inicio": "https://www.scmp.com/",
-    "indices": [
-      "https://www.scmp.com/rss/4/feed"
-    ]
-  },
   "veredictum.cl": {
     "inicio": "https://veredictum.cl/"
   },
@@ -47,5 +41,48 @@
   },
   "tallapolitica.com.mx": {
     "inicio": "https://tallapolitica.com.mx/"
+  },
+  "the-decoder.com": {
+    "inicio": "https://the-decoder.com/",
+    "indices": [
+      "https://the-decoder.com/feed/"
+    ]
+  },
+  "venturebeat.com": {
+    "inicio": "https://venturebeat.com/",
+    "indices": [
+      "https://venturebeat.com/category/ai/feed/",
+      "https://venturebeat.com/feed/"
+    ]
+  },
+  "larepublica.pe": {
+    "inicio": "https://larepublica.pe/",
+    "indices": [
+      "https://larepublica.pe/rss/home.xml",
+      "https://larepublica.pe/rss/economia.xml?outputType=rss"
+    ]
+  },
+  "iproup.com": {
+    "inicio": "https://www.iproup.com/"
+  },
+  "revistamercado.do": {
+    "inicio": "https://revistamercado.do/"
+  },
+  "technologyreview.es": {
+    "inicio": "https://www.technologyreview.es/"
+  },
+  "gestion.pe": {
+    "inicio": "https://gestion.pe/",
+    "indices": [
+      "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
+      "https://gestion.pe/arc/outboundfeeds/rss/category/economia/?outputType=xml"
+    ]
+  },
+  "elcomercio.pe": {
+    "inicio": "https://elcomercio.pe/",
+    "indices": [
+      "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
+      "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml"
+    ]
   }
 }

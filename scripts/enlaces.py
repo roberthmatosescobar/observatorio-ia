@@ -185,7 +185,10 @@ def supplementary_indexes(items, publishers, user_agent, clean, parse_date):
         attempts.setdefault(item["id"], item.get("intentos_enlace", 0) + 1)
         item["intentos_enlace"] = attempts[item["id"]]
         by_host[host] = publishers[host]
+    return fetch_publisher_indexes(by_host, user_agent, clean, parse_date)
 
+
+def fetch_publisher_indexes(by_host, user_agent, clean, parse_date):
     def fetch_host(entry):
         host, settings = entry
         home = settings["inicio"]
@@ -273,4 +276,7 @@ def supplementary_indexes(items, publishers, user_agent, clean, parse_date):
 
     with ThreadPoolExecutor(max_workers=6) as workers:
         results = list(workers.map(fetch_host, by_host.items()))
-    return [row for _, rows, _ in results for row in rows], {host: reason for host, rows, reason in results if not rows}
+    return ([row for _, rows, _ in results for row in rows],
+            {host: reason for host, rows, reason in results if not rows},
+            {host: {"entradas": len(rows), "estado": "consultado" if rows else reason}
+             for host, rows, reason in results})

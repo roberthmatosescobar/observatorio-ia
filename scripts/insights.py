@@ -12,11 +12,10 @@ from email.utils import format_datetime
 from xml.sax.saxutils import escape
 
 sys.path.insert(0, os.path.dirname(__file__))
-from collect import DATA, ROOT, classify, has, load, norm, save, score  # noqa: E402
+from collect import classify, has, norm, score  # noqa: E402
+from comunes import DATA, LIMA, ROOT, SITE, load, save  # noqa: E402
 
 NOW = datetime.now(timezone.utc)
-LIMA = timezone(timedelta(hours=-5))
-SITE = "https://roberthmatosescobar.github.io/observatorio-ia/"
 
 
 def tag(items, defs):
@@ -81,7 +80,7 @@ def publish_daily_brief(latest):
             f"<description>{escape(entry['body'])}</description></item>")
     with open(filename, "w", encoding="utf-8") as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
-                 "<title>Observatorio de IA · Boletín diario</title>"
+                 "<title>Pulso IA · Boletín diario</title>"
                  f"<link>{SITE}#/boletin</link><description>Las noticias prioritarias de cada día en Lima.</description>"
                  f"<language>es-pe</language><lastBuildDate>{format_datetime(edition)}</lastBuildDate>"
                  + "".join(rows) + "</channel></rss>\n")
@@ -205,7 +204,7 @@ def main():
                 d=format_datetime(datetime.fromisoformat(i["d"])), s=escape(desc.strip()),
                 c=escape(i.get("axes", ["empresas"])[0])))
     rss = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
-           "<title>Observatorio de IA · Roberth Matos Escobar</title>"
+           "<title>Pulso IA · Roberth Matos Escobar</title>"
            f"<link>{SITE}</link><description>La IA que importa a quien dirige: Perú, Latinoamérica y el mundo.</description>"
            f"<language>es-pe</language><lastBuildDate>{format_datetime(NOW)}</lastBuildDate>"
            + "".join(rows) + "</channel></rss>\n")

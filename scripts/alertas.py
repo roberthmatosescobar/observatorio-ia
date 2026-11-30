@@ -8,11 +8,9 @@ from urllib.parse import urlencode
 
 import requests
 
-from collect import DATA, ROOT, load, save
+from comunes import DATA, LIMA, ROOT, SITE, load, save
 
-SITE = "https://roberthmatosescobar.github.io/observatorio-ia/"
 NTFY_URL = "https://ntfy.sh"
-LIMA = timezone(timedelta(hours=-5))
 
 
 def is_peru_rule(item):
@@ -47,7 +45,7 @@ def payload_for(item, topic):
         title = "Gobierno y riesgos de IA"
         importance = "Evalúa si el hallazgo cambia tus controles o la revisión de proveedores."
     else:
-        title = "Clave del día · Observatorio de IA"
+        title = "Clave del día · Pulso IA"
         importance = "Evalúa si la novedad aporta a un proceso, proyecto o decisión de tu área."
     return {
         "topic": topic,

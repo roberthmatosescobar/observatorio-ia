@@ -1,27 +1,14 @@
 """Add compact Spanish titles and extracts without altering publisher records."""
 from hashlib import sha256
-import json
 from pathlib import Path
 
 from argostranslate import package, translate
 import langid
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data"
+from comunes import DATA, load, save
+
+DATA = Path(DATA)
 OUTPUT = DATA / "traducciones.json"
-
-
-def load(path, default):
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
-        return default
-
-
-def save(rows):
-    temporary = OUTPUT.with_suffix(".tmp")
-    temporary.write_text(json.dumps(dict(list(rows.items())[-3500:]), ensure_ascii=False), encoding="utf-8")
-    temporary.replace(OUTPUT)
 
 
 def get_models():
@@ -79,8 +66,8 @@ def main():
         rows[key] = {"t": spanish_title, "s": spanish_excerpt, "version": version}
         translated += 1
         if translated % 12 == 0:
-            save(rows)
-    save(rows)
+            save(OUTPUT, dict(list(rows.items())[-3500:]), indent=None)
+    save(OUTPUT, dict(list(rows.items())[-3500:]), indent=None)
     print(f"Traducciones nuevas: {translated}; acumuladas: {len(rows)}; incidencias: {failures}")
 
 
