@@ -26,8 +26,8 @@ const pages = [
   'hoy','hoy?vista=edicion','noticias','noticias?vista=archivo','pulso-semanal','pulso-semanal?vista=preparar',
   'radar','ia-aplicada','herramientas','herramientas?vista=directorio','comparador','automatizacion','caene',
   'beneficios','briefing','boletin','lecturas','libros','podcasts','ideas','alertas','mas','mercado','asistente',
-  'preferencias','regulacion','regulacion?tab=fechas','tendencias','archivo','temas','tema/empresas','area/legal',
-  'estudios','glosario','informe','metodo'
+  'preferencias','regulacion','regulacion?tab=fechas','tendencias','archivo','temas','tema/agentes','area/legal',
+  'estudios','estudios?area=legal','glosario','informe','metodo'
 ];
 const links = {
   'edicion':'hoy?vista=edicion','noticias-clave?vista=visita':'noticias?vista=visita',
@@ -66,6 +66,13 @@ try {
         await page.goto(origin + '/despues/#/' + from);
         await page.waitForURL(url => url.hash === '#/'+to);
       }
+      if (before) {
+        for (const name of ['hoy','briefing','tendencias','metodo']) {
+          await page.goto(origin + '/antes/#/' + name);
+          await page.locator('main h1').first().waitFor();
+          await page.screenshot({path:'capturas-consolidacion/antes-'+device+'-'+theme+'-'+name+'.png'});
+        }
+      }
       await context.close();
     }
   }
@@ -79,5 +86,3 @@ try {
   await browser?.close();
   await new Promise(done => server.close(done));
 }
-
-
