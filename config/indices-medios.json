@@ -5,13 +5,6 @@
   "lagaceta.com.ar": {
     "inicio": "https://www.lagaceta.com.ar/"
   },
-  "scmp.com": {
-    "inicio": "https://www.scmp.com/",
-    "indices": [
-      "https://www.scmp.com/rss/36/feed",
-      "https://www.scmp.com/rss/4/feed"
-    ]
-  },
   "veredictum.cl": {
     "inicio": "https://veredictum.cl/"
   },
@@ -58,7 +51,8 @@
   "venturebeat.com": {
     "inicio": "https://venturebeat.com/",
     "indices": [
-      "https://venturebeat.com/category/ai/feed/"
+      "https://venturebeat.com/category/ai/feed/",
+      "https://venturebeat.com/feed/"
     ]
   },
   "larepublica.pe": {

@@ -679,7 +679,8 @@
       "axis": "empresas",
       "max": 5,
       "rss_preferido": [
-        "https://venturebeat.com/category/ai/feed/"
+        "https://venturebeat.com/category/ai/feed/",
+        "https://venturebeat.com/feed/"
       ]
     },
     {
@@ -760,10 +761,7 @@
       "kind": "gn",
       "region": "INT",
       "tier": 1,
-      "max": 8,
-      "rss_preferido": [
-        "https://www.scmp.com/rss/36/feed"
-      ]
+      "max": 8
     },
     {
       "id": "imda-ai",
