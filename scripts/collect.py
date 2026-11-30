@@ -228,6 +228,12 @@ def classify(item, src, tax):
     ai_relevant = has_ai_context(item, tax)
     if not trust_source and not ai_relevant:
         return None
+    if src.get("id") == "arxiv-ai" and not any_in(n, (
+        "corporate", "enterprise", "business", "finance", "financial", "banking",
+        "accounting", "corporate governance", "legal", "law", "regulation", "regulatory",
+        "workplace", "organizations", "organisations", "procurement", "supply chain", "labor market",
+    )):
+        return None
     hits = {k: sum(1 for t in v["terms"] if has(n, t)) for k, v in tax["axes"].items()}
     region = src.get("region", "INT")
     if region in ("PE", "LATAM") and any_in(n, tax["region_terms"]["INT"]) and not any_in(n, tax["region_terms"]["PE"]):
@@ -318,9 +324,10 @@ def cluster(items):
             # La nota principal del grupo es la que trae enlace directo y extracto.
             if (direct_it and not direct_dup) or (it["s"] and not dup["s"] and direct_it >= direct_dup):
                 for key in ("t", "u", "s", "f", "trust", "lang", "enlace_origen"):
-                    if key in it:
-                        it_val, dup[key] = dup.get(key), it[key]
-                        it[key] = it_val
+                    it_val, dup[key] = dup.get(key), it.get(key)
+                    it[key] = it_val
+            if it.get("enlace_origen") == "indice_publico" and it["u"] == dup["u"]:
+                dup["enlace_origen"] = "indice_publico"
             if it["f"] not in [dup["f"]] + [a["f"] for a in dup["also"]]:
                 dup["also"].append({"f": it["f"], "u": it["u"]})
                 if len(dup["also"]) <= 3:
@@ -619,7 +626,7 @@ def main():
         "candidatas_con_extracto": sum(bool(i["s"]) for i in candidates),
         "candidatas_enlace_directo": sum(direct(i) for i in candidates),
         "extractos_consultados": n_meta,
-        "enlaces_recuperados_en_corrida": recovered,
+        "enlaces_recuperados_en_corrida": len(recovered),
         "recuperadas_publicadas": sum(i.get("enlace_origen") == "indice_publico" for i in items),
         "nuevas": sum(i["id"] not in previous for i in items),
         "nuevas_con_enlace_directo": sum(i["id"] not in previous and direct(i) for i in items),
@@ -645,6 +652,7 @@ def main():
         "sources_total": len(status),
         "calidad": quality,
         "exclusiones": exclusions,
+        "ejemplos_enlaces_recuperados": recovered[:10],
         "sources": status,
     })
     print(f"\n{len(items)} notas · {ok}/{len(status)} fuentes OK")
