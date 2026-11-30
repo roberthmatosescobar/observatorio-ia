@@ -1,5 +1,4 @@
-(() => {
-  'use strict';
+import {edition as editorialEdition, references} from './pulso.js';
   const regions = {
     PE: 'Perú', LATAM: 'América Latina', US: 'Norteamérica', ASIA: 'Asia', EU: 'Europa', AF: 'África', OC: 'Oceanía', WORLD: 'Global'
   };
@@ -82,6 +81,12 @@
   }
 
   function sourceLibrary(d) {
+    const referencesByGroup = new Map((d.stage.references || []).map(([id,label,rows]) => [id,[id,label,[...rows]]]));
+    for (const [id,label,rows] of references) {
+      if (referencesByGroup.has(id)) referencesByGroup.get(id)[2].push(...rows);
+      else referencesByGroup.set(id,[id,label,rows]);
+    }
+    d = {...d,stage:{...d.stage,references:[...referencesByGroup.values()]}};
     const groups=d.stage.references||[];
     const selected=groups.find(([id])=>id===d.query.grupo);
     const query=String(d.query.q||'').trim().slice(0,100);
@@ -132,23 +137,24 @@
     const q=d.query, view=['hoy','semana','visita','siguiendo'].includes(q.vista)?q.vista:'hoy', region=Object.hasOwn(regions,q.region)?q.region:'', category=Object.hasOwn(themes,q.tema)?q.tema:'';
     const followed=stored('obs:seguimiento',{});
     const quick=q.formato==='rapido';
+    const expanded=q.lista==='completa';
     const format=quick?'&amp;formato=rapido':'';
-    const windowTabs='#/noticias-clave'+[region&&'region='+region,category&&'tema='+category,quick&&'formato=rapido'].filter(Boolean).reduce((url,part)=>url+(url?'&amp;':'?')+part,'');
+    const windowTabs='#/noticias'+[region&&'region='+region,category&&'tema='+category,quick&&'formato=rapido'].filter(Boolean).reduce((url,part)=>url+(url?'&amp;':'?')+part,'');
     const base=fresh(d,view==='hoy'?24:view==='visita'?336:168);
     const rows=base.filter(item=>(view!=='visita'||d.isNew(item)) &&
       (view!=='siguiendo'||d.isMine(item)||Object.keys(followed).some(key=>key.startsWith('fuente:')?key.slice(7)===item.src:key.startsWith('tag:')?[...(item.temas||[]),...(item.ent||[])].includes(key.slice(4)):d.fold(item.t).includes(d.fold(followed[key])))) &&
       (!region||zone(item,d)===region) &&
       (!category||topic(item,d.fold)===category));
-    const url=(nextRegion,nextCategory)=>`#/noticias-clave?vista=${view}${nextRegion?`&amp;region=${nextRegion}`:''}${nextCategory?`&amp;tema=${nextCategory}`:''}${format}`;
-    const formatUrl=`#/noticias-clave?vista=${view}${region?`&amp;region=${region}`:''}${category?`&amp;tema=${category}`:''}`;
+    const url=(nextRegion,nextCategory)=>`#/noticias?vista=${view}${nextRegion?`&amp;region=${nextRegion}`:''}${nextCategory?`&amp;tema=${nextCategory}`:''}${format}`;
+    const formatUrl=`#/noticias?vista=${view}${region?`&amp;region=${region}`:''}${category?`&amp;tema=${category}`:''}`;
     return page('Noticias clave','Novedades de IA con contexto empresarial y acceso a las fuentes.')+
       `<nav class="stage-tabs" aria-label="Formato de lectura"><a href="${formatUrl}" aria-current="${!quick?'page':'false'}">En detalle</a><a href="${formatUrl}&amp;formato=rapido" aria-current="${quick?'page':'false'}">Lectura rápida</a><a href="#/lecturas">Fuentes y lecturas</a></nav>`+
       tabs(windowTabs,[['hoy','Últimas 24 horas'],['semana','Últimos 7 días'],['visita','Desde mi última visita'],['siguiendo','Siguiendo']],view)+
       `<div class="stage-filter" aria-label="Regiones"><a aria-current="${region?'false':'page'}" href="${url('',category)}">Todas las regiones</a>${Object.entries(regions).map(([id,label])=>`<a aria-current="${region===id?'page':'false'}" href="${url(id,category)}">${label}</a>`).join('')}</div>
       <div class="stage-filter" aria-label="Temas"><a aria-current="${category?'false':'page'}" href="${url(region,'')}">Todos los temas</a>${Object.entries(themes).map(([id,label])=>`<a aria-current="${category===id?'page':'false'}" href="${url(region,id)}">${label}</a>`).join('')}</div>
       <p class="stage-meta">${quick?`${Math.min(rows.length,5)} de `:''}${rows.length} novedades · ${rows.filter(i=>d.editorial?.[i.id]).length} con revisión editorial</p>`+
-      (rows.length?(quick?quickNews(rows,d):`<div class="stage-stack">${rows.map(item=>note(item,d)).join('')}</div>`):empty(view==='visita'&&!d.hasPreviousVisit?'Las novedades aparecerán cuando vuelvas después de una actualización.':'Sin novedades que coincidan con esta selección.'))+
-      `<p>${action('Ver toda la actualidad','#/noticias')} ${action('Abrir briefing','#/briefing')}</p>`;
+      (rows.length?(quick?quickNews(rows,d):`<div class="stage-stack">${(expanded?rows:rows.slice(0,10)).map(item=>note(item,d)).join('')}</div>`):empty(view==='visita'&&!d.hasPreviousVisit?'Las novedades aparecerán cuando vuelvas después de una actualización.':'Sin novedades que coincidan con esta selección.'))+
+      `<p>${(!quick&&!expanded&&rows.length>10?action('Ver más',formatUrl+'&amp;lista=completa'):'') + ' ' + action('Filtrar todas las noticias','#/noticias?vista=archivo')} ${action('Abrir briefing','#/briefing')}</p>`;
   }
 
   function radar(d) {
@@ -157,13 +163,13 @@
     return page('Radar global','Novedades de los últimos siete días por lugar del acontecimiento o cobertura regional de la fuente.')+
       `<div class="module-grid">${ordered.map(([id,label,list])=>{
         const last=[...list].sort((a,b)=>Date.parse(b.d)-Date.parse(a.d))[0];
-        return `<section class="dash-card"><h2>${label}</h2><p class="stage-meta">${last?`Última novedad · ${d.esc(d.fmtDay(d.dayKey(last.d)))}`:'Sin novedades identificadas'}</p>${list.length?`<ul class="dash-lines">${list.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${d.esc(primary(d,i))}</a><p>${d.esc(i.f)}</p></li>`).join('')}</ul>`:''}<a class="card__link" href="#/noticias-clave?vista=semana&amp;region=${id}">Ver cobertura →</a></section>`;
+        return `<section class="dash-card"><h2>${label}</h2><p class="stage-meta">${last?`Última novedad · ${d.esc(d.fmtDay(d.dayKey(last.d)))}`:'Sin novedades identificadas'}</p>${list.length?`<ul class="dash-lines">${list.slice(0,3).map(i=>`<li><a href="${noteLink(i,d)}">${d.esc(primary(d,i))}</a><p>${d.esc(i.f)}</p></li>`).join('')}</ul>`:''}<a class="card__link" href="#/noticias?vista=semana&amp;region=${id}">Ver cobertura →</a></section>`;
       }).join('')}</div>`;
   }
 
   function releases(d) {
     const type=d.query.vista==='actualizaciones'?'actualizaciones':'lanzamientos';
-    const {live}=window.ObservatorioEtapa.edition(d);
+    const {live}=editorialEdition(d);
     const feed=(live?.models || []).filter(row=>row.type===type);
     const {esc}=d;
     const verified=(d.stage.releases||[]).filter(row=>row.type===type);
@@ -245,8 +251,7 @@
   }
   function ideas(d) {
     const rows=readIdeas();
-    return page('Mi lectura para LinkedIn','Guarda tu punto de vista junto a la fuente.')+
-      `<p>${action('Ver noticias guardadas','#/ideas-original')}</p>`+
+    return '<h2 class="block-title">Mi lectura para LinkedIn</h2><p>Guarda tu punto de vista junto a la fuente.</p>'+
       (rows.length?`<div class="stage-stack">${rows.map((row,index)=>`<article class="dash-card"><p class="stage-meta">${d.esc(row.kind)}</p><h2>${d.esc(row.title)}</h2><p><a href="${d.esc(safeUrl(row.url))}" target="_blank" rel="noopener noreferrer">Fuente ↗</a></p><form data-stage-idea="${index}" class="stage-idea">${[['learned','Qué aprendí'],['apply','Cómo lo aplicaría'],['verify','Qué falta comprobar']].map(([id,label])=>`<label>${label}<textarea name="${id}" rows="2" maxlength="2500">${d.esc(row[id]||'')}</textarea></label>`).join('')}<button class="btn btn--ghost">Guardar mi lectura</button><span role="status"></span></form></article>`).join('')}</div>`:empty('Guarda una noticia, herramienta, libro o podcast para escribir tu lectura.'));
   }
 
@@ -264,7 +269,7 @@
   function home(d, coverage, icon) {
     const {esc,state}=d;
     const freshItems=fresh(d,24);
-    const edition=window.ObservatorioEtapa.edition(d);
+    const edition=editorialEdition(d);
     const detected=edition.live?.models?.filter(row=>row.type==='lanzamientos') || [];
     const generated=edition.live?.highlights || [];
     const reviewedById=new Map((edition.current?.items||[]).map(row=>[row.id,row]));
@@ -287,12 +292,12 @@
     ];
     const updated=state.latest.updated?`Actualizado ${esc(d.fmtDay(d.dayKey(state.latest.updated)))} · ${esc(d.fmtTime(state.latest.updated))} (Lima)`:'Primera edición en preparación';
     return `<div class="console-home">
-      <header class="console-heading"><div><h1>Panorama ejecutivo</h1><p>${updated}</p></div><div class="console-heading__actions">${action('Lectura rápida','#/noticias-clave?formato=rapido')}${action('Pulso semanal','#/pulso-semanal')}</div></header>
+      <header class="console-heading"><div><h1>Panorama ejecutivo</h1><p>${updated}</p></div><div class="console-heading__actions">${action('Lectura rápida','#/noticias?formato=rapido')}${action('Pulso semanal','#/pulso-semanal')}</div></header>
       ${warning?`<aside class="stage-warning"><strong>Calendario regulatorio</strong><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(warning))}">${esc(warning.titulo)}</a> · ${esc(d.fmtDay(warning.fecha))}</p></aside>`:''}
       <div class="console-grid">
         <section class="dash-card console-news"><h2>${icon('news')} Noticias clave</h2><p class="dash-sub">Selección automática · Últimas 24 horas</p>
           ${latest.length?`<ol class="console-news__list">${latest.map(row=>{const review=reviewedById.get(row.id);const item=d.items.find(i=>i.id===row.id);return `<li><div><p class="stage-meta">${esc(row.source)} · ${esc(d.fmtDay(d.dayKey(row.date)))}</p><a href="${item?noteLink(item,d):esc(row.url)}">${esc(row.title)}</a>${review?`<p class="console-news__impact"><strong>Qué revisar</strong> ${esc(review.review)}</p>`:''}</div></li>`;}).join('')}</ol>`:empty('Sin destacadas verificables de las últimas 24 horas. Consulta la selección semanal.')}
-          <a class="card__link" href="#/noticias-clave">Todas las noticias clave →</a></section>
+          <a class="card__link" href="#/noticias">Todas las noticias clave →</a></section>
         <div class="console-priorities">
           <section class="dash-card"><h2>${icon('tool')} Nuevos modelos y herramientas</h2>
           ${detected.length?`<ul class="dash-lines">${detected.slice(0,3).map(row=>`<li><a href="${esc(row.url)}" target="_blank" rel="noopener noreferrer">${esc(row.title)}</a><p>${esc(row.source)} · ${esc(d.fmtDay(d.dayKey(row.date)))}</p></li>`).join('')}</ul>`:empty('Sin anuncios recientes de fuentes primarias.')}
@@ -302,7 +307,7 @@
         <section class="dash-kpis console-kpis" aria-label="Indicadores de la última edición">${stats.map(([label,value,glyph,color])=>`<div class="dash-kpi" style="--kpi-color:var(--intel-${color})"><span class="dash-kpi__icon">${icon(glyph)}</span><span>${label}</span><b>${value}</b></div>`).join('')}</section>
         <section class="dash-card console-distribution"><h2>${icon('chart')} Distribución de cobertura</h2><p class="dash-sub">Notas de la edición por eje principal</p>${coverage.distribution}</section>
         <section class="dash-card console-radar"><h2>${icon('trend')} Radar global</h2><p class="dash-sub">Notas identificadas en los últimos siete días</p>
-          <ul class="console-region-list">${regional.map(([id,label,count])=>`<li><a href="#/noticias-clave?vista=semana&amp;region=${id}"><span>${label}</span><b>${count}</b><i aria-hidden="true" style="--region-fill:${count/greatest*100}%"></i></a></li>`).join('')}</ul><a class="card__link" href="#/radar">Abrir Radar global →</a></section>
+          <ul class="console-region-list">${regional.map(([id,label,count])=>`<li><a href="#/noticias?vista=semana&amp;region=${id}"><span>${label}</span><b>${count}</b><i aria-hidden="true" style="--region-fill:${count/greatest*100}%"></i></a></li>`).join('')}</ul><a class="card__link" href="#/radar">Abrir Radar global →</a></section>
         ${coverage.activity}
         <section class="dash-card console-research"><h2>${icon('book')} Para profundizar</h2><ul><li><a href="#/libros">El libro de la semana</a></li><li><a href="#/podcasts?enfoque=Empresa">Podcasts sobre IA en empresas</a></li><li><a href="#/regulacion?tab=fechas">Calendario regulatorio de IA en Perú</a></li><li><a href="#/ideas">Mi lectura para LinkedIn</a></li></ul></section>
       </div>
@@ -370,6 +375,4 @@
     }).join('')}</div><p class="stage-meta">Los seguimientos guardados en Noticias son de este navegador. Las alertas del teléfono dependen de los canales a los que te suscribas.</p>`;
   }
 
-  const routes={'noticias-clave':news,lecturas:sourceLibrary,radar,'ia-aplicada':cases,libros:books,podcasts,ideas,mas:more,alertas:alerts};
-  window.ObservatorioEtapa = { routes,home,releases,bind,tabs,openSave };
-})();
+export {news, sourceLibrary, radar, cases, books, podcasts, ideas, more, alerts, home, releases, bind, tabs, openSave};

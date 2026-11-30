@@ -1,4 +1,8 @@
-/* Observatorio de IA · Roberth Matos Escobar */
+import * as dashboard from './dashboard.js';
+import * as sections from './observatorio.js';
+import {weekly} from './pulso.js';
+import {resolveRoute} from './router.js';
+/* Pulso IA · Roberth Matos Escobar */
 (() => {
   'use strict';
 
@@ -338,7 +342,7 @@
   function viewExecutive(items, deadlines) {
     const { signals, deadline } = pickExecutive(items, deadlines);
     return `<section class="executive" aria-labelledby="executive-title">
-      <header><h1 id="executive-title">Observatorio de IA 2.0</h1><p class="executive__subtitle">Executive Intelligence</p></header>
+      <header><h1 id="executive-title">Pulso IA</h1><p class="executive__subtitle">Executive Intelligence</p></header>
       <div class="executive__columns">
         <div><h2>Qué merece tu atención</h2>
         ${signals.length ? `<ul class="executive__signals">${signals.map((item) => `<li>
@@ -488,7 +492,7 @@
     const chips = (key, dict) => `<button class="chip" data-f="${key}" data-v="" aria-pressed="${!f[key]}">Todos</button>` +
       Object.entries(dict).map(([k, v]) => `<button class="chip" data-f="${key}" data-v="${k}" aria-pressed="${f[key] === k}">${v}</button>`).join('');
     const active = [f.mine && 'Mis temas', f.axis && AXES[f.axis], f.region && REGIONS[f.region], f.type && TYPES[f.type]].filter(Boolean);
-    return `<p class="kicker">Noticias</p>
+    return `<p><a href="#/noticias">← Noticias clave</a></p>
       <h1 class="section-title">Todo lo relevante, en un solo lugar</h1>
       <p class="section-sub">Ordenado por relevancia para quien dirige. Cambia a "Más recientes" para leerlo por día.</p>
       <details class="filters" ${active.length ? 'open' : ''}>
@@ -578,7 +582,7 @@
         `SUMMARY:${icsText(f.jur + ': ' + f.titulo)}`, `DESCRIPTION:${icsText(f.detalle + ' Fuente: ' + f.fuente + ' ' + f.url)}`,
         'BEGIN:VALARM', 'TRIGGER:-P14D', 'ACTION:DISPLAY', `DESCRIPTION:${icsText(f.titulo)}`, 'END:VALARM', 'END:VEVENT'].join('\r\n');
     });
-    const calendar = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Observatorio de IA//Roberth Matos Escobar//ES', 'CALSCALE:GREGORIAN', ...ev, 'END:VCALENDAR', ''].join('\r\n');
+    const calendar = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Pulso IA//Roberth Matos Escobar//ES', 'CALSCALE:GREGORIAN', ...ev, 'END:VCALENDAR', ''].join('\r\n');
     const utf8 = new TextEncoder();
     return calendar.split('\r\n').map((line) => {
       let folded = ''; let length = 0;
@@ -710,7 +714,7 @@
     return `<p class="kicker">Biblioteca</p>
       <h1 class="section-title">Estudios, encuestas e índices sobre IA</h1>
       <p class="section-sub">Toda nota que presenta una cifra, un informe o un ranking queda aquí, con su fuente. Útil para tus posts de los jueves.</p>
-      <div class="filters__row"><a class="chip" href="#/estudios" aria-pressed="${!area}">Todas las áreas</a>${Object.entries(AREAS).map(([k, v]) => `<a class="chip" href="#/estudios?area=${k}" aria-pressed="${area === v}">${v}</a>`).join('')}</div>
+      <div class="filters__row"><a class="chip" href="#/estudios" aria-current="${!area}">Todas las áreas</a>${Object.entries(AREAS).map(([k, v]) => `<a class="chip" href="#/estudios?area=${k}" aria-current="${area === v}">${v}</a>`).join('')}</div>
       <p class="count">${items.length} estudios</p>
       ${groupedList(items.slice(0, 200), 'compact')}`;
   }
@@ -727,7 +731,7 @@
   function viewSemana() {
     const w = state.week;
     if (!w || !w.items.length) return emptyState();
-    return `<p class="kicker">La semana en IA</p>
+    return `<p><a href="#/pulso-semanal">← Pulso semanal</a></p>
       <h1 class="section-title">Las tres noticias que un directivo debe conocer</h1>
       <p class="section-sub">Del ${esc(fmtDay(w.from, { day: 'numeric', month: 'long' }))} al ${esc(fmtDay(w.to, { day: 'numeric', month: 'long' }))}. Base para tu post de los viernes: agrega tu mirada en una línea por noticia.</p>
       <div class="toolbar"><button class="btn" id="copyWeek">${ICON.copy} Copiar borrador para LinkedIn</button><button class="btn btn--ghost" id="presentBtn">${ICON.present} Presentar en reunión</button></div>
@@ -745,7 +749,7 @@
   let slideIdx = 0; let slides = [];
   function openPresent(items, title, sub) {
     slides = [
-      `<div class="slide slide--cover"><span class="brand__mark">RM</span><p class="kicker">${esc(title)}</p><h2>${esc(sub)}</h2><p>Roberth Matos Escobar · Observatorio de IA</p></div>`,
+      `<div class="slide slide--cover"><span class="brand__mark">RM</span><p class="kicker">${esc(title)}</p><h2>${esc(sub)}</h2><p>Roberth Matos Escobar · Pulso IA</p></div>`,
       ...items.map((i, n) => { const a = mainAxis(i); return `<div class="slide"><p class="axis" style="--axis-color:var(--ax-${a})">${AXIS_ICON[a]}${esc(AXES[a])}</p><span class="slide__n">${n + 1}/${items.length}</span><h2>${esc(i.t)}</h2>${i.s ? `<p class="slide__s">${esc(i.s)}</p>` : ''}<p class="slide__f">${esc(i.f)} · ${esc(fmtDate(i.d, { day: 'numeric', month: 'long' }))}</p></div>`; }),
       `<div class="slide slide--cover"><p class="kicker">Para conversar</p><h2>¿Cuál de estas noticias impacta más en nuestra organización y qué haremos al respecto?</h2><p>${esc(SITE.replace('https://', ''))}</p></div>`
     ];
@@ -795,7 +799,7 @@
         <p class="count">Formato listo para enviar al directorio o al comité de gestión. Al imprimir, elige "Guardar como PDF".</p>
       </div>
       <article class="report">
-        <header class="report__head"><span class="brand__mark">RM</span><div><p class="kicker">Informe para directorio · Inteligencia artificial</p><h1>${esc(monthName(month))}</h1><p>Preparado por Roberth Matos Escobar · Observatorio de IA · Emitido el ${esc(fmtDay(todayYMD()))}</p></div></header>
+        <header class="report__head"><span class="brand__mark">RM</span><div><p class="kicker">Informe para directorio · Inteligencia artificial</p><h1>${esc(monthName(month))}</h1><p>Preparado por Roberth Matos Escobar · Pulso IA · Emitido el ${esc(fmtDay(todayYMD()))}</p></div></header>
         <section class="report__kpis">
           <div><b>${items.length}</b><span>notas analizadas</span></div>
           <div><b>${new Set(items.map((i) => i.f)).size}</b><span>medios y fuentes</span></div>
@@ -881,6 +885,7 @@
           ${exclusions ? `<h4>Admisión y agrupación</h4><ul class="checks">
           <li>Excluidas por falta de resumen o por el porcentaje de enlaces: ${exclusions.por_calidad_de_ficha}.</li>
           ${exclusions.vigencia_7_dias_agregador != null ? `<li>Vencidas a los siete días por baja relevancia y cobertura solo de Google News: ${exclusions.vigencia_7_dias_agregador}, ${exclusions.vigencia_7_dias_peru} del Perú.</li>` : ''}
+          <li>Medios fuera de las búsquedas generales: ${exclusions.medio_fuera_de_busqueda_general ?? 0}.</li>
           <li>Fuera de vigencia: ${exclusions.fuera_de_ventana}. Sin relevancia: ${exclusions.sin_relevancia}. Sin titular o URL: ${exclusions.sin_titular_o_enlace}.</li>
           <li>De fuentes retiradas: ${exclusions.fuente_retirada}. Agrupadas como cobertura de otra nota: ${exclusions.agrupadas_como_cobertura}.</li>
           <li>En índices web, ${exclusions.no_consultadas_por_limite_de_indice} enlaces quedaron fuera de la muestra de ocho por canal y ${exclusions.indice_sin_metadatos_publicables} páginas consultadas no aportaron metadatos publicables.</li>
@@ -906,32 +911,12 @@
       </tbody></table></div>`;
   }
 
-  function viewMas() {
-    const n = Object.keys(saved).length;
-    const c = (href, ic, t, d) => `<a class="card hub" href="${href}">${ic}<b>${t}</b><span>${d}</span></a>`;
-    return `<p class="kicker">Más</p>
-      <h1 class="section-title">Todo el observatorio</h1>
-      <div class="hubs">
-        ${c('#/temas', ICON.bell, 'Temas', 'Sigue o silencia temas y empresas')}
-        ${c('#/area/legal', AREA_ICON.legal, 'Tu área', 'Legal, Finanzas, Administración y Tecnología')}
-        ${c('#/estudios', AREA_ICON.finanzas, 'Estudios', 'Cifras, encuestas e índices con su fuente')}
-        ${c('#/glosario', ICON.list, 'Glosario ejecutivo', 'La IA en lenguaje de directorio')}
-        ${c('#/informe', ICON.print, 'Informe mensual', 'Listo para imprimir o enviar en PDF')}
-        ${c('#/ideas', ICON.idea, `Mis ideas${n ? ` (${n})` : ''}`, 'Tu banco de temas para LinkedIn')}
-        ${c('#/archivo', ICON.cards, 'Archivo', 'Todo lo publicado, mes a mes')}
-        ${c('#/metodo', ICON.read, 'Cómo funciona', 'Método, fuentes, RSS y alertas')}
-      </div>`;
-  }
-
   function emptyState() {
     return `<div class="empty"><b>La primera edición se está preparando</b>El observatorio se actualiza seis veces al día. Vuelve en unos minutos.</div>`;
   }
 
   // ---------- enrutador ----------
 
-  const dashboard = window.ObservatorioDashboard;
-  const etapa = window.ObservatorioEtapa;
-  const dashboardRoutes = new Set(['hoy', 'briefing', 'boletin', 'herramientas', 'comparador', 'mercado', 'asistente', 'preferencias', 'automatizacion', 'beneficios', 'caene']);
   const dashboardHelpers = {
     esc, fold, fmtDay, fmtTime, dayKey, storyLink, readingLinks, eventKey, guide, allItems, isMine, isEnglish, today: todayYMD,
     exportPrefs() {
@@ -962,8 +947,8 @@
       updateIdeasBadge();
     }
   };
-  function viewDashboard(route) {
-    const context = {
+  function routeContext() {
+    return {
       ...dashboardHelpers,
       state,
       items: visible(state.latest.items),
@@ -980,21 +965,43 @@
       isNew,
       hasPreviousVisit: Boolean(lastVisit)
     };
-    if (etapa && route === 'hoy') return etapa.home(context, dashboard.editionCoverage(context),dashboard.icon);
-    if (etapa && route === 'herramientas') {
-      if (context.query.vista !== 'directorio') return etapa.releases(context);
-      return etapa.tabs('#/herramientas',[['lanzamientos','Lanzamientos'],['actualizaciones','Actualizaciones'],['directorio','Directorio']],'directorio') + dashboard.render(route, context);
-    }
-    return etapa && Object.hasOwn(etapa.routes, route) ? etapa.routes[route](context) : dashboard.render(route, context);
   }
 
-  const ROUTES = {
-    hoy: viewHoy, edicion: viewHoy, noticias: viewNoticias, regulacion: viewRegulacion, tendencias: viewTendencias, semana: viewSemana,
-    archivo: viewArchivo, ideas: viewIdeas, 'ideas-original': viewIdeas, temas: viewTemas, tema: viewTema, area: viewArea, estudios: viewEstudios,
-    glosario: viewGlosario, informe: viewInforme, metodo: viewMetodo, mas: viewMas
+  const withContext = view => () => view(routeContext());
+  const pages = {
+    hoy: {view: withContext(context => context.query.vista === 'edicion' ? viewHoy() : sections.home(context, dashboard.editionCoverage(context), dashboard.icon)), group: 'hoy'},
+    noticias: {title: 'Noticias', group: 'noticias', view: withContext(context => (context.query.vista === 'archivo' || ['axis', 'type', 'mine', 'sort'].some(key => Object.hasOwn(context.query, key))) ? viewNoticias() : sections.news(context))},
+    'pulso-semanal': {title: 'Pulso semanal', group: 'pulso-semanal', view: withContext(context => context.query.vista === 'preparar' ? viewSemana() : weekly(context) + '<p><a href="#/pulso-semanal?vista=preparar">Preparar LinkedIn o una presentación</a></p>')},
+    'ia-aplicada': {title: 'IA aplicada', group: 'ia-aplicada', view: withContext(sections.cases)},
+    herramientas: {title: 'Herramientas', group: 'ia-aplicada', view: withContext(context => context.query.vista === 'directorio' ? sections.tabs('#/herramientas', [['lanzamientos','Lanzamientos'],['actualizaciones','Actualizaciones'],['directorio','Directorio']], 'directorio') + dashboard.tools() : sections.releases(context))},
+    comparador: {title: "Comparador", group: "ia-aplicada", view: withContext(dashboard.comparison)},
+    automatizacion: {title: "Automatización", group: "ia-aplicada", view: withContext(dashboard.automation)},
+    caene: {title: "CAENE Intelligence", group: "ia-aplicada", view: withContext(dashboard.caeneIntelligence)},
+    beneficios: {title: "Beneficios", group: "ia-aplicada", view: withContext(dashboard.educationalBenefits)},
+    briefing: {title: "Briefing ejecutivo", group: "noticias", view: withContext(dashboard.briefing)},
+    boletin: {title: "Boletín", group: "noticias", view: withContext(context => dashboard.briefing(context,true))},
+    mercado: {title: "Mercado", view: withContext(dashboard.market)},
+    asistente: {title: "Asistente", view: withContext(dashboard.assistant)},
+    preferencias: {title: "Preferencias", view: withContext(dashboard.preferences)},
+    radar: {title: 'Radar global', group: 'noticias', view: withContext(sections.radar)},
+    lecturas: {title: 'Fuentes y lecturas', view: withContext(sections.sourceLibrary)},
+    libros: {title: 'Librero', view: withContext(sections.books)},
+    podcasts: {title: 'Podcasts y YouTube', view: withContext(sections.podcasts)},
+    ideas: {title: 'Mis ideas', view: withContext(context => viewIdeas() + sections.ideas(context))},
+    alertas: {title: 'Alertas', view: withContext(sections.alerts)},
+    mas: {title: 'Explorar', view: withContext(sections.more)},
+    regulacion: {title: "Regulación", view: viewRegulacion},
+    tendencias: {title: "Tendencias", view: viewTendencias},
+    archivo: {title: "Archivo", view: viewArchivo},
+    temas: {title: "Temas", view: viewTemas},
+    tema: {title: "Tema", view: viewTema},
+    area: {title: "Tu área", view: viewArea},
+    estudios: {title: "Estudios", view: viewEstudios},
+    glosario: {title: "Glosario", view: viewGlosario},
+    informe: {title: "Informe mensual", view: viewInforme},
+    metodo: {title: "Cómo funciona", view: viewMetodo},
   };
-  const TITLES = { 'pulso-semanal': 'Análisis semanal', lecturas: 'Fuentes y lecturas', hoy: '', noticias: 'Noticias', regulacion: 'Regulación', tendencias: 'Tendencias', semana: 'La semana', archivo: 'Archivo', ideas: 'Mis ideas', temas: 'Temas', tema: 'Tema', area: 'Tu área', estudios: 'Estudios', glosario: 'Glosario', informe: 'Informe mensual', metodo: 'Cómo funciona', mas: 'Explorar' };
-  const NAV_OF = { tema: 'temas', estudios: 'mas', glosario: 'mas', archivo: 'mas', ideas: 'mas', metodo: 'mas' };
+
   async function openLinkedContent(query, hash) {
     if (query.ficha) {
       if (!byId(query.ficha) && /^\d{4}-\d{2}$/.test(query.mes || '')) await loadMonth(query.mes);
@@ -1010,22 +1017,20 @@
   }
 
   async function render() {
-    const hash = location.hash;
-    const path = location.hash.replace(/^#\//, '').split('?')[0] || 'hoy';
-    const [route, arg] = path.split('/');
-    const isDashboard = dashboard && (dashboardRoutes.has(route) || (etapa && Object.hasOwn(etapa.routes,route)));
-    const fn = isDashboard ? () => viewDashboard(route) : ROUTES[route] || viewHoy;
+    const resolved = resolveRoute(location.hash);
+    if (resolved.hash !== location.hash) history.replaceState(history.state, "", resolved.hash);
+    const {route, arg, hash} = resolved;
+    const page = Object.hasOwn(pages, route) ? pages[route] : pages.hoy;
     stopListening();
-    const nav = NAV_OF[route] || route;
-    document.querySelectorAll('[data-route]').forEach((a) => a.setAttribute('aria-current', a.dataset.route === nav || a.dataset.route === route ? 'page' : 'false'));
-    document.querySelectorAll('[data-dash-route]').forEach(a => a.setAttribute('aria-current', a.dataset.dashRoute === route || (route === 'edicion' && a.dataset.dashRoute === 'hoy') ? 'page' : 'false'));
-    const mobileGroups = {hoy:['hoy','edicion'], 'noticias-clave':['noticias-clave','noticias','briefing','radar','boletin'], 'pulso-semanal':['pulso-semanal','semana'], 'ia-aplicada':['ia-aplicada','herramientas','automatizacion','comparador','caene','beneficios']};
-    const mobileRoute = Object.keys(mobileGroups).find(group => mobileGroups[group].includes(route)) || 'mas';
-    document.querySelectorAll('[data-stage-nav]').forEach(a => a.setAttribute('aria-current',a.dataset.stageNav===mobileRoute?'page':'false'));
-    const html = await fn(arg ? decodeURIComponent(arg) : undefined);
+    document.querySelectorAll("[data-route], [data-dash-route], [data-stage-nav]").forEach(link => {
+      const target = link.dataset.route || link.dataset.dashRoute || link.dataset.stageNav;
+      const active = link.dataset.stageNav ? target === (page.group || "mas") : resolveRoute("#/" + target).route === route;
+      link.setAttribute("aria-current", active ? "page" : "false");
+    });
+    const html = await page.view(arg);
     if (location.hash !== hash) return;
     main.innerHTML = html;
-    document.title = (TITLES[route] ? TITLES[route] + ' · ' : '') + 'Pulso IA · Inteligencia empresarial';
+    document.title = (page.title ? page.title + ' · ' : '') + 'Pulso IA · Inteligencia empresarial';
     updateIdeasBadge();
     await openLinkedContent(parseQuery(), hash);
   }
@@ -1041,7 +1046,7 @@
     if (speaking) { stopListening(); btn.setAttribute('aria-pressed', 'false'); btn.innerHTML = `${ICON.play}<span>Escuchar lo esencial</span>`; return; }
     const reg = prefs.hoyRegion || '';
     const items = visible(state.latest.items).filter((i) => !reg || i.region === reg).slice(0, 5);
-    const parts = [`Observatorio de IA. ${edition().replace('N.º', 'número')}. Lo esencial de hoy.`];
+    const parts = [`Pulso IA. ${edition().replace('N.º', 'número')}. Lo esencial de hoy.`];
     items.forEach((i, n) => { parts.push(`${n + 1}. ${i.t}. Fuente: ${i.f}.${i.s && !isEnglish(i.t) ? ' ' + i.s : ''}`); });
     parts.push('Eso es todo por ahora.');
     const voices = speechSynthesis.getVoices();
@@ -1083,7 +1088,7 @@
       const it = byId(fa.closest('[data-id]').dataset.id);
       if (fa.dataset.fichaAct === 'idea') {
         if (etapa && !saved[it.id]) {
-          try { etapa.openSave('noticia',it.t,it.u); } catch (e) { /* almacenamiento deshabilitado */ }
+          try { sections.openSave('noticia',it.t,it.u); } catch (e) { /* almacenamiento deshabilitado */ }
         }
         if (saved[it.id]) delete saved[it.id]; else saved[it.id] = { ...it, _savedAt: Date.now() };
         store.set('ideas', saved); updateIdeasBadge(); fa.innerHTML = `${ICON.idea} ${saved[it.id] ? 'En Mis ideas' : 'Guardar idea'}`;
@@ -1227,7 +1232,7 @@
   if (dashboard && $('#intel-nav')) {
     dashboard.mount($('#intel-nav'));
     dashboard.bind(main, dashboardHelpers);
-    etapa?.bind(main);
+    sections.bind(main);
   }
   boot();
 })();

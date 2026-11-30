@@ -1,9 +1,4 @@
-(() => {
-  'use strict';
-  const etapa = window.ObservatorioEtapa;
-  if (!etapa) return;
-
-  const references = [
+const references = [
     ['diarias','Newsletters diarias',[
       ['AI News (Smol)','https://news.smol.ai/','Selección técnica de noticias y conversaciones de la comunidad.','smol-ai'],
       ['IA en Español','https://iaenespanol.club/','Noticias y herramientas explicadas en español.','ia-en-espanol']
@@ -93,22 +88,12 @@
     ]]
   ];
 
-  const sourceLibrary = etapa.routes.lecturas;
-  etapa.routes.lecturas = d => {
-    const groups = new Map((d.stage.references || []).map(([id,label,rows]) => [id,[id,label,[...rows]]]));
-    for (const [id,label,rows] of references) {
-      if (groups.has(id)) groups.get(id)[2].push(...rows);
-      else groups.set(id,[id,label,rows]);
-    }
-    return sourceLibrary({...d,stage:{...d.stage,references:[...groups.values()]}});
-  };
-
   function editionDate(today) {
     const day = new Date(today + 'T12:00:00Z');
     day.setUTCDate(day.getUTCDate() - (day.getUTCDay() + 6) % 7);
     return day.toISOString().slice(0,10);
   }
-  etapa.edition = d => {
+  function edition(d) {
     const data = d.pulso || {};
     const today = d.today();
     const week = editionDate(today);
@@ -117,11 +102,11 @@
     const live = data.version === 1 && data.week === week &&
       d.dayKey(data.generatedAt) <= today ? data : null;
     return {week, live, current:approved.find(entry => entry.week === week), past:approved.find(entry => entry.week < week), approved};
-  };
+  }
 
-  etapa.routes['pulso-semanal'] = d => {
+  function weekly(d) {
     const {esc,fmtDay,dayKey} = d;
-    const {week,live,current,past,approved} = etapa.edition(d);
+    const {week,live,current,past,approved} = edition(d);
     const requested = d.query.edicion;
     const selected = requested ? approved.find(entry => entry.week === requested) : current;
     const pastLink = past && !requested ?
@@ -144,7 +129,7 @@
     return '<header class="dash-heading"><div><h1>Pulso semanal</h1><p>Edición del ' +
       esc(fmtDay(selected?.week || week)) + '</p></div></header>' + report +
       (requested && selected ? '<p><a href="#/pulso-semanal">Volver a la edición vigente</a></p>' : pastLink + auto);
-  };
+  }
 
-})();
 
+export {references, edition, weekly};

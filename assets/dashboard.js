@@ -1,6 +1,3 @@
-/* Dashboard del Observatorio de IA */
-(function dashboardModule() {
-  'use strict';
   const groups = [
     ['Actualidad', [['hoy','Inicio','grid'],['noticias-clave','Noticias','news'],['pulso-semanal','Semana','book'],['radar','Radar global','chart']]],
     ['Trabajo', [['ia-aplicada','Aplicar','case'],['herramientas','Herramientas','tool'],['regulacion','Regulación','legal']]],
@@ -155,38 +152,6 @@
     return {total, distribution:coveragePanel(counts,total), activity:activityPanel(d)};
   }
 
-  function overview(d) {
-    const {items, state, defs, deadlines, esc} = d;
-    const {total,distribution,activity}=editionCoverage(d);
-    const status = state.status || {};
-    const pending = deadlines.filter(item=>item.jur==='Perú'&&item.fecha>=d.today()).sort((a,b)=>a.fecha.localeCompare(b.fecha))[0];
-    const editionDay = state.latest.updated ? d.dayKey(state.latest.updated) : d.today();
-    const brief = selectBrief(items, editionDay, d);
-    const kpis = [
-      ['Fuentes activas',status.sources_total != null ? `${status.sources_ok}/${status.sources_total}` : '—','archive','cyan'],
-      ['Actualizaciones programadas','6/día','trend','mint'],
-      ['Temas',defs.temas?.length??'—','grid','violet'],
-      ['Entidades',defs.entidades?.length??'—','case','amber']
-    ];
-    const stamp = state.latest.updated ? `${esc(d.fmtDay(editionDay))} · ${esc(d.fmtTime(state.latest.updated))}` : 'Primera edición en preparación';
-    return heading('Panorama ejecutivo','',stamp)+
-      `<div class="dash-quick" aria-label="Accesos rápidos"><a class="btn dash-primary" href="#/briefing">Leer briefing</a><a class="btn btn--ghost" href="#/regulacion?tab=fechas">Ver plazos en Perú</a><a class="btn btn--ghost" href="#/ideas">Mis ideas</a></div>`+
-      `<section class="dash-kpis" aria-label="Indicadores de la última edición">${kpis.map(([label,val,glyph,color])=>`<div class="dash-kpi" style="--kpi-color:var(--intel-${color})"><span class="dash-kpi__icon">${icon(glyph)}</span><span>${label}</span><b>${val}</b></div>`).join('')}</section>
-      <div class="dash-grid">
-      <div class="dash-column">
-        <section class="dash-card dash-brief"><h2>${icon('news')} Briefing ejecutivo</h2><p class="dash-sub">Noticias prioritarias de la edición · ${brief.length} seleccionadas</p>
-          ${brief.length?`<ul class="dash-lines">${brief.slice(0,3).map(item=>{const reading=editorialReading(item,d);return `<li><a href="${esc(d.storyLink(item))}">${esc(reading.title)}</a><p>${esc(reading.summary||item.f)}</p></li>`;}).join('')}</ul>`:'<p>Aún no hay notas para esta edición.</p>'}
-          <a class="card__link" href="#/briefing">Abrir briefing →</a></section>
-        <div class="dash-side"><section class="dash-card"><h2>${icon('legal')} Próximo plazo en Perú</h2>${pending?`<p class="dash-tag">${esc(d.fmtDay(pending.fecha))}</p><p><a href="#/regulacion?tab=fechas&amp;plazo=${encodeURIComponent(d.eventKey(pending))}">${esc(pending.titulo)}</a></p><p>${esc(pending.revision||pending.detalle)}</p>`:'<p>Consulta el calendario regulatorio.</p>'}<a class="card__link" href="#/regulacion?tab=fechas">Ver fechas clave →</a></section>
-        <section class="dash-card"><h2>${icon('book')} Preparar contenido</h2><ul class="dash-actions"><li><a href="#/estudios">Estudios para el jueves</a></li><li><a href="#/semana">Comentario del viernes</a></li><li><a href="#/ideas">Banco de ideas</a></li></ul><a class="card__link" href="#/edicion">Ver la edición completa →</a></section></div>
-      </div>
-      <div class="dash-column">
-        <section class="dash-card dash-coverage-panel"><h2>${icon('chart')} Distribución de cobertura</h2><p class="dash-sub">${whole(total)} notas clasificadas por eje principal.</p>
-          ${distribution}</section>
-        ${activity}
-      </div>
-      </div>`;
-  }
 
   function briefing(d, bulletin=false) {
     const {esc, state}=d;
@@ -234,21 +199,16 @@
       <section class="dash-card"><h2>Transferir entre dispositivos</h2><p>Exporta tus preferencias y favoritos como archivo JSON e impórtalo desde el otro dispositivo.</p><div class="module-tools"><button class="btn" id="dash-pref-export">Exportar</button><button class="btn btn--ghost" id="dash-pref-import">Importar</button><input type="file" accept=".json,application/json" id="dash-pref-file" hidden></div><p id="dash-pref-state" role="status"></p></section></div>`;
   }
 
-  function render(route,d) {
-    switch(route){
-      case 'hoy': return overview(d);
-      case 'briefing': return briefing(d);
-      case 'boletin': return briefing(d,true);
-      case 'herramientas': return tools();
-      case 'comparador': return comparison();
-      case 'mercado': return market(d);
-      case 'asistente': return assistant();
-      case 'preferencias': return preferences();
-      case 'automatizacion': return heading('Automatización','Flujos de trabajo para aplicar con las herramientas de tu empresa.')+`<div class="module-grid">${workflows.map(([area,title,steps,out])=>`<article class="dash-card dash-flow"><span class="dash-tag">${area}</span><h2>${title}</h2><ol>${steps.map(step=>`<li>${step}</li>`).join('')}</ol><p><b>Entregable</b> ${out}</p></article>`).join('')}</div>`;
-      case 'beneficios': return heading('Beneficios educativos','Licencias y programas que puedes consultar con tu institución.')+`<div class="module-grid">${benefits.map(([name,detail,url])=>`<article class="dash-card"><h2>${name}</h2><p>${detail}</p><p>${source(url,'Ver requisitos')}</p></article>`).join('')}</div>`;
-      case 'caene': return heading('CAENE Intelligence','Ideas de aplicación y preguntas de trabajo para CAENE a partir de fuentes públicas.')+`<div class="module-grid">${opportunities.map(([name,detail,subject])=>`<article class="dash-card"><h2>${name}</h2><p>${detail}</p><p><a href="#/archivo?q=${encodeURIComponent(subject)}">Consultar el archivo →</a></p></article>`).join('')}</div>`;
-      default: return '';
-    }
+  function automation() {
+    return heading('Automatización','Flujos de trabajo para aplicar con las herramientas de tu empresa.')+`<div class="module-grid">${workflows.map(([area,title,steps,out])=>`<article class="dash-card dash-flow"><span class="dash-tag">${area}</span><h2>${title}</h2><ol>${steps.map(step=>`<li>${step}</li>`).join('')}</ol><p><b>Entregable</b> ${out}</p></article>`).join('')}</div>`;
+  }
+
+  function educationalBenefits() {
+    return heading('Beneficios educativos','Licencias y programas que puedes consultar con tu institución.')+`<div class="module-grid">${benefits.map(([name,detail,url])=>`<article class="dash-card"><h2>${name}</h2><p>${detail}</p><p>${source(url,'Ver requisitos')}</p></article>`).join('')}</div>`;
+  }
+
+  function caeneIntelligence() {
+    return heading('CAENE Intelligence','Ideas de aplicación y preguntas de trabajo para CAENE a partir de fuentes públicas.')+`<div class="module-grid">${opportunities.map(([name,detail,subject])=>`<article class="dash-card"><h2>${name}</h2><p>${detail}</p><p><a href="#/archivo?q=${encodeURIComponent(subject)}">Consultar el archivo →</a></p></article>`).join('')}</div>`;
   }
 
   function bind(host,d) {
@@ -315,6 +275,5 @@
     });
   }
 
-  window.ObservatorioDashboard = {mount,render,bind,readingBody,editionCoverage,icon};
-})();
-
+export {mount, bind, readingBody, editionCoverage, icon, briefing, tools, comparison,
+  market, assistant, preferences, automation, educationalBenefits, caeneIntelligence};
