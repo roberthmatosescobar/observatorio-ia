@@ -360,7 +360,11 @@
       "ai_only": true,
       "lang": "es",
       "trust": "Prensa general",
-      "max": 15
+      "max": 15,
+      "rss_preferido": [
+        "https://larepublica.pe/rss/home.xml",
+        "https://larepublica.pe/rss/economia.xml?outputType=rss"
+      ]
     },
     {
       "id": "elcomercio-ia",
@@ -657,7 +661,10 @@
       "trust": "Especializada",
       "lang": "en",
       "axis": "herramientas",
-      "max": 5
+      "max": 5,
+      "rss_preferido": [
+        "https://the-decoder.com/feed/"
+      ]
     },
     {
       "id": "venturebeat-ai",
@@ -670,7 +677,10 @@
       "trust": "Especializada",
       "lang": "en",
       "axis": "empresas",
-      "max": 5
+      "max": 5,
+      "rss_preferido": [
+        "https://venturebeat.com/category/ai/feed/"
+      ]
     },
     {
       "id": "genbeta-ai",
@@ -750,7 +760,10 @@
       "kind": "gn",
       "region": "INT",
       "tier": 1,
-      "max": 8
+      "max": 8,
+      "rss_preferido": [
+        "https://www.scmp.com/rss/36/feed"
+      ]
     },
     {
       "id": "imda-ai",
