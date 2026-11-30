@@ -1,20 +1,23 @@
 {
- "updated": "2026-11-30T00:50:08.463539-05:00",
+ "updated": "2026-11-30T01:10:53.249855-05:00",
  "sources_ok": 109,
  "sources_total": 109,
  "calidad": {
-  "con_extracto_pct": 49,
+  "con_extracto_pct": 64,
   "eje_principal_pct": {
-   "regulacion": 15,
+   "regulacion": 14,
    "gobierno": 11,
-   "empresas": 40,
+   "empresas": 39,
    "herramientas": 27,
    "latam": 8
   },
   "con_tipo_pct": 14,
   "agrupadas": 8,
-  "enlace_directo_pct": 50,
-  "extractos_consultados": 0
+  "enlace_directo_pct": 72,
+  "candidatas_total": 354,
+  "candidatas_con_extracto": 228,
+  "candidatas_enlace_directo": 255,
+  "extractos_consultados": 81
  },
  "sources": [
   {
@@ -22,56 +25,56 @@
    "name": "El Peruano · Normas legales",
    "ok": true,
    "items": 0,
-   "secs": 0.7
+   "secs": 0.8
   },
   {
    "id": "andina",
    "name": "Andina",
    "ok": true,
    "items": 0,
-   "secs": 0.9
+   "secs": 1.0
   },
   {
    "id": "elcomercio",
    "name": "El Comercio",
    "ok": true,
    "items": 1,
-   "secs": 0.7
+   "secs": 0.8
   },
   {
    "id": "elcomercio-tec",
    "name": "El Comercio Tecnología",
    "ok": true,
    "items": 3,
-   "secs": 0.1
+   "secs": 0.4
   },
   {
    "id": "gestion",
    "name": "Gestión",
    "ok": true,
    "items": 0,
-   "secs": 0.6
+   "secs": 0.9
   },
   {
    "id": "gestion-economia",
    "name": "Gestión Economía",
    "ok": true,
    "items": 0,
-   "secs": 0.3
+   "secs": 0.7
   },
   {
    "id": "infobae-peru",
    "name": "Infobae Perú",
    "ok": true,
    "items": 0,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "infobae-tec",
    "name": "Infobae Tecno",
    "ok": true,
    "items": 2,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "id": "bloomberglinea",
@@ -92,7 +95,7 @@
    "name": "El País América",
    "ok": true,
    "items": 2,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "elpais-tec",
@@ -120,21 +123,21 @@
    "name": "Enfoque Derecho",
    "ok": true,
    "items": 1,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "camara-lima",
    "name": "Cámara de Comercio de Lima",
    "ok": true,
    "items": 2,
-   "secs": 1.3
+   "secs": 1.5
   },
   {
    "id": "eu-digital",
    "name": "Comisión Europea, estrategia digital",
    "ok": true,
    "items": 1,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "id": "nist",
@@ -148,28 +151,28 @@
    "name": "MIT Technology Review",
    "ok": true,
    "items": 8,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "ft-ai",
    "name": "Financial Times",
    "ok": true,
    "items": 24,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "economist-tech",
    "name": "The Economist",
    "ok": true,
    "items": 3,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "id": "mckinsey",
    "name": "McKinsey",
    "ok": true,
    "items": 10,
-   "secs": 0.2
+   "secs": 0.4
   },
   {
    "id": "mit-sloan",
@@ -197,7 +200,7 @@
    "name": "Ars Technica",
    "ok": true,
    "items": 8,
-   "secs": 0.2
+   "secs": 0.5
   },
   {
    "id": "openai",
@@ -211,42 +214,42 @@
    "name": "Google AI",
    "ok": true,
    "items": 7,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "gobpe-ia",
    "name": "gob.pe",
    "ok": true,
    "items": 4,
-   "secs": 0.5
+   "secs": 0.7
   },
   {
    "id": "elperuano-ia",
    "name": "El Peruano",
    "ok": true,
    "items": 5,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "peru-empresas-ia",
    "name": "Empresas peruanas e IA",
    "ok": true,
-   "items": 13,
-   "secs": 0.3
+   "items": 14,
+   "secs": 0.5
   },
   {
    "id": "larepublica-ia",
    "name": "La República",
    "ok": true,
    "items": 3,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "elcomercio-ia",
    "name": "El Comercio",
    "ok": true,
    "items": 12,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "gestion-ia",
@@ -260,7 +263,7 @@
    "name": "Semana Económica",
    "ok": true,
    "items": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "rpp-ia",
@@ -274,7 +277,7 @@
    "name": "Prensa peruana",
    "ok": true,
    "items": 22,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "cepal-ia",
@@ -295,28 +298,28 @@
    "name": "América Economía",
    "ok": true,
    "items": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "latam-regulacion-ia",
    "name": "Prensa latinoamericana",
    "ok": true,
    "items": 11,
-   "secs": 20.7
+   "secs": 0.4
   },
   {
    "id": "oecd-ai",
    "name": "OCDE",
    "ok": true,
-   "items": 8,
-   "secs": 0.4
+   "items": 5,
+   "secs": 0.3
   },
   {
    "id": "unesco-ia",
    "name": "UNESCO",
    "ok": true,
    "items": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "stanford-hai",
@@ -330,14 +333,14 @@
    "name": "Reuters",
    "ok": true,
    "items": 14,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "gartner-ai",
    "name": "Gartner",
    "ok": true,
    "items": 0,
-   "secs": 0.2
+   "secs": 20.7
   },
   {
    "id": "hbr-ai",
@@ -350,7 +353,7 @@
    "id": "eu-ai-act",
    "name": "Comisión Europea",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "secs": 0.3
   },
   {
@@ -364,7 +367,7 @@
    "id": "deepmind",
    "name": "Google DeepMind",
    "ok": true,
-   "items": 0,
+   "items": 3,
    "secs": 0.2
   },
   {
@@ -379,7 +382,7 @@
    "name": "NVIDIA",
    "ok": true,
    "items": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "meta-ai",
@@ -393,7 +396,7 @@
    "name": "DeepSeek",
    "ok": true,
    "items": 1,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "mistral-ai",
@@ -407,7 +410,7 @@
    "name": "The Rundown AI",
    "ok": true,
    "items": 5,
-   "secs": 0.6
+   "secs": 0.8
   },
   {
    "id": "decoder-ai",
@@ -421,14 +424,14 @@
    "name": "VentureBeat",
    "ok": true,
    "items": 5,
-   "secs": 20.5
+   "secs": 0.3
   },
   {
    "id": "genbeta-ai",
    "name": "Genbeta",
    "ok": true,
    "items": 0,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "artificial-analysis",
@@ -448,15 +451,15 @@
    "id": "futurepedia",
    "name": "Futurepedia",
    "ok": true,
-   "items": 4,
-   "secs": 0.2
+   "items": 3,
+   "secs": 0.3
   },
   {
    "id": "arxiv-ai",
    "name": "arXiv · Artificial Intelligence",
    "ok": true,
    "items": 0,
-   "secs": 0.0
+   "secs": 0.1
   },
   {
    "id": "scmp-ai",
@@ -498,14 +501,14 @@
    "name": "The Neuron",
    "ok": true,
    "items": 3,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "the-batch",
    "name": "The Batch",
    "ok": true,
    "items": 1,
-   "secs": 0.2
+   "secs": 20.5
   },
   {
    "id": "mit-tr-es",
@@ -526,14 +529,14 @@
    "name": "One Useful Thing",
    "ok": true,
    "items": 0,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "id": "bens-bites",
    "name": "Ben’s Bites",
    "ok": true,
    "items": 1,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "latent-space",
@@ -560,7 +563,7 @@
    "id": "iproup",
    "name": "iProUP",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "secs": 0.4
   },
   {
@@ -575,14 +578,14 @@
    "name": "Cuti",
    "ok": true,
    "items": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "primicias",
    "name": "Primicias",
    "ok": true,
    "items": 3,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "larepublica-cr",
@@ -596,7 +599,7 @@
    "name": "Revista Mercado",
    "ok": true,
    "items": 3,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "economy-bo",
@@ -624,7 +627,7 @@
    "name": "Sifted",
    "ok": true,
    "items": 1,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "eth-ai",
@@ -644,7 +647,7 @@
    "id": "nikkei-ai",
    "name": "Nikkei Asia",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "secs": 0.4
   },
   {
@@ -659,7 +662,7 @@
    "name": "RIKEN AIP",
    "ok": true,
    "items": 1,
-   "secs": 0.2
+   "secs": 0.6
   },
   {
    "id": "techcabal-ai",
@@ -680,14 +683,14 @@
    "name": "Disrupt Africa",
    "ok": true,
    "items": 1,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "startup-daily-ai",
    "name": "Startup Daily",
    "ok": true,
    "items": 1,
-   "secs": 0.2
+   "secs": 0.4
   },
   {
    "id": "csiro-data61",
@@ -708,7 +711,7 @@
    "name": "Import AI",
    "ok": true,
    "items": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "monos-estocasticos",
@@ -722,21 +725,21 @@
    "name": "Contxto",
    "ok": true,
    "items": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "chinai",
    "name": "ChinAI",
    "ok": true,
    "items": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "n8n-blog",
    "name": "n8n Blog",
    "ok": true,
    "items": 4,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "id": "langchain-blog",
@@ -771,14 +774,14 @@
    "name": "IA en Español",
    "ok": true,
    "items": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "smol-ai",
    "name": "AI News (Smol)",
    "ok": true,
    "items": 0,
-   "secs": 0.1
+   "secs": 0.2
   }
  ]
 }

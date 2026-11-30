@@ -17,7 +17,7 @@
    "src": "mit-news-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.97,
+   "score": 3.96,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -38,7 +38,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.97,
+   "score": 4.96,
    "temas": [
     "mercados"
    ],
@@ -61,7 +61,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.96,
+   "score": 4.95,
    "temas": [
     "mercados",
     "educacion"
@@ -86,7 +86,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 7.06,
+   "score": 7.05,
    "temas": [
     "mercados"
    ],
@@ -110,16 +110,16 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.36,
+   "score": 5.35,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "La IA se abre paso en Iberoamérica: Chile, Brasil y Uruguay lideran, pero la regulación sigue muy retrasada",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRnZ4cjJIWFVNNzZDeXo1Rk9XZkV4RXlBNmt0LXFRVVZscGRQLTJBVGJFcFg4Vi1YRWZxUG9vUXhQWFZoNWJZZHdiU0dsZjdhdnBRMWhNNkRhUzVpVVJEakZwSTZNOEJHTkwtcDlKb1MydmlWNGhGVmlIakd6NTFmMW5FZFZObXI4NVZ3blpVTi1KLUh0ZU1vMnNqak5tZXExYkFVOUgyVEVOWGNBOUxrc0pxTHJnZHBlQWpPOC1fZi1DQTBJWkJYeXJBbV9tMjFfaDd0RnREZjJGTzB4TDAwLXlNWUM4TFQyZGfSAe8BQVVfeXFMUE5HMk9ISkJibU1ydzNHc2o1VFM1VURSVGNJRHpPS2RaSEJTVTM0OXJXMmtMb05zWFhDVXFTWXh2X3E5TG8xcDdaODA2akpzSk50OG56MHlRc09zVlZFY0o4MmJBYXhWOVJETzdIVWlFWlpoeEM2RGZPN2U5Q3c2eE1pWTZqRDdvWGVJNllabDM0VTVEeGFGeWJNeUtaeWNtYTByZGlBRDItOFZpdlNGTkN0NHIycThSVG9JNmlVWFpiem56VUVMaWY5Ti1ZSVBHd1VtNXk3YnBIQU04RnU0RUNCbi00ZDd6SzQ5NXI4RE0?oc=5",
+   "u": "https://www.eldebate.com/internacional/iberoamerica/20261130/ia-abre-paso-iberoamerica-chile-brasil-uruguay-lideran-regulacion-sigue-retrasada_486461.html",
    "d": "2026-11-30T03:30:00+00:00",
-   "s": "",
+   "s": "El Índice Latinoamericano de Inteligencia Artificial (ILIA) 2026 sitúa a Chile en primer lugar por cuarto año consecutivo. La tecnología ya forma p...",
    "f": "El Debate",
    "axes": [
     "regulacion",
@@ -127,7 +127,7 @@
     "latam"
    ],
    "region": "LATAM",
-   "type": "noticia",
+   "type": "estudio",
    "areas": [
     "Legal"
    ],
@@ -135,7 +135,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 6.23,
+   "score": 7.72,
    "temas": [
     "regulacion-ia"
    ],
@@ -159,7 +159,7 @@
    "src": "elcomercio",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 4.89,
+   "score": 4.88,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -181,7 +181,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.76,
+   "score": 5.75,
    "temas": [
     "ciberseguridad"
    ],
@@ -207,7 +207,7 @@
    "src": "mckinsey",
    "tier": 2,
    "trust": "Análisis",
-   "score": 4.84,
+   "score": 4.83,
    "temas": [],
    "ent": []
   },
@@ -227,7 +227,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 4.42,
+   "score": 4.41,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -251,7 +251,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.1,
+   "score": 4.09,
    "temas": [
     "agentes"
    ],
@@ -262,7 +262,7 @@
   },
   {
    "t": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm1RVmF4dkFMUUNyOTZZdVkxTGwwanFWaUR4Qm5WVEFBT1lPamR5d0ZZWnBoYWlHT2tsOEJLY3VkWndvLVpPVUdXVHlmT2pNeFVaZ1ZyR04zQ0VINGxCbEpNVHd6Z2R4eFcwcWw1TE5jalJSZ3F0NFZmRG95NTgzMmZZSGJUUWlWbE5ZdTRsa09NQ0NMc2lhdGpHdlkycFZHMTNGbFlGSjFrTTUtZVo1b2lDdlAyWndSNVhxSVZmMG1qejVIQkNkb0owcmtkLWdsVHZVbDRn?oc=5",
+   "u": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
    "d": "2026-11-29T22:00:00+00:00",
    "s": "",
    "f": "VentureBeat",
@@ -277,7 +277,7 @@
    "src": "venturebeat-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.78,
+   "score": 3.77,
    "temas": [
     "agentes"
    ],
@@ -300,7 +300,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.78,
+   "score": 3.77,
    "temas": [],
    "ent": [],
    "ai_relevant": false
@@ -322,7 +322,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.77,
+   "score": 3.76,
    "temas": [
     "chips"
    ],
@@ -347,34 +347,8 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.77,
+   "score": 2.76,
    "temas": [],
-   "ent": [],
-   "ai_relevant": true
-  },
-  {
-   "t": "Empleo en Perú: las 5 habilidades que serán más valoradas por las empresas en 2027 ante el avance de la IA",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNN0poM2lyQm54REY0SFdneDh1cFFnTS1EZjBxWVB6SFV1Q3JSc1ZYUU1iTS1uTDB3MWpoRTBMYTZBR1NNa0RORGxjOXlJSEVuYUtES3I2OGQ4d1NOQ09OOFdRNU52Ti01ZDY5bUdyLXdWUXFxbXUzSkgzVW4yV3pickhmZDBScUZ1ZlFKUlZfLVljbHZ6X2N1b1ExNnF6enRDSElzTk9GV19vcEdZajNHdXRzdUtKSUdoT3U2ZW9LbXIxSWJudS1IWEtJTG95bWJOaDE2Y05mOUdETThhd1VF0gH6AUFVX3lxTE13UkZuXzBuNjZ3SVJNX09TTWJ2bXpQdUNMdnJldFNPZGVfSm5jVnZYTWZhZDlsZWhzRGZiSF9hakJyVXoxdnBZWVNrNkpreEZzTVRiWDNQVUZXbVY0TnR2c2FJdFZOaHVRS2wxN0dpejAtZWtHUnFVWVUzUGY5T3lhVVlwY0VCQ1hGUWFDaWEtcnkxSFcwT1lWbXltbl95Q2lQSnNBOERreW82b0F2XzZuYzlrUlNiTW9lUG8zUUNHako3YTh5QV9wTGo2bDJrTlhxcUlMQlhENktvSnpGTHlaN3NTMTRvdV9Wc2tid3lvS215cjlEa094R0E?oc=5",
-   "d": "2026-11-29T19:40:00+00:00",
-   "s": "",
-   "f": "Infobae",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [
-    "Administración"
-   ],
-   "id": "eff9cfcd8a41",
-   "src": "peru-ia-general",
-   "tier": 1,
-   "trust": "Prensa",
-   "score": 5.42,
-   "temas": [
-    "empleo"
-   ],
    "ent": [],
    "ai_relevant": true
   },
@@ -394,7 +368,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.7,
+   "score": 2.69,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -415,7 +389,7 @@
    "src": "afr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.67,
+   "score": 4.66,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -440,7 +414,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.94,
+   "score": 4.93,
    "temas": [],
    "ent": [
     "openai",
@@ -464,7 +438,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.6,
+   "score": 3.59,
    "temas": [
     "mercados"
    ],
@@ -488,7 +462,7 @@
    "src": "elcomercio-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.54,
+   "score": 5.53,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -512,7 +486,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.93,
+   "score": 3.92,
    "temas": [
     "agentes"
    ],
@@ -540,7 +514,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 5.93,
+   "score": 5.92,
    "temas": [
     "banca",
     "chips"
@@ -552,7 +526,7 @@
   },
   {
    "t": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3RjS3NTNklZNmJuemxqVWFyNG5GcmMtY0R6SDFtOGJFeUg1ZHZuMERMZmsxcXREV0s3UkpEamNuT3hTOEFHMWxyZXRuQkUweXRXeFJXOGhvc2RIZkwzdWtwTFRGUE5aQ3JJMkY4Y3llVnc4N052ckZRQVRzTHR2WVlzcE1JcHpWX2N5VU1EZWdPdVlmTEc0VTF2dTFjcVpxb1V5aTVXUmE4OUs0UEVPQ2ZwYnRaSFc1blHSAboBQVVfeXFMT3I4TUJjZ0JPLUFDUDF4cE81aE94ZGtUVzEyZlcwUFNMWjZtUXM2V0xWdGlZbE5aQllhbERES0xkLVp4TWZtMXFTcWdfUmNfQlBhOWtRZ0dKZGd1V2d4bVFFM2lpMHFVQWlsUXJjOFh6b1FKNmxlMlk5bURHNGRHd09fOWxSVGd6N2tISWd3TTExZlJBejNOUi1BdVM4ekNLcWFhQWhQRWpUVW10SEhzSzd3dnZoeEsyZ1B3?oc=5",
+   "u": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs",
    "d": "2026-11-29T12:58:29+00:00",
    "s": "",
    "f": "South China Morning Post",
@@ -569,7 +543,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 4.23,
+   "score": 4.22,
    "temas": [
     "chips"
    ],
@@ -580,24 +554,26 @@
   },
   {
    "t": "¿Tu empresa sabe qué herramientas de IA utilizan sus trabajadores? Cinco medidas para evitar riesgos",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVTRjZGI5ekVSZ3NOVTc2ZzY0cDB5R0NCcHA4TnI2NXNkWDI3akN1cHlzajkxMjRMdFFmaFhlc1U1UU1aV01UcmdLQzNQc1NEQ2J6QlgwLU1PTUZ0N0ZvWlVCOXhZT09hcXhBbzhTWlJ4LWRZZ0p2ZEh6WHl6OEtSZ3EyNHRVRVEtTUhHUXNOLXVPakZGY3FMVmtfNUdmMXYyNnN4aXdfTDA5LUR6YmUtVjFmMkNHLUMyOUFBNnBzUXRaampkRXVMYkxselYwdE9oQndfNA?oc=5",
+   "u": "https://www.businessempresarial.com.pe/tu-empresa-sabe-que-herramientas-de-ia-utilizan-sus-trabajadores-cinco-medidas-para-evitar-riesgos/",
    "d": "2026-11-29T12:44:00+00:00",
-   "s": "",
+   "s": "Business Empresarial.- Desde asistentes para redactar correos hasta plataformas que analizan documen",
    "f": "Business Empresarial",
    "axes": [
     "empresas",
-    "gobierno",
     "herramientas",
+    "gobierno",
     "latam"
    ],
    "region": "PE",
    "type": "caso",
-   "areas": [],
+   "areas": [
+    "Tecnología"
+   ],
    "id": "21ac778dc9bb",
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 6.32,
+   "score": 7.01,
    "temas": [
     "empleo"
    ],
@@ -606,16 +582,16 @@
   },
   {
    "t": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcVFpc0xnQUlYMDZ4bVpYMVkwamhTUXVJdkRiSXlEU0k4ck45ZC1fQUppb1NSQWtZZGlUOFJNaENXM29ESjlxZTZGd3FTOXRtNHA5bnBFcU5SU0ctNG1LYmxCTTJGVC0zNjRBQWtOMmVDV1FsUHdKc3lZUXBGbGZSYmYxRFJxblQtdWdaVW5IV1pxcXBfalA2MGV2aTlyWnZWN1J3Vi03MkN1ZnFK?oc=5",
+   "u": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
    "d": "2026-11-29T11:12:57+00:00",
-   "s": "",
+   "s": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time.",
    "f": "The Decoder",
    "axes": [
     "empresas",
     "herramientas"
    ],
    "region": "INT",
-   "type": "noticia",
+   "type": "estudio",
    "areas": [
     "Tecnología"
    ],
@@ -623,7 +599,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.18,
+   "score": 5.67,
    "temas": [
     "agentes"
    ],
@@ -632,22 +608,22 @@
   },
   {
    "t": "La IA podría aportar más de u$s17.000 millones a la economía argentina",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUXNCSlg1WVNfS09ybHl3T05sYUV3d1ZIRjItR194X2Z3dGZhWlM0TmdneVFuWWQ3NzhLU2pMSkFFeEVUaTlkQjVmZmZMc1B2SFcxa3Q5dnNNMTVqQ0t2anRlZ3V2OVlmeE1wUDdLVHRKS1NzTEM3TDViYWVpWXpMYk9FMjFaVHBLZ1FzMHh1LXEtQXZvOThwZ3BkUHZ1NUV2a3lGYU0yaTZLVFNY0gGyAUFVX3lxTE5CeC1xYW5SaDVMRkpSTkFzSDZRN0ZPOEZ2dVFyVGlTU2xFVlFmR0Y0M1c1NHpGNkR3MkhtejV6QnpUS3BJMnZ4d2dpX0pQZjJrRTBxV2p0dnVERVdydkM4NHlmZk5kSUNuTExrbHZnUWM0cDFNemVObkpFWVpIeGNKa2hjWUQ1azZ4NVVOeVBUOVF1UGVuT25aamozWFAteUJJYndWRXRDeDR5N3dWUmtGd1E?oc=5",
+   "u": "https://www.iproup.com/innovacion/73549-la-ia-podria-aportar-mas-de-us17000-millones-a-la-economia-argentina.amp",
    "d": "2026-11-29T10:45:00+00:00",
-   "s": "",
+   "s": "Un informe proyecta el impacto de la IA en Argentina hacia 2030 y señala las brechas que el país necesita cerrar para aprovechar esa oportunidad",
    "f": "iProUP",
    "axes": [
     "empresas",
     "latam"
    ],
    "region": "LATAM",
-   "type": "noticia",
+   "type": "estudio",
    "areas": [],
    "id": "adebf15fb696",
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.07,
+   "score": 6.56,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -668,7 +644,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.45,
+   "score": 2.44,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -693,7 +669,7 @@
    "src": "bloomberglinea",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 6.39,
+   "score": 6.38,
    "temas": [
     "mercados"
    ],
@@ -716,7 +692,7 @@
    "src": "ialtanto",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.37,
+   "score": 3.36,
    "temas": [],
    "ent": [
     "anthropic"
@@ -725,7 +701,7 @@
   },
   {
    "t": "Pagos y compras con agentes de IA podrían acelerarse en Perú desde el 2028",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9razExbXItSnZTc2NMcFB2Z2VOTDdsc092S2lJOW9Zc3c3TVhuTUpJelpGamtYdUdDV2VyZDBDMEU3eTc5eUtPU0ItWWVocElZSFppNzZkcUpueV9XSmNoSjRSMlI?oc=5",
+   "u": "https://www.mercadonegro.pe/economia/pagos-compras-ia/",
    "d": "2026-11-29T05:22:23+00:00",
    "s": "",
    "f": "Mercado Negro",
@@ -742,7 +718,7 @@
    "id": "0d66f005616b",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 6.02,
+   "score": 6.01,
    "temas": [
     "agentes",
     "banca"
@@ -767,7 +743,7 @@
    "id": "32f46faa674d",
    "src": "ft-ai",
    "tier": 2,
-   "score": 5.01,
+   "score": 5.0,
    "temas": [
     "regulacion-ia"
    ],
@@ -789,7 +765,7 @@
    "id": "8c352de6c39b",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.31,
+   "score": 3.3,
    "temas": [],
    "ent": [
     "google"
@@ -811,7 +787,7 @@
    "id": "7a7f5b8b603d",
    "src": "ft-ai",
    "tier": 2,
-   "score": 4.31,
+   "score": 4.3,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -834,7 +810,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.01,
+   "score": 5.0,
    "temas": [
     "mercados"
    ],
@@ -861,7 +837,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 6.39,
+   "score": 6.38,
    "temas": [
     "mercados"
    ],
@@ -885,29 +861,32 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 4.69,
+   "score": 4.68,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "Adopción de IA en empresas argentinas: del auge conceptual a la aceleración e impacto real",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSTI2WGNFNXdzbkJnWmJZSlFUNUJIN0U3R1lPcWdTalhLSHlIOTVTajg5STBkVGFFTklhRW5EN3BUWDdvRk1YWlQtQW9JT2dMWmVNVmpxeDNCLXM1VzhBTS1tU1ROVWNEUHF2ZVpFVnc5a2hXUDJZS3NSYS0ySVZEOFlERG12ejBwbXpQOEpMNjZZU3RRLTF4OFZ5bF9WU3JDTjREUndWUENPQlVNNTNaeWJ5SzNPMDh6dEZ1NkIxelk3VVRScEFaSNIBzgFBVV95cUxQR3BLb0xDbnhCYjNrVFFMbDRYdGJRcC1qVndNU2NtMENIRFBaQXB2T3I0TzVLZ0UtUVlFelpMSGluVDJxeHVfZWc2Q01ZVkZNYnc1WGZTZTlKd0o0QURiQ1dGR19zTW9mdlpDUG5MaEllYzdvbUZDRllCYkRoVjg2X3NhOXdLVzI0SVhzeU0zTFp5X2dRYldXbmpIeldGM05vaHY4ODZITHNXcXBpV0RhaFBYQW9HdlczVDZDUXlJR1QzdkdLbkJOR09IZHlIUQ?oc=5",
+   "u": "https://www.iproup.com/innovacion/73430-adopcion-de-ia-en-empresas-argentinas-del-auge-conceptual-a-la-aceleracion-e-impacto-real",
    "d": "2026-11-29T04:00:00+00:00",
-   "s": "",
+   "s": "A pesar de la creciente demanda de automatización en el país, se necesita acortar la curva de aprendizaje e implementación en el sector corporativo",
    "f": "iProUP",
    "axes": [
+    "regulacion",
     "empresas",
     "latam"
    ],
    "region": "LATAM",
-   "type": "noticia",
-   "areas": [],
+   "type": "caso",
+   "areas": [
+    "Tecnología"
+   ],
    "id": "8f12abe43f9a",
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.88,
+   "score": 7.57,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -928,7 +907,7 @@
    "id": "8eb401e60da1",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "score": 3.87,
+   "score": 3.86,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -951,7 +930,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.03,
+   "score": 5.02,
    "temas": [
     "salud"
    ],
@@ -975,7 +954,7 @@
    "id": "ac6ca254dac7",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 5.96,
+   "score": 5.95,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -1015,7 +994,7 @@
    "src": "mit-tr-es",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.1,
+   "score": 4.09,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -1038,7 +1017,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.88,
+   "score": 3.87,
    "temas": [],
    "ent": [
     "anthropic"
@@ -1065,7 +1044,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.38,
+   "score": 4.37,
    "temas": [
     "banca"
    ],
@@ -1090,7 +1069,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.03,
+   "score": 2.02,
    "temas": [],
    "ent": [],
    "ai_relevant": false
@@ -1111,7 +1090,7 @@
    "src": "ialtanto",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.02,
+   "score": 3.01,
    "temas": [],
    "ent": [
     "openai"
@@ -1153,7 +1132,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.0,
+   "score": 2.99,
    "temas": [],
    "ent": [
     "openai",
@@ -1177,14 +1156,14 @@
    "src": "simon-willison",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.0,
+   "score": 2.99,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "La historia del estudiante de San Marcos que hoy se prepara para investigación sobre la inteligencia artificial en la Universidad de Michigan",
-   "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNanJGZ2pEQ1FHWXVXQTlha3hPcV90NDlaWmxPcTVJQ2tlSk1yVFF3WjJqSldXTUZJYXRTajQ1cEduOHZDWFRpbGZTbnotV2QweFBBODFiSmw5X1ZRajAwaldtTUV1OGdtaWRWQzB5RFNReU1NMHJRcTJuWTBoaFhkcVFPOTlDbUpOR2hpN0Q1cXFCN2FKdndtbW1fZ1ZWZFoxLVVKS3dXMHFHNGJxZW5hT2t6WklJX0ZxbmNRN0hQbTJFejBiWlB2UGlRdTZTS1pGb3g4cUE3eHpxSUxCR2l0UDNTYmVWVkhlaFdUeGpYZS1neWN0ajJoNHZoaVRXVXBQa1pVc28tNHdKSFk3d0pweGpueDZvT3VjTHo4X9IBsAJBVV95cUxQN1lmSXA5c3M4ZXNYV2Ixb3BZekxzVHJRQm9iZWtmZVB6UWg5X3I4TVNCWlZWbGZaeU56UVlpc3dMS3FvNEVZeTJKdnNWbXVxQzFxUmlMeHVxcWt0SzFuZVd5aUtpSUNCa29kdDV1bk0xMWI3b3Z5LWRLdHNfRjRxWmswM19UR2Nwb1pCRl9yUzBfZXVHaXRjVVVpeldtRmJVY0NZVVBBMXVodG9zNzM2SVI2MUZzd3I0cWpUdDBCMXBWRkhldkpydmhZanFyNi0xOFI4WEhnZ3ZGVlhLYnhaS2VkR3Vfai1iUEFpdGlPR0dNRi1heHJBWFN6QWxvWjd2T0RRR1pLNm42cWd2T25IUWJldEJXZnJUSHk0eVlQc0NHTVVfN0NJenFZVHp0c2t0?oc=5",
+   "u": "https://elcomercio.pe/respuestas/que/la-historia-del-estudiante-de-san-marcos-que-hoy-se-prepara-para-investigacion-sobre-la-inteligencia-artificial-en-la-universidad-de-michigan-tdpe-noticia/",
    "d": "2026-11-28T16:59:54+00:00",
    "s": "",
    "f": "El Comercio Perú",
@@ -1198,7 +1177,7 @@
    "id": "2896a24411bb",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 4.97,
+   "score": 4.96,
    "temas": [
     "mercados",
     "educacion"
@@ -1227,7 +1206,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.96,
+   "score": 4.95,
    "temas": [
     "empleo"
    ],
@@ -1255,7 +1234,7 @@
    "id": "3c765d33c4c4",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 4.66,
+   "score": 4.65,
    "temas": [
     "chips"
    ],
@@ -1281,7 +1260,7 @@
    "src": "primicias",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.33,
+   "score": 4.32,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -1303,7 +1282,7 @@
    "src": "elcomercio-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 4.92,
+   "score": 4.91,
    "temas": [
     "ciberseguridad"
    ],
@@ -1326,7 +1305,7 @@
    "src": "superhuman-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.92,
+   "score": 2.91,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -1348,7 +1327,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.69,
+   "score": 3.68,
    "temas": [
     "mineria"
    ],
@@ -1373,7 +1352,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.59,
+   "score": 3.58,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -1394,7 +1373,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.49,
+   "score": 2.48,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -1419,7 +1398,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.95,
+   "score": 3.94,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -1443,7 +1422,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.12,
+   "score": 4.11,
    "temas": [
     "mercados"
    ],
@@ -1468,7 +1447,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.62,
+   "score": 4.61,
    "temas": [
     "ciberseguridad"
    ],
@@ -1491,7 +1470,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.81,
+   "score": 1.8,
    "temas": [
     "mineria"
    ],
@@ -1518,7 +1497,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.27,
+   "score": 3.26,
    "temas": [
     "ciberseguridad"
    ],
@@ -1581,7 +1560,7 @@
    "id": "319a26f82164",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.74,
+   "score": 3.73,
    "temas": [
     "agentes"
    ],
@@ -1604,7 +1583,7 @@
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 4.52,
+   "score": 4.51,
    "temas": [
     "ciberseguridad"
    ],
@@ -1657,22 +1636,22 @@
   },
   {
    "t": "Ocho de cada diez empresas ya usan IA y enfrentan nuevos riesgos",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUVuaTJKSzBhSW5TVlJ4VGdKWko1U3RTVzJLWlJKRUV2UEhNallEajFhYkVVaUZyNjZKdnc4R2VBdlp0YzE2V1hrck9BZnRsaFM5TWc2eTY5allPQ1FHeUJkNHZDUl9vSWl4WjNGU05TQmk1QzY1UTE3Z1hqVjVSQ3ctQVM3ZzZhTW04bE5rNGFlZmpOOXZZUjYxeVJiaTh6ckZkNnJMVQ?oc=5",
+   "u": "https://www.businessempresarial.com.pe/ocho-de-cada-diez-empresas-ya-usan-ia-y-enfrentan-nuevos-riesgos/",
    "d": "2026-11-28T05:04:10+00:00",
-   "s": "",
+   "s": "Business Empresarial.- Ocho de cada diez empresas en el Perú ya utilizan inteligencia artificial en",
    "f": "Business Empresarial",
    "axes": [
-    "gobierno",
     "empresas",
+    "gobierno",
     "latam"
    ],
    "region": "PE",
-   "type": "noticia",
+   "type": "caso",
    "areas": [],
    "id": "97f4aa4edd39",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 4.44,
+   "score": 5.43,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -1692,7 +1671,7 @@
    "id": "cbcb9e589ac4",
    "src": "ft-ai",
    "tier": 2,
-   "score": 2.64,
+   "score": 2.63,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -1714,7 +1693,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.44,
+   "score": 4.43,
    "temas": [
     "salud"
    ],
@@ -1741,7 +1720,7 @@
    "src": "latent-space",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.31,
+   "score": 4.3,
    "temas": [],
    "ent": [],
    "ai_relevant": false
@@ -1763,7 +1742,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.99,
+   "score": 2.98,
    "temas": [
     "banca"
    ],
@@ -1788,7 +1767,7 @@
    "src": "gestion-economia",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.36,
+   "score": 5.35,
    "temas": [
     "ciberseguridad"
    ],
@@ -1811,7 +1790,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 1.56,
+   "score": 1.55,
    "temas": [],
    "ent": [
     "china"
@@ -1873,7 +1852,7 @@
    "id": "d2b905e17da6",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.53,
+   "score": 3.52,
    "temas": [
     "mineria"
    ],
@@ -1896,7 +1875,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 2.53,
+   "score": 2.52,
    "temas": [],
    "ent": [
     "china"
@@ -1905,23 +1884,23 @@
   },
   {
    "t": "Nvidia enfrenta investigaciones y dudas sobre su negocio de inteligencia artificial pese al regreso de Jensen Huang",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUHpBNVFscV9udEFCOUhwTWhhRmtLelZzeWZReFVKSGYtZXhOZmN1TEg5eGZUNTNXQ0UwTk1nWEk0VzJva1FfZ05ZXzQ1NXhUd0o3YzJNTlJZMDhkc2xaR2c0UGdtcU5SZEtWR0hBb09SZnloeTZleENUckpnaUpKbVRxYTkzTndhd1V1aVdFUmZaQjAwVjZYWDlhYmpwMlFMd1ZnOTN5NE9ucDg4b1E?oc=5",
+   "u": "https://www.primicias.ec/internacional/jensen-huang-nvidia-investigaciones-dudas-estados-unidos-china-138171/",
    "d": "2026-11-28T00:32:01+00:00",
-   "s": "",
+   "s": "Nvidia está bajo el escrutinio de varias instituciones de Estados Unidos, entre ellas el Congreso, el FBI, la Comisión de Bolsa y Valores (SEC) y el Departamento de Justicia.",
    "f": "Primicias",
    "axes": [
     "empresas",
-    "herramientas",
-    "latam"
+    "regulacion",
+    "herramientas"
    ],
-   "region": "LATAM",
+   "region": "INT",
    "type": "noticia",
    "areas": [],
    "id": "9c2dfeb309e7",
    "src": "primicias",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.12,
+   "score": 4.51,
    "temas": [
     "chips",
     "mercados"
@@ -1933,21 +1912,26 @@
   },
   {
    "t": "Amazon: ¿trabajadores junior perderán su puesto por la IA?",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmU5VndxTjhQY1dvYkNXY0FjWXRYRWRrWkh6YUMzSHk0anM2ZXFBbHVuV19mb2dnWjhzdk1rd2RWeWdJZ1dXRHRic1RnTG1CQ1JtLXZ2T3p0X3kxUGdnYUFxbFl0SFNpQ1l6RllIZmt4azl4cGtRa1BQYXhvekpkLUdfcDlfMnM4MVpRajhhZzJTT2JWRnVGYg?oc=5",
+   "u": "https://gestion.pe/tu-dinero/amazon-trabajadores-junior-perderan-su-puesto-por-la-ia-noticia/",
    "d": "2026-11-27T23:06:37+00:00",
-   "s": "",
+   "s": "El avance de la IA genera incertidumbre en el mercado laboral. Aquí, un análisis sobre qué estructura organizacional considera Aws que es la mejor para aprovechar las herramientas tecnológicas.",
    "f": "Gestión",
    "axes": [
     "empresas",
+    "regulacion",
+    "herramientas",
     "latam"
    ],
    "region": "PE",
    "type": "noticia",
-   "areas": [],
+   "areas": [
+    "Finanzas",
+    "Administración"
+   ],
    "id": "7433f9cd0910",
    "src": "gestion-ia",
    "tier": 2,
-   "score": 4.48,
+   "score": 6.87,
    "temas": [
     "empleo"
    ],
@@ -1976,7 +1960,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.17,
+   "score": 5.16,
    "temas": [],
    "ent": [
     "openai",
@@ -1986,11 +1970,13 @@
   },
   {
    "t": "El 57% de los argentinos no quiere que la inteligencia artificial pague por ellos",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYkJXUzBqQi10YkgzNlF3YlMyNzBFU0Yzb3dvb1EtY3BFaWx6LVRQVFREMDlHSDNUUnZ5enpNLXJMREZmWXlrRkd3THBwSm9GbC14dU5lME1hWXBYMHY2amQ0b3Z4YUs4Vjd4VjNmVlptMG1tX256enVUbUozYUJqTkJfdXJybDB5Z1RlbzVYcHBwM25OV2hDWUZPMFU0dFcxQm9RdER5OF9QcFlJVW9zckY4dXl1dWl2MThUQ2dPX3N5djR30gHKAUFVX3lxTFB6SnYxbWRndXMybl9zaDNvaGoxOU5WVDRRT0tEcmlIRXBlNVNTX2R5RTdYU09GTGNHcWNGMktEaXV2c3dpLTBvWElieFFwVmVZbDFkZGZIX0FFU2NZdVl2WHRTMksyLVBvMlFTYS1oQ1NOUXY3VUxMZ0g0Y05fSWQ0YUlIX0pMNlgwOExMLV9GUlNvdFdzTF9Mc25VbVJZd0tnVzI5Ym10YVJUOEpJaGZhWXg1ZVBLWDlOMnZvSVI5eGJqV0RlQ3lBNnc?oc=5",
+   "u": "https://www.iproup.com/economia-digital/73433-el-57-de-los-argentinos-no-quiere-que-la-inteligencia-artificial-pague-por-ellos",
    "d": "2026-11-27T22:46:30+00:00",
-   "s": "",
+   "s": "Un estudio revela que el 57% rechaza que una IA ejecute pagos sin autorización. Las billeteras virtuales lideran la confianza de los usuarios.",
    "f": "iProUP",
    "axes": [
+    "gobierno",
+    "empresas",
     "latam"
    ],
    "region": "LATAM",
@@ -2000,8 +1986,10 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.57,
-   "temas": [],
+   "score": 6.36,
+   "temas": [
+    "banca"
+   ],
    "ent": [],
    "ai_relevant": true
   },
@@ -2023,7 +2011,7 @@
    "src": "latent-space",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.16,
+   "score": 5.15,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2049,11 +2037,12 @@
   },
   {
    "t": "Lanzan un sistema antifraude para saber quién está detrás de cada agente de IA",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGlicmJHbTRRSkl0em5zVXRnamNiVm85Vm5rc2JrbG9wVDdIMGdGZHpOZHRuQ19ic1QxTllkcm5XVU5SSGt6ejNvYy1md0FNczJ4aUpoZlZfSnc3NlZxWF80cXlkQnBhLVhhOWFXSnIzRl90RnZhaG1XZDhfWkhVd1F0S0t2dDc1MlhqUGhlbHNjLU5ZVUZzWGs1R0RGb0pUaURCNWZhT3M4YVNpZVh0aTVLd3lSY0N0U1p5LU5hbUpGd9IBxwFBVV95cUxPSE84cnJFQTl6X3FrWnU0V2JTblpXQU1HeUJleEtDSDdEa2dVWW4yaVhFZDdMNFdrWXh4UFFqRE5iWWlLb2ZEV29VRGRpbXlKem9ybUJyNnBFX2gxQ29ydDZTWjJ0VnJadk5VNTE4Y1hseGZQWmNhZm1nSzFLNElfTkxadXJWS1pEbkhtMkRaR05wVG1JZk9WeU4tUl9Ia1RfLU9SMnk5ZDFOZmdMMzZvUFNlTmYxM1JmZVowdVBWaTJBYmxpeXp3?oc=5",
+   "u": "https://www.iproup.com/economia-digital/73514-lanzan-un-sistema-antifraude-para-saber-quien-esta-detras-de-cada-agente-de-ia.amp",
    "d": "2026-11-27T21:15:00+00:00",
-   "s": "",
+   "s": "La solución permite identificar quién está detrás de cada agente de inteligencia artificial, fijar sus permisos y registrar las acciones que realiza",
    "f": "iProUP",
    "axes": [
+    "empresas",
     "herramientas",
     "latam"
    ],
@@ -2066,9 +2055,10 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.73,
+   "score": 5.72,
    "temas": [
-    "agentes"
+    "agentes",
+    "mercados"
    ],
    "ent": [],
    "ai_relevant": true
@@ -2089,7 +2079,7 @@
    "src": "elpais-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 3.42,
+   "score": 3.41,
    "temas": [],
    "ent": [
     "openai"
@@ -2115,7 +2105,7 @@
    "src": "camara-lima",
    "tier": 2,
    "trust": "Gremio empresarial",
-   "score": 5.12,
+   "score": 5.11,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2138,7 +2128,7 @@
    "id": "fd3f1c1058a8",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 5.11,
+   "score": 5.1,
    "temas": [],
    "ent": [
     "google"
@@ -2161,7 +2151,7 @@
    "id": "83e12120e126",
    "src": "cepal-ia",
    "tier": 3,
-   "score": 5.0,
+   "score": 4.99,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2182,7 +2172,7 @@
    "id": "99b02408a65a",
    "src": "cepal-ia",
    "tier": 3,
-   "score": 6.0,
+   "score": 5.99,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2203,7 +2193,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 3.39,
+   "score": 3.38,
    "temas": [
     "mercados"
    ],
@@ -2249,7 +2239,7 @@
    "id": "de88683561d6",
    "src": "cepal-ia",
    "tier": 3,
-   "score": 3.98,
+   "score": 3.97,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2275,7 +2265,7 @@
    "src": "bloomberglinea",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.47,
+   "score": 5.46,
    "temas": [
     "banca",
     "mercados"
@@ -2298,7 +2288,7 @@
    "src": "venturebeat-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.37,
+   "score": 2.36,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2358,7 +2348,7 @@
    "id": "5e26d88d40d3",
    "src": "ft-ai",
    "tier": 2,
-   "score": 2.34,
+   "score": 2.33,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2398,31 +2388,32 @@
    "id": "04ec028c2ffb",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "score": 2.74,
+   "score": 2.73,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "Empresas: ¿cómo prepararse ante una fiscalización laboral apoyada en inteligencia artificial y cruce de datos?",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNHdEckpEODVaQ1U1aHhDak9jcWFSeXJGTHFPaFVBNnAtM3V1dmNsblpCNmh2dnh0RzZzbkJTVTRLLVVfQ3dTVVlhaVo0WmwtaHd0UUdoUndqeHFSSUh0ZnozVjJLcDNINjM2dm4zSlRTWUdQMmMxaWJFMm1pZU9GSWdvUHpyU1ZpNWJIRmxETEwwZk5yQ015elpnM2JYQm5zRm5wbmVNRW8wMkZ2WnJxNm1XZVViMjloS3RXWW5RSERYQXM0dHJBeE9VR2dIVUUtdFVEZjVxQXFrT1U?oc=5",
+   "u": "https://www.elperuano.pe/noticia/309851-empresas-como-prepararse-ante-una-fiscalizacion-laboral-apoyada-en-inteligencia-artificial-y-cruce-de-datos",
    "d": "2026-11-27T17:03:00+00:00",
-   "s": "",
+   "s": "La capacidad de fiscalizacion laboral podria dejar de depender unicamente del numero de inspectores. El uso de inteligencia artificial (IA) y el cruce de informacion podrian ampliar la capacidad de analisis de los datos disponibles para identificar senales de posibles contingencias laborales y focalizar las…",
    "f": "El Peruano",
    "axes": [
     "regulacion",
     "empresas",
+    "herramientas",
     "latam"
    ],
    "region": "PE",
-   "type": "noticia",
+   "type": "estudio",
    "areas": [
     "Tecnología"
    ],
    "id": "e8e790855da7",
    "src": "elperuano-ia",
    "tier": 3,
-   "score": 7.01,
+   "score": 8.5,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2443,7 +2434,7 @@
    "src": "larepublica-ia",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.31,
+   "score": 2.3,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2463,7 +2454,7 @@
    "id": "9b56021da30d",
    "src": "reuters-ai",
    "tier": 2,
-   "score": 3.3,
+   "score": 3.29,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2491,9 +2482,9 @@
   },
   {
    "t": "Inteligencia artificial en las empresas: ¿Basta su implementación para mejorar la productividad?",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSTV1Y1hlSTVvbFpmTndKaUgtNXFNX1BtcmNRYm0tQ2FxVkNRdGp5MUVBc2ItX1ZiWngzQ0F4QUx4N1R4WXd4QjhXUVhYZk5TcHljVndXbGRwVjVJNnIyZXlrR0NzVnhNdThzdTJ4S3lzZHByRkpoY0JiSV94MW1OSVRvUS1ZVFoyTGZ2ZlN4VUxVRXVsQ0VSRFFkU2d5NkRUVlIzX2loT2RMWVRJdWROVW1MX2hvWm03YmdQT2hBU1VUS0xfRnVMVk9pLWFSQzAtRUV0YkhRY0RJQdIB7gFBVV95cUxQZTBkendLcEZIUVFKQ2MwRHhGcWs2dndsQVlIc0xjdTJ0VlRxaGZCeFBzVkhlZVhlMWNkMVNYY2oyOFgzajFpZWNtTzBiTExlMHBPc0QxRGN4dVhVLTU3T0hXVi04eUNaMGFEak9YOXBQYW1tYUwxZWY2TXR1YTVicHFndGtyNENoZUNrN1FfaGtaRWppaEdLN2FXQ3BzLWE5QlBVam9WVUhZWmJPR2NEbkhKRXNMcHBpUTAyaEtrMEFzTzVhbWw1WmQ0ZGJ2VUM0S1dNMUZObEpFY0pKRWFXODZoV0w4MlVlUGtSclJn?oc=5",
+   "u": "https://elcomercio.pe/economia/dia-1/inteligencia-artificial-en-las-empresas-basta-su-implementacion-para-mejorar-la-productividad-ia-noticia/",
    "d": "2026-11-27T16:41:15+00:00",
-   "s": "",
+   "s": "Según el BCR, un 54% de empresas en el país ya ha adoptado esta tecnología y otro 25% la piensa implementar.",
    "f": "El Comercio Perú",
    "axes": [
     "empresas",
@@ -2507,7 +2498,7 @@
    "id": "4d4ee0b3837c",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 6.0,
+   "score": 5.99,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2528,7 +2519,7 @@
    "src": "n8n-blog",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.3,
+   "score": 2.29,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2549,7 +2540,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.1,
+   "score": 2.09,
    "temas": [],
    "ent": [
     "anthropic"
@@ -2573,7 +2564,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 2.9,
+   "score": 2.89,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2594,35 +2585,8 @@
    "src": "n8n-blog",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.3,
+   "score": 2.29,
    "temas": [],
-   "ent": [],
-   "ai_relevant": true
-  },
-  {
-   "t": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdGppNkJGQjZZSVV1VEhwX0pySk5PMWU2UE94blBRanl0a3NTU0txcnczR3VLaEZzbElfeGFyXy0xVFpyNEhTSV9mN3ZFU21teFpuZkU1Qk93LVpnQkxDcTR6c3p6LTJ0NFRZc2ZmMEVMZlQ3RnB0LUJ1XzNqTHZjNlcwWTJvdXpCMVZyQkNLRjFFSFdLdm9VNlZyMk5JUk8ySHUtZmpybDNwY2NGS0R0V3JZT2pLSjc4dFhhOVMyZEt4R0NTTElWTlBVbnh6SEU?oc=5",
-   "d": "2026-11-27T16:29:00+00:00",
-   "s": "",
-   "f": "El Peruano",
-   "axes": [
-    "regulacion",
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "noticia",
-   "areas": [
-    "Legal",
-    "Administración"
-   ],
-   "id": "8abc3d4dc841",
-   "src": "elperuano-ia",
-   "tier": 3,
-   "score": 7.69,
-   "temas": [
-    "empleo"
-   ],
    "ent": [],
    "ai_relevant": true
   },
@@ -2643,7 +2607,7 @@
    "id": "e68e200b803c",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 5.09,
+   "score": 5.08,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -2668,7 +2632,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.49,
+   "score": 5.48,
    "temas": [
     "regulacion-ia",
     "chips"
@@ -2698,7 +2662,7 @@
    "src": "dplnews",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.58,
+   "score": 4.57,
    "temas": [],
    "ent": [
     "google"
@@ -2816,7 +2780,7 @@
    "id": "ca80b356b4f2",
    "src": "gestion-ia",
    "tier": 2,
-   "score": 5.97,
+   "score": 5.96,
    "temas": [
     "empleo"
    ],
@@ -2825,9 +2789,9 @@
   },
   {
    "t": "Google se enfrenta a las escuelas por la IA: Los Ángeles ya la bloqueó",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUWxxNnkxbEZmVjZCdmFYTlBRUU1ZMzR6Ui1mYTUydk5Wai1SQmRTS2VpMHd2eUhMU3hxUnBncGt4UEtBb1cxdG1uVjJrYzdKM2x5R0VVdWZ6aG1MZDh6NjJJY2FTRFh4U3p6ckpiaXBxSHdqMlpSRmpRcmVZWURVMWtYOXhlNVJVX2ppcWE0NGJEeHR4c3Rmek80RE00cnB1UzYxR3ZwLTVqN2NtTzNmSjI0MU1PakVGUWE1Si14M1pRVl9tUTJLVQ?oc=5",
+   "u": "https://elcomercio.pe/mag/usa/california/google-se-enfrenta-a-las-escuelas-por-la-ia-los-angeles-ya-la-bloqueo-nnda-nnrt-noticia/",
    "d": "2026-11-27T15:23:16+00:00",
-   "s": "",
+   "s": "Escuelas y familias temen que la inteligencia artificial perjudique el aprendizaje, mientras Google sostiene que no puede separarla de su buscador.",
    "f": "El Comercio Perú",
    "axes": [
     "regulacion",
@@ -2840,7 +2804,7 @@
    "id": "5e4dbe9b81f5",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 5.06,
+   "score": 5.05,
    "temas": [
     "educacion"
    ],
@@ -2868,7 +2832,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.96,
+   "score": 3.95,
    "temas": [
     "chips",
     "energia"
@@ -2917,7 +2881,7 @@
    "src": "the-batch",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.25,
+   "score": 2.24,
    "temas": [
     "agentes"
    ],
@@ -2943,16 +2907,16 @@
    "id": "225441e7d87c",
    "src": "reuters-ai",
    "tier": 2,
-   "score": 4.94,
+   "score": 4.93,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "Diputados cierra parte de sus sistemas por ciberataques con IA",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd3JGTklSXzJtMzY1WEdTUk1YVE01WjNVNmNPYUxJSXN0eXVURXFUcW1QRGphNlZSbzhPdGlYZzE2U1U3WEdGZ3lKaTNDTXVpMXRaU2pQckpOQnU5OEZOMWJwWWpuS2hZek1IYUlHVERpbjFiVzhNMFYwb2RqWjFCZ1RiMTBDWTBXYV9kLTBTQko0OTBrQlIwVmgwTFlIenVnU1Fsa0ItSUdIVk83TmFKeDlpOEdwQVZZ0gG-AUFVX3lxTE1UU3pLc1doaE9pRlA5ZlVZTlM5VU1vM2hsYWVGZktnRG41M0dQeUxtcldJMjUwRHJVTXpxWmFxMDhJTzRDZ3F5REw0ZkF0aTNvYUFxU1NJNEtmTkxYZ3NaRmIzd0g0QjZnY0NlMHJ6VE14cUl2MWFtaG9GY2tFdUpyWGozTkZ6eDdXaWlhM2pOYlBGa2kzcFdnZ2hCVWE5VHJHVkpoX1lCbjhiX1RmZmExVVFKbkRteXdCVzRNVHc?oc=5",
+   "u": "https://www.iproup.com/innovacion/73508-diputados-cierre-sistemas-ciberataques-inteligencia-artificial-noviembre-2026.amp",
    "d": "2026-11-27T14:11:14+00:00",
-   "s": "",
+   "s": "Martín Menem atribuyó la medida a ciberataques con inteligencia artificial y sumó contraseñas nuevas, doble factor y monitoreo de accesos",
    "f": "iProUP",
    "axes": [
     "gobierno",
@@ -2965,7 +2929,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.63,
+   "score": 3.62,
    "temas": [
     "ciberseguridad"
    ],
@@ -2974,9 +2938,9 @@
   },
   {
    "t": "Colombia Compra Eficiente propone reglas para comprar y usar IA",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb3BLN0t6SDFsTXJzV29sWi1vanREVWsweUtmRlVXMkZIaURCVGZKQlBwWTNURlNTMlJMdEpFUmFQalk0VURQdTcwM2NzQVJrd0F0dFNWWEZNcFJXX2x4U0NsMmh0ZHpIbExVbWVMSlhtNWNRLW51MTdtS0ZpcUxwdmthZEVCSUVQa25WalZWTEl6ZTBOQW81MnBB?oc=5",
+   "u": "https://impactotic.co/formatos/noticias-tic/colombia-compra-eficiente-ia-contratacion-estatal/",
    "d": "2026-11-27T14:04:42+00:00",
-   "s": "",
+   "s": "Borrador de Colombia Compra Eficiente: la IA apoya, pero no decide, en la contratación estatal. Recibe comentarios hasta el 10 de diciembre.",
    "f": "Impacto TIC",
    "axes": [
     "latam"
@@ -2988,29 +2952,37 @@
    "src": "impactotic",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.83,
+   "score": 2.82,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "Gen AI Is Giving Superstar Companies an Even Bigger Edge",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVhOS3M5N2w0TUMxeVQ1cmkwX1JKSzQxck94YWpYVGVBSGFIeU41M1pMaG9SQmlDdGk4NjN1eUtXSXE1M3NyQzF2bmdjRmVqbE1jUkI3U21DNFhkUjlJUHNfa3RQSjhEb2xnR2ZyLUc2YVpJQ3pQS20yQmZXTE5GenVCaUF0SEk?oc=5",
+   "u": "https://hbr.org/2026/11/gen-ai-is-giving-superstar-companies-an-even-bigger-edge",
    "d": "2026-11-27T14:03:43+00:00",
-   "s": "",
+   "s": "Despite hopes that AI would democratize competitive advantage, the market appears to be betting on incumbents instead. New research finds that superstar companies with AI-exposed workforces, deep data talent, and operational know-how outperformed peers by 19 points in the first year after ChatGPT’s launch, and this…",
    "f": "Harvard Business Review",
    "axes": [
-    "empresas"
+    "empresas",
+    "herramientas"
    ],
    "region": "INT",
-   "type": "noticia",
-   "areas": [],
+   "type": "estudio",
+   "areas": [
+    "Administración",
+    "Tecnología"
+   ],
    "id": "41309ec6aa8d",
    "src": "hbr-ai",
    "tier": 2,
-   "score": 3.23,
-   "temas": [],
-   "ent": [],
+   "score": 6.12,
+   "temas": [
+    "empleo"
+   ],
+   "ent": [
+    "openai"
+   ],
    "ai_relevant": true
   },
   {
@@ -3031,7 +3003,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.93,
+   "score": 2.92,
    "temas": [
     "mercados"
    ],
@@ -3054,14 +3026,14 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.22,
+   "score": 1.21,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ1lkakFoSnF2VGJSOUxUR2NYTGVNaEZBYVFNU3N6RC0yOF9xODdILU9Lcm41Ujk0N1dHOXpOMW1OMGE0Q0V6UDYxR0dNalFVRWlabDZzQUZsemhRaGpnejk0UzdCRUIzOHBJamNCbVRSc050SHJLb0ZkbV84d2dlenhkeG83UjFyS1kxY25maVBZUFlfYlBfLUExLU9DMzBUaWxmOHZkbVZVZ1ZNQjlvQ0ZKWjhYTjI5OVlQWGRCb0NaSElwal9MMzktQQ?oc=5",
+   "u": "https://www.reuters.com/world/asia-pacific/taiwans-economy-expected-grow-its-fastest-rate-nearly-50-years-due-ai-demand-2026-11-27/",
    "d": "2026-11-27T13:44:17+00:00",
    "s": "",
    "f": "Reuters",
@@ -3074,7 +3046,7 @@
    "id": "77754f4d5bd1",
    "src": "reuters-ai",
    "tier": 2,
-   "score": 3.22,
+   "score": 3.21,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -3115,14 +3087,14 @@
    "src": "rundown-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.2,
+   "score": 1.19,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "Sony y Nintendo enfrentan la presión de los chips y la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZTZ5YW1vM2JPT25YZzQ3WTVUdGRuMWUzcmdWdmFENkN4ZzRPVDNoU0xzODU4OUpjdk9LR2dLdjZERTMxN09ucmJZS3lvMzdJMzNqTFhEckxzV01aTVpfdC1KWTJPQTU5THpVeGpCdVdfSEg3V0EwNHpnRlQ3RTZKWkd3MEg0TmlQT2ZLWEYwVXlVcF83Yl9hV2otZ2s2SmtBTTdRUTRJWE5ZQQ?oc=5",
+   "u": "https://5dias.com.py/article/sony-y-nintendo-enfrentan-la-presin-de-los-chips-y-la-inteligencia-artificial",
    "d": "2026-11-27T12:42:11+00:00",
    "s": "",
    "f": "5Días Paraguay",
@@ -3139,7 +3111,7 @@
    "src": "5dias-py",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.49,
+   "score": 3.48,
    "temas": [
     "chips"
    ],
@@ -3162,7 +3134,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 1.18,
+   "score": 1.17,
    "temas": [],
    "ent": [
     "china"
@@ -3190,9 +3162,9 @@
   },
   {
    "t": "‘We’re not migration software’: Conduct’s CEO on building an AI operating system for enterprise IT teams",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkVWRnNTeS1HdG5fYUhKdzMyTFpkekszNW5FUEVteFpiME0zcWQydTh0c3FFLTVmejBHS1FJOW96MTdwY0lfWFpOUDdHUk5GRVJBMHpHaFd5MXJvS21OaVlod0VCdkJ6TlB6VG02WjhYalZNdldIaVA5bHFqajM3RlhYMlFPZ00wbmJMN1kyMzZ4bVRGb0QzcEpDT2p5Zw?oc=5",
+   "u": "https://sifted.eu/articles/conduct-ceo-on-building-an-ai-operating-system-for-enterprise-it-teams",
    "d": "2026-11-27T12:03:23+00:00",
-   "s": "",
+   "s": "Conduct CEO JP Haas explains the SAP-backed startup’s business model and why he thinks enterprise IT teams will keep using its AI software after a migration.",
    "f": "Sifted",
    "axes": [
     "empresas"
@@ -3206,7 +3178,7 @@
    "src": "sifted",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.87,
+   "score": 3.86,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -3229,7 +3201,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.87,
+   "score": 1.86,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -3249,7 +3221,7 @@
    "id": "4e552977605c",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.17,
+   "score": 3.16,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -3271,7 +3243,7 @@
    "id": "8fa7278045de",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "score": 2.84,
+   "score": 2.83,
    "temas": [
     "regulacion-ia"
    ],
@@ -3280,24 +3252,27 @@
   },
   {
    "t": "Las contradicciones de la IA en los mercados desarrollados: avanzar y frenar",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNF9FS0tYa0xZWlhXZmRjSUFjUDM2Vkx5Z0hiTmYtcjhuZDl4WVVpV0RIaC0zcFhqZ2pTc3ZTVXo1R2pzVWxZOWVUd3ZYZU1QUzNXT0lodE5xdFFSYTVMYmpvM3Y3aVFrQVVGcC1DcHFWYk5ud08yaVpSZVBzWGNlVTQ4OHdGdjl1czhmQVJhZHdoZXJ2R3BRU0RHWGV4S2JxNWdYYlFFWW0zVWZsZHJULVoxaDlCSk1sLXNtdGZKWEdfZGE1UHpMdmpqYmg0b2NRWjZaOXNLN1hiQUd2RHpjZWlB0gH2AUFVX3lxTE9OWlJiMnROOEYtelpzOWk2czdwYjJreWpQMnh6LXh2RkJVd1N5d01sMmtocXkzcVFjbEN4QzNOV1NILTZmc0dGYjY5VTZUaHVJNVBDTC1PUU1yek0yQ1pNck1lYUdvLXBlMXFaOHFnTU9ZR01BNnItVGFzQlgzTVg1VUpKYU9Ec2YzRmRCRi1pRGlyNmlxc0o4U3dSY3U2M0lUYVgzeDE5dXl5R01VUlFHZXEyWkJ4OVJteHFMWE5NUzctUWJQcHlRWnBoZ0xieUdaZkgzN2hYdkhKM2NQR1RtN3dnNktGa1BZN3MzNnRQVndsR0dIdw?oc=5",
+   "u": "https://elcomercio.pe/opinion/colaboradores/las-contradicciones-de-la-ia-en-los-mercados-desarrollados-avanzar-y-frenar-por-carlos-calderon-noticia/",
    "d": "2026-11-27T09:59:00+00:00",
-   "s": "",
+   "s": "Lo vivido en torno a la inteligencia artificial durante el 2026 revela un recorrido marcado por el entusiasmo inicial y las contradicciones que surgieron al llevarla a la práctica. Las expectativas de transformación, eficiencia y productividad comenzaron a confrontarse con los primeros resultados en industrias clave…",
    "f": "El Comercio Perú",
    "axes": [
     "empresas",
     "latam"
    ],
    "region": "PE",
-   "type": "noticia",
+   "type": "caso",
    "areas": [
-    "Finanzas"
+    "Finanzas",
+    "Administración"
    ],
    "id": "28671af81d46",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 4.81,
-   "temas": [],
+   "score": 6.5,
+   "temas": [
+    "mineria"
+   ],
    "ent": [],
    "ai_relevant": true
   },
@@ -3316,7 +3291,7 @@
    "id": "297532611baf",
    "src": "eu-ai-act",
    "tier": 3,
-   "score": 4.09,
+   "score": 4.08,
    "temas": [
     "regulacion-ia"
    ],
@@ -3341,7 +3316,7 @@
    "src": "nikkei-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.58,
+   "score": 4.57,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -3362,14 +3337,14 @@
    "src": "futurepedia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.06,
+   "score": 1.05,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "Why did an AI chip frenzy send a Chinese blender maker’s stock soaring 370%?",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWEhIZWhQaWRVSUd5V3pDamN5UnMyb2VjX2dYRlZkRFdpQUMtWTRzSWZlbUR6cUc5SXhmRnRGcWt0Yl9uZF9YdWIyUDV2dy03WkM2TDkyZksyVUY0dnk2RXVwVV9rYnN1NHNWSUR5QU5ZM3QwUHgyQS1ldGVNRTBEZ213VjdUNnh5RWVuelJyYjRWazJQbVV6Q0FMNEdEdnVfaUlKbTdkWHl6bC1oSWREMFBsSGsyMTdteERwTTRPZ9IBvwFBVV95cUxPVTFQZDV0dmotRGdTdEUtR29DOWpmQV9OYnJudlZ4Q3dkSlhTYkJLVUlwSzl6Mk5vNVU5RVJmbFBsbldwUGxFRVktQzFTTzU1dTdTRE44M3lqaG0yQnRxaGw5OWhlNHJybkpJeXpaLU9uN3dsaE4tbkRjZjB0QlhpUlZLa25VSEpOTEtqek9OekZabHFrSHJSelFVRWR5akRSSml0VGFNellHUWFVa0NGQjdKQ0V1eVoxcGFiRG5nbw?oc=5",
+   "u": "https://www.scmp.com/tech/tech-trends/article/3376026/why-did-ai-chip-frenzy-send-chinese-blender-makers-stock-soaring-390",
    "d": "2026-11-27T08:01:50+00:00",
    "s": "",
    "f": "South China Morning Post",
@@ -3386,7 +3361,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 4.26,
+   "score": 4.25,
    "temas": [
     "chips",
     "mercados"
@@ -3414,7 +3389,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.76,
+   "score": 1.75,
    "temas": [],
    "ent": [
     "openai",
@@ -3439,7 +3414,7 @@
    "src": "the-neuron",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.03,
+   "score": 2.02,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -3459,7 +3434,7 @@
    "id": "e14cba0f5d37",
    "src": "reuters-ai",
    "tier": 2,
-   "score": 2.03,
+   "score": 2.02,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -3480,7 +3455,7 @@
    "src": "nikkei-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.02,
+   "score": 2.01,
    "temas": [],
    "ent": [
     "china"
@@ -3797,9 +3772,9 @@
   },
   {
    "t": "Cobre repunta desde mínimo del año ante volatilidad y dudas sobre la IA",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejVXVll6QUJhWTNpNUgybWM4ZzZTeXJVRG5rRDdrYWxWUnpWbjRWeVo1MUhsZTd6eHRqUU5LLWRka3UtcGwtMjFISk15X210eU4zbDVhYjdFZDdwNlhTemxMMWJHZTd2TE40TmxPT2FQMWtDU0lRT1R2RzktbW9UMkNjRXdaaGVhdEwzTjdpRGMwdDVULUxIMWlzLVprMkJIQkszRTA5SXRtMHFUWGdlaENZbWhNeF96Y1dV?oc=5",
+   "u": "https://gestion.pe/mundo/internacional/cobre-repunta-desde-minimo-del-ano-ante-volatilidad-y-dudas-sobre-la-ia-noticia/",
    "d": "2026-11-26T22:38:22+00:00",
-   "s": "",
+   "s": "Las preocupaciones sobre la sostenibilidad del gasto en centros de datos y otras infraestructuras relacionadas con la IA siguieron centrando la atención de los mercados.",
    "f": "Gestión",
    "axes": [
     "empresas",
@@ -3807,11 +3782,14 @@
    ],
    "region": "PE",
    "type": "noticia",
-   "areas": [],
+   "areas": [
+    "Finanzas",
+    "Tecnología"
+   ],
    "id": "fe02a704a54d",
    "src": "gestion-ia",
    "tier": 2,
-   "score": 4.0,
+   "score": 5.4,
    "temas": [
     "mineria"
    ],
@@ -4024,29 +4002,6 @@
    "ai_relevant": true
   },
   {
-   "t": "Brooke Weddle, socia senior de McKinsey & Company: “El 20% de las organizaciones está capturando valor empresarial de la IA”",
-   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa0dVZ0JuSVktZE5SbXJjWlBGYU52NTF3c2NOenZNbzJRbkJIY0ozaTlhcUJyX0x0MzRwV21NSkJZYTEzOERfYlFlOHN5Qnh4VWRZMnduWjJjU2o0UnRWa0NLY2dvNzA2aWxkcnh0VHRwc3RXV3ZIZm9EVEV1SFg1c1NFZ09jVzlNSG50TFJPUDNiWU1pS2RueTY3QVctT2tEeXRiT01KZDE2WWg3TnBWRUdHYnVjWW0wSWZ3X3hXX1pmakpZdE9ab29kWDlYajVmSF9NaW5nRElnRlVUek13M0EtOHF1MGs2RTBZejJR0gGCAkFVX3lxTE90QkNXTDR3U0UtTnBKR0NEQThWeG56UFJraDhkeG91dE93R1RVLV84TkZpYjE4Tk8yLXE1end3bUZYUkExSzQzUElfN2ZjUnh5c1BYalpuYTNQY3phNTB3RVVWcVROa1ZJVnJiS29DVXJ3QVlSazFyR1QtNHpsTVJxZldEZXFEbG4zZmR0V0Nhd1dBN3pmWFloWnBUUmJhdWlWRDB0bkpLY0VsRUYxeXdIeFpzOXRuTXByRG55RmdBNzNFLTF5SnE1NS0xZW5IWHd1V3ozdG9Yc096YUJTYXJOYi1zd3pmZG1DRnd4RERZaFBIcld4dGtnVm05ZTVCbGlUdw?oc=5",
-   "d": "2026-11-26T20:25:08+00:00",
-   "s": "",
-   "f": "El Comercio Perú",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "estudio",
-   "areas": [
-    "Administración"
-   ],
-   "id": "5b3b31c29e10",
-   "src": "elcomercio-ia",
-   "tier": 2,
-   "score": 6.2,
-   "temas": [],
-   "ent": [],
-   "ai_relevant": true
-  },
-  {
    "t": "Nvidia hits pause on chip shipments to Southeast Asia",
    "u": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
    "d": "2026-11-26T20:03:54+00:00",
@@ -4138,9 +4093,9 @@
   },
   {
    "t": "Black Friday y Cyber Monday: cómo usar ChatGPT para descubrir descuentos reales y evitar pagar de más en tus compras",
-   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSDhKYjZOWkNmLXQ5eDJoU01mbnd0U3ByVUJFUkFXam44T3JzU19sdVRFZlc2Qk03MXI5Q0hqT3plNW11MV90V3UwZ3VWZ1BBbkNsWUdGM0tUQW1kSWw2S1NIaUJpa2Y3cXR6WGNoMl9lOF9OQXdrZm5wbDZPQl9CN0lyUUtDdEk3c25CU2ZaQm9wYXdzM0pWUk1KenVHMHRFRWk1Q29LRHFWbWxqYjdqZHRZZXByWk9KRG5WZE5hNXBSdXNQUGlmbjRqRmstd01TOVI2RU9lY3pPX1BOUGQtVnNXd2Y3aHNfVGNfTGhhanJhN0pFcjZtcQ?oc=5",
+   "u": "https://elcomercio.pe/mag/data/black-friday-y-cyber-monday-como-usar-chatgpt-para-descubrir-descuentos-reales-y-evitar-pagar-de-mas-en-tus-compras-nnda-nnrt-noticia/",
    "d": "2026-11-26T19:13:03+00:00",
-   "s": "",
+   "s": "La inteligencia artificial puede ayudarte a comparar precios, encontrar cupones y conocer el historial de costos de un producto antes de comprarlo.",
    "f": "El Comercio Perú",
    "axes": [
     "empresas",
@@ -4149,11 +4104,13 @@
    ],
    "region": "PE",
    "type": "caso",
-   "areas": [],
+   "areas": [
+    "Finanzas"
+   ],
    "id": "eff7f09d59ae",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 5.0,
+   "score": 5.7,
    "temas": [
     "ciberseguridad"
    ],
@@ -4164,7 +4121,7 @@
   },
   {
    "t": "Kazakhstan boosts AI cooperation with Russia, which is hungry for advanced US chips",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmRrMnRZNThoLUtNVGFhaXJMeG1NaWZ1YXVxS1l2UkczbFZJcUxUWFJSQkF0RlJiczJwQkFPNlV2RDFRaV9DdlVXbFRKb0ZQSFQyODNTZ3Btdy1nOGFfVzJCdzI1cHk4dm12ZDdLYmZOeDVLQ0VlUnNucm1JNHdsdnFZS3liQTVxTVg4MUlaOEJGSG13d2gyV2ZiaUdFWkF2QWdhSEhuZ08yRktJTC1pZDJMbTQ3TmhmLVZwUkZrSVJUenhjMTVrM0tSNA?oc=5",
+   "u": "https://www.reuters.com/business/finance/kazakhstan-boosts-ai-cooperation-with-russia-which-is-hungry-advanced-us-chips-2026-11-26/",
    "d": "2026-11-26T18:48:00+00:00",
    "s": "",
    "f": "Reuters",
@@ -4305,9 +4262,9 @@
   },
   {
    "t": "Luciano Floridi cuestiona el relato del apocalipsis de la IA: “Es una distracción conveniente”",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnoyaHl1QnRvcXlOeWp5UV9ONFdTUktxeXJVczN1czhEcmxqOWNrNDdyeFVna1lzMTRqWEhxQ2RqUjJNd0Q5c2MyUGxIalBlN0NHYkloaG9XdFFJM0Q1dUdSUGJGdFBwZUVDaWFJWjlpbkxNbllPTDR2RFh1QUs1bHZIRTZXU1lmeTJzeHVfREx1UFJ5M2dybW1sR25TZ1VyaC1CaHZDV19lMGxJYjgxZ1lBZjZ4Y1hFZUE?oc=5",
+   "u": "https://www.primicias.ec/ciencia-tecnologia/luciano-floridi-inteligencia-artificial-distraccion-conveniente-ia-137891/",
    "d": "2026-11-26T17:30:00+00:00",
-   "s": "",
+   "s": "El experto, uno de los más reconocidos del mundo en tecnologías de la información, defiende el “asombroso” cambio que supone la IA pero reclama que no se la llame “inteligencia”.",
    "f": "Primicias",
    "axes": [
     "latam"
@@ -4680,9 +4637,9 @@
   },
   {
    "t": "Los riesgos de la inteligencia artificial: ¿cómo estar preparados para una crisis digital?",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZEdzZlJSaUhPSElxcndQaHVuR0R0YWZBcW53WWEwZW14VDNXQ1JHNC0xd2NXQTRzV2dFN1hyT3ZwWlRMbWsxeWNrU0Q3SDh2NjJqcHBGN2pCZG9UVzVsRC1UZC10Y1VENnhId1o3cWk3ZERGNE4tQWt3Vm1WQ2szVFVBT0QyQzAyUmc?oc=5",
+   "u": "https://revistamercado.do/business/riesgos-inteligencia-artificial-crisis-digital/",
    "d": "2026-11-26T13:50:37+00:00",
-   "s": "",
+   "s": "Los riesgos de la inteligencia artificial amenazan los servicios esenciales. Descubre cómo proteger tu patrimonio y prepararte.",
    "f": "Revista Mercado",
    "axes": [
     "gobierno",
@@ -5133,21 +5090,22 @@
   },
   {
    "t": "AI Centre of Excellence under the Ministry of Digital Transformation of Ukraine",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNzlOMXd3enByYmtuaHJmVFVBcUwwdWtLQld6Zm96czlNT2hsVXptOHBUdVlmeW5kdkFmOEhtRWZNVkQ1VVdGb3J6b2lxcDU0d2NJTWM3ckZzR3FveGVEeUFEVnNDOHpNazZLd3l3Y3o2RmVtbm8yU0huNEgwalNFNlcwdFQxZmR3ckVMMEpBbUI5NGwzUjFPT2hxaTBFNnRVUmNVemRqZ3dLT1gxOVF2Q09fZkxMUFBZdGZVSElpbk5meEw0MHVZ?oc=5",
+   "u": "https://oecd.ai/en/dashboards/policy-initiatives/ai-centre-of-excellence-under-the-ministry-of-digital-transformation-of-ukraine",
    "d": "2026-11-26T08:00:00+00:00",
-   "s": "",
+   "s": "AI Centre of Excellence is a cutting-edge hub for AI development and integration. It will drive the transformation of government, business, and society while st...",
    "f": "OECD AI Policy Observatory",
    "axes": [
-    "regulacion"
+    "regulacion",
+    "empresas"
    ],
    "region": "INT",
-   "type": "noticia",
+   "type": "caso",
    "areas": [],
    "id": "0a5783c686e6",
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 4.0,
+   "score": 6.0,
    "temas": [
     "sector-publico"
    ],
@@ -5156,9 +5114,9 @@
   },
   {
    "t": "Australian Ex-Deputy Mayor Charged for AI-Generated Child Abuse Material",
-   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Fc1JhaGtTU25JRnNqSWxWQy1nRUhUcXE2R2VlLVBOWVJacHRncURYbEw2NEhOcWU5cFE0Y1RvMHVYZGpfNHNRQU1acDRRUmhoTXk0S1kzSQ?oc=5",
+   "u": "https://oecd.ai/en/incidents/2026-11-26-732f",
    "d": "2026-11-26T08:00:00+00:00",
-   "s": "",
+   "s": "John Anderson, an 83-year-old former Shoalhaven deputy mayor in Nowra, Australia, was arrested and charged with multiple offences after allegedly using artificial intelligence to generate and possess child abuse material. Authorities seized digital devices during a search, highlighting the use of AI in producing…",
    "f": "OECD AI Policy Observatory",
    "axes": [
     "gobierno"
@@ -5177,12 +5135,12 @@
   },
   {
    "t": "Pope León XIV Warns of AI Militarization Threats to Peace",
-   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8waVd1eWY4WU9GN1pYOFNhNklGX3FQMVlMUXRwMHlIZnNNZHA1aUJHaFIxa1pHUExYbzZhY0JxN3FwaU0yNDRSZnpSUlhqSGJsN0MtRTVINA?oc=5",
+   "u": "https://oecd.ai/en/incidents/2026-11-26-3664",
    "d": "2026-11-26T08:00:00+00:00",
-   "s": "",
+   "s": "Pope León XIV, during a Vatican assembly, warned that the militarization of artificial intelligence poses a significant threat to global peace. He urged for comprehensive disarmament, responsible digital communication among youth, and interreligious dialogue to address the ethical and societal risks of AI in warfare.",
    "f": "OECD AI Policy Observatory",
    "axes": [
-    "regulacion"
+    "gobierno"
    ],
    "region": "INT",
    "type": "noticia",
@@ -5191,29 +5149,32 @@
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 4.0,
+   "score": 3.8,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "Artists Abandon Meta Platforms Over AI-Generated Art Theft and Policy Concerns",
-   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6SWZUWnRyU2dCbnVyM3ZXeUZncklSTS1uUDVQbzRXZ0hSQXlCeGo5N2Rzay1iQXplTTg4bXFHZXhpc1RyY0V5WHBhX213NV92bEV1UnBsSQ?oc=5",
+   "u": "https://oecd.ai/en/incidents/2026-11-26-ec3e",
    "d": "2026-11-26T08:00:00+00:00",
-   "s": "",
+   "s": "Artists worldwide are leaving Instagram and Facebook after discovering that AI systems are generating and monetizing imitations of their work without consent. Meta's policies enabling data scraping for AI training have led to intellectual property violations and economic harm, prompting creators to reduce or close…",
    "f": "OECD AI Policy Observatory",
    "axes": [
     "regulacion",
+    "empresas",
     "herramientas"
    ],
    "region": "INT",
-   "type": "noticia",
-   "areas": [],
+   "type": "caso",
+   "areas": [
+    "Tecnología"
+   ],
    "id": "08e8c8ec3dcc",
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 4.0,
+   "score": 6.7,
    "temas": [],
    "ent": [
     "meta"
@@ -5293,7 +5254,7 @@
   },
   {
    "t": "Apple pulls MiniMax AI chatbot from App Store over child safety concerns",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU9tZmh6STA3Ui1FY1FQaE9LMDgzQjJjV2xoZ3Q1Znlvbk5wdll2OXoyOUdxUHp2WEYteFpvTFBhVDZYbFozTXp5T0RpaE4zUUhBaDhiVDAxUkY2RURGQWFFaE1BRTVmdmdXTDh3UEdReDM5N0pjSjBzUXB3UEpPa05ma2ZoWDZhTzhJbTNFeDBfQllEWS02eHhST1FPRWI0VlRMOEhHanpvUjZpWkNPWEJLS1BlSllaZ25XeTRGUXF3bUZEcE5n?oc=5",
+   "u": "https://www.reuters.com/business/retail-consumer/apple-pulls-minimax-ai-chatbot-app-store-over-child-safety-concerns-2026-11-26/",
    "d": "2026-11-26T05:13:00+00:00",
    "s": "",
    "f": "Reuters",
@@ -5593,7 +5554,7 @@
   },
   {
    "t": "AI stock rout deepens but damage is limited by afternoon bounce",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmNMM0doWElDVk9BdjNGZnJHakNCUFg1blQzSlk0eW9zeVduV3ZKcEtJd0hpUkxDMVhnRE9rY1lLUzF1eENZaFh0SUNKbmRjanN3YWtZakZud2RYUnlSRkk5b1RZT2VfbFJPXzhZVEVyYnFnRHBwYVlGdFQzaEt2Z2VjaGVXWUE0Qmd5bjZYandmR2M2QXBSY2tKem80OGNlSzh3?oc=5",
+   "u": "https://www.reuters.com/business/ai-stocks-slide-fears-over-infrastructure-buildout-costs-2026-11-25/",
    "d": "2026-11-25T23:39:08+00:00",
    "s": "",
    "f": "Reuters",
@@ -5636,9 +5597,9 @@
   },
   {
    "t": "Perú busca modernizar la gestión pública con inteligencia artificial y nuevas tecnologías: ¿qué falta para lograrlo?",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYWRkaUk4TEgxSXVXdFpCbkp3Qkl6R290QWZmVVhWSjJzWkNCM0tvTGZXNXJ3UHVnN1pIcDlJRUNSTDNOYVBoRnVwZktFaW1oWFVyYW9fOVdlbVNfRmc1WWVnMk9QVHBtOFZVckI4ZFRlZ2l2RGc3NGpEUGJjdlJLVEJtLXF2ZTlIVXJacWd2MG4zbENPQm9mRXhYMnlPY2EtMXpVcktHUFRPWTNZcGJKbE1LOXJFdjJJSGh3VVRkVjdjczVZSGpjbTdhRHMxR0RudHZoVGlmcGtXVkR4ZkczUnZCQ0Y2WFVETWfSAYQCQVVfeXFMUGYxOHNTSWZjSnZ5cUVQaTNSNGQ3amk2VmRnbDNBQWVGcmJOYk1xNTJoUWlTSi1EcE9fRkd5ajA1WlJub0theTk4Z2lMQ0stMWhuOVpBQUhMSm1VR3NYbVVESjhGWkpZLUZQWG9WOVh0bGZtRDJEM3VnQ0dTbVlURnhKZFRYZFNzUFZCUTFxeWtBUFlRYlphV2xOVUdEM2RLT2Nidm5iLV9VRWNYWTV6a1c3TjFSeVZwenM4cnBNUHRXb0pWQUxJOFlTcFA5TDl2LU1scXdqakVyamdpMW1tLU95Y3hRUm9BVU5nT294YWdtN0V3MDRVTEJwcU1PU2xuY1BSZGQ?oc=5",
+   "u": "https://www.infobae.com/peru/2026/11/25/peru-busca-modernizar-la-gestion-publica-con-inteligencia-artificial-y-nuevas-tecnologias-que-falta-para-lograrlo/",
    "d": "2026-11-25T23:02:00+00:00",
-   "s": "",
+   "s": "El país obtuvo 0,40 puntos en la dimensión de proactividad del Índice de Gobierno Digital 2025 de la OCDE, por debajo del promedio de 0,67. Especialistas analizarán las brechas institucionales y los desafíos para aprovechar estas herramientas en beneficio de los ciudadanos",
    "f": "Infobae",
    "axes": [
     "empresas",
@@ -5653,8 +5614,12 @@
    "src": "infobae-pe-ia",
    "tier": 1,
    "score": 3.7,
-   "temas": [],
-   "ent": []
+   "temas": [
+    "sector-publico"
+   ],
+   "ent": [
+    "pcm"
+   ]
   },
   {
    "t": "Lula anuncia inversión de 440 mdd en IA y un supercomputador para Brasil",
@@ -5888,9 +5853,9 @@
   },
   {
    "t": "When Your Employees Resist AI",
-   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZOUdEWXdmYkdHVGxpdnBMOTdRM0xiZUNrSkJ3a0RzdElaVmVpYTV5LTEtUTlsZU0ycDF0N19HT3E1QkR6MVNXY1o1elU?oc=5",
+   "u": "https://hbr.org/2026/11/11-24-agenda",
    "d": "2026-11-25T21:11:08+00:00",
-   "s": "",
+   "s": "Gallup research has found that 43% of employees never use AI at all. But executives today are under increasing pressure to see returns from their AI investments. So how can leaders speed up AI adoption among reticent employees? In this issue of the HBR Executive Agenda, editor at large Adi Ignatius gets…",
    "f": "Harvard Business Review",
    "axes": [
     "empresas"
@@ -5902,13 +5867,15 @@
    "src": "hbr-ai",
    "tier": 2,
    "score": 3.0,
-   "temas": [],
+   "temas": [
+    "mercados"
+   ],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "OpenAI taps Cravath litigator for court showdown with Musk over AI dominance",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzJ1c09xSU9NV3J5RGI1Ny1hUkFmV1pURmljRHV5aldoS2tsaTdIMDE2RVBncFNpSmYtWW04eHh4cnlvR3N0Q3Y1MnNSVVNfNmVFUi1KMFk0eTIxclN6TkhhbDNvR2d3S0VncjJlUXhPODlvRVZhcGVGM1NoREFRTHc1QzFFMHlOdjNwSm1DalZ5WTJRa0pTb2YtVloxN3p3ZDNmZkF4bjNORkxJM3ozZlJrRFJSYTJ0cWVORDVmajFmbjA?oc=5",
+   "u": "https://www.reuters.com/legal/litigation/openai-taps-cravath-litigator-court-showdown-with-musk-over-ai-dominance-2026-11-25/",
    "d": "2026-11-25T21:10:44+00:00",
    "s": "",
    "f": "Reuters",
@@ -5949,16 +5916,16 @@
   },
   {
    "t": "US chip-access curbs and anti-distillation measures are reportedly already slowing Chinese AI labs",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQVRkMl9VdTI5Y2xQTmZQWXlZRzdVZnVuRG9wNVIwLW5jQnpNcXpGMGM1T0YwWXdtYjBIM1JqTnJPZDBTc2ZoWnlKUHZMWkxBQXlTVExNbVlBWWdNUXNrcXFoZUx1eU5VRlBwbGFZaHY4ZWpTc01uT1FWZzd0NDlkcUhDeVVDbng4Ry1kY2dvdGMwZGViOGMzeFd4TWFJQTNPemlnTU9mUU4wbzJEVFhVeDROZHFnci1RRUtoSGoyNHQ?oc=5",
+   "u": "https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/",
    "d": "2026-11-25T20:51:02+00:00",
-   "s": "",
+   "s": "Chip restrictions, anti-distillation measures, and shrinking access to Nvidia hardware abroad are putting growing pressure on Deepseek, Moonshot AI, and Alibaba, according to a report. Deepseek researchers internally estimate they're already up to nine months behind US models, and the gap is widening.",
    "f": "The Decoder",
    "axes": [
     "regulacion",
     "herramientas"
    ],
    "region": "INT",
-   "type": "noticia",
+   "type": "estudio",
    "areas": [
     "Tecnología"
    ],
@@ -5966,11 +5933,12 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.7,
+   "score": 4.2,
    "temas": [
     "chips"
    ],
    "ent": [
+    "nvidia",
     "china"
    ],
    "ai_relevant": true
@@ -6023,7 +5991,7 @@
   },
   {
    "t": "Retailers face rising AI cyberattack threat ahead of Black Friday, many uninsured",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQXpGTVZodUxhM09Jb0ZEQ1JXcmt0VkoxUndncmc3cXhoSWNmWlduNlJmRlA3VzhuRktZT2F6ZjJoTGZ5eVZEa01xZ3A2OHBaVjA4dDJkUTR4TkNNUnc5ay1XazlBcHAzSkVuQVpEVGtsMGlPVlNzLVM0X3F3WnJMZklqMTJnMWszSkxBMEZRLWx5cXgyRE9aSEJtSDlELWRCVjByTGhqT0hPQ200Ui03TUJfaGd1NXRjLUVVM21ObUlSSWd0bEktdmtua0VMWlpoRHFadg?oc=5",
+   "u": "https://www.reuters.com/business/retail-consumer/retailers-face-rising-ai-cyberattack-threat-ahead-black-friday-many-uninsured-2026-11-25/",
    "d": "2026-11-25T20:42:25+00:00",
    "s": "",
    "f": "Reuters",
@@ -6045,9 +6013,9 @@
   },
   {
    "t": "La plataforma Tidal prohibirá la música generada completamente por inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbl91UmFXbTB0dEhnUnRnWHNJWUVjQ1Y1WjNxRmkxX3g5cjRlblF0RlNyekFCUFJ1R2x2XzVEQjhBbzhucVZ1QWlqZzJGUU9sZ1NIWFlTMnRBVTZ0bm9Na2c1WUlVUWhiSmU3cU5iRnRwa0JyQ2NxOUlTam1YMGpaaU0wS1UySmU3eFVWdnBBbUtJR3otR1hxd0RObWVDbm1kOFkybEFTZVhtTW1melIzT0F4R3NLR1FmdEdPU3ZFd3pVbTQxSTJpNFZ5cjN5enlFa3RucXBvVVYydw?oc=5",
+   "u": "https://cdn.rpp.pe/mundo/estados-unidos/la-plataforma-tidal-prohibira-la-musica-generada-completamente-por-inteligencia-artificial-noticia-1719791",
    "d": "2026-11-25T20:20:43+00:00",
-   "s": "",
+   "s": "Tidal prohibirá canciones generadas por inteligencia artificial desde inicios de diciembre, buscando proteger a los artistas y su autenticidad en la música en streaming.",
    "f": "RPP Noticias",
    "axes": [
     "regulacion",
@@ -6092,7 +6060,7 @@
   },
   {
    "t": "How China got access to Nvidia's AI chips despite rules to stop them",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU05FY1hvQmJod19oM3p3aTZQaS1CdktCWEZsSnk0TmVWREE1a0tmVW5kVnBxdG5VNU1TX2FmWnZ1aTc1UEQyblFkSklCZ3NlcU1XQUZQVDUwTXZ6R3BoVjlRb1RPY0pTNGdmUUdNZkw0Zi1oanJOcXFieGlBdzRTN05pa3FsaVhUWVk0UWpzc0hkN2kySGF6bGRpU1Y1a2IyNi1iaUFQZThLNVZON0E?oc=5",
+   "u": "https://www.reuters.com/world/china/how-china-got-access-nvidias-ai-chips-despite-rules-stop-them-2026-11-25/",
    "d": "2026-11-25T19:58:10+00:00",
    "s": "",
    "f": "Reuters",
@@ -6209,9 +6177,9 @@
   },
   {
    "t": "AI Act scientific panel holds second regular meeting",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSV9VZENwZHBYVGxjbjlpcVhyOF9OX1lSVzFDVlFqTFRNRmx6M29JREpEQS1wX0Zybk5lY0duaUs3bl84MnhSOG1SbElENkVUTV9yUDFwR1pRR09UNnlmdFFHUzh6dHdFR0cwWGtrVXlYZjA5X1Qtc1ZManhHUDh5dlpkdDJwZW9kV2l4MHYyNlNvdjRmMjFZRE14V19Ld3M?oc=5",
+   "u": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting",
    "d": "2026-11-25T19:01:36+00:00",
-   "s": "",
+   "s": "On 23 November, the AI Act Scientific Panel held its second regular meeting in Brussels and online, the first time the panel met in person.",
    "f": "Shaping Europe’s digital future",
    "axes": [
     "regulacion"
@@ -6256,9 +6224,9 @@
   },
   {
    "t": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFRTN00ycTI2VFQ0UUVaU2dlc21rUGo1d1BlVzZINXh4U0dzNXBDMzJ6Q2xMLTlNeEpob0twWWhvUDEyR21VQ1BFdVE2YTI5aldLNGR5QUUzT1pjQm5hTHd3Ykx3aFJoRVdkdUxpS3NLUlRJM3JQM1JZbnI5NlpvSWlJWVJXejB1enFBNEZjbDd3Y2NKY21hNzhQYWpkSkdOTi1wWW5zVC1IUEJqd3FtaDdKdGlMMkVhNVF3T2NuZUtjXzF1SW5oU1UwOTQyYzRvbmc?oc=5",
+   "u": "https://elperuano.pe/noticia/309701-inteligencia-artificial-y-banca-los-desafios-legales-y-tecnologicos-de-una-transformacion-financiera",
    "d": "2026-11-25T18:35:00+00:00",
-   "s": "",
+   "s": "El sistema financiero atraviesa una transformacion estructural impulsada por la inteligencia artificial, las fintech y la digitalizacion. Estos avances no solo estan modificando los modelos de negocio y las dinamicas competitivas, sino tambien la manera en que las personas y las empresas acceden a los servicios…",
    "f": "El Peruano",
    "axes": [
     "empresas",
@@ -6269,7 +6237,8 @@
    "type": "caso",
    "areas": [
     "Legal",
-    "Finanzas"
+    "Finanzas",
+    "Tecnología"
    ],
    "id": "852d015c5d92",
    "src": "elperuano-ia",
@@ -6283,7 +6252,7 @@
   },
   {
    "t": "Anthropic's slide tests Wall Street's lofty bets on future AI profits",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE1sRHlKd3Y1aUpqaUVpeFQ3QjFmX191blVmM1gyS0hidW81RjFjSXJjQndnODAwQU9qb3VkYkJfZ3ppYzdBQ1J5cTRUaDMzamxvZVNsYzB6RUpiVzd2RlhxV2hKaDRjTFdhamRKZ3g3MXZDY1c5c3NMalpmc09aQ3JnNGEyQTR5NG85OW9VTEE1NW9md1VKdFYxeTlnbWNjd25UcjVwamhDX1pIaXc?oc=5",
+   "u": "https://www.reuters.com/business/anthropics-slide-tests-wall-streets-lofty-bets-future-ai-profits-2026-11-25/",
    "d": "2026-11-25T18:35:00+00:00",
    "s": "",
    "f": "Reuters",
@@ -6775,7 +6744,7 @@
   },
   {
    "t": "Can you give AI agents live data without rebuilding your data stack?",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQXZFbnR3bmxHaHRMS01JMVNnTjh2N0xxdVdKZmZ3NTRJeWozeVZrNi1zbUV4bnlwdkJsY1Q2NWZXVUtSQUJqZVY4OFYxNzBsQkZ2OTRObElxNGF0MXR4Tm5MalIxWFhIMUNMQmlQQmRqZWNQaWtPN3NOME9ZMkVONW9KZmJORDlCZWpwVkI2aFB2VW5tb3hFYnhENGw?oc=5",
+   "u": "https://venturebeat.com/ai/can-you-give-ai-agents-live-data-without-rebuilding-your-data-stack",
    "d": "2026-11-25T15:00:00+00:00",
    "s": "",
    "f": "VentureBeat",
@@ -7151,52 +7120,58 @@
   },
   {
    "t": "IA es el nuevo estándar en tecnología",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4U2Y4T2JyZXowTE1VYXJ4amRDbXJlaS1tOFNqdFFLdEYxbEhGMFpxRF91dGtFb2VlX1dBdW5LN1lldmFBTjdZcmd5T3VJal9lbWQ0SFM1WFg1VUJvOWpFZHB1RXNQNFRmQU9lR0IzeDkzRzNiQzNfY2R4OXpkdw?oc=5",
+   "u": "https://elperuano.pe/noticia/309684-ia-es-el-nuevo-estandar-en-tecnologia",
    "d": "2026-11-25T12:58:00+00:00",
-   "s": "",
+   "s": "El mercado de productos tecnologicos en el Peru atraviesa una transformacion impulsada por la renovacion de equipos, el crecimiento del comercio electronico y las nuevas necesidades de los consumidores. Entre enero y setiembre de 2026, el sector de tecnologias de la informacion (TI) registro un avance acumulado de…",
    "f": "El Peruano",
    "axes": [
+    "empresas",
     "latam"
    ],
    "region": "PE",
-   "type": "noticia",
-   "areas": [],
+   "type": "caso",
+   "areas": [
+    "Finanzas"
+   ],
    "id": "f5a7614e3c3a",
    "src": "elperuano-ia",
    "tier": 3,
-   "score": 4.0,
+   "score": 6.7,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "Nueva York veta juguetes con agentes de IA integrados",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOHNremE2VFc5Q2lscC1JUFRGX1FuZ2hGN1JjaFF2X3RlaHRldzNsMVQ4VGIxaVAyZlR1ZV91N2pWTHdvNWxTMEZvdEplX1B3LUd1bzRMTGhQZ0tEX0FHdmlhQldodExxaDhWZmhqZTB5TWpldmZPYmZ4b2J4d25fbGN3aFVmSVNfU2U2RlZRcGtLMUJCQ1Nhb3MxMURQRmhjUk9KR3NvYXE?oc=5",
+   "u": "https://cdn.rpp.pe/mundo/estados-unidos/nueva-york-veta-juguetes-con-agentes-de-ia-integrados-noticia-1719658",
    "d": "2026-11-25T12:30:25+00:00",
-   "s": "",
+   "s": "La ley se centra en juguetes como peluches, muñecas o robots que usan chatbots de IA, conectados a internet, para hablar con niños de muy baja edad.",
    "f": "RPP Noticias",
    "axes": [
     "regulacion",
-    "herramientas"
+    "herramientas",
+    "gobierno"
    ],
    "region": "INT",
    "type": "caso",
    "areas": [
+    "Legal",
     "Tecnología"
    ],
    "id": "e40c37bd1f9f",
    "src": "rpp-ia",
    "tier": 1,
-   "score": 3.7,
+   "score": 5.2,
    "temas": [
-    "agentes"
+    "agentes",
+    "regulacion-ia"
    ],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "BP transfers 3,000 finance operations staff to Indian AI services firm Wipro",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHhCZkhObFRGSG0tX05fMnZnM3JjbXJfakdkRWtsRFI0b1huT3BuWVZySkszSEZzejNpUFJqeVNiYXlka0k1WGpvRUQ0YldCVmljX0hWWllHVGVkR0FnWGtUb0hqQklFNmVZeThoUlF3OWZoSnZCTVBPeURyVlB5UnVsUTVZM2piRHZfd0RQV1hvNTdkRXFmUDVLVklqaW50eUpOcUU3UlRxWGQ4dTZLZw?oc=5",
+   "u": "https://www.reuters.com/world/india/indias-wipro-uks-bp-sign-partnership-take-over-some-finance-ops-2026-11-25/",
    "d": "2026-11-25T12:13:30+00:00",
    "s": "",
    "f": "Reuters",
@@ -7385,12 +7360,13 @@
   },
   {
    "t": "EU Icons for labelling AI-generated content",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFRsdWNZZkxvUEg1OTFPRFNWNkZ2LW1jelEzbU05cmI0NExpTE1KT3VpZnQxQU0xdVpEdTJvSGR1SEdqeUJnZlg0R1p0dC1RdzB6S2d6MUdjQUt4enhvVjZGQzZzRmxtMzY4YmQ1bmtaNWZIWEtvLUJrNEdZTHYtT3cxQXlOcERlSHFJOFA1bVZHZzA?oc=5",
+   "u": "https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content",
    "d": "2026-11-25T08:00:00+00:00",
-   "s": "",
+   "s": "Deployers of generative AI systems can use the EU set of icons to label certain AI-generated content, in accordance with the AI Act transparency rules.",
    "f": "Shaping Europe’s digital future",
    "axes": [
-    "regulacion"
+    "regulacion",
+    "gobierno"
    ],
    "region": "INT",
    "type": "noticia",
@@ -7398,9 +7374,13 @@
    "id": "bbaf533ed44c",
    "src": "eu-ai-act",
    "tier": 3,
-   "score": 4.0,
-   "temas": [],
-   "ent": [],
+   "score": 4.8,
+   "temas": [
+    "regulacion-ia"
+   ],
+   "ent": [
+    "ue"
+   ],
    "ai_relevant": true
   },
   {
@@ -7425,22 +7405,29 @@
   },
   {
    "t": "Code of Practice on Transparency of AI-generated Content",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGFSQkFoMENJdkNQRjVIak40dWotVkJVNXBHOExTUkduaktyVUVBcTVwSWE0QlhidnVOSmk5RVAtLVQ2a3BwcTlpelJNY3g5dkp3Rkc1YllzUjhwQmtVS1Q0Zk9oZ2Y0eEJSaUNDZkVvNEFwa05OVDV3RGVrcXpnMVVQZUlBbGM0Z3dXQw?oc=5",
+   "u": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
    "d": "2026-11-25T08:00:00+00:00",
-   "s": "",
+   "s": "This code of practice supports compliance with the AI Act transparency obligations related to marking and labelling of AI-generated content.",
    "f": "Shaping Europe’s digital future",
    "axes": [
+    "regulacion",
     "gobierno"
    ],
    "region": "INT",
-   "type": "noticia",
-   "areas": [],
+   "type": "norma",
+   "areas": [
+    "Legal"
+   ],
    "id": "18bbcd8da756",
    "src": "eu-ai-act",
    "tier": 3,
-   "score": 3.8,
-   "temas": [],
-   "ent": [],
+   "score": 7.5,
+   "temas": [
+    "regulacion-ia"
+   ],
+   "ent": [
+    "ue"
+   ],
    "ai_relevant": true
   },
   {
@@ -7470,12 +7457,13 @@
   },
   {
    "t": "Whole-of-Government AI Advisory Group (AIAG) (Subnational: Canberra)",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmZjWDRsTTlXc1B3aFIwV2U5RGRjUGFrMlI5c1RGYjE4dVM5UGFWZnVPc1dFajV0akV4M3JTMy1xZXNKZl9vaG9Wbmg0QnkyanNyMzRydWtZRTRjSHFyYzlkN0swcFpNckgxZmg5b3BRRHItRElreHZyRWdfMUJScW9acHNDMXRBcUxmQ0hiN2wwUExaYklnb3g4d0NObUVmSXNyQzdKR1F0bEcySzBscFlR?oc=5",
+   "u": "https://oecd.ai/en/dashboards/policy-initiatives/whole-of-government-ai-advisory-group-aiag-subnational-canberra",
    "d": "2026-11-25T08:00:00+00:00",
-   "s": "",
+   "s": "The ACT Government's AI Advisory Group (AIAG) is a whole-of-Government governance body with key oversight, expert advisory and monitoring functions. The AIAG st...",
    "f": "OECD AI Policy Observatory",
    "axes": [
-    "regulacion"
+    "regulacion",
+    "gobierno"
    ],
    "region": "INT",
    "type": "noticia",
@@ -7484,19 +7472,20 @@
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 4.0,
+   "score": 4.8,
    "temas": [],
    "ent": [],
    "ai_relevant": true
   },
   {
    "t": "Use of AI for Strategic - Foresight Monitoring of the International Environment",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLTlfb1NUZXdDbl9zY1p0dFl3RTF5UlhBejg4akJnWmlweVRMUGRteWlwS2lERUV5TWwwZW43aEVhbXo4X0lfQjdJVk1zdGUyWUF3NWR1UVZYQU5sODgxZTA0b3kwRUFPZm9mbFJ1dWNBdl9DSjQ5M1BSZU5Da1lHeXgzOFctZmkzQ2tKdmtacEUwZFBhZDZBMExONnpWRjNxOGVhc0FmQV9GQ2Z6N3ZELXVEUTM0WWFjdGZkdGVoUDVWbmF2?oc=5",
+   "u": "https://oecd.ai/en/dashboards/policy-initiatives/use-of-ai-for-strategic-foresight-monitoring-of-the-international-environment",
    "d": "2026-11-25T08:00:00+00:00",
-   "s": "",
+   "s": "This initiative is a semi-automated strategic monitoring tool using GPT-5.2 Thinking to transform international news into structured databases. Through a standa...",
    "f": "OECD AI Policy Observatory",
    "axes": [
-    "regulacion"
+    "regulacion",
+    "herramientas"
    ],
    "region": "INT",
    "type": "noticia",
@@ -7678,22 +7667,27 @@
   },
   {
    "t": "Perú solo supera a Venezuela en la región sobre adopción digital y uso de la IA, ¿por qué?",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzEzclMwTUZlQ2FWaUx0Wl9iYkt2dmJSdGlzdDhvSnpwVU9nMTV2R1Q3YmpRS3phSXFPTkVyd0xlX281RlVzQnpGNGRrR2s4TUdtOWlCZzdRcmx3WWs2Q1ZZazRMNnZCVFh2M3lya0tzTGk4SWs2a2xGalZGZnpvZWw5SGtLRTNEQ3BCSTF5ZXJCa0JHYlpUVXVPVVYydThkZ1h0SzlDajVjQV90YjNYQjZPOHpfUE55ekF2THcta25QUQ?oc=5",
+   "u": "https://gestion.pe/economia/peru-solo-supera-a-venezuela-en-la-region-sobre-adopcion-digital-y-uso-de-la-ia-por-que-noticia/",
    "d": "2026-11-25T02:45:00+00:00",
-   "s": "",
+   "s": "Así lo reflejan los datos más recientes Ranking Mundial Digital y de IA 2026 (IMD World Digital and AI Ranking), investigación realizada por el Institute for Management Development (IMD) en colaboración con Centrum PUCP, que compartió los datos detallados de nuestro país con Gestión.",
    "f": "Gestión",
    "axes": [
     "empresas",
     "latam"
    ],
    "region": "PE",
-   "type": "noticia",
-   "areas": [],
+   "type": "estudio",
+   "areas": [
+    "Administración",
+    "Tecnología"
+   ],
    "id": "f982be866983",
    "src": "gestion-ia",
    "tier": 2,
-   "score": 4.0,
-   "temas": [],
+   "score": 6.9,
+   "temas": [
+    "mercados"
+   ],
    "ent": [],
    "ai_relevant": true
   },
@@ -7867,20 +7861,23 @@
   },
   {
    "t": "Grow Analytics: “Queremos ser el principal referente de inteligencia artificial en el Perú”",
-   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa2JPbnFVajNxNWNjSEpzRHppdEhZS0ZzOVVHQUxIOHBjamJIV3hSaDhaTldBSHQ0amVBZG9sMkRzUGxoRHRzaVpWaTdKdnFyZFZNZnE4N2ZXXzkzWEppSFhOLWMtY0psZ3FfalZZMUZjY0dzWTBQWk53eUtTSUk2bUVTZGIwckI1bHBvdzlzbTlUSVM1dmlKUWZucmtuZGFxWWs4eWRORkN2VGdEeTlOT0VoRWNsanZLRW1nRloxbzZ0WndiWlBBNWlwQ0xSSUlSSzJ1OHhMazZReVlabkpqVmx2N1VncjkyUW5oMy1Iamo2OEnSAYcCQVVfeXFMUENqallNWGZCcFJzVmlsX3pXM3hCM2NoanlMb2Q3MUtRemdKZHIzT2dEWlVWeFhiYXhQSmQ0SjM2SGN4RzFWUVZTQ1otZWs2UkxQWVdRQTN3WkNFdnlLaUt1ek9zaXJCRUNkajVkZjJmbTdXQUtRcWhVeUpfaDFCb3NtVlhkb1F0MlY5czVtSzVjVDByVkNid1dBaGpOMEhMQVVrRXFTaUNQT0tEbGRpcHJhT2tOZTRZLVZrTzJuU1B3YXZSSHhHXy1EcVdSeWtQSXh2WjN2Ny0tNGs3amtOd0tfZUVnSmhXcGF3eVhlRno1VlBZd1A2MUNsbDctYkhvREk2RjF0YWs?oc=5",
+   "u": "https://elcomercio.pe/economia/peru/grow-analytics-queremos-ser-el-principal-referente-de-inteligencia-artificial-en-el-peru-creatividad-empresarial-upc-noticia/",
    "d": "2026-11-24T23:36:45+00:00",
-   "s": "",
+   "s": "Grow Analytics se constituyó el 2019 para brindar soluciones tecnológicas a diferentes empresas, centrándose inicialmente en organizaciones de consumo. Entre sus productos destaca su proyecto GIA, el cual les ha permitido conseguir un reconocimiento en la categoría de Espíritu Emprendedor y Startups, de Creatividad…",
    "f": "El Comercio Perú",
    "axes": [
+    "empresas",
     "latam"
    ],
    "region": "PE",
    "type": "noticia",
-   "areas": [],
+   "areas": [
+    "Administración"
+   ],
    "id": "992e6d6dc777",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 3.0,
+   "score": 4.7,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -7963,9 +7960,9 @@
   },
   {
    "t": "Wall Street cierra en terreno mixto con nuevas caídas de Anthropic y Nvidia l mercados",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUEFaS19VTjFsX3paQ2xITEhVSUNKS2VHN1d5WmhVdFQxRkJtTlRRbEtzbVd1eUIwSkZBYzJhRTJQSGxkZm9OWmNqa2dyU1JVNzNqR2dlQzY2RWNVbEl0bGFlclZOeHgwYkkzaVhIbnBZdnBCRlROSUpDUV8xTm05VTA1RnhtZjRzb1ZXQUVjZGZ1VXdRbFNxRzJIU0xGNlQwcFNVdTNJejNjRGJBMGhQWE9TeEhkSXBsVXMteTZabWF3dXQteExFTEJvc2JBdTJxZjVqQ1JMQWR3aHRFZkZwbXZ0WjB5aFNuQ25BZmNmVE8?oc=5",
+   "u": "https://elcomercio.pe/economia/mercados/wall-street-cierra-en-terreno-mixto-con-nuevas-caidas-de-anthropic-y-nvidia-l-mercados-l-wall-street-l-ultimas-noticia/",
    "d": "2026-11-24T22:02:38+00:00",
-   "s": "",
+   "s": "Wall Street cerró este martes en terreno mixto y el índice tecnológico Nasdaq retrocedió un 1,48% mientras las acciones de Anthropic cayeron hasta situarse por debajo de su precio de salida a bolsa y las de Nvidia cedieron un 5,8%, en medio de las recientes turbulencias en el sector.",
    "f": "El Comercio Perú",
    "axes": [
     "empresas",
@@ -7973,7 +7970,7 @@
     "latam"
    ],
    "region": "PE",
-   "type": "noticia",
+   "type": "estudio",
    "areas": [
     "Finanzas"
    ],
@@ -7981,7 +7978,7 @@
    "src": "elcomercio-ia",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 4.7,
+   "score": 6.2,
    "temas": [
     "chips",
     "mercados"
@@ -7994,9 +7991,9 @@
   },
   {
    "t": "Nueva York prohíbe por cinco años los juguetes con chatbots de IA tras hallazgos de contenido inapropiado para niños",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcVJyZGhjRVEzYlJBSnY1TE1lNXUzNlJpWWZvTzg2RC1jbmdidnZZbXZPUF9qTVphaEpvMlJaOWdyeWRBcHpIeUxOdFM3SFpYRDZOeEl5ZWF3aG9hTXVPRmRhVkp4Uzd2YThWSm1zcTZTOUFpbFRSTEhBM0F3TlpSdEw4WW1UMjFUaWhjUDJ1X2hKblRQS29idW1LUEtMbVAyMnlQU0Y2ZEY4M2xLRkszWmt0SkxINVBGMEFSUTV6UTAyLWZIekMzc1VLZGdLU09EZ1R1NlRtUDIzTnVaRjFFRDRKTTNERmVQS1FYR0ZaWGwxaG1zZEpWV2dpNNIBlgJBVV95cUxNTVZyRlZiMTJsSU9GN2YzTGIzdGRWSERhMVpkUDJ5bVZkbi1TU2JMMm1aeFR5clJlUTVzb1pXTmVRR0dRY3UyaF94V1BaYnhyRUw1SHctN2k2SDVSNGF1UWI4cHd5SHdWSzVrdy1yZVRNeFJCZUxGRy1qS0lKOXI5QTI1MzBSZ05laDBwQlo5RHdGczJjbGcyVzIzX3FjUmRDWmVtYWw0cXZsLUNmWHR0OVcxb243aDBCMlNGV0NhNkJKb3dVQVA1ZGg1Q2M0OUV0OWRXQVdOVGdmelFVY2dPTmFQZklJMU5wLUtiY1l2VG1Bb3lTdDZwODQ4b3liV09uZnY3bWlEZ0liRkRCMzcwQUFJVEFqQQ?oc=5",
+   "u": "https://www.infobae.com/estados-unidos/2026/11/24/nueva-york-prohibe-por-cinco-anos-los-juguetes-con-chatbots-de-ia-tras-hallazgos-de-contenido-inapropiado-para-ninos/",
    "d": "2026-11-24T21:50:00+00:00",
-   "s": "",
+   "s": "Hochul promulgó la norma este martes en medio de un creciente escrutinio sobre productos que, según pruebas recientes, sugerían a menores saltar desde tejados o describían actividades sexuales",
    "f": "Infobae",
    "axes": [
     "latam"
@@ -8061,7 +8058,7 @@
   },
   {
    "t": "UK financial watchdog delivers AI warning as Meta launches adapted Muse",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa3dIeGlGcm82OGVfY2ZzWWFXY3FWZ3RVTWFyZV95dlN2a1NWTWhiV19OX1A2OVBTNFI5dGF2dzVMQVhmNjdxa2taQkpHeUpJZnVxTlNZYmZPVFJXYkdxYTNzLTVxTHVfSVVOU1pNbFBUU3BMYzNCZ290d3RIN0RzbE8xekZxNGRBTVdYZlY5UlVpMnJFMFdSNlE5WkpENThvSlVCZjE3eXdMY0ZqUkNSYkxQeGxLMlVJZ19XaGg4NkVDcVU?oc=5",
+   "u": "https://www.reuters.com/business/finance/ai-agents-could-trigger-financial-regulation-tech-firms-uk-watchdog-says-2026-11-24/",
    "d": "2026-11-24T21:43:35+00:00",
    "s": "",
    "f": "Reuters",
@@ -8084,21 +8081,23 @@
   },
   {
    "t": "Precio del dólar cerró en S/3,48, su mayor nivel en casi siete meses: la inteligencia artificial y el cobre están detrás, ¿por qué?",
-   "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTzBoYXpURUNvZWE3OFQxblNmdHVPb1FuT2xVUy1CaEJZQ2NkejN4OHZ2Nkt6dDk5SFVmN05ObGtkRXJYQzJJeWp5X2pFdFhDOVdCbndUMjNySzRiMTFzWWdqemZNczFwSTliR3JpanVhZU14ZHpfdWJwR0lKTFVDTGRxZkxvcWVKS3F4cU05VWRTbzUyb1lPOUlFTVhuU0RoR1RrRk42dHdwbU9YZXJZLUE2Z3k5dlBRTGhJWVk2NXllc1A2YTZqZjBscVkyQkhNQlNReVVTc0RFcm83c2hoTGNqTFFwZmZrY3cwUnR0aWROMTB4VmVzVnhwUjEyZmZ6aDlMdA?oc=5",
+   "u": "https://rpp.pe/economia/economia/precio-del-dolar-cerro-en-s-348-su-mayor-nivel-en-casi-siete-meses-la-inteligencia-artificial-y-el-cobre-estan-detras-por-que-noticia-1719567",
    "d": "2026-11-24T21:38:23+00:00",
-   "s": "",
+   "s": "La volatilidad de los mercados tecnológicos en Estados Unidos y el retroceso de los principales metales de exportación reducen el atractivo del sol peruano. Especialistas explican qué otros factores podrían presionar el tipo de cambio hacia fin de año.",
    "f": "RPP Noticias",
    "axes": [
     "empresas",
     "latam"
    ],
    "region": "PE",
-   "type": "noticia",
-   "areas": [],
+   "type": "caso",
+   "areas": [
+    "Finanzas"
+   ],
    "id": "367fed8489b3",
    "src": "rpp-ia",
    "tier": 1,
-   "score": 3.0,
+   "score": 4.7,
    "temas": [
     "mineria"
    ],
@@ -8179,9 +8178,9 @@
   },
   {
    "t": "IA enfrenta resurgimiento de oposición al avance tecnológico",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGwyTHRIaHZyakFnUlA2NEdxMU40WUNVcW5RM0hGaklXbjNBWFFuYVpPQWtoWXViTmhLeVZlTWhBRlhsQjE4d2pUcVh6SkpGNEx6UXM2WnFpSHJtZE5oQVhnb1JsaFlhM0R3Y3FOZkw3ak10TEFBbEZadmJHWExLcHNRV1ZnWW0yc2t2Z2ZRRW8yRU02T1ctcEtob3REUmh0Y1NtcjlJLWw1bDZnV0dKTQ?oc=5",
+   "u": "https://gestion.pe/g-de-gestion/reportaje/ia-enfrenta-resurgimiento-de-oposicion-al-avance-tecnologico-noticia/",
    "d": "2026-11-24T21:17:00+00:00",
-   "s": "",
+   "s": "Los titanes tecnológicos apostaron todo por Trump y ahora se encuentran en la mira de los votantes que rechazan el progreso a cualquier precio.",
    "f": "Gestión",
    "axes": [
     "latam"
@@ -8297,7 +8296,7 @@
   },
   {
    "t": "AI consumes less water per dollar spent than almond milk or golf, Enverus report says",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLXlYaTU4SDlDWXJSNGFNN1FFaGZSZzcxY3NnM0VEd0ZhbThkT1d5UDBsLTRfLXAzSmk5MUxpUGdMY1BrakhsbndpV2pycnpsblZaX0E0V2JpTExxam5VWW0xcUV4RFNabTk3bk51QmwyQjd4bHZEdFI2ZTFMeVpPWmVpc1RFaXFtRHZMWHdPaXNTWE9PQ253S1M5eFFaZHF1UE01SFZJbGtkdGNZWngwUVgxLVpNSGpaQ1JyeExYRlUxc3h3?oc=5",
+   "u": "https://www.reuters.com/technology/ai-consumes-less-water-per-dollar-spent-than-almond-milk-or-golf-enverus-report-2026-11-24/",
    "d": "2026-11-24T20:53:59+00:00",
    "s": "",
    "f": "Reuters",
@@ -8896,9 +8895,9 @@
   },
   {
    "t": "Perú ocupa el puesto 65 de 70 economías en el ranking mundial de digitalización e inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLVJPVXdqalVxMkZMZS1mNjB5cTB3UzVsdTQyckFGcmtwTjAzQkJYTTRyNDBwbzdXQWNHT0NHSTc0ZzVCU2ZiWDZzakszc0tRNDM4U3liaFY3bFgzV3hXd01qRHNPaVNPejFQQUE0UWN3WFotX2E0VlFpR3J1dWlyX2FJcHozTHJTblBYMnFaV0xua3hZSnRSeF9EUlF4MXYtYVRQNERGdWl6aDZ6dmoyOERmSUN1SXR4eXBvSDM0dl85REtYX29XcHBQNmphUlVMOGxLdmJLNTh1U2J0MkZITWZXajd5VTdGQ1M5Z1phV1VIREpFYzZFUk53?oc=5",
+   "u": "https://rpp.pe/videos/ampliacion-de-noticias/peru-ocupa-el-puesto-65-de-70-economias-en-el-ranking-mundial-de-digitalizacion-e-inteligencia-artificial-noticia-1719470",
    "d": "2026-11-24T16:01:04+00:00",
-   "s": "",
+   "s": "Rubén Guevara, director general de Centrum PUCP, señaló que este resultado evidencia desafíos en la adopción de nuevas tecnologías y afirmó que la transformación digital requiere una mayor coordinación entre el Estado, el sector privado y la sociedad civil.",
    "f": "RPP Noticias",
    "axes": [
     "empresas",
@@ -9026,6 +9025,31 @@
    ],
    "ent": [],
    "ai_relevant": true
+  },
+  {
+   "t": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "u": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "d": "2026-11-24T13:07:53+00:00",
+   "s": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "f": "Google DeepMind",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": false,
+   "id": "dd94f7af62fb",
+   "src": "deepmind",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0,
+   "temas": [
+    "empleo"
+   ],
+   "ent": [
+    "google"
+   ]
   },
   {
    "t": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -9259,7 +9283,7 @@
   },
   {
    "t": "HelpMe AI Sets 24 November Public Launch for Unified AI Transaction Interface",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcHpGblQ3N2VnQzdyeGtWYndKZ0tmbktpaEZ4TXFGVnZSR0RrOHBXcUdEc1F4ZjBmMU52endfa2JiS1pjSEdfWnRheU1Gb2NYdWlnelQwMTZmUVhhNy1tWU5qNFBidXNwWTVlYU1rNFFMWmhJTExYTEZZWmk1WDJTX1FQNmZLejExOFFhbEk0dlpTX2xjZHk0WVk5N2pucXVHS1EtTDZIRTRIMUlaQkJ0Q2llYlo?oc=5",
+   "u": "https://techpoint.africa/brandpress/helpme-ai-sets-24-november-public-launch-for-unified-ai-transaction-interface/",
    "d": "2026-11-24T08:51:12+00:00",
    "s": "",
    "f": "Techpoint Africa",
@@ -9374,7 +9398,7 @@
   },
   {
    "t": "At AI speed, Nvidia's Jensen Huang finds exoneration",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRlhOYUV1dThCM2pOcWh3OGZpMXdEckVSTTRWRU5jTlBNX01jcnpFSnljTU1qYWhrQS0zZzBWUHE2dmZoaFprbmN3MzYyUW9xRDhGRnZkX29PWkVTNEtLWnJnMTc1WW81T01QR1ppTUNkR3hSZGF4bm84RkF2QWd3cEFSR29IOFVLWFloLUFZbVluY1ZyUnQ2akRmMnp6Vk42cTRES2ZB?oc=5",
+   "u": "https://www.reuters.com/legal/legalindustry/ai-speed-nvidias-jensen-huang-finds-exoneration-2026-11-24/",
    "d": "2026-11-24T01:51:27+00:00",
    "s": "",
    "f": "Reuters",
@@ -9674,12 +9698,13 @@
   },
   {
    "t": "What the Volatility of the AI Trade Means for Your Company",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3czOG1TS2xtVnBCOC1xdWhqbjk3UGhRV2w1ZVRraWU4SlUyaG5jbjR3b0ZFOEd4cGYxVDlsZHdPempoTjNSRzF5WUlpR2pCYmRPRnZGVldJRzRwcERoT0NIMXBheVQ2ODBnZE1XUUpSaF9WZHN1bzhrbkQ4UG02MzVwa1BIa3RoUVE?oc=5",
+   "u": "https://hbr.org/2026/11/what-the-volatility-of-the-ai-trade-means-for-your-company",
    "d": "2026-11-23T21:16:02+00:00",
-   "s": "",
+   "s": "The U.S. stock market has swung sharply over the past week. AI-related turbulence helped trigger a selloff that even Anthropic’s record-setting IPO couldn’t halt, while news of Nvidia CEO Jensen Huang’s resignation—and his reinstatement this morning—sent trading into further upheaval. Although markets have since…",
    "f": "Harvard Business Review",
    "axes": [
-    "empresas"
+    "empresas",
+    "herramientas"
    ],
    "region": "INT",
    "type": "noticia",
@@ -9688,8 +9713,14 @@
    "src": "hbr-ai",
    "tier": 2,
    "score": 3.0,
-   "temas": [],
-   "ent": [],
+   "temas": [
+    "chips",
+    "mercados"
+   ],
+   "ent": [
+    "anthropic",
+    "nvidia"
+   ],
    "ai_relevant": true
   },
   {
@@ -9902,23 +9933,23 @@
   },
   {
    "t": "El perfil del director financiero peruano cambió para siempre y la inteligencia artificial es la razón principal",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNFN6TFhxeHlLSXhJcnhaVUFTMVN6RzExMWwwY0hiSU1CQWZMZFdPa3hPNS1mS3JQdENaTTdlVUlsdG1lWExhOGNZZkI2U2NXckZKNTVSZnpQWWpnaGtKOGJPOW9FcnA4S2ZTV0g5UTVwR3k5Ql9OZGZMa0NWYUhlMFc5bEl5VW1kN0ZHaEUtbUVMWlpRTzN5WXIyMEJHejhsWFJsMWtDZmJUR1R3cXgtRVN3MUJkQUxpVXB5c1owTVlaX3RFWmNxS0Q2LWN6UlVmREJVbXlZTlUtaHdYbjNFaWhpdXFzWVJq0gGDAkFVX3lxTFBlU3hQbHM5UjE0aElvb0ZEVUM3SzhINjlNT3Q5TjJZVDk3Z005WjZHOGtCREw4MjA3OVZaLV9YNHJ5WXVsU3B0X19ZcnhwZXpZRlFJSDdOM01HeWlhSjF4VkRjSnVRakhxbVZxaFZZaGtkYnlVUWxIYkgzOXJCSklHd0NLV2FNb3U1MjAtODdaU1VsU3dmM3NuQXJoM1R5UTZvbVkzLUNYMGFNWFhqcWZGTmIxVG01ODFlX0pBdmJHX2h1elIyZlFlNWpBNVh6RlFOTWlxWVlFYUEzZUE3bklTYTNrMUVxSy1wUUNSOFhfeEVxZHRjN1F5RnR5NzBTOVFrdXc?oc=5",
+   "u": "https://www.infobae.com/peru/2026/11/23/el-perfil-del-director-financiero-peruano-cambio-para-siempre-y-la-inteligencia-artificial-es-la-razon-principal/",
    "d": "2026-11-23T17:10:00+00:00",
-   "s": "",
+   "s": "Un estudio global con 865 ejecutivos de cinco países muestra que tres de cada cuatro CFO ampliaron sus funciones en el último año, una tendencia que ya se siente con fuerza en las empresas del país",
    "f": "Infobae",
    "axes": [
     "empresas",
     "latam"
    ],
    "region": "PE",
-   "type": "noticia",
+   "type": "estudio",
    "areas": [
     "Finanzas"
    ],
    "id": "e9ba995c8ef6",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 3.7,
+   "score": 5.2,
    "temas": [
     "banca"
    ],
@@ -9991,6 +10022,29 @@
     "google"
    ],
    "ai_relevant": false
+  },
+  {
+   "t": "Finding faster quantum algorithms with agents and formal verification",
+   "u": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "d": "2026-11-23T16:59:40+00:00",
+   "s": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "f": "Google DeepMind",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": false,
+   "id": "9dddeb89e408",
+   "src": "deepmind",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0,
+   "temas": [
+    "agentes"
+   ],
+   "ent": []
   },
   {
    "t": "Delcy Rodríguez ordena al canciller “no dormir” hasta desbloquear ChatGPT, Claude y Copilot en Venezuela",
@@ -10110,7 +10164,7 @@
   },
   {
    "t": "Esta es la última actualización de META IA, basada en voz y avatares",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVnFwazZQMW95b3gzR1oxSFJXUng3SFd6cWJjc19aR2NEMFdCVnpmd1NFeFNNanQtQmVZZUQ5VmIzSU1BZ3hRSTdTWGRvWXN2M1F5emJKRmJqZjNITU1MaUtMNkdPTWlfdVNrQWVxZkZIbUZFSGhhVzhEM1dBb09VY01yc016YTNDbTBJQTZzZk5nWnIxdlU2ZEFRdjdGYkR1YVpZWGM4MVdpU3hqR2NzbkI1QkRrQ3NGYTBj0gHPAUFVX3lxTE1BYWFfNllIRkFTZkhXeTZfOHhXdm9sSHZyR0RqbVJuajBwYkdCU3Y5Umt0dUZQU0xyUERjRWRmX2owQ09sU0JrOVVQTUFlZ1BCSWhuR2psUV9qemJyT1dWcWxiN3UyZEd3aWE1bjVWYWxiQUQ0Y2szdVpjaVZ6VnFZY0VlVDdkbExRTVdtT3gwVXYxUDdKbmZDQnMxSl9GOEZ2NkdubzJuakNPemlYNE5qb0QwalFWYVFOeFhDbEh2NlUxUmk3Wm9DVUYtU3BqMA?oc=5",
+   "u": "https://elcomercio.pe/respuestas/cual/esta-es-la-ultima-actualizacion-de-meta-ia-basada-en-voz-y-avatares-tdpe-noticia/",
    "d": "2026-11-23T14:05:18+00:00",
    "s": "",
    "f": "El Comercio Perú",
@@ -10132,9 +10186,9 @@
   },
   {
    "t": "Inteligencia artificial: ¿qué procesos financieros pueden automatizar las empresas peruanas con agentes de IA?",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUnRoekFhQnFabHRjV05wMmZoTUFxOWc2d0cxVXZWQlREYkp1Z3pTSUFSWl9XV3RpOUFFWWRQcjd3ay1STjlDSHBqb2xPV2p3NGRMd19zRUc5RjZIYlRETGtEcEQtcml3T3pSQkllLUhDMGQxYmN5V01JM1Q4WmdkVzlidlU3U1Y3ZjNMaUo0c1VOVlM3OEI3QmJaNF9UbTRfY216MjJ3UmhOSFNYRjBwakVFUHM2bGRuQkNFeGhseHF3WGcxUGtGUU8zNTlsRWFkWHpHWnlRZlRMYkk?oc=5",
+   "u": "https://elperuano.pe/noticia/309514-inteligencia-artificial-que-procesos-financieros-pueden-automatizar-las-empresas-peruanas-con-agentes-de-ia",
    "d": "2026-11-23T12:03:00+00:00",
-   "s": "",
+   "s": "La inteligencia artificial (IA) comienza a transformar el trabajo de las areas financieras de las empresas peruanas. Los directores financieros ya no solo participan en la aprobacion de presupuestos e inversiones, sino tambien en las decisiones sobre como implementar esta tecnologia, que procesos automatizar y que…",
    "f": "El Peruano",
    "axes": [
     "empresas",
@@ -10154,7 +10208,9 @@
    "score": 7.4,
    "temas": [
     "agentes",
-    "banca"
+    "empleo",
+    "banca",
+    "mercados"
    ],
    "ent": [],
    "ai_relevant": true
@@ -10206,7 +10262,7 @@
   },
   {
    "t": "AI tools help brands curb Black Friday deals, from clothes to skincare",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalEtTjcxRkpZeXFjX1k3Zkd2YXV6RE5IMGtGblV4ZzM0cURnSXdFcVFHcG9vRVBXaUdsRllSQnU5LWVCNW9MU3k3VDFUSjFBQXJkd3FvZjZMSll5MUtVX1F1RUc4SGpVR2c0X01oeXRXaGJmWUc4MXVMWFR4cUMwSWpNNGFyQ0xxaldmakNfR1BIaXV1X1NLZkNDNGtrZmx6WlpMcUJ3UjF0bVhZSFZlWDlUSFV0OVYxcS1NbTVKYw?oc=5",
+   "u": "https://www.reuters.com/business/retail-consumer/ai-tools-help-brands-curb-black-friday-deals-clothes-skincare-2026-11-23/",
    "d": "2026-11-23T11:39:49+00:00",
    "s": "",
    "f": "Reuters",
@@ -12893,6 +12949,29 @@
    "ai_relevant": false
   },
   {
+   "t": "Genie 4 is now available",
+   "u": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "d": "2026-11-18T18:13:42+00:00",
+   "s": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model.",
+   "f": "Google DeepMind",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "652211f5c064",
+   "src": "deepmind",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 1.0,
+   "temas": [],
+   "ent": [
+    "google"
+   ]
+  },
+  {
    "t": "Will Wright's next simulation will use AI to mine content from your memories",
    "u": "https://arstechnica.com/gaming/2026/11/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories/",
    "d": "2026-11-18T18:10:33+00:00",
@@ -14361,7 +14440,7 @@
   },
   {
    "t": "De la digitalización a la inteligencia artificial: cómo transformar las promesas en productividad",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN2JpMkJscmNmR2tjX3VKVThQX2lNcDloWExyRFVlTHpfbTVBaVh2WGdNSWZJMlcxN3ZOV2VtamNUNVN6WWZGejVFQnFpU0gzMUdEbGxUNTdYWUhNRmpvcmxTMG1UdUtRYzZTMnVra0g2N1RGN3gtTDdnVElyellDVnBBTzZDUmtVNHlyZktnUWd5X0Jyb0Zab1FfSnNLdzJEVmNzc0pqQ2RaVnBYNElfdXQwdTBmbHR2WDNJMW1NT2xOUjdrUUE?oc=5",
+   "u": "https://publications.iadb.org/es/de-la-digitalizacion-la-inteligencia-artificial-como-transformar-las-promesas-en-productividad",
    "d": "2026-11-16T14:03:27+00:00",
    "s": "",
    "f": "Inter-American Development Bank",
