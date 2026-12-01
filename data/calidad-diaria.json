@@ -23,5 +23,31 @@
   "nuevas_recuperadas_en_indice": 1,
   "recuperadas_publicadas": 13,
   "enlaces_recuperados_en_corrida": 9
+ },
+ "2026-12-01": {
+  "actualizado": "2026-12-01T14:05:41.672040-05:00",
+  "notas": 916,
+  "con_extracto": 564,
+  "enlace_directo": 594,
+  "norma_estudio_caso": 189,
+  "fuentes_con_notas": 85,
+  "fuentes_activas": 103,
+  "fuentes_respondiendo": 103,
+  "notas_peru": 101,
+  "vigencia_7_dias_agregador": 40,
+  "tecnologia_y_modelos": 265,
+  "nuevas_sin_enlace_motivos": {
+   "sin_indice_del_medio": 56,
+   "titular_ausente_del_indice": 2,
+   "indice_no_disponible": 5
+  },
+  "recuperadas_despues_del_primer_intento": 0,
+  "notas_publicadas_ultimas_72h": 439,
+  "directas_publicadas_ultimas_72h": 310,
+  "nuevas": 195,
+  "nuevas_con_enlace_directo": 132,
+  "nuevas_recuperadas_en_indice": 4,
+  "recuperadas_publicadas": 15,
+  "enlaces_recuperados_en_corrida": 9
  }
 }

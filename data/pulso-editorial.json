@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T00:08:51.087Z",
+  "generatedAt": "2026-12-01T19:14:56.984Z",
   "week": "2026-11-30",
-  "windowFrom": "2026-11-23",
-  "windowTo": "2026-11-30",
+  "windowFrom": "2026-11-24",
+  "windowTo": "2026-12-01",
   "selection": [
     {
       "id": "872b367ceefe",
@@ -14,14 +14,6 @@
       "original": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA"
     },
     {
-      "id": "e2c97959d3ce",
-      "title": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA",
-      "source": "Andina",
-      "url": "https://andina.pe/agencia/noticia-atencion-emprendedor-lanzan-talleres-gratuitos-para-aprender-a-crear-contenido-ia-1102033.aspx",
-      "date": "2026-11-30T18:00:00-05:00",
-      "original": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA"
-    },
-    {
       "id": "852d015c5d92",
       "title": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
       "source": "El Peruano",
@@ -30,70 +22,12 @@
       "original": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera"
     },
     {
-      "id": "9c52abca0b68",
-      "title": "OpenAI contrademanda a Apple por el robo de secretos comerciales y bloqueo a recursos",
-      "source": "Gestión",
-      "url": "https://gestion.pe/tecnologia/openai-contrademanda-a-apple-por-el-robo-de-secretos-comerciales-y-bloqueo-a-recursos-noticia/",
-      "date": "2026-11-30T17:21:16+00:00",
-      "original": "OpenAI contrademanda a Apple por el robo de secretos comerciales y bloqueo a recursos"
-    },
-    {
-      "id": "da2cb28db0e1",
-      "title": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial",
-      "source": "Cámara de Comercio de Lima",
-      "url": "https://lacamara.pe/google-cloud-summit-peru-nuevas-soluciones-de-ia-buscan-acelerar-la-transformacion-empresarial-ccl-asociados/",
-      "date": "2026-11-30T20:31:46+00:00",
-      "original": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial"
-    },
-    {
-      "id": "726ba82d7b54",
-      "title": "OpenAI y Anthropic piden límites para la IA por riesgo a perder el control",
-      "source": "Gestión",
-      "url": "https://gestion.pe/mundo/internacional/openai-y-anthropic-piden-limites-a-la-ia-por-riesgo-a-perder-el-control-noticia/",
-      "date": "2026-11-30T21:17:37+00:00",
-      "original": "OpenAI y Anthropic piden límites para la IA por riesgo a perder el control"
-    },
-    {
-      "id": "9de3125d9ebd",
-      "title": "Wall Street abre en verde impulsado por Anthropic y Tesla y pendiente de Nvidia",
+      "id": "33a10cb59500",
+      "title": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”",
       "source": "El Comercio",
-      "url": "https://elcomercio.pe/economia/mercados/wall-street-abre-en-verde-impulsado-por-anthropic-y-tesla-y-pendiente-de-nvidia-l-mercados-l-wall-street-l-ultimas-noticia/",
-      "date": "2026-11-30T16:01:11+00:00",
-      "original": "Wall Street abre en verde impulsado por Anthropic y Tesla y pendiente de Nvidia"
-    },
-    {
-      "id": "c618f9af1735",
-      "title": "TikTok lanza nuevas herramientas para detectar videos e imágenes creados con IA",
-      "source": "Andina",
-      "url": "https://andina.pe/agencia/noticia-tiktok-lanza-nuevas-herramientas-para-detectar-videos-e-imagenes-creados-ia-1101770.aspx",
-      "date": "2026-11-30T11:44:00-05:00",
-      "original": "TikTok lanza nuevas herramientas para detectar videos e imágenes creados con IA"
-    },
-    {
-      "id": "8abc3d4dc841",
-      "title": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores",
-      "source": "El Peruano",
-      "url": "https://elperuano.pe/noticia/309848-inteligencia-artificial-en-el-trabajo-cinco-obligaciones-legales-que-deben-cumplir-los-empleadores",
-      "date": "2026-11-27T16:51:00+00:00",
-      "original": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores"
-    },
-    {
-      "id": "fb2a583e0591",
-      "title": "La IA se abre paso en Iberoamérica: Chile, Brasil y Uruguay lideran, pero la regulación sigue muy retrasada",
-      "source": "El Debate",
-      "url": "https://www.eldebate.com/internacional/iberoamerica/20261130/ia-abre-paso-iberoamerica-chile-brasil-uruguay-lideran-regulacion-sigue-retrasada_486461.html",
-      "date": "2026-11-30T03:30:00+00:00",
-      "original": "La IA se abre paso en Iberoamérica: Chile, Brasil y Uruguay lideran, pero la regulación sigue muy retrasada"
-    }
-  ],
-  "highlights": [
-    {
-      "id": "872b367ceefe",
-      "title": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA",
-      "source": "Bloomberg Línea",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/inversiones-en-argentina-que-cedears-permiten-aprovechar-la-demanda-energetica-de-la-ia/",
-      "date": "2026-11-30T09:00:00+00:00",
-      "original": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA"
+      "url": "https://elcomercio.pe/economia/peru/patricia-stuart-rectora-de-la-universidad-de-lima-estamos-culminando-la-creacion-de-un-agente-de-ia-para-la-parte-administrativa-de-la-universidad-cade-ejecutivos-2026-cade-ejecutivos-cade-apuesplan-noticia/",
+      "date": "2026-12-01T18:33:05+00:00",
+      "original": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”"
     },
     {
       "id": "e2c97959d3ce",
@@ -104,28 +38,94 @@
       "original": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA"
     },
     {
+      "id": "b46518330bf2",
+      "title": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue",
+      "source": "Andina",
+      "url": "https://andina.pe/agencia/noticia-ingenieros-peruanos-desarrollan-plataforma-usa-ia-para-anticipar-brotes-dengue-1102039.aspx",
+      "date": "2026-12-01T07:00:00-05:00",
+      "original": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue"
+    },
+    {
+      "id": "fcad7a6cee7e",
+      "title": "La demanda de especialistas en inteligencia artificial podría superar los 160.000 puestos en 2030: qué buscan las empresas",
+      "source": "Infobae Tecno",
+      "url": "https://www.infobae.com/tecno/2026/12/01/la-demanda-de-especialistas-en-inteligencia-artificial-podria-superar-los-160000-puestos-en-2030-que-buscan-las-empresas/",
+      "date": "2026-12-01T15:25:49+00:00",
+      "original": "La demanda de especialistas en inteligencia artificial podría superar los 160.000 puestos en 2030: qué buscan las empresas"
+    },
+    {
+      "id": "11f3c2638f05",
+      "title": "Los agentes de IA exigen nuevos controles de seguridad para vigilar sus acciones en la empresa",
+      "source": "MIT Technology Review en español",
+      "url": "https://www.technologyreview.es/article/los-agentes-de-ia-exigen-nuevos-controles-de-seguridad-para-vigilar-sus-acciones-en-la-empresa",
+      "date": "2026-12-01T08:00:00+00:00",
+      "original": "Los agentes de IA exigen nuevos controles de seguridad para vigilar sus acciones en la empresa"
+    },
+    {
+      "id": "bc5b90fc2243",
+      "title": "Anthropic aplaza seis semanas el entrenamiento de su próxima IA avanzada",
+      "source": "El Comercio Tecnología",
+      "url": "https://elcomercio.pe/tecnologia/inteligencia-artificial/anthropic-aplaza-seis-semanas-el-entrenamiento-de-su-proxima-ia-avanzada-noticia/",
+      "date": "2026-12-01T13:39:42+00:00",
+      "original": "Anthropic aplaza seis semanas el entrenamiento de su próxima IA avanzada"
+    },
+    {
+      "id": "b7bc48f433ca",
+      "title": "América Latina tiene poco que temer y mucho que ganar de la IA",
+      "source": "DPL News",
+      "url": "https://dplnews.com/america-latina-poco-temer-mucho-que-ganar-ia/",
+      "date": "2026-12-01T16:43:39+00:00",
+      "original": "América Latina tiene poco que temer y mucho que ganar de la IA"
+    },
+    {
       "id": "9c52abca0b68",
       "title": "OpenAI contrademanda a Apple por el robo de secretos comerciales y bloqueo a recursos",
-      "source": "Gestión",
+      "source": "Gestión Economía",
       "url": "https://gestion.pe/tecnologia/openai-contrademanda-a-apple-por-el-robo-de-secretos-comerciales-y-bloqueo-a-recursos-noticia/",
       "date": "2026-11-30T17:21:16+00:00",
       "original": "OpenAI contrademanda a Apple por el robo de secretos comerciales y bloqueo a recursos"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "33a10cb59500",
+      "title": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/economia/peru/patricia-stuart-rectora-de-la-universidad-de-lima-estamos-culminando-la-creacion-de-un-agente-de-ia-para-la-parte-administrativa-de-la-universidad-cade-ejecutivos-2026-cade-ejecutivos-cade-apuesplan-noticia/",
+      "date": "2026-12-01T18:33:05+00:00",
+      "original": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”"
     },
     {
-      "id": "da2cb28db0e1",
-      "title": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial",
-      "source": "Cámara de Comercio de Lima",
-      "url": "https://lacamara.pe/google-cloud-summit-peru-nuevas-soluciones-de-ia-buscan-acelerar-la-transformacion-empresarial-ccl-asociados/",
-      "date": "2026-11-30T20:31:46+00:00",
-      "original": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial"
+      "id": "e2c97959d3ce",
+      "title": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA",
+      "source": "Andina",
+      "url": "https://andina.pe/agencia/noticia-atencion-emprendedor-lanzan-talleres-gratuitos-para-aprender-a-crear-contenido-ia-1102033.aspx",
+      "date": "2026-11-30T18:00:00-05:00",
+      "original": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA"
     },
     {
-      "id": "726ba82d7b54",
-      "title": "OpenAI y Anthropic piden límites para la IA por riesgo a perder el control",
-      "source": "Gestión",
-      "url": "https://gestion.pe/mundo/internacional/openai-y-anthropic-piden-limites-a-la-ia-por-riesgo-a-perder-el-control-noticia/",
-      "date": "2026-11-30T21:17:37+00:00",
-      "original": "OpenAI y Anthropic piden límites para la IA por riesgo a perder el control"
+      "id": "b46518330bf2",
+      "title": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue",
+      "source": "Andina",
+      "url": "https://andina.pe/agencia/noticia-ingenieros-peruanos-desarrollan-plataforma-usa-ia-para-anticipar-brotes-dengue-1102039.aspx",
+      "date": "2026-12-01T07:00:00-05:00",
+      "original": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue"
+    },
+    {
+      "id": "fcad7a6cee7e",
+      "title": "La demanda de especialistas en inteligencia artificial podría superar los 160.000 puestos en 2030: qué buscan las empresas",
+      "source": "Infobae Tecno",
+      "url": "https://www.infobae.com/tecno/2026/12/01/la-demanda-de-especialistas-en-inteligencia-artificial-podria-superar-los-160000-puestos-en-2030-que-buscan-las-empresas/",
+      "date": "2026-12-01T15:25:49+00:00",
+      "original": "La demanda de especialistas en inteligencia artificial podría superar los 160.000 puestos en 2030: qué buscan las empresas"
+    },
+    {
+      "id": "11f3c2638f05",
+      "title": "Los agentes de IA exigen nuevos controles de seguridad para vigilar sus acciones en la empresa",
+      "source": "MIT Technology Review en español",
+      "url": "https://www.technologyreview.es/article/los-agentes-de-ia-exigen-nuevos-controles-de-seguridad-para-vigilar-sus-acciones-en-la-empresa",
+      "date": "2026-12-01T08:00:00+00:00",
+      "original": "Los agentes de IA exigen nuevos controles de seguridad para vigilar sus acciones en la empresa"
     }
   ],
   "models": [
@@ -292,7 +292,7 @@
       {
         "id": "9c52abca0b68",
         "title": "OpenAI contrademanda a Apple por el robo de secretos comerciales y bloqueo a recursos",
-        "source": "Gestión",
+        "source": "Gestión Economía",
         "url": "https://gestion.pe/tecnologia/openai-contrademanda-a-apple-por-el-robo-de-secretos-comerciales-y-bloqueo-a-recursos-noticia/",
         "date": "2026-11-30T17:21:16+00:00",
         "original": "OpenAI contrademanda a Apple por el robo de secretos comerciales y bloqueo a recursos"
@@ -336,6 +336,54 @@
         "url": "https://andina.pe/agencia/noticia-atencion-emprendedor-lanzan-talleres-gratuitos-para-aprender-a-crear-contenido-ia-1102033.aspx",
         "date": "2026-11-30T18:00:00-05:00",
         "original": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA"
+      },
+      {
+        "id": "33a10cb59500",
+        "title": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”",
+        "source": "El Comercio",
+        "url": "https://elcomercio.pe/economia/peru/patricia-stuart-rectora-de-la-universidad-de-lima-estamos-culminando-la-creacion-de-un-agente-de-ia-para-la-parte-administrativa-de-la-universidad-cade-ejecutivos-2026-cade-ejecutivos-cade-apuesplan-noticia/",
+        "date": "2026-12-01T18:33:05+00:00",
+        "original": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”"
+      },
+      {
+        "id": "b46518330bf2",
+        "title": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue",
+        "source": "Andina",
+        "url": "https://andina.pe/agencia/noticia-ingenieros-peruanos-desarrollan-plataforma-usa-ia-para-anticipar-brotes-dengue-1102039.aspx",
+        "date": "2026-12-01T07:00:00-05:00",
+        "original": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue"
+      },
+      {
+        "id": "fcad7a6cee7e",
+        "title": "La demanda de especialistas en inteligencia artificial podría superar los 160.000 puestos en 2030: qué buscan las empresas",
+        "source": "Infobae Tecno",
+        "url": "https://www.infobae.com/tecno/2026/12/01/la-demanda-de-especialistas-en-inteligencia-artificial-podria-superar-los-160000-puestos-en-2030-que-buscan-las-empresas/",
+        "date": "2026-12-01T15:25:49+00:00",
+        "original": "La demanda de especialistas en inteligencia artificial podría superar los 160.000 puestos en 2030: qué buscan las empresas"
+      },
+      {
+        "id": "11f3c2638f05",
+        "title": "Los agentes de IA exigen nuevos controles de seguridad para vigilar sus acciones en la empresa",
+        "source": "MIT Technology Review en español",
+        "url": "https://www.technologyreview.es/article/los-agentes-de-ia-exigen-nuevos-controles-de-seguridad-para-vigilar-sus-acciones-en-la-empresa",
+        "date": "2026-12-01T08:00:00+00:00",
+        "original": "Los agentes de IA exigen nuevos controles de seguridad para vigilar sus acciones en la empresa"
+      },
+      {
+        "id": "bc5b90fc2243",
+        "title": "Anthropic aplaza seis semanas el entrenamiento de su próxima IA avanzada",
+        "source": "El Comercio Tecnología",
+        "url": "https://elcomercio.pe/tecnologia/inteligencia-artificial/anthropic-aplaza-seis-semanas-el-entrenamiento-de-su-proxima-ia-avanzada-noticia/",
+        "date": "2026-12-01T13:39:42+00:00",
+        "original": "Anthropic aplaza seis semanas el entrenamiento de su próxima IA avanzada"
+      },
+      {
+        "id": "b7bc48f433ca",
+        "title": "América Latina tiene poco que temer y mucho que ganar de la IA",
+        "source": "DPL News",
+        "url": "https://dplnews.com/america-latina-poco-temer-mucho-que-ganar-ia/",
+        "date": "2026-12-01T16:43:39+00:00",
+        "original": "América Latina tiene poco que temer y mucho que ganar de la IA"
       }
     ]
   }
