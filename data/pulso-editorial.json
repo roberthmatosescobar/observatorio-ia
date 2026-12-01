@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T22:32:58.438Z",
+  "generatedAt": "2026-12-01T00:08:51.087Z",
   "week": "2026-11-30",
   "windowFrom": "2026-11-23",
   "windowTo": "2026-11-30",
@@ -12,6 +12,14 @@
       "url": "https://www.bloomberglinea.com/latinoamerica/argentina/inversiones-en-argentina-que-cedears-permiten-aprovechar-la-demanda-energetica-de-la-ia/",
       "date": "2026-11-30T09:00:00+00:00",
       "original": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA"
+    },
+    {
+      "id": "e2c97959d3ce",
+      "title": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA",
+      "source": "Andina",
+      "url": "https://andina.pe/agencia/noticia-atencion-emprendedor-lanzan-talleres-gratuitos-para-aprender-a-crear-contenido-ia-1102033.aspx",
+      "date": "2026-11-30T18:00:00-05:00",
+      "original": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA"
     },
     {
       "id": "852d015c5d92",
@@ -46,6 +54,14 @@
       "original": "OpenAI y Anthropic piden límites para la IA por riesgo a perder el control"
     },
     {
+      "id": "9de3125d9ebd",
+      "title": "Wall Street abre en verde impulsado por Anthropic y Tesla y pendiente de Nvidia",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/economia/mercados/wall-street-abre-en-verde-impulsado-por-anthropic-y-tesla-y-pendiente-de-nvidia-l-mercados-l-wall-street-l-ultimas-noticia/",
+      "date": "2026-11-30T16:01:11+00:00",
+      "original": "Wall Street abre en verde impulsado por Anthropic y Tesla y pendiente de Nvidia"
+    },
+    {
       "id": "c618f9af1735",
       "title": "TikTok lanza nuevas herramientas para detectar videos e imágenes creados con IA",
       "source": "Andina",
@@ -62,28 +78,12 @@
       "original": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores"
     },
     {
-      "id": "9de3125d9ebd",
-      "title": "Wall Street abre en verde impulsado por Anthropic y Tesla y pendiente de Nvidia",
-      "source": "El Comercio",
-      "url": "https://elcomercio.pe/economia/mercados/wall-street-abre-en-verde-impulsado-por-anthropic-y-tesla-y-pendiente-de-nvidia-l-mercados-l-wall-street-l-ultimas-noticia/",
-      "date": "2026-11-30T16:01:11+00:00",
-      "original": "Wall Street abre en verde impulsado por Anthropic y Tesla y pendiente de Nvidia"
-    },
-    {
       "id": "fb2a583e0591",
       "title": "La IA se abre paso en Iberoamérica: Chile, Brasil y Uruguay lideran, pero la regulación sigue muy retrasada",
       "source": "El Debate",
       "url": "https://www.eldebate.com/internacional/iberoamerica/20261130/ia-abre-paso-iberoamerica-chile-brasil-uruguay-lideran-regulacion-sigue-retrasada_486461.html",
       "date": "2026-11-30T03:30:00+00:00",
       "original": "La IA se abre paso en Iberoamérica: Chile, Brasil y Uruguay lideran, pero la regulación sigue muy retrasada"
-    },
-    {
-      "id": "dc22d46cb59c",
-      "title": "Anthropic retrasa su próximo modelo de IA y reclama reglas para un desarrollo lento",
-      "source": "El País América",
-      "url": "https://elpais.com/economia/2026-11-30/anthropic-retrasa-su-proximo-modelo-de-ia-y-reclama-reglas-para-un-desarrollo-lento.html",
-      "date": "2026-11-30T16:54:16+00:00",
-      "original": "Anthropic retrasa su próximo modelo de IA y reclama reglas para un desarrollo lento"
     }
   ],
   "highlights": [
@@ -94,6 +94,14 @@
       "url": "https://www.bloomberglinea.com/latinoamerica/argentina/inversiones-en-argentina-que-cedears-permiten-aprovechar-la-demanda-energetica-de-la-ia/",
       "date": "2026-11-30T09:00:00+00:00",
       "original": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA"
+    },
+    {
+      "id": "e2c97959d3ce",
+      "title": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA",
+      "source": "Andina",
+      "url": "https://andina.pe/agencia/noticia-atencion-emprendedor-lanzan-talleres-gratuitos-para-aprender-a-crear-contenido-ia-1102033.aspx",
+      "date": "2026-11-30T18:00:00-05:00",
+      "original": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA"
     },
     {
       "id": "9c52abca0b68",
@@ -118,14 +126,6 @@
       "url": "https://gestion.pe/mundo/internacional/openai-y-anthropic-piden-limites-a-la-ia-por-riesgo-a-perder-el-control-noticia/",
       "date": "2026-11-30T21:17:37+00:00",
       "original": "OpenAI y Anthropic piden límites para la IA por riesgo a perder el control"
-    },
-    {
-      "id": "c618f9af1735",
-      "title": "TikTok lanza nuevas herramientas para detectar videos e imágenes creados con IA",
-      "source": "Andina",
-      "url": "https://andina.pe/agencia/noticia-tiktok-lanza-nuevas-herramientas-para-detectar-videos-e-imagenes-creados-ia-1101770.aspx",
-      "date": "2026-11-30T11:44:00-05:00",
-      "original": "TikTok lanza nuevas herramientas para detectar videos e imágenes creados con IA"
     }
   ],
   "models": [
@@ -216,14 +216,6 @@
         "url": "https://www.bloomberglinea.com/mercados/por-que-hay-dudas-sobre-la-ia-en-los-mercadosesto-ve-un-gigante-de-la-gestion-de-fondos/",
         "date": "2026-11-29T08:00:00+00:00",
         "original": "¿Por qué hay dudas sobre la IA en los mercados? Esto ve un gigante de la gestión de fondos"
-      },
-      {
-        "id": "722a6f08e4aa",
-        "title": "Los usuarios apenas distinguen las publicaciones políticas creadas por IA de las escritas por humanos",
-        "source": "El Comercio Tecnología",
-        "url": "https://elcomercio.pe/tecnologia/actualidad/los-usuarios-apenas-distinguen-las-publicaciones-politicas-creadas-por-ia-de-las-escritas-por-humanos-noticia/",
-        "date": "2026-11-28T23:33:00+00:00",
-        "original": "Los usuarios apenas distinguen las publicaciones políticas creadas por IA de las escritas por humanos"
       },
       {
         "id": "21ac778dc9bb",
@@ -336,6 +328,14 @@
         "url": "https://elpais.com/economia/2026-11-30/anthropic-retrasa-su-proximo-modelo-de-ia-y-reclama-reglas-para-un-desarrollo-lento.html",
         "date": "2026-11-30T16:54:16+00:00",
         "original": "Anthropic retrasa su próximo modelo de IA y reclama reglas para un desarrollo lento"
+      },
+      {
+        "id": "e2c97959d3ce",
+        "title": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA",
+        "source": "Andina",
+        "url": "https://andina.pe/agencia/noticia-atencion-emprendedor-lanzan-talleres-gratuitos-para-aprender-a-crear-contenido-ia-1102033.aspx",
+        "date": "2026-11-30T18:00:00-05:00",
+        "original": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA"
       }
     ]
   }

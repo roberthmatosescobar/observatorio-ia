@@ -125,9 +125,9 @@
   "ultimo_error": ""
  },
  "arstechnica-ai": {
-  "fallos_seguidos": 0,
+  "fallos_seguidos": 1,
   "nombre": "Ars Technica",
-  "ultimo_error": ""
+  "ultimo_error": "503 Server Error: Service Temporarily Unavailable for url: https://arstechnica.com/ai/feed/"
  },
  "openai": {
   "fallos_seguidos": 0,

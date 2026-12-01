@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:32:56.918006+00:00",
+ "updated": "2026-12-01T00:08:48.954354+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-12",
@@ -18,8 +18,8 @@
   0,
   7,
   235,
-  685,
-  181
+  686,
+  193
  ],
  "semanas_comparables": [],
  "ejes": {
@@ -30,8 +30,8 @@
    0,
    0,
    35,
-   113,
-   42
+   112,
+   43
   ],
   "gobierno": [
    0,
@@ -40,8 +40,8 @@
    0,
    2,
    33,
-   105,
-   35
+   104,
+   39
   ],
   "empresas": [
    0,
@@ -50,8 +50,8 @@
    0,
    2,
    75,
-   282,
-   83
+   284,
+   89
   ],
   "herramientas": [
    0,
@@ -60,8 +60,8 @@
    0,
    5,
    103,
-   299,
-   95
+   300,
+   99
   ],
   "latam": [
    0,
@@ -70,8 +70,8 @@
    0,
    1,
    90,
-   264,
-   44
+   265,
+   49
   ]
  },
  "temas_suben": [
@@ -92,25 +92,9 @@
    ]
   },
   {
-   "id": "datos-personales",
-   "nombre": "Datos personales y privacidad",
-   "actual": 1,
-   "anterior": 2,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    2,
-    1
-   ]
-  },
-  {
    "id": "salud",
    "nombre": "Salud",
-   "actual": 3,
+   "actual": 4,
    "anterior": 6,
    "serie": [
     0,
@@ -120,7 +104,7 @@
     0,
     4,
     6,
-    3
+    4
    ]
   },
   {
@@ -158,7 +142,7 @@
   {
    "id": "mineria",
    "nombre": "Minería e industria",
-   "actual": 9,
+   "actual": 10,
    "anterior": 17,
    "serie": [
     0,
@@ -168,14 +152,14 @@
     0,
     3,
     17,
-    9
+    10
    ]
   },
   {
    "id": "educacion",
    "nombre": "Educación",
    "actual": 6,
-   "anterior": 17,
+   "anterior": 18,
    "serie": [
     0,
     0,
@@ -183,7 +167,7 @@
     0,
     1,
     5,
-    17,
+    18,
     6
    ]
   },
@@ -201,6 +185,22 @@
     6,
     22,
     6
+   ]
+  },
+  {
+   "id": "empleo",
+   "nombre": "Empleo y talento",
+   "actual": 5,
+   "anterior": 24,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    9,
+    24,
+    5
    ]
   }
  ],
@@ -224,7 +224,7 @@
   {
    "id": "apple",
    "nombre": "Apple",
-   "actual": 5,
+   "actual": 6,
    "anterior": 6,
    "serie": [
     0,
@@ -234,7 +234,7 @@
     0,
     0,
     6,
-    5
+    6
    ]
   },
   {
@@ -320,7 +320,7 @@
   {
    "id": "anthropic",
    "nombre": "Anthropic",
-   "actual": 25,
+   "actual": 28,
    "anterior": 60,
    "serie": [
     0,
@@ -330,7 +330,7 @@
     0,
     13,
     60,
-    25
+    28
    ]
   }
  ],
@@ -362,7 +362,7 @@
   {
    "id": "salud",
    "nombre": "Salud",
-   "mundo": 9,
+   "mundo": 10,
    "peru": 2
   },
   {
@@ -377,26 +377,26 @@
   "regulacion-ia": 63,
   "empleo": 39,
   "banca": 34,
-  "chips": 97,
-  "ciberseguridad": 49,
-  "mercados": 100,
-  "salud": 13,
-  "educacion": 29,
-  "datos-personales": 6,
+  "chips": 98,
+  "ciberseguridad": 50,
+  "mercados": 101,
+  "salud": 14,
+  "educacion": 30,
+  "datos-personales": 5,
   "derechos-autor": 5,
   "sector-publico": 8,
   "energia": 8,
-  "mineria": 29
+  "mineria": 30
  },
  "conteo_entidades": {
-  "openai": 94,
-  "anthropic": 98,
+  "openai": 95,
+  "anthropic": 101,
   "google": 58,
   "microsoft": 16,
-  "nvidia": 73,
+  "nvidia": 74,
   "meta": 23,
   "amazon": 17,
-  "apple": 11,
+  "apple": 12,
   "ue": 9,
   "china": 46,
   "pcm": 2,

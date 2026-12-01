@@ -2,6 +2,162 @@
  "month": "2026-11",
  "items": [
   {
+   "t": "Anthropic confirma que su hallazgo sobre cifrado poscuántico no representa “consecuencias para los sistemas de seguridad”",
+   "u": "https://www.infobae.com/tecno/2026/11/30/anthropic-confirma-que-su-hallazgo-sobre-cifrado-poscuantico-no-representa-consecuencias-para-los-sistemas-de-seguridad/",
+   "d": "2026-11-30T23:57:17+00:00",
+   "s": "La empresa precisó que para tamaños de clave del mundo real, el método sigue siendo dramáticamente más lento que los métodos que ya existen",
+   "f": "Infobae Tecno",
+   "axes": [
+    "gobierno",
+    "empresas",
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "e780a08101d6",
+   "src": "infobae-tec",
+   "tier": 1,
+   "trust": "Prensa general",
+   "score": 5.39,
+   "temas": [],
+   "ent": [
+    "anthropic"
+   ]
+  },
+  {
+   "t": "UNAJ inaugura la XI Jornada de Investigación Científica con congreso internacional sobre inteligencia artificial y tecnologías emergentes",
+   "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcEpRVUZscjVSVlhpZXU0cG1YcFpEbEk5ZnRRTVhOYVJmTWgyVkg3S2VRYjZyZ2Vqb05xblZQaUxrdm01T3pRYklOeEZ6YWxpRWNHR2xlNzNXVE9VVDdJOGgydEFtLU1JU2R0aFN3dmk2ZWlxcnJVWFRuLUljUU5reEpJXzJVaEktZTR0ZlBiU3FBVmRhQ2o0MkRqMGY0Z3I3aHZGMFNoYmhMYi0zNS1QOEZLN1hyNmFNemd6X1JvMG13UUU5Vm5Yb0tRWGVYYWVxZ2o1MVFTMTFWQUNpVjlkSEtrUUh4bTBpTUpQa0sxR3RRaExDM2VfRl9QelI3LUt6eTFhWk40ZmdwQnhSVWlFYnpfbnNjRHJRSWc?oc=5",
+   "d": "2026-11-30T23:53:28+00:00",
+   "s": "",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "publisher_host": "gob.pe",
+   "axes": [
+    "regulacion",
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "63774450548f",
+   "src": "gobpe-ia",
+   "tier": 2,
+   "trust": "Oficial",
+   "score": 6.99,
+   "enlace_pendiente_motivo": "sin_indice_del_medio",
+   "temas": [
+    "mercados"
+   ],
+   "ent": []
+  },
+  {
+   "t": "“Debemos garantizar que las personas sigan teniendo el control”: Sam Altman explicó por qué pide límites a la superinteligencia",
+   "u": "https://www.infobae.com/tecno/2026/11/30/debemos-garantizar-que-las-personas-sigan-teniendo-el-control-sam-altman-explico-por-que-pide-limites-a-la-superinteligencia/",
+   "d": "2026-11-30T23:08:02+00:00",
+   "s": "La declaración llega en un momento en el que la industria de IA discute de manera abierta los riesgos de sistemas cuya comprensión podría escapar a la supervisión humana",
+   "f": "Infobae Tecno",
+   "axes": [
+    "gobierno",
+    "empresas",
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "c8464ef3b333",
+   "src": "infobae-tec",
+   "tier": 1,
+   "trust": "Prensa general",
+   "score": 5.37,
+   "temas": [
+    "mineria"
+   ],
+   "ent": [
+    "openai"
+   ]
+  },
+  {
+   "t": "A mystery cybersecurity paper is sowing panic in the AI world",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "d": "2026-11-30T23:06:28+00:00",
+   "s": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was…",
+   "f": "The Verge",
+   "axes": [
+    "gobierno"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [
+    "Tecnología"
+   ],
+   "ai_relevant": true,
+   "id": "aee7a0c119df",
+   "src": "theverge-ai",
+   "tier": 1,
+   "trust": "Especializada",
+   "score": 4.47,
+   "temas": [
+    "ciberseguridad"
+   ],
+   "ent": [
+    "anthropic"
+   ]
+  },
+  {
+   "t": "Anthropic’s next AI model delayed until January over safety worries",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX2xXcFprbjJMVUtNYWV1RGZmX2NWcEU2LUVTcVFLZ2Z1Nk9ZZU10ZFdycHhUZWZLaDZKT2l5c3FSRjhKM2huOXJ5YjA3QWh6czJicjFKWUhaYm1KTDN4UzZ4Qldsek52eU9raGl3a0hMb2VZVVdFTmxId2ZmS21ORjBpaC04RmEwOGFOMXZKU25rZDh0cTF2NXlnRTFJUmd5eFV6Q2VTNENTdXB0WU5PT0tYc1lrTDRndEhJODhnZS05SWdxOG95Rko5MzZZa3ZuNzZZY2tTS1d0VEE?oc=5",
+   "d": "2026-11-30T22:45:41+00:00",
+   "s": "",
+   "f": "Startup Daily",
+   "publisher_host": "startupdaily.net",
+   "axes": [
+    "gobierno"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "43f21b1cd503",
+   "src": "startup-daily-ai",
+   "tier": 2,
+   "trust": "Especializada",
+   "score": 4.76,
+   "enlace_pendiente_motivo": "sin_indice_del_medio",
+   "temas": [],
+   "ent": [
+    "anthropic"
+   ]
+  },
+  {
+   "t": "Manifesto on trustworthy AI in healthcare",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcEU0SW5LUVgtWjRNMkFpMFZ1OExTdDBYV09JaFlXeGZnQ1EtZjE4aG5jTnFSTV9XVUJQOGFkenNzb3k2MDd2aXo5aG9VU1A3XzlKSnpxTHJTQ3g1anIxanpTRUxTenQ5Zk1uS0gwR0ZPSmVFWDI3OHE3RHMxSXVISjU3MVRRUkFIM3Z4dWF3?oc=5",
+   "d": "2026-11-30T22:20:59+00:00",
+   "s": "",
+   "f": "Shaping Europe’s digital future",
+   "publisher_host": "digital-strategy.ec.europa.eu",
+   "axes": [
+    "gobierno"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "46c68f26b7f7",
+   "src": "ec-ai",
+   "tier": 2,
+   "trust": "Oficial",
+   "score": 4.75,
+   "enlace_pendiente_motivo": "titular_ausente_del_indice",
+   "temas": [
+    "salud"
+   ],
+   "ent": []
+  },
+  {
    "t": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos",
    "u": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
    "d": "2026-11-30T22:19:21+00:00",
@@ -18,7 +174,28 @@
    "src": "arstechnica-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.99,
+   "score": 2.95,
+   "temas": [],
+   "ent": []
+  },
+  {
+   "t": "State of Open Source on Hugging Face: Fall 2026",
+   "u": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "d": "2026-11-30T22:15:02+00:00",
+   "s": "A Blog post by Hugging Face on Hugging Face",
+   "f": "Hugging Face",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": false,
+   "id": "e093bb0035b6",
+   "src": "huggingface",
+   "tier": 1,
+   "trust": "Empresa (fuente primaria)",
+   "score": 2.95,
    "temas": [],
    "ent": []
   },
@@ -40,7 +217,7 @@
    "src": "arstechnica-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.99,
+   "score": 4.94,
    "temas": [],
    "ent": [
     "china"
@@ -64,7 +241,7 @@
    "src": "elcomercio",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 6.49,
+   "score": 6.44,
    "temas": [
     "chips",
     "mercados"
@@ -91,7 +268,7 @@
    "src": "latent-space",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.99,
+   "score": 4.94,
    "temas": [
     "mercados"
    ],
@@ -119,7 +296,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 6.29,
+   "score": 6.24,
    "temas": [
     "chips"
    ],
@@ -145,7 +322,7 @@
    "src": "rpp-ia",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.98,
+   "score": 3.94,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -169,7 +346,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.67,
+   "score": 4.62,
    "temas": [
     "regulacion-ia"
    ],
@@ -198,7 +375,7 @@
    "src": "gestion",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 7.77,
+   "score": 7.72,
    "enlace_origen": "indice_publico",
    "temas": [
     "mineria"
@@ -227,7 +404,7 @@
    "src": "unesco-ia",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 6.96,
+   "score": 6.92,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "educacion"
@@ -251,7 +428,7 @@
    "src": "mit-news-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.96,
+   "score": 3.91,
    "temas": [
     "educacion"
    ],
@@ -277,7 +454,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.06,
+   "score": 5.01,
    "temas": [
     "salud"
    ],
@@ -303,7 +480,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.44,
+   "score": 4.4,
    "temas": [
     "educacion"
    ],
@@ -329,7 +506,7 @@
    "src": "camara-lima",
    "tier": 2,
    "trust": "Gremio empresarial",
-   "score": 7.64,
+   "score": 7.6,
    "temas": [],
    "ent": [
     "google"
@@ -356,7 +533,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.34,
+   "score": 5.3,
    "temas": [
     "chips"
    ],
@@ -386,7 +563,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 7.04,
+   "score": 7.0,
    "temas": [
     "banca"
    ],
@@ -412,7 +589,7 @@
    "src": "afr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.94,
+   "score": 4.89,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": [
@@ -440,7 +617,7 @@
    "src": "arstechnica-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.64,
+   "score": 5.59,
    "temas": [
     "agentes"
    ],
@@ -465,7 +642,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.93,
+   "score": 2.89,
    "temas": [],
    "ent": [
     "openai"
@@ -489,7 +666,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.93,
+   "score": 4.89,
    "temas": [
     "agentes"
    ],
@@ -513,7 +690,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 4.93,
+   "score": 4.88,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -535,7 +712,7 @@
    "src": "economist-tech",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.92,
+   "score": 4.88,
    "temas": [],
    "ent": []
   },
@@ -557,7 +734,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.72,
+   "score": 4.67,
    "temas": [],
    "ent": [
     "openai"
@@ -581,7 +758,7 @@
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 5.91,
+   "score": 5.87,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -605,7 +782,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.91,
+   "score": 4.86,
    "temas": [],
    "ent": [
     "openai",
@@ -631,7 +808,7 @@
    "src": "venturebeat-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.71,
+   "score": 4.66,
    "enlace_pendiente_motivo": "indice_no_disponible",
    "intentos_enlace": 1,
    "temas": [],
@@ -657,7 +834,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.21,
+   "score": 5.16,
    "temas": [],
    "ent": [
     "anthropic"
@@ -680,7 +857,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.71,
+   "score": 3.66,
    "temas": [],
    "ent": []
   },
@@ -702,7 +879,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 4.7,
+   "score": 4.66,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": [
@@ -726,7 +903,7 @@
    "src": "latent-space",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.9,
+   "score": 3.85,
    "temas": [],
    "ent": [
     "google"
@@ -750,7 +927,7 @@
    "src": "superhuman-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.9,
+   "score": 3.85,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -774,7 +951,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.6,
+   "score": 3.55,
    "temas": [],
    "ent": []
   },
@@ -801,7 +978,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 6.89,
+   "score": 6.84,
    "temas": [
     "chips"
    ],
@@ -827,7 +1004,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.49,
+   "score": 4.44,
    "temas": [],
    "ent": []
   },
@@ -848,7 +1025,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.89,
+   "score": 2.84,
    "temas": [],
    "ent": [
     "openai",
@@ -872,7 +1049,7 @@
    "src": "mit-tr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.88,
+   "score": 3.84,
    "temas": [
     "educacion"
    ],
@@ -896,11 +1073,35 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.68,
+   "score": 5.63,
    "temas": [],
    "ent": [
     "china"
    ]
+  },
+  {
+   "t": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA",
+   "u": "https://andina.pe/agencia/noticia-atencion-emprendedor-lanzan-talleres-gratuitos-para-aprender-a-crear-contenido-ia-1102033.aspx",
+   "d": "2026-11-30T18:00:00-05:00",
+   "s": "Este 12 de diciembre se realizará el AI Content Fest 2026, en colaboración con Tik Tok Perú, un evento que reunirá a especialistas en automatización, marketing digital y creación de contenido para enseñar cómo aprovechar la inteligencia artificial para que un negocio pueda crear una comunidad digital.",
+   "f": "Andina",
+   "axes": [
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "caso",
+   "areas": [
+    "Tecnología"
+   ],
+   "ai_relevant": true,
+   "id": "e2c97959d3ce",
+   "src": "andina",
+   "tier": 3,
+   "trust": "Oficial",
+   "score": 8.67,
+   "temas": [],
+   "ent": []
   },
   {
    "t": "NAB keeps pressing the AI accelerator, tells staff to keep up",
@@ -920,7 +1121,7 @@
    "src": "afr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.87,
+   "score": 3.83,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -943,7 +1144,7 @@
    "src": "larepublica-ia",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.87,
+   "score": 4.82,
    "temas": [],
    "ent": []
   },
@@ -968,7 +1169,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.27,
+   "score": 5.22,
    "temas": [
     "chips"
    ],
@@ -993,9 +1194,65 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.55,
+   "score": 4.5,
    "temas": [],
    "ent": []
+  },
+  {
+   "t": "Nvidia amplía control sobre la exportación y el acceso a chips de IA",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CQ3J6RXcxMk1POVRqYXI0QU1LNS1OMUYyOW8wQU5xd3FBSmNHOUlIYVVCRk5Xd204cGE2NWRMaTMwLVZYYURSWXJYbGNPZHVCRjUzdWg0UUR2Yks5NEpJbTN3MVl6VzNLMlZZMlZReWxrM0NF?oc=5",
+   "d": "2026-11-30T17:38:06+00:00",
+   "s": "",
+   "f": "DPL News",
+   "publisher_host": "dplnews.com",
+   "axes": [
+    "empresas",
+    "herramientas",
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "noticia",
+   "areas": [
+    "Tecnología"
+   ],
+   "ai_relevant": true,
+   "id": "a26605a3c823",
+   "src": "latam-regulacion-ia",
+   "tier": 1,
+   "trust": "Especializada",
+   "score": 5.12,
+   "enlace_pendiente_motivo": "titular_ausente_del_indice",
+   "temas": [
+    "chips"
+   ],
+   "ent": [
+    "nvidia"
+   ]
+  },
+  {
+   "t": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5",
+   "d": "2026-11-30T17:25:04+00:00",
+   "s": "",
+   "f": "Reuters",
+   "publisher_host": "reuters.com",
+   "axes": [
+    "empresas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "4468379cdd4a",
+   "src": "reuters-ai",
+   "tier": 2,
+   "trust": "Agencia internacional",
+   "score": 4.81,
+   "enlace_pendiente_motivo": "sin_indice_del_medio",
+   "temas": [],
+   "ent": [
+    "anthropic"
+   ]
   },
   {
    "t": "Universidad Continental realizó pasantía en Estados Unidos sobre inteligencia artificial y análisis de datos",
@@ -1017,7 +1274,7 @@
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 6.06,
+   "score": 6.01,
    "enlace_pendiente_motivo": "titular_ausente_del_indice",
    "temas": [
     "educacion"
@@ -1045,7 +1302,7 @@
    "src": "gestion",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 7.66,
+   "score": 7.61,
    "enlace_origen": "indice_publico",
    "temas": [
     "empleo"
@@ -1073,7 +1330,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.65,
+   "score": 5.61,
    "temas": [
     "ciberseguridad"
    ],
@@ -1096,7 +1353,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.65,
+   "score": 4.6,
    "temas": [],
    "ent": []
   },
@@ -1119,7 +1376,7 @@
    "src": "hbr-ai",
    "tier": 2,
    "trust": "Análisis",
-   "score": 4.85,
+   "score": 4.8,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -1141,7 +1398,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.85,
+   "score": 5.8,
    "temas": [],
    "ent": []
   },
@@ -1163,7 +1420,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 3.85,
+   "score": 3.8,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "chips"
@@ -1189,7 +1446,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.85,
+   "score": 3.8,
    "temas": [],
    "ent": [
     "google"
@@ -1214,7 +1471,7 @@
    "src": "google-ai",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
-   "score": 3.55,
+   "score": 3.5,
    "temas": [
     "agentes"
    ],
@@ -1239,7 +1496,7 @@
    "src": "nvidia-ai",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
-   "score": 2.85,
+   "score": 2.8,
    "temas": [
     "chips"
    ],
@@ -1269,7 +1526,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 7.14,
+   "score": 7.1,
    "temas": [
     "chips",
     "mercados"
@@ -1301,7 +1558,7 @@
    "src": "impactotic",
    "tier": 2,
    "trust": "Especializada",
-   "score": 6.64,
+   "score": 6.6,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "datos-personales"
@@ -1328,7 +1585,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.54,
+   "score": 5.49,
    "temas": [
     "regulacion-ia",
     "mercados"
@@ -1355,7 +1612,7 @@
    "src": "afr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.84,
+   "score": 4.79,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -1378,7 +1635,7 @@
    "src": "nikkei-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.84,
+   "score": 3.79,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -1400,7 +1657,7 @@
    "src": "mit-tr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.64,
+   "score": 4.59,
    "temas": [],
    "ent": []
   },
@@ -1422,7 +1679,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.51,
+   "score": 5.47,
    "temas": [
     "mercados",
     "mineria"
@@ -1446,7 +1703,7 @@
    "src": "huggingface",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
-   "score": 2.83,
+   "score": 2.78,
    "temas": [],
    "ent": []
   },
@@ -1470,7 +1727,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.53,
+   "score": 5.48,
    "temas": [
     "chips"
    ],
@@ -1499,7 +1756,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.92,
+   "score": 5.88,
    "temas": [],
    "ent": [
     "anthropic"
@@ -1524,7 +1781,7 @@
    "src": "elcomercio-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 6.02,
+   "score": 5.98,
    "enlace_origen": "indice_publico",
    "temas": [],
    "ent": []
@@ -1548,7 +1805,7 @@
    "src": "elcomercio",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 7.32,
+   "score": 7.27,
    "temas": [
     "chips",
     "mercados"
@@ -1578,7 +1835,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.52,
+   "score": 5.47,
    "temas": [
     "regulacion-ia"
    ],
@@ -1604,7 +1861,7 @@
    "src": "gestion",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.81,
+   "score": 5.77,
    "temas": [
     "mineria"
    ],
@@ -1627,7 +1884,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.81,
+   "score": 2.77,
    "temas": [
     "chips"
    ],
@@ -1654,12 +1911,37 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.41,
+   "score": 3.37,
    "temas": [
     "ciberseguridad"
    ],
    "ent": [
     "microsoft"
+   ]
+  },
+  {
+   "t": "Apple taps news publishers to power responses from Siri AI",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlVnVzJMUkRoRkM5VFVBYWxSMGFNa2hlU0NTeDNxMzlNSHV6VWJoZHRDYnhneTE2NlNtNDlIS0NaN2lNN2RvOTJ2WGhIZ3l3RVF2dkt0bzQwWE15SENqMDc0SmYzcDhaTVYxNVRpMFp4YzcyX095dmFYcHdzMmdQV1U4SEJRTGhrZHMxUXZDN19TVEVZcmRkWFQyTTVGMy1tSUZPSUhCaDc4dTNLbWhtSg?oc=5",
+   "d": "2026-11-30T15:38:53+00:00",
+   "s": "",
+   "f": "Reuters",
+   "publisher_host": "reuters.com",
+   "axes": [
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "ddd27f3d2cef",
+   "src": "reuters-ai",
+   "tier": 2,
+   "trust": "Agencia internacional",
+   "score": 3.76,
+   "enlace_pendiente_motivo": "sin_indice_del_medio",
+   "temas": [],
+   "ent": [
+    "apple"
    ]
   },
   {
@@ -1682,7 +1964,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.91,
+   "score": 5.86,
    "temas": [
     "ciberseguridad"
    ],
@@ -1708,7 +1990,7 @@
    "src": "revista-mercado",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.9,
+   "score": 5.85,
    "enlace_pendiente_motivo": "titular_ausente_del_indice",
    "temas": [],
    "ent": []
@@ -1730,7 +2012,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.8,
+   "score": 4.75,
    "temas": [],
    "ent": [
     "openai",
@@ -1757,7 +2039,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 3.8,
+   "score": 3.75,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -1781,7 +2063,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.79,
+   "score": 4.75,
    "temas": [
     "regulacion-ia"
    ],
@@ -1806,7 +2088,7 @@
    "src": "huggingface",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
-   "score": 2.79,
+   "score": 2.75,
    "temas": [],
    "ent": []
   },
@@ -1828,7 +2110,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.79,
+   "score": 5.75,
    "temas": [],
    "ent": [
     "apple"
@@ -1857,7 +2139,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 6.99,
+   "score": 6.95,
    "temas": [
     "chips"
    ],
@@ -1883,7 +2165,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.59,
+   "score": 5.55,
    "temas": [],
    "ent": [
     "anthropic"
@@ -1909,7 +2191,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 6.27,
+   "score": 6.23,
    "temas": [
     "mercados"
    ],
@@ -1932,7 +2214,7 @@
    "src": "latent-space",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.79,
+   "score": 3.75,
    "temas": [],
    "ent": []
   },
@@ -1955,7 +2237,7 @@
    "src": "google-ai",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
-   "score": 3.49,
+   "score": 3.45,
    "temas": [],
    "ent": [
     "google"
@@ -1983,7 +2265,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 6.29,
+   "score": 6.24,
    "temas": [
     "regulacion-ia"
    ],
@@ -2009,7 +2291,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 3.79,
+   "score": 3.74,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "ciberseguridad"
@@ -2033,7 +2315,7 @@
    "src": "arstechnica-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.78,
+   "score": 2.74,
    "temas": [],
    "ent": [
     "openai",
@@ -2058,7 +2340,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 3.78,
+   "score": 3.74,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -2080,7 +2362,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.88,
+   "score": 5.84,
    "temas": [],
    "ent": []
   },
@@ -2104,7 +2386,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.68,
+   "score": 5.63,
    "temas": [
     "agentes"
    ],
@@ -2128,7 +2410,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 2.78,
+   "score": 2.73,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": [
@@ -2154,7 +2436,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.77,
+   "score": 3.73,
    "temas": [
     "mercados"
    ],
@@ -2177,7 +2459,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.77,
+   "score": 3.73,
    "temas": [],
    "ent": []
   },
@@ -2199,7 +2481,7 @@
    "src": "revista-mercado",
    "tier": 2,
    "trust": "Especializada",
-   "score": 6.27,
+   "score": 6.23,
    "enlace_pendiente_motivo": "titular_ausente_del_indice",
    "temas": [
     "regulacion-ia",
@@ -2224,7 +2506,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.77,
+   "score": 4.73,
    "temas": [],
    "ent": []
   },
@@ -2246,7 +2528,7 @@
    "src": "techcabal-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.77,
+   "score": 3.73,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -2268,7 +2550,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.77,
+   "score": 3.72,
    "temas": [
     "mercados"
    ],
@@ -2292,7 +2574,7 @@
    "src": "peru-empresas-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 3.77,
+   "score": 3.72,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -2315,7 +2597,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 3.76,
+   "score": 3.72,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "mercados"
@@ -2340,7 +2622,7 @@
    "src": "gestion-ia",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.76,
+   "score": 4.72,
    "enlace_pendiente_motivo": "titular_ausente_del_indice",
    "temas": [],
    "ent": []
@@ -2364,7 +2646,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.76,
+   "score": 3.72,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": [
@@ -2392,7 +2674,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.46,
+   "score": 4.42,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "chips"
@@ -2400,6 +2682,29 @@
    "ent": [
     "amazon"
    ]
+  },
+  {
+   "t": "Can an AI shopping assistant make Santa's job easier?",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaEJ6LXBIYjdOSzB5RnVqcDJGYkJnRTI3M2dNdXRnUnQ5OFJYQlpaZDZ6cEluTllkWEJkNXVoU3drWHpMb3ZkTmxYd21TLXVyeEZjaWtJS2dUaEhiQXUwQkU2RjlVYjFDQlZKeGR6YkRGdmJNWmVqaFUtRC1YazlqN2VMV1ZWTFFsTmRkVDlpT1prYjJuZlZSVllZM1pRdFE?oc=5",
+   "d": "2026-11-30T13:56:16+00:00",
+   "s": "",
+   "f": "Reuters",
+   "publisher_host": "reuters.com",
+   "axes": [
+    "empresas"
+   ],
+   "region": "INT",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "805f964d18bc",
+   "src": "reuters-ai",
+   "tier": 2,
+   "trust": "Agencia internacional",
+   "score": 4.72,
+   "enlace_pendiente_motivo": "sin_indice_del_medio",
+   "temas": [],
+   "ent": []
   },
   {
    "t": "AutoFA: Towards Targeted AI Improvement",
@@ -2418,7 +2723,7 @@
    "src": "huggingface",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
-   "score": 2.76,
+   "score": 2.72,
    "temas": [],
    "ent": []
   },
@@ -2440,7 +2745,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.76,
+   "score": 4.71,
    "temas": [
     "agentes"
    ],
@@ -2470,7 +2775,7 @@
    "src": "hbr-ai",
    "tier": 2,
    "trust": "Análisis",
-   "score": 5.46,
+   "score": 5.41,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -2492,7 +2797,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.75,
+   "score": 2.71,
    "temas": [],
    "ent": []
   },
@@ -2514,7 +2819,7 @@
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 5.75,
+   "score": 5.71,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -2537,7 +2842,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 2.75,
+   "score": 2.7,
    "enlace_pendiente_motivo": "limite_de_rastreo_del_medio",
    "intentos_enlace": 1,
    "temas": [],
@@ -2561,7 +2866,7 @@
    "src": "mit-tr-es",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.75,
+   "score": 3.7,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -2584,7 +2889,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.85,
+   "score": 5.8,
    "temas": [
     "educacion"
    ],
@@ -2610,7 +2915,7 @@
    "src": "mit-tr-es",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.75,
+   "score": 3.7,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -2632,7 +2937,7 @@
    "src": "mit-tr-es",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.74,
+   "score": 3.7,
    "temas": [],
    "ent": []
   },
@@ -2654,7 +2959,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.74,
+   "score": 4.7,
    "temas": [
     "agentes"
    ],
@@ -2682,7 +2987,7 @@
    "src": "peru-empresas-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 3.74,
+   "score": 3.7,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "mineria"
@@ -2712,7 +3017,7 @@
    "src": "larepublica-ia",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 7.24,
+   "score": 7.2,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "regulacion-ia",
@@ -2738,7 +3043,7 @@
    "src": "gobpe-ia",
    "tier": 2,
    "trust": "Oficial",
-   "score": 4.74,
+   "score": 4.69,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "mineria"
@@ -2765,7 +3070,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 6.04,
+   "score": 5.99,
    "temas": [
     "chips",
     "mercados"
@@ -2791,7 +3096,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.73,
+   "score": 2.69,
    "temas": [
     "salud"
    ],
@@ -2814,7 +3119,7 @@
    "src": "mit-tr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.73,
+   "score": 4.69,
    "temas": [],
    "ent": []
   },
@@ -2836,7 +3141,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 4.73,
+   "score": 4.68,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -2859,7 +3164,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 4.52,
+   "score": 4.47,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "ciberseguridad"
@@ -2884,7 +3189,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.32,
+   "score": 3.27,
    "temas": [],
    "ent": [
     "google"
@@ -2909,7 +3214,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.5,
+   "score": 4.45,
    "enlace_origen": "indice_publico",
    "temas": [
     "agentes",
@@ -2937,7 +3242,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.01,
+   "score": 4.97,
    "temas": [
     "empleo"
    ],
@@ -2961,7 +3266,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.81,
+   "score": 5.76,
    "temas": [
     "mercados"
    ],
@@ -2989,7 +3294,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.41,
+   "score": 5.36,
    "temas": [],
    "ent": [
     "google"
@@ -3013,7 +3318,7 @@
    "src": "elcomercio",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 4.7,
+   "score": 4.66,
    "temas": [],
    "ent": []
   },
@@ -3035,7 +3340,7 @@
    "src": "impactotic",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.8,
+   "score": 5.76,
    "temas": [],
    "ent": []
   },
@@ -3059,7 +3364,7 @@
    "src": "andina",
    "tier": 3,
    "trust": "Oficial",
-   "score": 7.54,
+   "score": 7.49,
    "temas": [],
    "ent": []
   },
@@ -3080,7 +3385,7 @@
    "src": "mit-tr-es",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.5,
+   "score": 4.45,
    "temas": [],
    "ent": []
   },
@@ -3105,7 +3410,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 4.39,
+   "score": 4.35,
    "temas": [
     "chips"
    ],
@@ -3130,7 +3435,7 @@
    "src": "mit-tr-es",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.69,
+   "score": 4.65,
    "temas": [
     "mercados"
    ],
@@ -3154,7 +3459,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 4.69,
+   "score": 4.64,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -3180,7 +3485,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 6.86,
+   "score": 6.82,
    "temas": [
     "banca",
     "ciberseguridad"
@@ -3205,7 +3510,7 @@
    "src": "rundown-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.48,
+   "score": 3.43,
    "temas": [],
    "ent": [
     "anthropic"
@@ -3229,7 +3534,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.27,
+   "score": 3.23,
    "temas": [],
    "ent": [
     "amazon"
@@ -3253,7 +3558,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.14,
+   "score": 5.1,
    "temas": [],
    "ent": []
   },
@@ -3280,7 +3585,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 6.65,
+   "score": 6.61,
    "temas": [
     "agentes",
     "banca"
@@ -3306,7 +3611,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.45,
+   "score": 5.41,
    "temas": [
     "derechos-autor"
    ],
@@ -3331,7 +3636,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.65,
+   "score": 4.61,
    "temas": [
     "mineria"
    ],
@@ -3358,7 +3663,7 @@
    "src": "mit-tr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.35,
+   "score": 5.31,
    "temas": [],
    "ent": []
   },
@@ -3385,7 +3690,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 6.65,
+   "score": 6.61,
    "temas": [
     "agentes",
     "empleo"
@@ -3411,7 +3716,7 @@
    "src": "techpoint-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.35,
+   "score": 5.3,
    "temas": [
     "mercados"
    ],
@@ -3438,7 +3743,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 6.15,
+   "score": 6.1,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "regulacion-ia",
@@ -3466,7 +3771,7 @@
    "src": "the-neuron",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.64,
+   "score": 3.6,
    "temas": [],
    "ent": []
   },
@@ -3488,7 +3793,7 @@
    "src": "superhuman-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.63,
+   "score": 3.59,
    "temas": [],
    "ent": [
     "anthropic"
@@ -3517,7 +3822,7 @@
    "src": "bloomberglinea",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 9.92,
+   "score": 9.88,
    "temas": [
     "mercados",
     "energia"
@@ -3544,7 +3849,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 5.3,
+   "score": 5.26,
    "temas": [],
    "ent": [
     "anthropic"
@@ -3567,7 +3872,7 @@
    "src": "openai",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
-   "score": 2.6,
+   "score": 2.55,
    "temas": [
     "agentes"
    ],
@@ -3594,7 +3899,7 @@
    "src": "nikkei-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.27,
+   "score": 4.23,
    "temas": [
     "chips"
    ],
@@ -3620,7 +3925,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 2.55,
+   "score": 2.51,
    "temas": [],
    "ent": [
     "china"
@@ -3643,7 +3948,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 4.54,
+   "score": 4.5,
    "temas": [
     "mercados"
    ],
@@ -3666,7 +3971,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 3.54,
+   "score": 3.5,
    "temas": [
     "agentes"
    ],
@@ -3690,7 +3995,7 @@
    "src": "superhuman-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.52,
+   "score": 4.48,
    "temas": [],
    "ent": [
     "openai"
@@ -3714,7 +4019,7 @@
    "src": "sifted",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.51,
+   "score": 3.47,
    "temas": [],
    "ent": []
   },
@@ -3735,7 +4040,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.51,
+   "score": 4.47,
    "temas": [
     "salud"
    ],
@@ -3757,7 +4062,7 @@
    "src": "mit-news-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.51,
+   "score": 3.47,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -3783,7 +4088,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 7.21,
+   "score": 7.17,
    "temas": [
     "mineria"
    ],
@@ -3810,7 +4115,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 6.71,
+   "score": 6.67,
    "temas": [
     "mercados"
    ],
@@ -3836,7 +4141,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 6.71,
+   "score": 6.67,
    "temas": [
     "regulacion-ia"
    ],
@@ -3862,7 +4167,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 6.71,
+   "score": 6.67,
    "temas": [
     "mercados"
    ],
@@ -3889,7 +4194,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 6.51,
+   "score": 6.47,
    "temas": [
     "regulacion-ia"
    ],
@@ -3915,7 +4220,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 6.51,
+   "score": 6.47,
    "temas": [],
    "ent": []
   },
@@ -3939,7 +4244,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 6.51,
+   "score": 6.47,
    "temas": [],
    "ent": []
   },
@@ -3963,7 +4268,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 6.41,
+   "score": 6.37,
    "temas": [],
    "ent": []
   },
@@ -3987,7 +4292,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 6.41,
+   "score": 6.37,
    "temas": [
     "mineria"
    ],
@@ -4011,7 +4316,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 5.81,
+   "score": 5.77,
    "temas": [
     "regulacion-ia"
    ],
@@ -4036,7 +4341,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 5.71,
+   "score": 5.67,
    "temas": [],
    "ent": []
   },
@@ -4059,7 +4364,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 5.71,
+   "score": 5.67,
    "temas": [
     "regulacion-ia"
    ],
@@ -4085,7 +4390,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 5.71,
+   "score": 5.67,
    "temas": [
     "agentes"
    ],
@@ -4111,7 +4416,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 5.71,
+   "score": 5.67,
    "temas": [
     "agentes",
     "regulacion-ia"
@@ -4138,7 +4443,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 5.71,
+   "score": 5.67,
    "temas": [],
    "ent": []
   },
@@ -4161,7 +4466,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 5.71,
+   "score": 5.67,
    "temas": [],
    "ent": []
   },
@@ -4183,7 +4488,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 5.01,
+   "score": 4.97,
    "temas": [
     "agentes"
    ],
@@ -4208,7 +4513,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 5.01,
+   "score": 4.97,
    "temas": [],
    "ent": []
   },
@@ -4230,7 +4535,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 4.81,
+   "score": 4.77,
    "temas": [
     "agentes"
    ],
@@ -4253,7 +4558,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 4.01,
+   "score": 3.97,
    "temas": [],
    "ent": []
   },
@@ -4273,7 +4578,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.51,
+   "score": 4.47,
    "temas": [
     "mercados"
    ],
@@ -4296,7 +4601,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.5,
+   "score": 4.45,
    "temas": [
     "mercados",
     "educacion"
@@ -4321,7 +4626,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 6.6,
+   "score": 6.55,
    "temas": [
     "mercados"
    ],
@@ -4345,7 +4650,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 4.9,
+   "score": 4.85,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -4370,7 +4675,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 7.27,
+   "score": 7.23,
    "temas": [
     "regulacion-ia"
    ],
@@ -4396,7 +4701,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 5.24,
+   "score": 5.19,
    "temas": [
     "banca"
    ],
@@ -4419,7 +4724,7 @@
    "src": "elcomercio",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 4.42,
+   "score": 4.38,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -4442,7 +4747,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 3.42,
+   "score": 3.38,
    "temas": [],
    "ent": []
   },
@@ -4464,7 +4769,7 @@
    "src": "venturebeat-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.2,
+   "score": 3.16,
    "temas": [
     "datos-personales"
    ],
@@ -4492,7 +4797,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 5.7,
+   "score": 5.66,
    "temas": [
     "regulacion-ia",
     "energia",
@@ -4517,7 +4822,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.3,
+   "score": 5.26,
    "temas": [
     "ciberseguridad"
    ],
@@ -4543,7 +4848,7 @@
    "src": "mckinsey",
    "tier": 2,
    "trust": "Análisis",
-   "score": 4.37,
+   "score": 4.33,
    "temas": [],
    "ent": []
   },
@@ -4565,7 +4870,7 @@
    "src": "mckinsey",
    "tier": 2,
    "trust": "Análisis",
-   "score": 5.37,
+   "score": 5.33,
    "temas": [],
    "ent": []
   },
@@ -4588,7 +4893,7 @@
    "src": "tldr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.17,
+   "score": 5.13,
    "temas": [
     "chips"
    ],
@@ -4615,7 +4920,7 @@
    "src": "openai",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
-   "score": 3.37,
+   "score": 3.33,
    "temas": [
     "ciberseguridad"
    ],
@@ -4638,7 +4943,7 @@
    "src": "openai",
    "tier": 1,
    "trust": "Empresa (fuente primaria)",
-   "score": 3.17,
+   "score": 3.13,
    "temas": [],
    "ent": [
     "openai"
@@ -4662,7 +4967,7 @@
    "src": "peru-empresas-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 3.36,
+   "score": 3.32,
    "temas": [],
    "ent": []
   },
@@ -4682,7 +4987,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 3.96,
+   "score": 3.91,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -4705,7 +5010,7 @@
    "src": "startup-daily-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.34,
+   "score": 3.3,
    "temas": [],
    "ent": []
   },
@@ -4728,7 +5033,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.63,
+   "score": 3.59,
    "temas": [
     "agentes"
    ],
@@ -4754,7 +5059,7 @@
    "src": "venturebeat-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.32,
+   "score": 3.27,
    "temas": [
     "agentes"
    ],
@@ -4777,7 +5082,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.32,
+   "score": 3.27,
    "temas": [],
    "ent": [],
    "ai_relevant": false
@@ -4799,7 +5104,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.31,
+   "score": 3.27,
    "temas": [
     "chips"
    ],
@@ -4824,7 +5129,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.3,
+   "score": 2.26,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -4845,7 +5150,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.24,
+   "score": 2.19,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -4867,7 +5172,7 @@
    "src": "the-neuron",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.22,
+   "score": 3.18,
    "temas": [
     "educacion"
    ],
@@ -4891,7 +5196,7 @@
    "src": "afr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.21,
+   "score": 4.16,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -4914,7 +5219,7 @@
    "src": "afr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.21,
+   "score": 3.16,
    "temas": [],
    "ent": [
     "china"
@@ -4940,7 +5245,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.48,
+   "score": 4.44,
    "temas": [],
    "ent": [
     "openai",
@@ -4964,7 +5269,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.14,
+   "score": 3.1,
    "temas": [
     "mercados"
    ],
@@ -4991,7 +5296,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.93,
+   "score": 4.88,
    "temas": [
     "regulacion-ia"
    ],
@@ -5016,7 +5321,7 @@
    "src": "techcabal-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.11,
+   "score": 3.06,
    "temas": [],
    "ent": []
   },
@@ -5037,7 +5342,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.7,
+   "score": 2.65,
    "temas": [],
    "ent": []
   },
@@ -5059,7 +5364,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.1,
+   "score": 2.05,
    "temas": [],
    "ent": []
   },
@@ -5089,7 +5394,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 6.89,
+   "score": 6.85,
    "temas": [
     "agentes",
     "regulacion-ia",
@@ -5114,7 +5419,7 @@
    "src": "elcomercio-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.08,
+   "score": 5.04,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -5140,7 +5445,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.07,
+   "score": 5.03,
    "temas": [
     "empleo"
    ],
@@ -5167,7 +5472,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.47,
+   "score": 3.42,
    "temas": [
     "agentes"
    ],
@@ -5195,7 +5500,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 5.47,
+   "score": 5.42,
    "temas": [
     "banca",
     "chips"
@@ -5224,7 +5529,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 5.27,
+   "score": 5.22,
    "temas": [],
    "ent": []
   },
@@ -5247,7 +5552,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 3.77,
+   "score": 3.72,
    "temas": [
     "chips"
    ],
@@ -5277,7 +5582,7 @@
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 6.56,
+   "score": 6.52,
    "temas": [
     "empleo"
    ],
@@ -5303,7 +5608,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.86,
+   "score": 2.81,
    "temas": [],
    "ent": [
     "anthropic"
@@ -5329,7 +5634,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.64,
+   "score": 4.6,
    "temas": [
     "chips",
     "mercados"
@@ -5356,7 +5661,7 @@
    "src": "elcomercio",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.04,
+   "score": 5.0,
    "temas": [
     "educacion"
    ],
@@ -5381,7 +5686,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 5.22,
+   "score": 5.17,
    "temas": [
     "agentes"
    ],
@@ -5407,7 +5712,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.41,
+   "score": 3.37,
    "temas": [
     "agentes",
     "ciberseguridad"
@@ -5432,7 +5737,7 @@
    "src": "primicias",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.61,
+   "score": 3.57,
    "temas": [],
    "ent": []
   },
@@ -5453,7 +5758,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 6.11,
+   "score": 6.06,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -5474,7 +5779,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.99,
+   "score": 1.95,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -5498,7 +5803,7 @@
    "src": "revista-mercado",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.59,
+   "score": 5.54,
    "temas": [],
    "ent": []
   },
@@ -5522,7 +5827,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.67,
+   "score": 2.63,
    "temas": [],
    "ent": [
     "openai"
@@ -5548,7 +5853,7 @@
    "src": "bloomberglinea",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 5.93,
+   "score": 5.88,
    "temas": [
     "mercados"
    ],
@@ -5571,7 +5876,7 @@
    "src": "ialtanto",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.91,
+   "score": 2.87,
    "temas": [],
    "ent": [
     "anthropic"
@@ -5599,7 +5904,7 @@
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 6.06,
+   "score": 6.02,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -5623,7 +5928,7 @@
    "id": "0d66f005616b",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 5.56,
+   "score": 5.51,
    "temas": [
     "agentes",
     "banca"
@@ -5648,7 +5953,7 @@
    "id": "32f46faa674d",
    "src": "ft-ai",
    "tier": 2,
-   "score": 4.55,
+   "score": 4.51,
    "temas": [
     "regulacion-ia"
    ],
@@ -5670,7 +5975,7 @@
    "id": "8c352de6c39b",
    "src": "ft-ai",
    "tier": 2,
-   "score": 2.85,
+   "score": 2.8,
    "temas": [],
    "ent": [
     "google"
@@ -5692,7 +5997,7 @@
    "id": "7a7f5b8b603d",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.85,
+   "score": 3.8,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -5715,7 +6020,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.55,
+   "score": 4.5,
    "temas": [
     "mercados"
    ],
@@ -5742,7 +6047,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 5.93,
+   "score": 5.89,
    "temas": [
     "mercados"
    ],
@@ -5766,7 +6071,7 @@
    "src": "elpais-america",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 4.23,
+   "score": 4.19,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -5789,7 +6094,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 2.43,
+   "score": 2.38,
    "temas": [],
    "ent": []
   },
@@ -5813,7 +6118,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 7.12,
+   "score": 7.07,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -5834,7 +6139,7 @@
    "id": "8eb401e60da1",
    "src": "latam-regulacion-ia",
    "tier": 1,
-   "score": 3.4,
+   "score": 3.36,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -5858,7 +6163,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 4.9,
+   "score": 4.85,
    "temas": [],
    "ent": []
   },
@@ -5884,7 +6189,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 4.29,
+   "score": 4.25,
    "temas": [
     "agentes",
     "ciberseguridad"
@@ -5911,7 +6216,7 @@
    "src": "afr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.79,
+   "score": 3.74,
    "temas": [
     "mercados"
    ],
@@ -5935,7 +6240,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.57,
+   "score": 4.52,
    "temas": [
     "salud"
    ],
@@ -5960,7 +6265,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.36,
+   "score": 2.32,
    "temas": [],
    "ent": [
     "meta"
@@ -5984,7 +6289,7 @@
    "src": "afr-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.75,
+   "score": 2.7,
    "temas": [],
    "ent": [
     "anthropic"
@@ -5992,9 +6297,9 @@
   },
   {
    "t": "Los usuarios apenas distinguen las publicaciones políticas creadas por IA de las escritas por humanos",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeGhFMkUzOXNHSU4teURHSm9LN0RCaHdUcjV3TDN2eHRENTROaG51azM2bmlzSDgyWkNuVFdoV285Si03TmhMTjJFQllwSEdkNHd2SXNyZ1RJeDA5cVVGazhuTkd2cXUwWXFEUWxhYnQ1eERXVUs2TlJjWjAySmZJYWJOa2RJSDlGQW11OFVNdW1LYnEzN1lXcTNCWnZVQnBwOGU0dDRhUGdJUHczRmowQk16TDJBbkVCT1pXVmxTckhqalJvLTVTWGRLa1h5UXY1ZzRLTTFsZ0dhLVAyUzl3SkFOc1Q0dFNvWHfSAf4BQVVfeXFMTVF3by1zaVBGTWpaMm9yakp5VFRWeG1ERDhNTjF6NFAxUTNoMTA1WEU0RWYyWHlZbldFTGNkVXFScTVZLXR2ZVJqaXBrSjNWSGtWMlREX3ZtcGJKN0ZpaHdGU1JDWW5adU1PU016WUE5eUQtT1E4cWdCMktjYTlXNlFzMzJtM1RTYmU0VmlYWkNwOXRVZUEzWTZUeTFoT3pLemgwVTlfaHBCZ1d2cUpjNmg4ZGFwTUJxOTNTajlTZVFXU0FqWmNxRmNwYnI4SFhITXRuSUM2VE9ESE5YMUtPZVdWOF9NMGZHVDB6ZEQ4TmZFb3dvUmx6eXlpMVN1Wnc?oc=5",
+   "u": "https://elcomercio.pe/tecnologia/actualidad/los-usuarios-apenas-distinguen-las-publicaciones-politicas-creadas-por-ia-de-las-escritas-por-humanos-noticia/",
    "d": "2026-11-28T23:33:00+00:00",
-   "s": "",
+   "s": "La IA generativa puede producir masivamente mensajes políticos que se asemejan a la sintaxis, el tono y el estilo afectivo humanos.",
    "f": "El Comercio Perú",
    "axes": [
     "regulacion",
@@ -6007,7 +6312,7 @@
    "id": "ac6ca254dac7",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 5.49,
+   "score": 5.45,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -6047,7 +6352,7 @@
    "src": "mit-tr-es",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.64,
+   "score": 3.6,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -6070,7 +6375,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.42,
+   "score": 3.37,
    "temas": [],
    "ent": [
     "anthropic"
@@ -6097,7 +6402,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.92,
+   "score": 3.87,
    "temas": [
     "banca"
    ],
@@ -6123,7 +6428,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.18,
+   "score": 2.14,
    "temas": [],
    "ent": []
   },
@@ -6143,7 +6448,7 @@
    "src": "theverge-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.57,
+   "score": 1.52,
    "temas": [],
    "ent": [],
    "ai_relevant": false
@@ -6168,7 +6473,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 4.86,
+   "score": 4.82,
    "temas": [
     "agentes"
    ],
@@ -6190,7 +6495,7 @@
    "src": "ialtanto",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.56,
+   "score": 2.52,
    "temas": [],
    "ent": [
     "openai"
@@ -6232,7 +6537,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.53,
+   "score": 2.49,
    "temas": [],
    "ent": [
     "openai",
@@ -6256,7 +6561,7 @@
    "src": "simon-willison",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.53,
+   "score": 2.49,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -6277,7 +6582,7 @@
    "id": "2896a24411bb",
    "src": "elcomercio-ia",
    "tier": 2,
-   "score": 4.51,
+   "score": 4.47,
    "temas": [
     "mercados",
     "educacion"
@@ -6306,7 +6611,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.5,
+   "score": 4.45,
    "temas": [
     "empleo"
    ],
@@ -6334,7 +6639,7 @@
    "id": "3c765d33c4c4",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 4.2,
+   "score": 4.15,
    "temas": [
     "chips"
    ],
@@ -6363,7 +6668,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 4.09,
+   "score": 4.04,
    "temas": [],
    "ent": []
   },
@@ -6389,7 +6694,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.77,
+   "score": 4.73,
    "temas": [
     "banca"
    ],
@@ -6412,7 +6717,7 @@
    "src": "primicias",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.87,
+   "score": 3.83,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -6434,7 +6739,7 @@
    "src": "elcomercio-tec",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 4.46,
+   "score": 4.42,
    "temas": [
     "ciberseguridad"
    ],
@@ -6457,7 +6762,7 @@
    "src": "superhuman-ai",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.46,
+   "score": 2.41,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -6482,7 +6787,7 @@
    "src": "reuters-ai",
    "tier": 2,
    "trust": "Agencia internacional",
-   "score": 4.15,
+   "score": 4.11,
    "temas": [],
    "ent": []
   },
@@ -6504,7 +6809,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.45,
+   "score": 1.41,
    "temas": [],
    "ent": []
   },
@@ -6525,7 +6830,7 @@
    "src": "techcrunch-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.23,
+   "score": 3.18,
    "temas": [
     "mineria"
    ],
@@ -6550,7 +6855,7 @@
    "src": "wired-es",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.13,
+   "score": 3.08,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -6571,7 +6876,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.03,
+   "score": 1.98,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -6594,7 +6899,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 3.72,
+   "score": 3.68,
    "temas": [],
    "ent": [
     "anthropic"
@@ -6620,7 +6925,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.48,
+   "score": 3.44,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -6644,7 +6949,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 3.66,
+   "score": 3.62,
    "temas": [
     "mercados"
    ],
@@ -6669,7 +6974,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 4.16,
+   "score": 4.11,
    "temas": [
     "ciberseguridad"
    ],
@@ -6695,7 +7000,7 @@
    "src": "latam-regulacion-ia",
    "tier": 1,
    "trust": "Prensa",
-   "score": 3.16,
+   "score": 3.11,
    "temas": [],
    "ent": []
   },
@@ -6717,7 +7022,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.35,
+   "score": 1.31,
    "temas": [],
    "ent": [
     "google"
@@ -6739,7 +7044,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 1.35,
+   "score": 1.3,
    "temas": [
     "mineria"
    ],
@@ -6766,7 +7071,7 @@
    "src": "decoder-ai",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.34,
+   "score": 2.3,
    "temas": [],
    "ent": []
   },
@@ -6789,7 +7094,7 @@
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 5.11,
+   "score": 5.07,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "regulacion-ia",
@@ -6815,7 +7120,7 @@
    "src": "xataka-ia",
    "tier": 1,
    "trust": "Especializada",
-   "score": 2.8,
+   "score": 2.76,
    "temas": [
     "ciberseguridad"
    ],
@@ -6878,7 +7183,7 @@
    "id": "319a26f82164",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.27,
+   "score": 3.23,
    "temas": [
     "agentes"
    ],
@@ -6901,7 +7206,7 @@
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 4.06,
+   "score": 4.02,
    "temas": [
     "ciberseguridad"
    ],
@@ -6926,7 +7231,7 @@
    "src": "oecd-ai",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 4.26,
+   "score": 4.22,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -6992,7 +7297,7 @@
    "id": "97f4aa4edd39",
    "src": "peru-ia-general",
    "tier": 1,
-   "score": 4.98,
+   "score": 4.94,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -7012,7 +7317,7 @@
    "id": "cbcb9e589ac4",
    "src": "ft-ai",
    "tier": 2,
-   "score": 2.18,
+   "score": 2.14,
    "temas": [],
    "ent": [],
    "ai_relevant": true
@@ -7034,7 +7339,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 3.98,
+   "score": 3.94,
    "temas": [
     "salud"
    ],
@@ -7061,7 +7366,7 @@
    "src": "latent-space",
    "tier": 2,
    "trust": "Especializada",
-   "score": 3.84,
+   "score": 3.8,
    "temas": [],
    "ent": [],
    "ai_relevant": false
@@ -7086,7 +7391,7 @@
    "src": "primicias",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.74,
+   "score": 4.69,
    "temas": [
     "mineria"
    ],
@@ -7114,7 +7419,7 @@
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 3.13,
+   "score": 3.09,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "mineria"
@@ -7138,7 +7443,7 @@
    "src": "infobae-tec",
    "tier": 1,
    "trust": "Prensa general",
-   "score": 2.53,
+   "score": 2.49,
    "temas": [
     "banca"
    ],
@@ -7166,7 +7471,7 @@
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 5.31,
+   "score": 5.27,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -7189,7 +7494,7 @@
    "src": "gestion-economia",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.9,
+   "score": 4.85,
    "temas": [
     "ciberseguridad"
    ],
@@ -7212,7 +7517,7 @@
    "src": "scmp-ai",
    "tier": 1,
    "trust": "Prensa especializada",
-   "score": 1.1,
+   "score": 1.05,
    "temas": [],
    "ent": [
     "china"
@@ -7274,7 +7579,7 @@
    "id": "d2b905e17da6",
    "src": "ft-ai",
    "tier": 2,
-   "score": 3.07,
+   "score": 3.02,
    "temas": [
     "mineria"
    ],
@@ -7297,7 +7602,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 2.07,
+   "score": 2.02,
    "temas": [],
    "ent": [
     "china"
@@ -7322,7 +7627,7 @@
    "src": "primicias",
    "tier": 2,
    "trust": "Especializada",
-   "score": 4.06,
+   "score": 4.01,
    "temas": [
     "chips",
     "mercados"
@@ -7351,7 +7656,7 @@
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 3.05,
+   "score": 3.0,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": []
@@ -7374,7 +7679,7 @@
    "src": "revista-mercado",
    "tier": 2,
    "trust": "Especializada",
-   "score": 2.64,
+   "score": 2.6,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [],
    "ent": [
@@ -7400,7 +7705,7 @@
    "src": "peru-ia-general",
    "tier": 1,
    "trust": "Prensa",
-   "score": 2.62,
+   "score": 2.6,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "temas": [
     "mineria"
@@ -7428,7 +7733,7 @@
    "id": "7433f9cd0910",
    "src": "gestion-ia",
    "tier": 2,
-   "score": 6.42,
+   "score": 6.4,
    "temas": [
     "empleo"
    ],
@@ -7457,7 +7762,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 4.71,
+   "score": 4.7,
    "temas": [],
    "ent": [
     "openai",
@@ -7483,7 +7788,7 @@
    "src": "iproup",
    "tier": 2,
    "trust": "Especializada",
-   "score": 5.91,
+   "score": 5.9,
    "temas": [
     "banca"
    ],
@@ -14035,6 +14340,33 @@
     "nvidia"
    ],
    "ai_relevant": true
+  },
+  {
+   "t": "Estrategias para aumentar ventas con ChatGPT",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yYnZmalhPNkFWc3d1cDBmanBibmd1NHNvQjBIXy1ZLWtQTUZ6SU5xNUp2UDZSSVFfY2JmWXRJay1oN3haWUVlWVo2MmxaRmFEZUtfRERxaFFYTzl4bVFiQlhLc19LaHVNWnd5eDQ1WDAyM0lEUHhQcmxUZVpJZw?oc=5",
+   "d": "2026-11-25T13:25:58+00:00",
+   "s": "",
+   "f": "5Días Paraguay",
+   "publisher_host": "5dias.com.py",
+   "axes": [
+    "empresas",
+    "herramientas",
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "noticia",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "bcf5aa8d7092",
+   "src": "5dias-py",
+   "tier": 2,
+   "trust": "Especializada",
+   "score": 3.6,
+   "enlace_pendiente_motivo": "sin_indice_del_medio",
+   "temas": [],
+   "ent": [
+    "openai"
+   ]
   },
   {
    "t": "The Download: la IA satura los registros públicos y la lucha contra los incendios para proteger el permafrost",
