@@ -5,6 +5,9 @@ on:
     # 6, 9, 12, 15, 18 y 21 h de Lima (UTC-5)
     - cron: "7 11,14,17,20,23 * * *"
     - cron: "7 2 * * *"
+    # Segunda oportunidad si la edición del turno aún no se publicó.
+    - cron: "37 11,14,17,20,23 * * *"
+    - cron: "37 2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -20,8 +23,45 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    outputs:
+      actualizar: ${{ steps.turno.outputs.actualizar }}
+    steps:
+      - name: Comprobar el último corte publicado
+        id: turno
+        if: github.event_name == 'schedule'
+        shell: bash
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          import sys
+          from datetime import datetime, timedelta, timezone
+          from urllib.request import Request, urlopen
+
+          lima = timezone(timedelta(hours=-5))
+          ahora = datetime.now(lima)
+          horas = (6, 9, 12, 15, 18, 21)
+          turnos = [ahora.replace(hour=h, minute=0, second=0, microsecond=0) for h in horas]
+          turno = max(t for t in [turnos[-1] - timedelta(days=1), *turnos] if t <= ahora)
+          url = "https://roberthmatosescobar.github.io/observatorio-ia/data/status.json"
+          try:
+              solicitud = Request(f"{url}?corte={int(ahora.timestamp())}", headers={"Cache-Control": "no-cache"})
+              with urlopen(solicitud, timeout=15) as respuesta:
+                  publicado = datetime.fromisoformat(json.load(respuesta)["updated"])
+              if publicado.tzinfo is None or publicado > ahora:
+                  raise ValueError("Fecha de edición inválida")
+              actualizar = publicado < turno
+              print(f"Última edición: {publicado.isoformat()}. Turno: {turno.isoformat()}.", file=sys.stderr)
+          except (OSError, ValueError, KeyError, TypeError) as error:
+              print(f"No se pudo verificar la edición pública: {error}", file=sys.stderr)
+              actualizar = True
+          print(f"actualizar={str(actualizar).lower()}")
+          PY
+
   actualizar:
-    if: github.ref == 'refs/heads/main'
+    needs: comprobar
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || needs.comprobar.outputs.actualizar == 'true')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
