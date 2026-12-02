@@ -230,7 +230,7 @@ kbd{font:11px var(--sans);border:1px solid var(--rule-strong);border-radius:4px;
 .bottomnav{display:none}
 
 @media (max-width:960px){
-  .today,.reg,.trend-grid,.area-grid,.report__two{grid-template-columns:1fr}
+  .today,.reg,.trend-grid,.report__two{grid-template-columns:1fr}
   .card--wide{grid-column:auto}
   .rail{order:2}
 }
@@ -358,7 +358,7 @@ kbd{font:11px var(--sans);border:1px solid var(--rule-strong);border-radius:4px;
 .blind__bars .w{background:var(--rule-strong)}
 .blind__bars .p{background:var(--bronze)}
 .blind__n{font-size:12.5px;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
 .kpi{display:flex;flex-direction:column;gap:2px;border:1px solid var(--rule);border-radius:8px;padding:14px}
 .kpi b{font:500 32px/1 var(--serif);font-variant-numeric:tabular-nums}
 .kpi__u{font-size:12px;color:var(--muted)}
@@ -380,7 +380,8 @@ kbd{font:11px var(--sans);border:1px solid var(--rule-strong);border-radius:4px;
 .chip--quiet{color:var(--muted)}
 
 /* Áreas, glosario, más */
-.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:10px}
+.area-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:10px}
+@media (max-width:960px){.area-grid{grid-template-columns:minmax(0,1fr)}}
 .qs{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:14.5px}
 .block-title .count{font:400 13px var(--sans);margin-left:8px}
 .glossary{max-width:860px;margin:0}
