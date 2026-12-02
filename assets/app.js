@@ -1087,7 +1087,7 @@ import {resolveRoute} from './router.js';
     if (fa) {
       const it = byId(fa.closest('[data-id]').dataset.id);
       if (fa.dataset.fichaAct === 'idea') {
-        if (etapa && !saved[it.id]) {
+        if (!saved[it.id]) {
           try { sections.openSave('noticia',it.t,it.u); } catch (e) { /* almacenamiento deshabilitado */ }
         }
         if (saved[it.id]) delete saved[it.id]; else saved[it.id] = { ...it, _savedAt: Date.now() };
