@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T07:21:32.129Z",
+  "generatedAt": "2026-12-02T09:00:29.940Z",
   "week": "2026-11-30",
   "windowFrom": "2026-11-25",
   "windowTo": "2026-12-02",
@@ -22,20 +22,20 @@
       "original": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”"
     },
     {
-      "id": "f6c5b34424d0",
-      "title": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok",
-      "source": "Infobae Tecno",
-      "url": "https://www.infobae.com/tecno/2026/12/01/demandan-a-elon-musk-y-xai-por-crear-imagenes-explicitas-de-ninos-reales-con-grok/",
-      "date": "2026-12-01T23:59:03+00:00",
-      "original": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok"
-    },
-    {
       "id": "852d015c5d92",
       "title": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
       "source": "El Peruano",
       "url": "https://elperuano.pe/noticia/309701-inteligencia-artificial-y-banca-los-desafios-legales-y-tecnologicos-de-una-transformacion-financiera",
       "date": "2026-11-25T18:35:00+00:00",
       "original": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera"
+    },
+    {
+      "id": "f6c5b34424d0",
+      "title": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok",
+      "source": "Infobae Tecno",
+      "url": "https://www.infobae.com/tecno/2026/12/01/demandan-a-elon-musk-y-xai-por-crear-imagenes-explicitas-de-ninos-reales-con-grok/",
+      "date": "2026-12-01T23:59:03+00:00",
+      "original": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok"
     },
     {
       "id": "e2c97959d3ce",
@@ -54,20 +54,20 @@
       "original": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue"
     },
     {
-      "id": "e6db85db685b",
-      "title": "Transformación Generativa-AI de Bancos e Instituciones Financieras: Modelo de Transformación Generalizada y su validación sobre Datos Abiertos",
-      "source": "arXiv · Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2612.00434",
-      "date": "2026-12-02T05:00:00+00:00",
-      "original": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data"
-    },
-    {
       "id": "43a4be04dc3c",
       "title": "Wall Street cierra en verde mientras el sector de la IA toma impulso",
       "source": "El Comercio",
       "url": "https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-mientras-el-sector-de-la-ia-toma-impulso-l-mercados-l-wall-street-l-ultimas-noticia/",
       "date": "2026-12-01T21:59:55+00:00",
       "original": "Wall Street cierra en verde mientras el sector de la IA toma impulso"
+    },
+    {
+      "id": "e6db85db685b",
+      "title": "Transformación Generativa-AI de Bancos e Instituciones Financieras: Modelo de Transformación Generalizada y su validación sobre Datos Abiertos",
+      "source": "arXiv · Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2612.00434",
+      "date": "2026-12-02T05:00:00+00:00",
+      "original": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data"
     },
     {
       "id": "fcad7a6cee7e",
@@ -112,20 +112,20 @@
       "original": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue"
     },
     {
-      "id": "e6db85db685b",
-      "title": "Transformación Generativa-AI de Bancos e Instituciones Financieras: Modelo de Transformación Generalizada y su validación sobre Datos Abiertos",
-      "source": "arXiv · Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2612.00434",
-      "date": "2026-12-02T05:00:00+00:00",
-      "original": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data"
-    },
-    {
       "id": "43a4be04dc3c",
       "title": "Wall Street cierra en verde mientras el sector de la IA toma impulso",
       "source": "El Comercio",
       "url": "https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-mientras-el-sector-de-la-ia-toma-impulso-l-mercados-l-wall-street-l-ultimas-noticia/",
       "date": "2026-12-01T21:59:55+00:00",
       "original": "Wall Street cierra en verde mientras el sector de la IA toma impulso"
+    },
+    {
+      "id": "e6db85db685b",
+      "title": "Transformación Generativa-AI de Bancos e Instituciones Financieras: Modelo de Transformación Generalizada y su validación sobre Datos Abiertos",
+      "source": "arXiv · Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2612.00434",
+      "date": "2026-12-02T05:00:00+00:00",
+      "original": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data"
     }
   ],
   "models": [

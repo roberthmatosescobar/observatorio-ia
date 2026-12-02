@@ -51,27 +51,27 @@
   "enlaces_recuperados_en_corrida": 9
  },
  "2026-12-02": {
-  "actualizado": "2026-12-02T02:14:26.971587-05:00",
-  "notas": 1003,
-  "con_extracto": 625,
-  "enlace_directo": 655,
-  "norma_estudio_caso": 232,
-  "fuentes_con_notas": 85,
+  "actualizado": "2026-12-02T03:53:33.333822-05:00",
+  "notas": 1000,
+  "con_extracto": 622,
+  "enlace_directo": 652,
+  "norma_estudio_caso": 235,
+  "fuentes_con_notas": 84,
   "fuentes_activas": 103,
   "fuentes_respondiendo": 103,
   "notas_peru": 113,
-  "vigencia_7_dias_agregador": 53,
-  "tecnologia_y_modelos": 282,
+  "vigencia_7_dias_agregador": 59,
+  "tecnologia_y_modelos": 279,
   "nuevas_sin_enlace_motivos": {
-   "sin_indice_del_medio": 7
+   "sin_indice_del_medio": 6
   },
   "recuperadas_despues_del_primer_intento": 0,
-  "notas_publicadas_ultimas_72h": 532,
-  "directas_publicadas_ultimas_72h": 371,
-  "nuevas": 8,
-  "nuevas_con_enlace_directo": 1,
-  "nuevas_recuperadas_en_indice": 1,
-  "recuperadas_publicadas": 17,
+  "notas_publicadas_ultimas_72h": 535,
+  "directas_publicadas_ultimas_72h": 369,
+  "nuevas": 6,
+  "nuevas_con_enlace_directo": 0,
+  "nuevas_recuperadas_en_indice": 0,
+  "recuperadas_publicadas": 18,
   "enlaces_recuperados_en_corrida": 11
  }
 }

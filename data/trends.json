@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:21:28.936174+00:00",
+ "updated": "2026-12-02T09:00:26.812919+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-12",
@@ -19,7 +19,7 @@
   7,
   234,
   693,
-  496
+  502
  ],
  "semanas_comparables": [],
  "ejes": {
@@ -30,8 +30,8 @@
    0,
    0,
    35,
-   111,
-   98
+   112,
+   100
   ],
   "gobierno": [
    0,
@@ -40,8 +40,8 @@
    0,
    2,
    33,
-   104,
-   106
+   106,
+   108
   ],
   "empresas": [
    0,
@@ -61,7 +61,7 @@
    5,
    103,
    305,
-   271
+   276
   ],
   "latam": [
    0,
@@ -78,7 +78,7 @@
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "actual": 75,
+   "actual": 76,
    "anterior": 59,
    "serie": [
     0,
@@ -88,13 +88,13 @@
     0,
     15,
     59,
-    75
+    76
    ]
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "actual": 64,
+   "actual": 65,
    "anterior": 58,
    "serie": [
     0,
@@ -104,13 +104,13 @@
     0,
     20,
     58,
-    64
+    65
    ]
   },
   {
    "id": "salud",
    "nombre": "Salud",
-   "actual": 8,
+   "actual": 9,
    "anterior": 6,
    "serie": [
     0,
@@ -120,7 +120,7 @@
     0,
     4,
     6,
-    8
+    9
    ]
   },
   {
@@ -344,13 +344,13 @@
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "mundo": 126,
+   "mundo": 127,
    "peru": 7
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "mundo": 107,
+   "mundo": 108,
    "peru": 9
   },
   {
@@ -360,27 +360,27 @@
    "peru": 8
   },
   {
-   "id": "datos-personales",
-   "nombre": "Datos personales y privacidad",
-   "mundo": 7,
-   "peru": 1
+   "id": "salud",
+   "nombre": "Salud",
+   "mundo": 14,
+   "peru": 2
   },
   {
-   "id": "energia",
-   "nombre": "Energía y agua",
+   "id": "datos-personales",
+   "nombre": "Datos personales y privacidad",
    "mundo": 7,
    "peru": 1
   }
  ],
  "conteo_temas": {
-  "agentes": 149,
+  "agentes": 150,
   "regulacion-ia": 84,
   "empleo": 46,
   "banca": 46,
-  "chips": 142,
-  "ciberseguridad": 65,
+  "chips": 143,
+  "ciberseguridad": 66,
   "mercados": 120,
-  "salud": 18,
+  "salud": 19,
   "educacion": 35,
   "datos-personales": 8,
   "derechos-autor": 7,
@@ -389,7 +389,7 @@
   "mineria": 40
  },
  "conteo_entidades": {
-  "openai": 117,
+  "openai": 118,
   "anthropic": 131,
   "google": 77,
   "microsoft": 20,
@@ -398,7 +398,7 @@
   "amazon": 29,
   "apple": 14,
   "ue": 12,
-  "china": 59,
+  "china": 60,
   "pcm": 4,
   "indecopi": 0,
   "sunat": 1,
