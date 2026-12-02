@@ -1,6 +1,7 @@
 {
  "ids": [
-  "872b367ceefe"
+  "872b367ceefe",
+  "9345a1d2f672"
  ],
  "temas": {
   "modelos": {
@@ -13,7 +14,8 @@
   },
   "regulacion": {
    "ids": [
-    "872b367ceefe"
+    "872b367ceefe",
+    "9345a1d2f672"
    ]
   },
   "riesgos": {
