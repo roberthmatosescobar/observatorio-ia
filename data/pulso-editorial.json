@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T06:53:34.723Z",
+  "generatedAt": "2026-12-02T07:21:32.129Z",
   "week": "2026-11-30",
   "windowFrom": "2026-11-25",
   "windowTo": "2026-12-02",
@@ -54,20 +54,20 @@
       "original": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue"
     },
     {
-      "id": "43a4be04dc3c",
-      "title": "Wall Street cierra en verde mientras el sector de la IA toma impulso",
-      "source": "El Comercio",
-      "url": "https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-mientras-el-sector-de-la-ia-toma-impulso-l-mercados-l-wall-street-l-ultimas-noticia/",
-      "date": "2026-12-01T21:59:55+00:00",
-      "original": "Wall Street cierra en verde mientras el sector de la IA toma impulso"
-    },
-    {
       "id": "e6db85db685b",
       "title": "Transformación Generativa-AI de Bancos e Instituciones Financieras: Modelo de Transformación Generalizada y su validación sobre Datos Abiertos",
       "source": "arXiv · Artificial Intelligence",
       "url": "https://arxiv.org/abs/2612.00434",
       "date": "2026-12-02T05:00:00+00:00",
       "original": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data"
+    },
+    {
+      "id": "43a4be04dc3c",
+      "title": "Wall Street cierra en verde mientras el sector de la IA toma impulso",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-mientras-el-sector-de-la-ia-toma-impulso-l-mercados-l-wall-street-l-ultimas-noticia/",
+      "date": "2026-12-01T21:59:55+00:00",
+      "original": "Wall Street cierra en verde mientras el sector de la IA toma impulso"
     },
     {
       "id": "fcad7a6cee7e",
@@ -112,20 +112,20 @@
       "original": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue"
     },
     {
-      "id": "43a4be04dc3c",
-      "title": "Wall Street cierra en verde mientras el sector de la IA toma impulso",
-      "source": "El Comercio",
-      "url": "https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-mientras-el-sector-de-la-ia-toma-impulso-l-mercados-l-wall-street-l-ultimas-noticia/",
-      "date": "2026-12-01T21:59:55+00:00",
-      "original": "Wall Street cierra en verde mientras el sector de la IA toma impulso"
-    },
-    {
       "id": "e6db85db685b",
       "title": "Transformación Generativa-AI de Bancos e Instituciones Financieras: Modelo de Transformación Generalizada y su validación sobre Datos Abiertos",
       "source": "arXiv · Artificial Intelligence",
       "url": "https://arxiv.org/abs/2612.00434",
       "date": "2026-12-02T05:00:00+00:00",
       "original": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data"
+    },
+    {
+      "id": "43a4be04dc3c",
+      "title": "Wall Street cierra en verde mientras el sector de la IA toma impulso",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-mientras-el-sector-de-la-ia-toma-impulso-l-mercados-l-wall-street-l-ultimas-noticia/",
+      "date": "2026-12-01T21:59:55+00:00",
+      "original": "Wall Street cierra en verde mientras el sector de la IA toma impulso"
     }
   ],
   "models": [

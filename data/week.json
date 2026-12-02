@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:45:23.168944-05:00",
+ "updated": "2026-12-02T02:14:26.971587-05:00",
  "from": "2026-11-25",
  "to": "2026-12-02",
  "items": [
@@ -26,7 +26,7 @@
    "src": "bloomberglinea",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 9.03,
+   "score": 9.02,
    "also": []
   },
   {
@@ -51,7 +51,7 @@
    "src": "bid-ia",
    "tier": 3,
    "trust": "Organismo internacional",
-   "score": 8.17,
+   "score": 8.15,
    "enlace_pendiente_motivo": "sin_indice_del_medio",
    "also": []
   },
@@ -78,7 +78,7 @@
    "src": "arxiv-ai",
    "tier": 1,
    "trust": "Repositorio de prepublicaciones",
-   "score": 7.65,
+   "score": 7.64,
    "also": []
   }
  ]

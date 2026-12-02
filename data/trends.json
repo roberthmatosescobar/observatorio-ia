@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:53:31.030210+00:00",
+ "updated": "2026-12-02T07:21:28.936174+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-12",
@@ -18,8 +18,8 @@
   0,
   7,
   234,
-  691,
-  490
+  693,
+  496
  ],
  "semanas_comparables": [],
  "ejes": {
@@ -41,7 +41,7 @@
    2,
    33,
    104,
-   104
+   106
   ],
   "empresas": [
    0,
@@ -50,8 +50,8 @@
    0,
    2,
    74,
-   286,
-   221
+   287,
+   224
   ],
   "herramientas": [
    0,
@@ -60,8 +60,8 @@
    0,
    5,
    103,
-   304,
-   269
+   305,
+   271
   ],
   "latam": [
    0,
@@ -70,8 +70,8 @@
    0,
    1,
    90,
-   265,
-   118
+   266,
+   121
   ]
  },
  "temas_suben": [
@@ -94,7 +94,7 @@
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "actual": 63,
+   "actual": 64,
    "anterior": 58,
    "serie": [
     0,
@@ -104,7 +104,7 @@
     0,
     20,
     58,
-    63
+    64
    ]
   },
   {
@@ -121,6 +121,22 @@
     4,
     6,
     8
+   ]
+  },
+  {
+   "id": "energia",
+   "nombre": "Energía y agua",
+   "actual": 6,
+   "anterior": 5,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    5,
+    6
    ]
   },
   {
@@ -153,22 +169,6 @@
     3,
     2,
     3
-   ]
-  },
-  {
-   "id": "energia",
-   "nombre": "Energía y agua",
-   "actual": 5,
-   "anterior": 5,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    5,
-    5
    ]
   },
   {
@@ -272,7 +272,7 @@
   {
    "id": "anthropic",
    "nombre": "Anthropic",
-   "actual": 57,
+   "actual": 58,
    "anterior": 60,
    "serie": [
     0,
@@ -282,7 +282,7 @@
     0,
     13,
     60,
-    57
+    58
    ]
   },
   {
@@ -350,7 +350,7 @@
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "mundo": 106,
+   "mundo": 107,
    "peru": 9
   },
   {
@@ -366,10 +366,10 @@
    "peru": 1
   },
   {
-   "id": "salud",
-   "nombre": "Salud",
-   "mundo": 13,
-   "peru": 2
+   "id": "energia",
+   "nombre": "Energía y agua",
+   "mundo": 7,
+   "peru": 1
   }
  ],
  "conteo_temas": {
@@ -377,20 +377,20 @@
   "regulacion-ia": 84,
   "empleo": 46,
   "banca": 46,
-  "chips": 141,
+  "chips": 142,
   "ciberseguridad": 65,
-  "mercados": 119,
+  "mercados": 120,
   "salud": 18,
-  "educacion": 33,
+  "educacion": 35,
   "datos-personales": 8,
   "derechos-autor": 7,
   "sector-publico": 11,
-  "energia": 12,
+  "energia": 13,
   "mineria": 40
  },
  "conteo_entidades": {
-  "openai": 116,
-  "anthropic": 130,
+  "openai": 117,
+  "anthropic": 131,
   "google": 77,
   "microsoft": 20,
   "nvidia": 105,
