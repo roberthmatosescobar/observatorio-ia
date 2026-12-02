@@ -1,10 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T09:00:29.940Z",
+  "generatedAt": "2026-12-02T16:54:19.060Z",
   "week": "2026-11-30",
   "windowFrom": "2026-11-25",
   "windowTo": "2026-12-02",
   "selection": [
+    {
+      "id": "7e238ab77dda",
+      "title": "Consulta sobre el proyecto de directrices sobre prácticas prohibidas para los sistemas de inteligencia artificial que generan material no confidencial y material de abuso sexual infantil",
+      "source": "Shaping Europe’s digital future",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "date": "2026-12-02T10:50:23+00:00",
+      "original": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material"
+    },
+    {
+      "id": "d566add3bf56",
+      "title": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
+      "source": "Cámara de Comercio de Lima",
+      "url": "https://lacamara.pe/peru-destaca-en-soberania-de-datos-pero-solo-el-5-de-empresas-escala-uso-de-la-ia/",
+      "date": "2026-12-02T16:31:19+00:00",
+      "original": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA"
+    },
     {
       "id": "872b367ceefe",
       "title": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA",
@@ -14,20 +30,20 @@
       "original": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA"
     },
     {
+      "id": "377319bb1c8e",
+      "title": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
+      "source": "El Peruano",
+      "url": "https://elperuano.pe/noticia/309701-inteligencia-artificial-y-banca-los-desafios-legales-y-tecnologicos-de-una-transformacion-financiera",
+      "date": "2026-11-25T18:35:00+00:00",
+      "original": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera"
+    },
+    {
       "id": "33a10cb59500",
       "title": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”",
       "source": "El Comercio",
       "url": "https://elcomercio.pe/economia/peru/patricia-stuart-rectora-de-la-universidad-de-lima-estamos-culminando-la-creacion-de-un-agente-de-ia-para-la-parte-administrativa-de-la-universidad-cade-ejecutivos-2026-cade-ejecutivos-cade-apuesplan-noticia/",
       "date": "2026-12-01T18:33:05+00:00",
       "original": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”"
-    },
-    {
-      "id": "852d015c5d92",
-      "title": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
-      "source": "El Peruano",
-      "url": "https://elperuano.pe/noticia/309701-inteligencia-artificial-y-banca-los-desafios-legales-y-tecnologicos-de-una-transformacion-financiera",
-      "date": "2026-11-25T18:35:00+00:00",
-      "original": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera"
     },
     {
       "id": "f6c5b34424d0",
@@ -54,39 +70,39 @@
       "original": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue"
     },
     {
-      "id": "43a4be04dc3c",
-      "title": "Wall Street cierra en verde mientras el sector de la IA toma impulso",
-      "source": "El Comercio",
-      "url": "https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-mientras-el-sector-de-la-ia-toma-impulso-l-mercados-l-wall-street-l-ultimas-noticia/",
-      "date": "2026-12-01T21:59:55+00:00",
-      "original": "Wall Street cierra en verde mientras el sector de la IA toma impulso"
+      "id": "9c64b5036869",
+      "title": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores",
+      "source": "El Peruano",
+      "url": "https://elperuano.pe/noticia/309848-inteligencia-artificial-en-el-trabajo-cinco-obligaciones-legales-que-deben-cumplir-los-empleadores",
+      "date": "2026-11-27T16:51:00+00:00",
+      "original": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores"
     },
     {
-      "id": "e6db85db685b",
-      "title": "Transformación Generativa-AI de Bancos e Instituciones Financieras: Modelo de Transformación Generalizada y su validación sobre Datos Abiertos",
-      "source": "arXiv · Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2612.00434",
-      "date": "2026-12-02T05:00:00+00:00",
-      "original": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data"
-    },
-    {
-      "id": "fcad7a6cee7e",
-      "title": "La demanda de especialistas en inteligencia artificial podría superar los 160.000 puestos en 2030: qué buscan las empresas",
-      "source": "Infobae Tecno",
-      "url": "https://www.infobae.com/tecno/2026/12/01/la-demanda-de-especialistas-en-inteligencia-artificial-podria-superar-los-160000-puestos-en-2030-que-buscan-las-empresas/",
-      "date": "2026-12-01T15:25:49+00:00",
-      "original": "La demanda de especialistas en inteligencia artificial podría superar los 160.000 puestos en 2030: qué buscan las empresas"
-    },
-    {
-      "id": "11f3c2638f05",
-      "title": "Los agentes de IA exigen nuevos controles de seguridad para vigilar sus acciones en la empresa",
-      "source": "MIT Technology Review en español",
-      "url": "https://www.technologyreview.es/article/los-agentes-de-ia-exigen-nuevos-controles-de-seguridad-para-vigilar-sus-acciones-en-la-empresa",
-      "date": "2026-12-01T08:00:00+00:00",
-      "original": "Los agentes de IA exigen nuevos controles de seguridad para vigilar sus acciones en la empresa"
+      "id": "053524ef6bc6",
+      "title": "La prohibición de las aplicaciones de \"nudificación\" de la UE comienza a aplicarse",
+      "source": "Comisión Europea, estrategia digital",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "date": "2026-12-02T08:58:00+00:00",
+      "original": "EU ban on AI ‘nudification' apps starts to apply"
     }
   ],
   "highlights": [
+    {
+      "id": "7e238ab77dda",
+      "title": "Consulta sobre el proyecto de directrices sobre prácticas prohibidas para los sistemas de inteligencia artificial que generan material no confidencial y material de abuso sexual infantil",
+      "source": "Shaping Europe’s digital future",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "date": "2026-12-02T10:50:23+00:00",
+      "original": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material"
+    },
+    {
+      "id": "d566add3bf56",
+      "title": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
+      "source": "Cámara de Comercio de Lima",
+      "url": "https://lacamara.pe/peru-destaca-en-soberania-de-datos-pero-solo-el-5-de-empresas-escala-uso-de-la-ia/",
+      "date": "2026-12-02T16:31:19+00:00",
+      "original": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA"
+    },
     {
       "id": "33a10cb59500",
       "title": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”",
@@ -104,28 +120,12 @@
       "original": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok"
     },
     {
-      "id": "b46518330bf2",
-      "title": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue",
-      "source": "Andina",
-      "url": "https://andina.pe/agencia/noticia-ingenieros-peruanos-desarrollan-plataforma-usa-ia-para-anticipar-brotes-dengue-1102039.aspx",
-      "date": "2026-12-01T07:00:00-05:00",
-      "original": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue"
-    },
-    {
-      "id": "43a4be04dc3c",
-      "title": "Wall Street cierra en verde mientras el sector de la IA toma impulso",
-      "source": "El Comercio",
-      "url": "https://elcomercio.pe/economia/mercados/wall-street-cierra-en-verde-mientras-el-sector-de-la-ia-toma-impulso-l-mercados-l-wall-street-l-ultimas-noticia/",
-      "date": "2026-12-01T21:59:55+00:00",
-      "original": "Wall Street cierra en verde mientras el sector de la IA toma impulso"
-    },
-    {
-      "id": "e6db85db685b",
-      "title": "Transformación Generativa-AI de Bancos e Instituciones Financieras: Modelo de Transformación Generalizada y su validación sobre Datos Abiertos",
-      "source": "arXiv · Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2612.00434",
-      "date": "2026-12-02T05:00:00+00:00",
-      "original": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data"
+      "id": "053524ef6bc6",
+      "title": "La prohibición de las aplicaciones de \"nudificación\" de la UE comienza a aplicarse",
+      "source": "Comisión Europea, estrategia digital",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "date": "2026-12-02T08:58:00+00:00",
+      "original": "EU ban on AI ‘nudification' apps starts to apply"
     }
   ],
   "models": [
@@ -152,22 +152,6 @@
         "url": "https://enfoquederecho.com/esta-realmente-preparada-la-legislacion-penal-peruana-para-combatir-la-estafa-mediante-inteligencia-artificial-analisis-de-la-ley-n-o-32314/",
         "date": "2026-11-23T18:28:09+00:00",
         "original": "¿Está realmente preparada la legislación penal peruana para combatir la estafa mediante inteligencia artificial? Análisis de la Ley N.º 32314"
-      },
-      {
-        "id": "852d015c5d92",
-        "title": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
-        "source": "El Peruano",
-        "url": "https://elperuano.pe/noticia/309701-inteligencia-artificial-y-banca-los-desafios-legales-y-tecnologicos-de-una-transformacion-financiera",
-        "date": "2026-11-25T18:35:00+00:00",
-        "original": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera"
-      },
-      {
-        "id": "8abc3d4dc841",
-        "title": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores",
-        "source": "El Peruano",
-        "url": "https://elperuano.pe/noticia/309848-inteligencia-artificial-en-el-trabajo-cinco-obligaciones-legales-que-deben-cumplir-los-empleadores",
-        "date": "2026-11-27T16:51:00+00:00",
-        "original": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores"
       },
       {
         "id": "05a1d33f04cd",
@@ -408,6 +392,46 @@
         "url": "https://arxiv.org/abs/2612.00434",
         "date": "2026-12-02T05:00:00+00:00",
         "original": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data"
+      },
+      {
+        "id": "7e238ab77dda",
+        "title": "Consulta sobre el proyecto de directrices sobre prácticas prohibidas para los sistemas de inteligencia artificial que generan material no confidencial y material de abuso sexual infantil",
+        "source": "Shaping Europe’s digital future",
+        "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+        "date": "2026-12-02T10:50:23+00:00",
+        "original": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material"
+      },
+      {
+        "id": "d566add3bf56",
+        "title": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
+        "source": "Cámara de Comercio de Lima",
+        "url": "https://lacamara.pe/peru-destaca-en-soberania-de-datos-pero-solo-el-5-de-empresas-escala-uso-de-la-ia/",
+        "date": "2026-12-02T16:31:19+00:00",
+        "original": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA"
+      },
+      {
+        "id": "377319bb1c8e",
+        "title": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
+        "source": "El Peruano",
+        "url": "https://elperuano.pe/noticia/309701-inteligencia-artificial-y-banca-los-desafios-legales-y-tecnologicos-de-una-transformacion-financiera",
+        "date": "2026-11-25T18:35:00+00:00",
+        "original": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera"
+      },
+      {
+        "id": "9c64b5036869",
+        "title": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores",
+        "source": "El Peruano",
+        "url": "https://elperuano.pe/noticia/309848-inteligencia-artificial-en-el-trabajo-cinco-obligaciones-legales-que-deben-cumplir-los-empleadores",
+        "date": "2026-11-27T16:51:00+00:00",
+        "original": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores"
+      },
+      {
+        "id": "053524ef6bc6",
+        "title": "La prohibición de las aplicaciones de \"nudificación\" de la UE comienza a aplicarse",
+        "source": "Comisión Europea, estrategia digital",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+        "date": "2026-12-02T08:58:00+00:00",
+        "original": "EU ban on AI ‘nudification' apps starts to apply"
       }
     ]
   }
