@@ -66,6 +66,15 @@ try {
         await page.goto(origin + '/despues/#/' + from);
         await page.waitForURL(url => url.hash === '#/'+to);
       }
+      if (device === 'movil') {
+        await page.setViewportSize({width:320,height:780});
+        await page.goto(origin + '/despues/#/metodo',{waitUntil:'domcontentloaded'});
+        const quality = page.getByRole('heading',{name:'Calidad de la última edición'});
+        await quality.waitFor({timeout:5000});
+        const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+        if (overflow > 1) failures.push([device,theme,'metodo (320 px)','desborde',overflow].join(' '));
+        await page.setViewportSize(options.viewport);
+      }
       if (before) {
         for (const name of ['hoy','briefing','tendencias','metodo']) {
           await page.goto(origin + '/antes/#/' + name);
