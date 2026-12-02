@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T14:05:41.672040-05:00",
- "from": "2026-11-24",
- "to": "2026-12-01",
+ "updated": "2026-12-02T01:45:23.168944-05:00",
+ "from": "2026-11-25",
+ "to": "2026-12-02",
  "items": [
   {
    "t": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA",
@@ -26,63 +26,59 @@
    "src": "bloomberglinea",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 9.35,
+   "score": 9.03,
    "also": []
   },
   {
-   "t": "Anthropic aplaza seis semanas el entrenamiento de su próxima IA avanzada",
-   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/anthropic-aplaza-seis-semanas-el-entrenamiento-de-su-proxima-ia-avanzada-noticia/",
-   "d": "2026-12-01T13:39:42+00:00",
-   "s": "La empresa indicó que el tiempo adicional les permitirá comprobar más exhaustivamente la seguridad del modelo y su respeto por los mecanismos de protección",
-   "f": "El Comercio Tecnología",
+   "t": "La IA podría ayudar a América Latina y el Caribe a salir de su trampa de productividad si las políticas son las correctas",
+   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdlgxelQyZllHcEo3VWVXXzlRajNpVE5qLWgwS19GT1pHS0JmUDJicGFQeEV6MHQwV1hiNzNGVU9oQVRuNE1qQk1VWHdkb0lQcTgwQTEtVURvUHFMT3VjTzVTUXB5MHJZS0psdkRwS2J6bTVxemNOcDVoaExjcGlUQnA0LVlnZk4tWTBkT0M3OFk3blBxOWZoRGNUdmJuSUQyaWVMTUpzcGp1YjFvZFRCdjJuMmNDY19aVFlPVlZXbW9uZ2tvQUdXT2JLbWNnVFVuVUEweG9BZ3VaQ1dDeFJMdGg3cm1HVUx1MHVLcXVVeHhPMDQ?oc=5",
+   "d": "2026-12-02T01:57:28+00:00",
+   "s": "",
+   "f": "Inter-American Development Bank",
+   "publisher_host": "iadb.org",
    "axes": [
-    "gobierno",
+    "regulacion",
     "empresas",
     "latam"
    ],
-   "region": "PE",
+   "region": "LATAM",
    "type": "noticia",
    "areas": [
+    "Administración"
+   ],
+   "ai_relevant": true,
+   "id": "5d469163e885",
+   "src": "bid-ia",
+   "tier": 3,
+   "trust": "Organismo internacional",
+   "score": 8.17,
+   "enlace_pendiente_motivo": "sin_indice_del_medio",
+   "also": []
+  },
+  {
+   "t": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data",
+   "u": "https://arxiv.org/abs/2612.00434",
+   "d": "2026-12-02T05:00:00+00:00",
+   "s": "arXiv:2612.00434v1 Announce Type: cross Abstract: Banks are evaluating GenAI and tool-using agents for customer operations, risk management, software engineering and data services. Existing guidance is largely supplied as reference architectures or strategic recommendations. Fewer approaches specify decisions that can…",
+   "f": "arXiv · Artificial Intelligence",
+   "axes": [
+    "gobierno",
+    "empresas",
+    "herramientas"
+   ],
+   "region": "INT",
+   "type": "estudio",
+   "areas": [
+    "Finanzas",
+    "Administración",
     "Tecnología"
    ],
    "ai_relevant": true,
-   "id": "bc5b90fc2243",
-   "src": "elcomercio-tec",
-   "tier": 2,
-   "trust": "Prensa general",
-   "score": 7.75,
-   "also": [
-    {
-     "f": "El Comercio Perú",
-     "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/anthropic-aplaza-seis-semanas-el-entrenamiento-de-su-proxima-ia-avanzada-noticia/"
-    }
-   ],
-   "enlace_origen": "indice_publico"
-  },
-  {
-   "t": "UK watchdog urges banks to prepare for AI-driven cryptography risks",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWNMdGxiZ0FXLTRsdmo3V1doZm1ueHZNZWwyc2RUNXdBV3hWWXJZSHdxWlhqbEktM2cyVnRrU3pTVG1rSXBYeE9MV2lCV2dnektYc19pTThIOURSVGMyTGVIQklsTUlIT2UzNmJwT0NsN3pQSXNQeHdyMmp6REVPMktDVXpLNm1NT3VaTV9BY0ZBSXF6SW9LeG1KRUNlcDVxb01xag?oc=5",
-   "d": "2026-12-01T17:18:52+00:00",
-   "s": "",
-   "f": "Reuters",
-   "publisher_host": "reuters.com",
-   "axes": [
-    "regulacion",
-    "gobierno",
-    "empresas"
-   ],
-   "region": "INT",
-   "type": "noticia",
-   "areas": [
-    "Finanzas"
-   ],
-   "ai_relevant": true,
-   "id": "a69203846edb",
-   "src": "reuters-ai",
-   "tier": 2,
-   "trust": "Agencia internacional",
-   "score": 7.45,
-   "enlace_pendiente_motivo": "sin_indice_del_medio",
+   "id": "e6db85db685b",
+   "src": "arxiv-ai",
+   "tier": 1,
+   "trust": "Repositorio de prepublicaciones",
+   "score": 7.65,
    "also": []
   }
  ]
