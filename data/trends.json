@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:54:15.142886+00:00",
+ "updated": "2026-12-03T00:25:36.043690+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-12",
@@ -18,8 +18,8 @@
   0,
   7,
   234,
-  694,
-  599
+  693,
+  660
  ],
  "semanas_comparables": [],
  "ejes": {
@@ -31,7 +31,7 @@
    0,
    35,
    114,
-   110
+   119
   ],
   "gobierno": [
    0,
@@ -40,8 +40,8 @@
    0,
    2,
    33,
-   108,
-   127
+   107,
+   137
   ],
   "empresas": [
    0,
@@ -51,7 +51,7 @@
    2,
    74,
    290,
-   270
+   298
   ],
   "herramientas": [
    0,
@@ -61,7 +61,7 @@
    5,
    103,
    304,
-   327
+   365
   ],
   "latam": [
    0,
@@ -71,14 +71,14 @@
    1,
    90,
    266,
-   149
+   170
   ]
  },
  "temas_suben": [
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "actual": 94,
+   "actual": 101,
    "anterior": 59,
    "serie": [
     0,
@@ -88,13 +88,13 @@
     0,
     15,
     59,
-    94
+    101
    ]
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "actual": 77,
+   "actual": 85,
    "anterior": 57,
    "serie": [
     0,
@@ -104,13 +104,13 @@
     0,
     20,
     57,
-    77
+    85
    ]
   },
   {
    "id": "salud",
    "nombre": "Salud",
-   "actual": 9,
+   "actual": 10,
    "anterior": 6,
    "serie": [
     0,
@@ -120,7 +120,23 @@
     0,
     4,
     6,
-    9
+    10
+   ]
+  },
+  {
+   "id": "mineria",
+   "nombre": "Minería e industria",
+   "actual": 22,
+   "anterior": 19,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    19,
+    22
    ]
   },
   {
@@ -172,35 +188,19 @@
    ]
   },
   {
-   "id": "mineria",
-   "nombre": "Minería e industria",
-   "actual": 19,
-   "anterior": 19,
+   "id": "ciberseguridad",
+   "nombre": "Ciberseguridad y fraude",
+   "actual": 33,
+   "anterior": 32,
    "serie": [
     0,
     0,
     0,
     0,
     0,
-    3,
-    19,
-    19
-   ]
-  },
-  {
-   "id": "sector-publico",
-   "nombre": "IA en el Estado",
-   "actual": 4,
-   "anterior": 4,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    4,
-    4
+    11,
+    32,
+    33
    ]
   }
  ],
@@ -208,7 +208,7 @@
   {
    "id": "amazon",
    "nombre": "Amazon",
-   "actual": 30,
+   "actual": 32,
    "anterior": 6,
    "serie": [
     0,
@@ -218,29 +218,13 @@
     0,
     1,
     6,
-    30
-   ]
-  },
-  {
-   "id": "anthropic",
-   "nombre": "Anthropic",
-   "actual": 69,
-   "anterior": 60,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    13,
-    60,
-    69
+    32
    ]
   },
   {
    "id": "google",
    "nombre": "Google",
-   "actual": 38,
+   "actual": 46,
    "anterior": 29,
    "serie": [
     0,
@@ -250,13 +234,13 @@
     0,
     18,
     29,
-    38
+    46
    ]
   },
   {
    "id": "nvidia",
    "nombre": "Nvidia",
-   "actual": 54,
+   "actual": 59,
    "anterior": 48,
    "serie": [
     0,
@@ -266,13 +250,29 @@
     0,
     10,
     48,
-    54
+    59
+   ]
+  },
+  {
+   "id": "anthropic",
+   "nombre": "Anthropic",
+   "actual": 70,
+   "anterior": 60,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    13,
+    60,
+    70
    ]
   },
   {
    "id": "apple",
    "nombre": "Apple",
-   "actual": 10,
+   "actual": 11,
    "anterior": 6,
    "serie": [
     0,
@@ -282,7 +282,23 @@
     0,
     0,
     6,
-    10
+    11
+   ]
+  },
+  {
+   "id": "openai",
+   "nombre": "OpenAI",
+   "actual": 55,
+   "anterior": 54,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    25,
+    54,
+    55
    ]
   },
   {
@@ -316,22 +332,6 @@
     11,
     8
    ]
-  },
-  {
-   "id": "ue",
-   "nombre": "Unión Europea",
-   "actual": 2,
-   "anterior": 7,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    7,
-    2
-   ]
   }
  ],
  "punto_ciego": [
@@ -344,14 +344,14 @@
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "mundo": 143,
-   "peru": 7
+   "mundo": 147,
+   "peru": 8
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "mundo": 119,
-   "peru": 9
+   "mundo": 125,
+   "peru": 11
   },
   {
    "id": "energia",
@@ -360,45 +360,45 @@
    "peru": 1
   },
   {
-   "id": "regulacion-ia",
-   "nombre": "Leyes y regulación de IA",
-   "mundo": 57,
-   "peru": 8
-  },
-  {
    "id": "salud",
    "nombre": "Salud",
-   "mundo": 14,
+   "mundo": 15,
    "peru": 2
+  },
+  {
+   "id": "regulacion-ia",
+   "nombre": "Leyes y regulación de IA",
+   "mundo": 58,
+   "peru": 8
   }
  ],
  "conteo_temas": {
-  "agentes": 168,
-  "regulacion-ia": 85,
-  "empleo": 51,
-  "banca": 50,
-  "chips": 154,
-  "ciberseguridad": 72,
-  "mercados": 126,
-  "salud": 19,
-  "educacion": 37,
+  "agentes": 175,
+  "regulacion-ia": 86,
+  "empleo": 53,
+  "banca": 53,
+  "chips": 162,
+  "ciberseguridad": 76,
+  "mercados": 133,
+  "salud": 20,
+  "educacion": 38,
   "datos-personales": 9,
   "derechos-autor": 8,
   "sector-publico": 12,
   "energia": 14,
-  "mineria": 41
+  "mineria": 44
  },
  "conteo_entidades": {
-  "openai": 129,
-  "anthropic": 142,
-  "google": 85,
+  "openai": 136,
+  "anthropic": 143,
+  "google": 93,
   "microsoft": 21,
-  "nvidia": 112,
-  "meta": 31,
-  "amazon": 37,
-  "apple": 16,
+  "nvidia": 117,
+  "meta": 34,
+  "amazon": 39,
+  "apple": 17,
   "ue": 12,
-  "china": 63,
+  "china": 67,
   "pcm": 4,
   "indecopi": 0,
   "sunat": 1,

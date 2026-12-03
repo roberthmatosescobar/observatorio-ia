@@ -1,36 +1,8 @@
 {
- "updated": "2026-12-02T11:46:26.743453-05:00",
+ "updated": "2026-12-02T19:18:42.619394-05:00",
  "from": "2026-11-25",
  "to": "2026-12-02",
  "items": [
-  {
-   "t": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
-   "u": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-   "d": "2026-12-02T10:50:23+00:00",
-   "s": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed, 12/02/2026 - 02:00 Opening: 02 December 2026 Closing: 08 January 2027 The Commission is collecting feedback on a draft addendum to the…",
-   "f": "Shaping Europe’s digital future",
-   "publisher_host": "digital-strategy.ec.europa.eu",
-   "axes": [
-    "regulacion",
-    "gobierno"
-   ],
-   "region": "INT",
-   "type": "norma",
-   "areas": [],
-   "ai_relevant": true,
-   "id": "7e238ab77dda",
-   "src": "eu-ai-act",
-   "tier": 3,
-   "trust": "Oficial",
-   "score": 9.04,
-   "enlace_origen": "indice_publico",
-   "also": [
-    {
-     "f": "Comisión Europea, estrategia digital",
-     "u": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
-    }
-   ]
-  },
   {
    "t": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
    "u": "https://lacamara.pe/peru-destaca-en-soberania-de-datos-pero-solo-el-5-de-empresas-escala-uso-de-la-ia/",
@@ -52,33 +24,63 @@
    "src": "camara-lima",
    "tier": 2,
    "trust": "Gremio empresarial",
-   "score": 8.89,
-   "also": []
+   "score": 9.08,
+   "also": [
+    {
+     "f": "lacamara.pe",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDJ5dzNZdURqdkJ2ZGdacWt3NjhUZVYyMUdETW9DallLX19EaXdhbkVLU1VMWFM5RG45d0Zua1diLXEwMGZ1UFZTX2U0eWFfal9hNVhJYlpXUTBOR3paY0ctU1hnbjcxVm9zWGRfN1VJVFExQzdWcjdSRlFsSGs0bEc0dWp0Rjc1c2EyMXpCaFpySjl1cmdWMUdLcHFYYjR4YkFWWA?oc=5"
+    }
+   ]
   },
   {
-   "t": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data",
-   "u": "https://arxiv.org/abs/2612.00434",
-   "d": "2026-12-02T05:00:00+00:00",
-   "s": "arXiv:2612.00434v1 Announce Type: cross Abstract: Banks are evaluating GenAI and tool-using agents for customer operations, risk management, software engineering and data services. Existing guidance is largely supplied as reference architectures or strategic recommendations. Fewer approaches specify decisions that can…",
-   "f": "arXiv · Artificial Intelligence",
+   "t": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+   "u": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+   "d": "2026-12-02T10:50:23+00:00",
+   "s": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed, 12/02/2026 - 02:00 Opening: 02 December 2026 Closing: 08 January 2027 The Commission is collecting feedback on a draft addendum to the…",
+   "f": "Shaping Europe’s digital future",
+   "publisher_host": "digital-strategy.ec.europa.eu",
+   "axes": [
+    "regulacion",
+    "gobierno"
+   ],
+   "region": "INT",
+   "type": "norma",
+   "areas": [],
+   "ai_relevant": true,
+   "id": "7e238ab77dda",
+   "enlace_origen": "indice_publico",
+   "src": "eu-ai-act",
+   "tier": 3,
+   "trust": "Oficial",
+   "score": 8.83,
+   "also": [
+    {
+     "f": "Comisión Europea, estrategia digital",
+     "u": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+    }
+   ]
+  },
+  {
+   "t": "Flock to cut 30% of workforce as AI surveillance backlash takes toll",
+   "u": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
+   "d": "2026-12-02T21:15:23+00:00",
+   "s": "Start-up says past year has been ‘challenging’ as US lawmakers take steps to limit use of its camera technology",
+   "f": "Financial Times",
    "axes": [
     "gobierno",
-    "empresas",
-    "herramientas"
+    "empresas"
    ],
    "region": "INT",
    "type": "estudio",
    "areas": [
-    "Finanzas",
-    "Administración",
-    "Tecnología"
+    "Administración"
    ],
    "ai_relevant": true,
-   "id": "e6db85db685b",
-   "src": "arxiv-ai",
-   "tier": 1,
-   "trust": "Repositorio de prepublicaciones",
-   "score": 7.37,
+   "id": "3c08e33ef04c",
+   "src": "ft-ai",
+   "tier": 2,
+   "trust": "Prensa de negocios",
+   "score": 7.92,
    "also": []
   }
  ]

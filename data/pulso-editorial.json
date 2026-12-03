@@ -1,18 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T16:54:19.060Z",
+  "generatedAt": "2026-12-03T00:25:38.284Z",
   "week": "2026-11-30",
   "windowFrom": "2026-11-25",
   "windowTo": "2026-12-02",
   "selection": [
-    {
-      "id": "7e238ab77dda",
-      "title": "Consulta sobre el proyecto de directrices sobre prácticas prohibidas para los sistemas de inteligencia artificial que generan material no confidencial y material de abuso sexual infantil",
-      "source": "Shaping Europe’s digital future",
-      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-      "date": "2026-12-02T10:50:23+00:00",
-      "original": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material"
-    },
     {
       "id": "d566add3bf56",
       "title": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
@@ -20,6 +12,14 @@
       "url": "https://lacamara.pe/peru-destaca-en-soberania-de-datos-pero-solo-el-5-de-empresas-escala-uso-de-la-ia/",
       "date": "2026-12-02T16:31:19+00:00",
       "original": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA"
+    },
+    {
+      "id": "7e238ab77dda",
+      "title": "Consulta sobre el proyecto de directrices sobre prácticas prohibidas para los sistemas de inteligencia artificial que generan material no confidencial y material de abuso sexual infantil",
+      "source": "Shaping Europe’s digital future",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "date": "2026-12-02T10:50:23+00:00",
+      "original": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material"
     },
     {
       "id": "872b367ceefe",
@@ -30,20 +30,20 @@
       "original": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA"
     },
     {
-      "id": "377319bb1c8e",
-      "title": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera",
-      "source": "El Peruano",
-      "url": "https://elperuano.pe/noticia/309701-inteligencia-artificial-y-banca-los-desafios-legales-y-tecnologicos-de-una-transformacion-financiera",
-      "date": "2026-11-25T18:35:00+00:00",
-      "original": "Inteligencia artificial y banca: los desafíos legales y tecnológicos de una transformación financiera"
+      "id": "ba0bd2ce5229",
+      "title": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo",
+      "source": "El Comercio Tecnología",
+      "url": "https://elcomercio.pe/tecnologia/inteligencia-artificial/una-inteligencia-artificial-europea-ocho-gigantes-industriales-se-unen-para-acelerar-su-desarrollo-union-europea-emmanuel-macron-noticia/",
+      "date": "2026-12-02T21:02:06+00:00",
+      "original": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo"
     },
     {
-      "id": "33a10cb59500",
-      "title": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”",
-      "source": "El Comercio",
-      "url": "https://elcomercio.pe/economia/peru/patricia-stuart-rectora-de-la-universidad-de-lima-estamos-culminando-la-creacion-de-un-agente-de-ia-para-la-parte-administrativa-de-la-universidad-cade-ejecutivos-2026-cade-ejecutivos-cade-apuesplan-noticia/",
-      "date": "2026-12-01T18:33:05+00:00",
-      "original": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”"
+      "id": "3c08e33ef04c",
+      "title": "Reloj para cortar el 30% de la fuerza de trabajo como retroceso de vigilancia de IA toma peaje",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
+      "date": "2026-12-02T21:15:23+00:00",
+      "original": "Flock to cut 30% of workforce as AI surveillance backlash takes toll"
     },
     {
       "id": "f6c5b34424d0",
@@ -54,20 +54,28 @@
       "original": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok"
     },
     {
-      "id": "e2c97959d3ce",
-      "title": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA",
-      "source": "Andina",
-      "url": "https://andina.pe/agencia/noticia-atencion-emprendedor-lanzan-talleres-gratuitos-para-aprender-a-crear-contenido-ia-1102033.aspx",
-      "date": "2026-11-30T18:00:00-05:00",
-      "original": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA"
+      "id": "33a10cb59500",
+      "title": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/economia/peru/patricia-stuart-rectora-de-la-universidad-de-lima-estamos-culminando-la-creacion-de-un-agente-de-ia-para-la-parte-administrativa-de-la-universidad-cade-ejecutivos-2026-cade-ejecutivos-cade-apuesplan-noticia/",
+      "date": "2026-12-01T18:33:05+00:00",
+      "original": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”"
     },
     {
-      "id": "b46518330bf2",
-      "title": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue",
+      "id": "da2cb28db0e1",
+      "title": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial",
+      "source": "Cámara de Comercio de Lima",
+      "url": "https://lacamara.pe/google-cloud-summit-peru-nuevas-soluciones-de-ia-buscan-acelerar-la-transformacion-empresarial-ccl-asociados/",
+      "date": "2026-12-02T19:05:46+00:00",
+      "original": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial"
+    },
+    {
+      "id": "2aaae86daaf0",
+      "title": "Los Dots de ChatGPT ya disponibles en todo el mundo para usuarios Plus, Pro y Business",
       "source": "Andina",
-      "url": "https://andina.pe/agencia/noticia-ingenieros-peruanos-desarrollan-plataforma-usa-ia-para-anticipar-brotes-dengue-1102039.aspx",
-      "date": "2026-12-01T07:00:00-05:00",
-      "original": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue"
+      "url": "https://andina.pe/agencia/noticia-los-dots-chatgpt-ya-disponibles-todo-mundo-para-usuarios-plus-pro-y-business-1102274.aspx",
+      "date": "2026-12-02T12:11:00-05:00",
+      "original": "Los Dots de ChatGPT ya disponibles en todo el mundo para usuarios Plus, Pro y Business"
     },
     {
       "id": "9c64b5036869",
@@ -76,25 +84,9 @@
       "url": "https://elperuano.pe/noticia/309848-inteligencia-artificial-en-el-trabajo-cinco-obligaciones-legales-que-deben-cumplir-los-empleadores",
       "date": "2026-11-27T16:51:00+00:00",
       "original": "Inteligencia artificial en el trabajo: cinco obligaciones legales que deben cumplir los empleadores"
-    },
-    {
-      "id": "053524ef6bc6",
-      "title": "La prohibición de las aplicaciones de \"nudificación\" de la UE comienza a aplicarse",
-      "source": "Comisión Europea, estrategia digital",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-      "date": "2026-12-02T08:58:00+00:00",
-      "original": "EU ban on AI ‘nudification' apps starts to apply"
     }
   ],
   "highlights": [
-    {
-      "id": "7e238ab77dda",
-      "title": "Consulta sobre el proyecto de directrices sobre prácticas prohibidas para los sistemas de inteligencia artificial que generan material no confidencial y material de abuso sexual infantil",
-      "source": "Shaping Europe’s digital future",
-      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-      "date": "2026-12-02T10:50:23+00:00",
-      "original": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material"
-    },
     {
       "id": "d566add3bf56",
       "title": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
@@ -104,28 +96,36 @@
       "original": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA"
     },
     {
-      "id": "33a10cb59500",
-      "title": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”",
-      "source": "El Comercio",
-      "url": "https://elcomercio.pe/economia/peru/patricia-stuart-rectora-de-la-universidad-de-lima-estamos-culminando-la-creacion-de-un-agente-de-ia-para-la-parte-administrativa-de-la-universidad-cade-ejecutivos-2026-cade-ejecutivos-cade-apuesplan-noticia/",
-      "date": "2026-12-01T18:33:05+00:00",
-      "original": "Patricia Stuart, rectora de la Universidad de Lima: “Estamos culminando la creación de un agente de IA para la parte administrativa de la universidad”"
+      "id": "7e238ab77dda",
+      "title": "Consulta sobre el proyecto de directrices sobre prácticas prohibidas para los sistemas de inteligencia artificial que generan material no confidencial y material de abuso sexual infantil",
+      "source": "Shaping Europe’s digital future",
+      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "date": "2026-12-02T10:50:23+00:00",
+      "original": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material"
     },
     {
-      "id": "f6c5b34424d0",
-      "title": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok",
-      "source": "Infobae Tecno",
-      "url": "https://www.infobae.com/tecno/2026/12/01/demandan-a-elon-musk-y-xai-por-crear-imagenes-explicitas-de-ninos-reales-con-grok/",
-      "date": "2026-12-01T23:59:03+00:00",
-      "original": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok"
+      "id": "ba0bd2ce5229",
+      "title": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo",
+      "source": "El Comercio Tecnología",
+      "url": "https://elcomercio.pe/tecnologia/inteligencia-artificial/una-inteligencia-artificial-europea-ocho-gigantes-industriales-se-unen-para-acelerar-su-desarrollo-union-europea-emmanuel-macron-noticia/",
+      "date": "2026-12-02T21:02:06+00:00",
+      "original": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo"
     },
     {
-      "id": "053524ef6bc6",
-      "title": "La prohibición de las aplicaciones de \"nudificación\" de la UE comienza a aplicarse",
-      "source": "Comisión Europea, estrategia digital",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-      "date": "2026-12-02T08:58:00+00:00",
-      "original": "EU ban on AI ‘nudification' apps starts to apply"
+      "id": "3c08e33ef04c",
+      "title": "Reloj para cortar el 30% de la fuerza de trabajo como retroceso de vigilancia de IA toma peaje",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
+      "date": "2026-12-02T21:15:23+00:00",
+      "original": "Flock to cut 30% of workforce as AI surveillance backlash takes toll"
+    },
+    {
+      "id": "da2cb28db0e1",
+      "title": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial",
+      "source": "Cámara de Comercio de Lima",
+      "url": "https://lacamara.pe/google-cloud-summit-peru-nuevas-soluciones-de-ia-buscan-acelerar-la-transformacion-empresarial-ccl-asociados/",
+      "date": "2026-12-02T19:05:46+00:00",
+      "original": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial"
     }
   ],
   "models": [
@@ -182,7 +182,7 @@
         "title": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial",
         "source": "Cámara de Comercio de Lima",
         "url": "https://lacamara.pe/google-cloud-summit-peru-nuevas-soluciones-de-ia-buscan-acelerar-la-transformacion-empresarial-ccl-asociados/",
-        "date": "2026-11-30T20:31:46+00:00",
+        "date": "2026-12-02T19:05:46+00:00",
         "original": "Google Cloud Summit Perú: nuevas soluciones de IA buscan acelerar la transformación empresarial"
       },
       {
@@ -432,6 +432,30 @@
         "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
         "date": "2026-12-02T08:58:00+00:00",
         "original": "EU ban on AI ‘nudification' apps starts to apply"
+      },
+      {
+        "id": "ba0bd2ce5229",
+        "title": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo",
+        "source": "El Comercio Tecnología",
+        "url": "https://elcomercio.pe/tecnologia/inteligencia-artificial/una-inteligencia-artificial-europea-ocho-gigantes-industriales-se-unen-para-acelerar-su-desarrollo-union-europea-emmanuel-macron-noticia/",
+        "date": "2026-12-02T21:02:06+00:00",
+        "original": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo"
+      },
+      {
+        "id": "3c08e33ef04c",
+        "title": "Reloj para cortar el 30% de la fuerza de trabajo como retroceso de vigilancia de IA toma peaje",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
+        "date": "2026-12-02T21:15:23+00:00",
+        "original": "Flock to cut 30% of workforce as AI surveillance backlash takes toll"
+      },
+      {
+        "id": "2aaae86daaf0",
+        "title": "Los Dots de ChatGPT ya disponibles en todo el mundo para usuarios Plus, Pro y Business",
+        "source": "Andina",
+        "url": "https://andina.pe/agencia/noticia-los-dots-chatgpt-ya-disponibles-todo-mundo-para-usuarios-plus-pro-y-business-1102274.aspx",
+        "date": "2026-12-02T12:11:00-05:00",
+        "original": "Los Dots de ChatGPT ya disponibles en todo el mundo para usuarios Plus, Pro y Business"
       }
     ]
   }
