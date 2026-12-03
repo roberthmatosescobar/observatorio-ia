@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T13:25:51.416Z",
+  "generatedAt": "2026-12-03T19:10:23.191Z",
   "week": "2026-11-30",
   "windowFrom": "2026-11-26",
   "windowTo": "2026-12-03",
@@ -30,6 +30,22 @@
       "original": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA"
     },
     {
+      "id": "bf5d60b24c1b",
+      "title": "Jensen Huang considera “poco probable que el ejército chino dependa de tecnología de Estados Unidos”",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/mundo/eeuu/jensen-huang-considera-poco-probable-que-el-ejercito-chino-dependa-de-tecnologia-de-estados-unidos-ultimas-noticia/",
+      "date": "2026-12-03T17:26:26+00:00",
+      "original": "Jensen Huang considera “poco probable que el ejército chino dependa de tecnología de Estados Unidos”"
+    },
+    {
+      "id": "bb6cf95d6ae0",
+      "title": "Chips de Nvidia ayudaron a entrenar la IA del satélite de China usado por Irán contra Estados Unidos",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/mundo/eeuu/chips-de-nvidia-ayudaron-a-entrenar-la-ia-del-satelite-de-china-usado-por-iran-contra-estados-unidos-noticia/",
+      "date": "2026-12-03T16:10:20+00:00",
+      "original": "Chips de Nvidia ayudaron a entrenar la IA del satélite de China usado por Irán contra Estados Unidos"
+    },
+    {
       "id": "43354e5202d6",
       "title": "Un Marco de Gobernanza Reguladora para la Detección de Fraudes Financieros por AI en la Banca U.S.: Integrando OCC, SR 11-7, CFPB y FinCEN Requisitos de Cumplimiento para el Desarrollo Modelo, Validación y Monitoreo de Ciclos de Vida",
       "source": "arXiv · Artificial Intelligence",
@@ -44,14 +60,6 @@
       "url": "https://andina.pe/agencia/noticia-fenomeno-nino-desarrollan-tecnologia-ia-para-localizar-a-personas-tras-huaicos-1102331.aspx",
       "date": "2026-12-03T08:07:00-05:00",
       "original": "Fenómeno El Niño: desarrollan tecnología con IA para localizar a personas tras huaicos"
-    },
-    {
-      "id": "ba0bd2ce5229",
-      "title": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo",
-      "source": "El Comercio Tecnología",
-      "url": "https://elcomercio.pe/tecnologia/inteligencia-artificial/una-inteligencia-artificial-europea-ocho-gigantes-industriales-se-unen-para-acelerar-su-desarrollo-union-europea-emmanuel-macron-noticia/",
-      "date": "2026-12-02T21:02:06+00:00",
-      "original": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo"
     },
     {
       "id": "f6c5b34424d0",
@@ -76,24 +84,24 @@
       "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
       "date": "2026-12-03T12:48:26+00:00",
       "original": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio"
-    },
-    {
-      "id": "228b4aa7de68",
-      "title": "Cuando AI falla, ¿qué funciona? A Data-Driven Taxonomy of Real-World AI Risk Mitigation Strategies",
-      "source": "arXiv · Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2603.04259",
-      "date": "2026-12-03T05:00:00+00:00",
-      "original": "When AI Fails, What Works? A Data-Driven Taxonomy of Real-World AI Risk Mitigation Strategies"
     }
   ],
   "highlights": [
     {
-      "id": "d566add3bf56",
-      "title": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
-      "source": "Cámara de Comercio de Lima",
-      "url": "https://lacamara.pe/peru-destaca-en-soberania-de-datos-pero-solo-el-5-de-empresas-escala-uso-de-la-ia/",
-      "date": "2026-12-02T16:31:19+00:00",
-      "original": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA"
+      "id": "bf5d60b24c1b",
+      "title": "Jensen Huang considera “poco probable que el ejército chino dependa de tecnología de Estados Unidos”",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/mundo/eeuu/jensen-huang-considera-poco-probable-que-el-ejercito-chino-dependa-de-tecnologia-de-estados-unidos-ultimas-noticia/",
+      "date": "2026-12-03T17:26:26+00:00",
+      "original": "Jensen Huang considera “poco probable que el ejército chino dependa de tecnología de Estados Unidos”"
+    },
+    {
+      "id": "bb6cf95d6ae0",
+      "title": "Chips de Nvidia ayudaron a entrenar la IA del satélite de China usado por Irán contra Estados Unidos",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/mundo/eeuu/chips-de-nvidia-ayudaron-a-entrenar-la-ia-del-satelite-de-china-usado-por-iran-contra-estados-unidos-noticia/",
+      "date": "2026-12-03T16:10:20+00:00",
+      "original": "Chips de Nvidia ayudaron a entrenar la IA del satélite de China usado por Irán contra Estados Unidos"
     },
     {
       "id": "43354e5202d6",
@@ -112,14 +120,6 @@
       "original": "Fenómeno El Niño: desarrollan tecnología con IA para localizar a personas tras huaicos"
     },
     {
-      "id": "ba0bd2ce5229",
-      "title": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo",
-      "source": "El Comercio Tecnología",
-      "url": "https://elcomercio.pe/tecnologia/inteligencia-artificial/una-inteligencia-artificial-europea-ocho-gigantes-industriales-se-unen-para-acelerar-su-desarrollo-union-europea-emmanuel-macron-noticia/",
-      "date": "2026-12-02T21:02:06+00:00",
-      "original": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo"
-    },
-    {
       "id": "3c08e33ef04c",
       "title": "El bloqueo para reducir el 28% de la fuerza de trabajo mientras que el retroceso de vigilancia de IA toma el peaje",
       "source": "Financial Times",
@@ -128,7 +128,17 @@
       "original": "Flock to cut 28% of workforce as AI surveillance backlash takes toll"
     }
   ],
-  "models": [],
+  "models": [
+    {
+      "id": "cc1f9018dde7",
+      "title": "Introducción de instrucciones de media conversación en la API de Gemini",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-03T18:00:00+00:00",
+      "original": "Introducing mid-conversation instructions in the Gemini API",
+      "type": "lanzamientos"
+    }
+  ],
   "approved": {},
   "issue": {
     "week": "2026-11-30",
@@ -254,14 +264,6 @@
         "url": "https://arxiv.org/abs/2611.36355",
         "date": "2026-11-30T05:00:00+00:00",
         "original": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance"
-      },
-      {
-        "id": "5b3b31c29e10",
-        "title": "Brooke Weddle, socia senior de McKinsey & Company: “El 20% de las organizaciones está capturando valor empresarial de la IA”",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/economia/brooke-weddle-socia-senior-de-mckinsey-company-el-20-de-las-organizaciones-esta-capturando-valor-empresarial-de-la-ia-noticia/",
-        "date": "2026-11-26T16:49:14+00:00",
-        "original": "Brooke Weddle, socia senior de McKinsey & Company: “El 20% de las organizaciones está capturando valor empresarial de la IA”"
       },
       {
         "id": "9c52abca0b68",
@@ -470,6 +472,22 @@
         "url": "https://arxiv.org/abs/2603.04259",
         "date": "2026-12-03T05:00:00+00:00",
         "original": "When AI Fails, What Works? A Data-Driven Taxonomy of Real-World AI Risk Mitigation Strategies"
+      },
+      {
+        "id": "bf5d60b24c1b",
+        "title": "Jensen Huang considera “poco probable que el ejército chino dependa de tecnología de Estados Unidos”",
+        "source": "El Comercio",
+        "url": "https://elcomercio.pe/mundo/eeuu/jensen-huang-considera-poco-probable-que-el-ejercito-chino-dependa-de-tecnologia-de-estados-unidos-ultimas-noticia/",
+        "date": "2026-12-03T17:26:26+00:00",
+        "original": "Jensen Huang considera “poco probable que el ejército chino dependa de tecnología de Estados Unidos”"
+      },
+      {
+        "id": "bb6cf95d6ae0",
+        "title": "Chips de Nvidia ayudaron a entrenar la IA del satélite de China usado por Irán contra Estados Unidos",
+        "source": "El Comercio",
+        "url": "https://elcomercio.pe/mundo/eeuu/chips-de-nvidia-ayudaron-a-entrenar-la-ia-del-satelite-de-china-usado-por-iran-contra-estados-unidos-noticia/",
+        "date": "2026-12-03T16:10:20+00:00",
+        "original": "Chips de Nvidia ayudaron a entrenar la IA del satélite de China usado por Irán contra Estados Unidos"
       }
     ]
   }

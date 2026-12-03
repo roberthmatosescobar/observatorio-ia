@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:18:39.792037-05:00",
+ "updated": "2026-12-03T14:03:26.793518-05:00",
  "from": "2026-11-26",
  "to": "2026-12-03",
  "items": [
@@ -24,7 +24,7 @@
    "src": "camara-lima",
    "tier": 2,
    "trust": "Gremio empresarial",
-   "score": 8.72,
+   "score": 8.56,
    "also": [
     {
      "f": "lacamara.pe",
@@ -52,7 +52,7 @@
    "src": "eu-ai-act",
    "tier": 3,
    "trust": "Oficial",
-   "score": 8.46,
+   "score": 8.31,
    "also": [
     {
      "f": "Comisión Europea, estrategia digital",
@@ -80,7 +80,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 7.55,
+   "score": 7.39,
    "also": []
   }
  ]
