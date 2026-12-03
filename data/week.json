@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T19:18:42.619394-05:00",
- "from": "2026-11-25",
- "to": "2026-12-02",
+ "updated": "2026-12-03T08:18:39.792037-05:00",
+ "from": "2026-11-26",
+ "to": "2026-12-03",
  "items": [
   {
    "t": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
@@ -24,7 +24,7 @@
    "src": "camara-lima",
    "tier": 2,
    "trust": "Gremio empresarial",
-   "score": 9.08,
+   "score": 8.72,
    "also": [
     {
      "f": "lacamara.pe",
@@ -52,7 +52,7 @@
    "src": "eu-ai-act",
    "tier": 3,
    "trust": "Oficial",
-   "score": 8.83,
+   "score": 8.46,
    "also": [
     {
      "f": "Comisión Europea, estrategia digital",
@@ -61,7 +61,7 @@
    ]
   },
   {
-   "t": "Flock to cut 30% of workforce as AI surveillance backlash takes toll",
+   "t": "Flock to cut 28% of workforce as AI surveillance backlash takes toll",
    "u": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
    "d": "2026-12-02T21:15:23+00:00",
    "s": "Start-up says past year has been ‘challenging’ as US lawmakers take steps to limit use of its camera technology",
@@ -80,7 +80,7 @@
    "src": "ft-ai",
    "tier": 2,
    "trust": "Prensa de negocios",
-   "score": 7.92,
+   "score": 7.55,
    "also": []
   }
  ]

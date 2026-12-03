@@ -1,81 +1,77 @@
 {
- "updated": "2026-12-02T19:18:42.619394-05:00",
+ "updated": "2026-12-03T08:18:39.792037-05:00",
  "sources_ok": 103,
  "sources_total": 103,
  "calidad": {
-  "con_extracto_pct": 64,
+  "con_extracto_pct": 65,
   "eje_principal_pct": {
    "regulacion": 15,
-   "gobierno": 13,
+   "gobierno": 14,
    "empresas": 39,
    "herramientas": 27,
    "latam": 6
   },
-  "con_tipo_pct": 23,
-  "agrupadas": 29,
-  "enlace_directo_pct": 67,
-  "candidatas_total": 1193,
-  "candidatas_con_extracto": 706,
-  "candidatas_enlace_directo": 736,
-  "extractos_consultados": 4,
-  "enlaces_recuperados_en_corrida": 15,
+  "con_tipo_pct": 24,
+  "agrupadas": 34,
+  "enlace_directo_pct": 68,
+  "candidatas_total": 1275,
+  "candidatas_con_extracto": 760,
+  "candidatas_enlace_directo": 790,
+  "extractos_consultados": 2,
+  "enlaces_recuperados_en_corrida": 12,
   "recuperadas_publicadas": 29,
-  "nuevas": 62,
-  "nuevas_con_enlace_directo": 38,
-  "nuevas_recuperadas_en_indice": 5,
-  "recuperadas_despues_del_primer_intento": 2,
+  "nuevas": 98,
+  "nuevas_con_enlace_directo": 62,
+  "nuevas_recuperadas_en_indice": 3,
+  "recuperadas_despues_del_primer_intento": 0,
   "nuevas_sin_enlace_motivos": {
-   "sin_indice_del_medio": 20,
-   "indice_no_disponible": 3,
-   "titular_ausente_del_indice": 1
+   "sin_indice_del_medio": 32,
+   "indice_no_disponible": 2,
+   "titular_ausente_del_indice": 2
   },
   "sin_enlace_motivos": {
-   "sin_indice_del_medio": 279,
+   "sin_indice_del_medio": 287,
    "titular_ausente_del_indice": 60,
-   "indice_no_disponible": 22,
+   "indice_no_disponible": 23,
    "fecha_fuera_de_rango": 1
   },
-  "en_reintento_suplementario": 22,
+  "en_reintento_suplementario": 24,
   "tecnologia_y_modelos": {
-   "total": 299,
+   "total": 309,
    "por_tipo": {
     "estudio": 36,
-    "caso": 15,
-    "noticia": 248
+    "caso": 17,
+    "noticia": 256
    },
    "principales_fuentes": {
-    "Reuters": 22,
+    "Reuters": 23,
+    "Infobae Tecno": 20,
+    "arXiv · Artificial Intelligence": 18,
     "The Decoder": 18,
-    "Hugging Face": 17,
-    "Infobae Tecno": 16,
-    "arXiv · Artificial Intelligence": 16,
+    "Hugging Face": 18,
     "Xataka": 16,
     "TechCrunch": 14,
+    "Financial Times": 11,
     "AFR": 11,
-    "Financial Times": 10,
-    "Latent Space": 10
+    "theneuron.ai": 9
    }
   },
-  "peru": 133
+  "peru": 138
  },
  "exclusiones": {
   "sin_titular_o_enlace": 0,
-  "fuera_de_ventana": 3318,
-  "sin_relevancia": 2561,
+  "fuera_de_ventana": 3305,
+  "sin_relevancia": 2393,
   "fuente_retirada": 0,
-  "medio_fuera_de_busqueda_general": 92,
-  "vigencia_7_dias_agregador": 95,
+  "medio_fuera_de_busqueda_general": 95,
+  "vigencia_7_dias_agregador": 114,
   "vigencia_7_dias_peru": 0,
-  "no_consultadas_por_limite_de_indice": 40,
-  "indice_sin_metadatos_publicables": 16,
-  "agrupadas_como_cobertura": 67,
+  "no_consultadas_por_limite_de_indice": 42,
+  "indice_sin_metadatos_publicables": 15,
+  "agrupadas_como_cobertura": 74,
   "por_calidad_de_ficha": 0
  },
  "exclusiones_medios_peru": [
-  {
-   "titulo": "Adaviv introduce inteligencia artificial en el arándano peruano con monitoreo desde el celular",
-   "medio": "Redagrícola"
-  },
   {
    "titulo": "Autoequipo implementa tecnología AI-BSD en cargadores frontales Holcim Perú",
    "medio": "Rumbo Minero"
@@ -89,6 +85,18 @@
    "medio": "Mercado Negro"
   },
   {
+   "titulo": "¿Y si la inteligencia artificial general llegara en 2027?",
+   "medio": "Forbes Perú"
+  },
+  {
+   "titulo": "Más que carga: DP World busca plataformas logísticas en Perú y Ecuador",
+   "medio": "BNamericas"
+  },
+  {
+   "titulo": "Capacitación minera: inteligencia artificial y análisis de datos lideran las demandas de formación del sector",
+   "medio": "Portal Minero"
+  },
+  {
    "titulo": "Ingemmet publica mapas con IA para explorar oro y minerales críticos",
    "medio": "Rumbo Minero"
   },
@@ -97,68 +105,8 @@
    "medio": "Infobae"
   },
   {
-   "titulo": "Ingemmet incorpora mapas con IA para impulsar la exploración minera en Perú",
-   "medio": "Minart | Portal de Noticias ✓"
-  },
-  {
-   "titulo": "¿Y si la inteligencia artificial general llegara en 2027?",
-   "medio": "Forbes Perú"
-  },
-  {
-   "titulo": "De Itaú a Bci, cómo y cuánto están invirtiendo los grandes bancos en IA y tecnología",
-   "medio": "BNamericas"
-  },
-  {
-   "titulo": "Más que carga: DP World busca plataformas logísticas en Perú y Ecuador",
-   "medio": "BNamericas"
-  },
-  {
-   "titulo": "Meta lanza Meta One: suscripción con IA de pago llega a Instagram, Facebook y WhatsApp",
-   "medio": "Diario Ahora"
-  },
-  {
-   "titulo": "Capacitación minera: inteligencia artificial y análisis de datos lideran las demandas de formación del sector",
-   "medio": "Portal Minero"
-  },
-  {
-   "titulo": "Tumi Robotics: startup peruana de robots triplica ventas",
-   "medio": "El Ecosistema Startup"
-  },
-  {
    "titulo": "Gobierno aprueba suspensión perfecta de labores por fenómeno El Niño, solo cuando no haya otra alternativa",
    "medio": "Infobae"
-  },
-  {
-   "titulo": "El BID destinará hasta 10.000 millones de dólares a proyectos de desarrollo en Perú",
-   "medio": "El Universo"
-  },
-  {
-   "titulo": "La actividad minera en la selva amazónica crece un 27 % en nueve meses, según revelan nuevos datos respaldados por inteligencia artificial",
-   "medio": "Plan V"
-  },
-  {
-   "titulo": "Cómo facturar y revisar nóminas por WhatsApp: aplica desde pymes",
-   "medio": "Infobae"
-  },
-  {
-   "titulo": "eCommerce DAY Tour 2027 llegará a Perú en junio con foros y competencias de IA",
-   "medio": "Serperuano"
-  },
-  {
-   "titulo": "IAB Perú celebra 20 años y reconoce a 20 figuras de la industria digital",
-   "medio": "Serperuano"
-  },
-  {
-   "titulo": "La bolsa en montaña rusa: por qué cayó, por qué rebotó y qué hacer con tu dinero ahora",
-   "medio": "Serperuano"
-  },
-  {
-   "titulo": "Geotecnia: la base invisible de los grandes proyectos. Por Fernando Morales Bravo, Gerente de Ingeniería de Arcadis Chile y Perú",
-   "medio": "G5noticias"
-  },
-  {
-   "titulo": "Grupo Eco Plaza renueva su imagen con nuevo logo y su estrategia de rebranding",
-   "medio": "Serperuano"
   },
   {
    "titulo": "¿Tu empresa sabe qué herramientas de IA utilizan sus trabajadores?",
@@ -169,31 +117,71 @@
    "medio": "Infomercado"
   },
   {
-   "titulo": "Marcas chinas ya concentran el 40% de autos nuevos en Perú y presionan a la baja el ticket promedio del mercado",
-   "medio": "Infomercado"
-  },
-  {
    "titulo": "Empleo en Perú: las 5 habilidades que serán más valoradas por las empresas en 2027 ante el avance de la IA",
    "medio": "Infobae"
-  },
-  {
-   "titulo": "VIII Jornada Internacional sobre Conducta Responsable en Investigación abordó el uso ético y responsable de la inteligencia artificial",
-   "medio": "Universidad Peruana Cayetano Heredia"
   },
   {
    "titulo": "Perú: las 5 habilidades que las empresas pedirán en 2027",
    "medio": "El Ecosistema Startup"
   },
   {
+   "titulo": "Aprueban La Directiva Que Establece El Perfil Y Las Responsabilidades Del Oficial De Inteligencia Artificial (OIA)",
+   "medio": "Legal 500"
+  },
+  {
    "titulo": "Huawei impulsa talento digital en Perú",
    "medio": "America Sistemas"
+  },
+  {
+   "titulo": "Zoho Campaigns amplía sus capacidades con agentes de inteligencia artificial",
+   "medio": "Portal ERP"
   },
   {
    "titulo": "Deepfakes en Perú: Congreso propone sancionar la difusión de imágenes y videos generados con inteligencia artificial",
    "medio": "Revista Caretas"
   },
   {
-   "titulo": "APROPO presenta NOA, servicio gratuito con IA para orientar a adolescentes",
+   "titulo": "Ley N° 32743: El Poder Ejecutivo Podrá Introducir Cambios Normativos Durante Los Próximos 90 Días",
+   "medio": "Legal 500"
+  },
+  {
+   "titulo": "BBVA proyecta duplicar su financiación en Perú y alcanzar los S/ 556.000 millones al 2030",
+   "medio": "Infobae"
+  },
+  {
+   "titulo": "Empresas que aprenden: cómo transformar decisiones en conocimiento institucional y conoce la estrategia para adaptarse a los cambios del mercado",
+   "medio": "Infobae"
+  },
+  {
+   "titulo": "eCommerce DAY Tour 2027 llegará a Perú en junio con foros y competencias de IA",
+   "medio": "Serperuano"
+  },
+  {
+   "titulo": "AI Content Fest 2026: talleres gratuitos de IA para emprendedores en Lima",
+   "medio": "Serperuano"
+  },
+  {
+   "titulo": "Hikvision lanza soporte técnico con IA por WhatsApp para sus sistemas de seguridad",
+   "medio": "Serperuano"
+  },
+  {
+   "titulo": "Huawei concluye la décima edición de Seeds for the Future en Perú",
+   "medio": "Serperuano"
+  },
+  {
+   "titulo": "La bolsa en montaña rusa: por qué cayó, por qué rebotó y qué hacer con tu dinero ahora",
+   "medio": "Serperuano"
+  },
+  {
+   "titulo": "Tecnología agrícola de O’Higgins despierta interés de inversionistas de Perú y México",
+   "medio": "Tour Innovación"
+  },
+  {
+   "titulo": "Ingemmet incorpora mapas con IA para explorar oro y minerales críticos",
+   "medio": "Serperuano"
+  },
+  {
+   "titulo": "Grupo Eco Plaza renueva su imagen con nuevo logo y su estrategia de rebranding",
    "medio": "Serperuano"
   },
   {
@@ -201,24 +189,24 @@
    "medio": "Revista Economía"
   },
   {
-   "titulo": "Solo el 9% de las empresas ha integrado completamente la IA en su estrategia y operaciones",
-   "medio": "PressPeru"
-  },
-  {
-   "titulo": "El profesional en ingeniería que buscan las empresas ya no es el mismo",
-   "medio": "PressPeru"
+   "titulo": "¿Tu empresa sabe qué herramientas de IA utilizan sus trabajadores? Cinco medidas para evitar riesgos",
+   "medio": "surtido.pe"
   },
   {
    "titulo": "Jóvenes peruanos: 18,3% aún no busca empleo y 59% ya trabaja",
    "medio": "Revista Economía"
+  },
+  {
+   "titulo": "Startup Bruna expande su impacto en Latinoamérica junto a SONDA con soluciones de inteligencia artificial para diversas industrias",
+   "medio": "BusinessCol.com"
   }
  ],
  "ejemplos_enlaces_recuperados": [
   {
-   "id": "6fc3d39e4b68",
+   "id": "4f7a2fae36a8",
    "medio": "El Comercio Perú",
    "titular": "Anthropic dice haber encontrado la forma de romper el cifrado que protege al internet actual",
-   "agregador": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZkZ3eC1zbEJxQ0gtWmNaUzMxeUw2NHZ0MWR5eVlqcHdDUTI0Ty1HN0xDVkF1bkl2b1RpZ3B4N0w2VXYwd0QxMVFXMVRQRVJkYWRPQXplaWZVblFRdVQycWhBNVBMZEhLUjJWd1FWa29QYVduM2ZTcE43Q19KR0g2d01pNGlIM0VVeXBqa2xPZGVZVG1iZkZzY01VMDVoZ3ZNTXMyXzhjeXJZQXhMSVJKQlRrSXZNWG5jY1hSVHpSOTEtTFRiUC0xRm9DckNkbWw5LVMyTGl3OHNiN0FBeVdkVDQwN3U3UmVkbklEdE9hOA?oc=5",
+   "agregador": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZkZ3eC1zbEJxQ0gtWmNaUzMxeUw2NHZ0MWR5eVlqcHdDUTI0Ty1HN0xDVkF1bkl2b1RpZ3B4N0w2VXYwd0QxMVFXMVRQRVJkYWRPQXplaWZVblFRdVQycWhBNVBMZEhLUjJWd1FWa29QYVduM2ZTcE43Q19KR0g2d01pNGlIM0VVeXBqa2xPZGVZVG1iZkZzY01VMDVoZ3ZNTXMyXzhjeXJZQXhMSVJKQlRrSXZNWG5jY1hSVHpSOTEtTFRiUC0xRm9DckNkbWw5LVMyTGl3OHNiN0FBeVdkVDQwN3U3UmVkbklEdE9hONIBgwJBVV95cUxQZWpyU09zSFAzMHFER0VJbFlyLVE4eGJGVTJaMHJMamZXLVlHdlphcjBYNHRhaEV3c2d3LUswb21fQzNJTTN3NmhDREdQZ0V1M2d5aFc3Q1c3VWhUTkw4ZzJIWXBYVVhCRE9udjl6RnZNdTl3dndDUHNQNzVqZ1Q4YXpwdk1yOGdCeDRhUXVTTjRmcnlqTnh1M0RxT0FTaHBBeXBkQjVOZm5tZ2VBRGw0NjZWUl9uV1kzMG1XTkNOOTZBVUVpclJqZHpMVnF3QkhoZlAtRmxjSzdldUNqbVR6Z3ZMRlYtUWVOdUpXVEIzNWEtanpFQUNudE9KeGg0X0h3TThz?oc=5",
    "directo": "https://elcomercio.pe/tecnologia/inteligencia-artificial/anthropic-dice-haber-encontrado-la-forma-de-romper-el-cifrado-que-protege-al-internet-actual-noticia/",
    "intentos_previos": 0
   },
@@ -247,10 +235,10 @@
    "intentos_previos": 0
   },
   {
-   "id": "6fc3d39e4b68",
+   "id": "4f7a2fae36a8",
    "medio": "El Comercio Perú",
    "titular": "Anthropic dice haber encontrado la forma de romper el cifrado que protege al internet actual",
-   "agregador": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZkZ3eC1zbEJxQ0gtWmNaUzMxeUw2NHZ0MWR5eVlqcHdDUTI0Ty1HN0xDVkF1bkl2b1RpZ3B4N0w2VXYwd0QxMVFXMVRQRVJkYWRPQXplaWZVblFRdVQycWhBNVBMZEhLUjJWd1FWa29QYVduM2ZTcE43Q19KR0g2d01pNGlIM0VVeXBqa2xPZGVZVG1iZkZzY01VMDVoZ3ZNTXMyXzhjeXJZQXhMSVJKQlRrSXZNWG5jY1hSVHpSOTEtTFRiUC0xRm9DckNkbWw5LVMyTGl3OHNiN0FBeVdkVDQwN3U3UmVkbklEdE9hOA?oc=5",
+   "agregador": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZkZ3eC1zbEJxQ0gtWmNaUzMxeUw2NHZ0MWR5eVlqcHdDUTI0Ty1HN0xDVkF1bkl2b1RpZ3B4N0w2VXYwd0QxMVFXMVRQRVJkYWRPQXplaWZVblFRdVQycWhBNVBMZEhLUjJWd1FWa29QYVduM2ZTcE43Q19KR0g2d01pNGlIM0VVeXBqa2xPZGVZVG1iZkZzY01VMDVoZ3ZNTXMyXzhjeXJZQXhMSVJKQlRrSXZNWG5jY1hSVHpSOTEtTFRiUC0xRm9DckNkbWw5LVMyTGl3OHNiN0FBeVdkVDQwN3U3UmVkbklEdE9hONIBgwJBVV95cUxQZWpyU09zSFAzMHFER0VJbFlyLVE4eGJGVTJaMHJMamZXLVlHdlphcjBYNHRhaEV3c2d3LUswb21fQzNJTTN3NmhDREdQZ0V1M2d5aFc3Q1c3VWhUTkw4ZzJIWXBYVVhCRE9udjl6RnZNdTl3dndDUHNQNzVqZ1Q4YXpwdk1yOGdCeDRhUXVTTjRmcnlqTnh1M0RxT0FTaHBBeXBkQjVOZm5tZ2VBRGw0NjZWUl9uV1kzMG1XTkNOOTZBVUVpclJqZHpMVnF3QkhoZlAtRmxjSzdldUNqbVR6Z3ZMRlYtUWVOdUpXVEIzNWEtanpFQUNudE9KeGg0X0h3TThz?oc=5",
    "directo": "https://elcomercio.pe/tecnologia/inteligencia-artificial/anthropic-dice-haber-encontrado-la-forma-de-romper-el-cifrado-que-protege-al-internet-actual-noticia/",
    "intentos_previos": 0
   },
@@ -271,14 +259,6 @@
    "intentos_previos": 0
   },
   {
-   "id": "45d879954a83",
-   "medio": "El Comercio Perú",
-   "titular": "Talento en tiempos de IA: Estos son los desafíos que enfrentan las empresas en la adopción tecnológica con sus trabajadores",
-   "agregador": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQUxydGQ1NDlSc29namdmQmJWTmNEbHkyS1lnT0UtOHhKUFJSMEZTbVRLdGEydmF1N19xV3MyLTFjNHRPRUx6TjFfNUNTUWIwZmJmeE53ZHdmWG1uQ0FuV0ZzSlFENlNaZW5SRF9CRVYtR0VHaWhwa2hwRXlrSEV3QVJTYmJ5bVR4SFFvMU96bG5xanZicm9aR1U1c0FVYUIzREdSZUcybm9DbmxVWW9BZm1NcEJZNFU1SW1MTFFYRUtnaVVtaTdrVHk0Y2hxSzFoTFZkbmhsdmVVd2M2Q2JVTnZR0gH2AUFVX3lxTE93aTVPVEFOY2V3M2ZNVWtvVWF1OWxKdUZBR0RhRE9uSEltTV8zakhZZnZFZXpxbmhUam5HU1VvcnRjaUNaOXgtVmsxcDNPclZxUFV1VzMtbVZ2QVc1XzgxZ0IyMUdaUG9HUlpWZG5lNTBCSUE1c1RNb2RweW1WSE14aDFHY2ZWRmNkV1BtYV9qN2gzVWM2amVNU1JqUVd4N2laMnJSRkM1UzZSdXVjdEg1UkVfNWZoVU9pcHo5RHFQV3EtaTRhbGU3OE1hdW5CdHJQdUNkNUtKSkp2a2dtTTBNN284Rkd2RzFGeHJkWFNZbVY3TnIyQQ?oc=5",
-   "directo": "https://elcomercio.pe/economia/talento-en-tiempos-de-ia-que-desafios-enfrentan-las-empresas-en-la-adopcion-tecnologica-con-sus-trabajadores-noticia/",
-   "intentos_previos": 1
-  },
-  {
    "id": "599ca43bc5eb",
    "medio": "El Comercio Perú",
    "titular": "Las redes sociales y la IA ayudan a expandir la ‘esclavitud del siglo XXI’, advierte la ONU",
@@ -293,19 +273,27 @@
    "agregador": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON0hFZmltZmtaYTRKT2xFcmxlaUlxeWFUdW9YVjNCeHhoUWZ5Vi1pUFI5a0VzbllvdWVaLTMzbm9BbDJoT2wyTkVCSEh1NzhGNzd0aE54VXNJRGZRN3FIVjFmdWFNbG1Kblo4TGpLRjJTSGlVMHR1T1F1YXI3eUlZSVpnckVtRUpsNjBuNHdtSGwtUm9mQl9PWVZNZ3B0a1J5WE91WWVzYm5JeS02V21RUnhWTzlYODQ?oc=5",
    "directo": "https://gestion.pe/tecnologia/instagram-limitara-difusion-de-contenido-creado-con-ia-que-no-este-etiquetado-noticia/",
    "intentos_previos": 0
+  },
+  {
+   "id": "47ddd0efc1f9",
+   "medio": "Gestión",
+   "titular": "Senace aprobará proyectos con el apoyo de la IA: los 15 ejes en certificación ambiental",
+   "agregador": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR1RybmdDeVA0ZVIxOTJJYXJPdm5MWDBoNXZPUjloZVJCNVdpSkVsVzBiNWIwbmpNWVBubXJFbXRVV01iMVpCWGZ3eU9zSmR0VzB6bm10RjlMaDBwY0o4OUxTN1Exemg3cElFMjBJcDI1LVotc2ZFZ0Fvb05iU29pSGN6aENWbi1OdHdtdDI5aktlUU9rdjJwdkJCeGh0TWZTdjlmRHV0NGlUcERKTEdlVlAzUV9XSTNYNkdfVWxGdkI?oc=5",
+   "directo": "https://gestion.pe/economia/senace-aprobara-proyectos-con-el-apoyo-de-la-ia-los-15-ejes-en-certificacion-ambiental-noticia/",
+   "intentos_previos": 0
   }
  ],
  "indices_publicos_consultados": {
   "technologyreview.es": {
-   "entradas": 15,
-   "estado": "consultado"
-  },
-  "iproup.com": {
-   "entradas": 117,
+   "entradas": 12,
    "estado": "consultado"
   },
   "revistamercado.do": {
    "entradas": 10,
+   "estado": "consultado"
+  },
+  "iproup.com": {
+   "entradas": 118,
    "estado": "consultado"
   },
   "tvperu.gob.pe": {
@@ -313,11 +301,15 @@
    "estado": "indice_no_disponible"
   },
   "elcomercio.pe": {
-   "entradas": 21,
+   "entradas": 23,
    "estado": "consultado"
   },
   "gestion.pe": {
-   "entradas": 180,
+   "entradas": 181,
+   "estado": "consultado"
+  },
+  "larepublica.pe": {
+   "entradas": 410,
    "estado": "consultado"
   },
   "venturebeat.com": {
@@ -339,18 +331,18 @@
    "id": "andina",
    "name": "Andina",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "entradas": 8,
    "canal": "indice_publico",
-   "no_consultadas_por_limite_de_indice": 3,
+   "no_consultadas_por_limite_de_indice": 4,
    "sin_metadatos_publicables": 0,
-   "secs": 6.5
+   "secs": 5.7
   },
   {
    "id": "elcomercio",
    "name": "El Comercio",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "entradas": 100,
    "canal": "rss",
    "secs": 0.8
@@ -360,7 +352,7 @@
    "name": "El Comercio Tecnología",
    "ok": true,
    "items": 10,
-   "entradas": 21,
+   "entradas": 22,
    "canal": "rss",
    "secs": 0.2
   },
@@ -377,8 +369,8 @@
    "id": "gestion-economia",
    "name": "Gestión Economía",
    "ok": true,
-   "items": 1,
-   "entradas": 80,
+   "items": 2,
+   "entradas": 81,
    "canal": "rss",
    "secs": 0.5
   },
@@ -386,44 +378,44 @@
    "id": "infobae-peru",
    "name": "Infobae Perú",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "entradas": 100,
    "canal": "rss",
-   "secs": 0.5
+   "secs": 0.8
   },
   {
    "id": "infobae-tec",
    "name": "Infobae Tecno",
    "ok": true,
-   "items": 25,
+   "items": 28,
    "entradas": 100,
    "canal": "rss",
-   "secs": 0.7
+   "secs": 0.3
   },
   {
    "id": "bloomberglinea",
    "name": "Bloomberg Línea",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "entradas": 100,
    "canal": "rss",
-   "secs": 1.2
+   "secs": 0.4
   },
   {
    "id": "dplnews",
    "name": "DPL News",
    "ok": true,
-   "items": 3,
+   "items": 1,
    "entradas": 10,
    "canal": "rss",
-   "secs": 0.3
+   "secs": 0.5
   },
   {
    "id": "elpais-america",
    "name": "El País América",
    "ok": true,
-   "items": 9,
-   "entradas": 118,
+   "items": 8,
+   "entradas": 117,
    "canal": "rss",
    "secs": 0.3
   },
@@ -431,7 +423,7 @@
    "id": "elpais-tec",
    "name": "El País Tecnología",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "entradas": 22,
    "canal": "rss",
    "secs": 0.1
@@ -443,7 +435,7 @@
    "items": 10,
    "entradas": 10,
    "canal": "rss",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "wired-es",
@@ -452,7 +444,7 @@
    "items": 14,
    "entradas": 50,
    "canal": "rss",
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "enfoque-derecho",
@@ -470,7 +462,7 @@
    "items": 1,
    "entradas": 10,
    "canal": "rss",
-   "secs": 1.0
+   "secs": 1.4
   },
   {
    "id": "eu-digital",
@@ -479,7 +471,7 @@
    "items": 2,
    "entradas": 10,
    "canal": "rss",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "nist",
@@ -488,7 +480,7 @@
    "items": 0,
    "entradas": 40,
    "canal": "rss",
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "mit-tr-ai",
@@ -497,16 +489,16 @@
    "items": 10,
    "entradas": 10,
    "canal": "rss",
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "id": "ft-ai",
    "name": "Financial Times",
    "ok": true,
-   "items": 24,
+   "items": 23,
    "entradas": 25,
    "canal": "rss",
-   "secs": 0.6
+   "secs": 0.4
   },
   {
    "id": "economist-tech",
@@ -524,7 +516,7 @@
    "items": 11,
    "entradas": 50,
    "canal": "rss",
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "id": "techcrunch-ai",
@@ -551,14 +543,14 @@
    "items": 20,
    "entradas": 20,
    "canal": "rss",
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "id": "openai",
    "name": "OpenAI",
    "ok": true,
-   "items": 18,
-   "entradas": 1437,
+   "items": 21,
+   "entradas": 1441,
    "canal": "rss",
    "secs": 0.4
   },
@@ -569,34 +561,34 @@
    "items": 6,
    "entradas": 20,
    "canal": "rss",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "gobpe-ia",
    "name": "gob.pe",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "entradas": 100,
    "canal": "gn",
-   "secs": 0.5
+   "secs": 0.7
   },
   {
    "id": "elperuano-ia",
    "name": "El Peruano",
    "ok": true,
-   "items": 5,
-   "entradas": 18,
+   "items": 7,
+   "entradas": 20,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "peru-empresas-ia",
    "name": "Empresas peruanas e IA",
    "ok": true,
-   "items": 15,
-   "entradas": 50,
+   "items": 9,
+   "entradas": 27,
    "canal": "gn",
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "id": "larepublica-ia",
@@ -613,41 +605,41 @@
      "con_extracto": 2
     }
    ],
-   "secs": 0.7
+   "secs": 0.8
   },
   {
    "id": "elcomercio-ia",
    "name": "El Comercio",
    "ok": true,
-   "items": 23,
+   "items": 22,
    "entradas": 100,
    "canal": "gn",
-   "secs": 0.6
+   "secs": 0.7
   },
   {
    "id": "gestion-ia",
    "name": "Gestión",
    "ok": true,
-   "items": 12,
+   "items": 15,
    "entradas": 100,
    "canal": "gn",
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "id": "semanaeconomica-ia",
    "name": "Semana Económica",
    "ok": true,
    "items": 1,
-   "entradas": 14,
+   "entradas": 11,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "rpp-ia",
    "name": "RPP",
    "ok": true,
    "items": 7,
-   "entradas": 52,
+   "entradas": 51,
    "canal": "gn",
    "secs": 0.3
   },
@@ -655,17 +647,17 @@
    "id": "peru-ia-general",
    "name": "Prensa peruana",
    "ok": true,
-   "items": 11,
-   "entradas": 29,
+   "items": 17,
+   "entradas": 58,
    "canal": "gn",
-   "secs": 0.3
+   "secs": 0.5
   },
   {
    "id": "cepal-ia",
    "name": "CEPAL",
    "ok": true,
-   "items": 5,
-   "entradas": 13,
+   "items": 4,
+   "entradas": 12,
    "canal": "gn",
    "secs": 0.3
   },
@@ -673,10 +665,10 @@
    "id": "bid-ia",
    "name": "BID",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "entradas": 3,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "americaeconomia-ia",
@@ -691,26 +683,26 @@
    "id": "latam-regulacion-ia",
    "name": "Prensa latinoamericana",
    "ok": true,
-   "items": 5,
-   "entradas": 60,
+   "items": 2,
+   "entradas": 62,
    "canal": "gn",
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "oecd-ai",
    "name": "OCDE",
    "ok": true,
-   "items": 12,
-   "entradas": 100,
+   "items": 3,
+   "entradas": 65,
    "canal": "gn",
-   "secs": 0.4
+   "secs": 1.0
   },
   {
    "id": "unesco-ia",
    "name": "UNESCO",
    "ok": true,
-   "items": 2,
-   "entradas": 60,
+   "items": 3,
+   "entradas": 64,
    "canal": "gn",
    "secs": 0.4
   },
@@ -719,25 +711,25 @@
    "name": "Stanford HAI",
    "ok": true,
    "items": 0,
-   "entradas": 53,
+   "entradas": 61,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "reuters-ai",
    "name": "Reuters",
    "ok": true,
-   "items": 37,
+   "items": 38,
    "entradas": 100,
    "canal": "gn",
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "hbr-ai",
    "name": "Harvard Business Review",
    "ok": true,
-   "items": 11,
-   "entradas": 29,
+   "items": 13,
+   "entradas": 32,
    "canal": "gn",
    "secs": 0.3
   },
@@ -745,21 +737,21 @@
    "id": "eu-ai-act",
    "name": "Comisión Europea",
    "ok": true,
-   "items": 12,
-   "entradas": 40,
+   "items": 11,
+   "entradas": 41,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "anthropic",
    "name": "Anthropic",
    "ok": true,
-   "items": 1,
-   "entradas": 1,
+   "items": 2,
+   "entradas": 2,
    "canal": "indice_publico",
-   "no_consultadas_por_limite_de_indice": 19,
-   "sin_metadatos_publicables": 7,
-   "secs": 0.8
+   "no_consultadas_por_limite_de_indice": 20,
+   "sin_metadatos_publicables": 6,
+   "secs": 1.1
   },
   {
    "id": "deepmind",
@@ -774,8 +766,8 @@
    "id": "microsoft-ai",
    "name": "Microsoft AI",
    "ok": true,
-   "items": 6,
-   "entradas": 13,
+   "items": 8,
+   "entradas": 15,
    "canal": "gn",
    "secs": 0.2
   },
@@ -786,7 +778,7 @@
    "items": 9,
    "entradas": 20,
    "canal": "rss",
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "meta-ai",
@@ -797,7 +789,7 @@
    "canal": "indice_publico",
    "no_consultadas_por_limite_de_indice": 10,
    "sin_metadatos_publicables": 1,
-   "secs": 5.0
+   "secs": 4.6
   },
   {
    "id": "deepseek",
@@ -824,7 +816,7 @@
    "items": 10,
    "entradas": 20,
    "canal": "rss",
-   "secs": 0.9
+   "secs": 0.4
   },
   {
    "id": "decoder-ai",
@@ -847,7 +839,7 @@
    "id": "venturebeat-ai",
    "name": "VentureBeat",
    "ok": true,
-   "items": 16,
+   "items": 17,
    "entradas": 26,
    "canal": "gn",
    "rss_preferido": [
@@ -860,7 +852,7 @@
      "error": "429 Client Error: Too Many Requests for url: https://venturebeat.com/feed/"
     }
    ],
-   "secs": 121.0
+   "secs": 120.9
   },
   {
    "id": "genbeta-ai",
@@ -869,14 +861,14 @@
    "items": 1,
    "entradas": 16,
    "canal": "rss",
-   "secs": 0.6
+   "secs": 0.4
   },
   {
    "id": "artificial-analysis",
    "name": "Artificial Analysis",
    "ok": true,
    "items": 0,
-   "entradas": 2,
+   "entradas": 1,
    "canal": "gn",
    "secs": 0.2
   },
@@ -884,26 +876,26 @@
    "id": "huggingface",
    "name": "Hugging Face",
    "ok": true,
-   "items": 14,
-   "entradas": 924,
+   "items": 15,
+   "entradas": 925,
    "canal": "rss",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "futurepedia",
    "name": "Futurepedia",
    "ok": true,
-   "items": 2,
-   "entradas": 10,
+   "items": 3,
+   "entradas": 13,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "arxiv-ai",
    "name": "arXiv · Artificial Intelligence",
    "ok": true,
-   "items": 25,
-   "entradas": 581,
+   "items": 20,
+   "entradas": 408,
    "canal": "rss",
    "secs": 0.5
   },
@@ -911,19 +903,19 @@
    "id": "scmp-ai",
    "name": "South China Morning Post",
    "ok": true,
-   "items": 16,
-   "entradas": 30,
+   "items": 18,
+   "entradas": 29,
    "canal": "gn",
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "imda-ai",
    "name": "IMDA Singapur",
    "ok": true,
    "items": 0,
-   "entradas": 32,
+   "entradas": 26,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "cnpq-ia",
@@ -938,7 +930,7 @@
    "id": "ec-ai",
    "name": "Comisión Europea · IA",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "entradas": 9,
    "canal": "gn",
    "secs": 0.2
@@ -947,17 +939,17 @@
    "id": "superhuman-ai",
    "name": "Superhuman AI",
    "ok": true,
-   "items": 3,
-   "entradas": 17,
+   "items": 2,
+   "entradas": 14,
    "canal": "gn",
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "the-neuron",
    "name": "The Neuron",
    "ok": true,
-   "items": 12,
-   "entradas": 19,
+   "items": 16,
+   "entradas": 26,
    "canal": "gn",
    "secs": 0.3
   },
@@ -974,14 +966,14 @@
    "id": "mit-tr-es",
    "name": "MIT Technology Review en español",
    "ok": true,
-   "items": 7,
-   "entradas": 15,
+   "items": 4,
+   "entradas": 12,
    "canal": "indice_publico",
    "indice_preferido": {
-    "entradas": 15,
+    "entradas": 12,
     "estado": "consultado",
-    "relevantes": 7,
-    "con_extracto": 5
+    "relevantes": 4,
+    "con_extracto": 4
    },
    "secs": 0.0
   },
@@ -992,7 +984,7 @@
    "items": 9,
    "entradas": 20,
    "canal": "rss",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "one-useful-thing",
@@ -1001,7 +993,7 @@
    "items": 0,
    "entradas": 20,
    "canal": "rss",
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "id": "bens-bites",
@@ -1016,10 +1008,10 @@
    "id": "latent-space",
    "name": "Latent Space",
    "ok": true,
-   "items": 18,
+   "items": 19,
    "entradas": 20,
    "canal": "rss",
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "cenia",
@@ -1028,28 +1020,28 @@
    "items": 0,
    "entradas": 1,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "impactotic",
    "name": "Impacto TIC",
    "ok": true,
-   "items": 8,
-   "entradas": 14,
+   "items": 7,
+   "entradas": 13,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.4
   },
   {
    "id": "iproup",
    "name": "iProUP",
    "ok": true,
-   "items": 7,
-   "entradas": 117,
+   "items": 6,
+   "entradas": 118,
    "canal": "indice_publico",
    "indice_preferido": {
-    "entradas": 117,
+    "entradas": 118,
     "estado": "consultado",
-    "relevantes": 7,
+    "relevantes": 6,
     "con_extracto": 0
    },
    "secs": 0.0
@@ -1068,18 +1060,18 @@
    "name": "Cuti",
    "ok": true,
    "items": 1,
-   "entradas": 2,
+   "entradas": 1,
    "canal": "gn",
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "primicias",
    "name": "Primicias",
    "ok": true,
    "items": 8,
-   "entradas": 27,
+   "entradas": 25,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "larepublica-cr",
@@ -1090,14 +1082,14 @@
    "canal": "indice_publico",
    "no_consultadas_por_limite_de_indice": 0,
    "sin_metadatos_publicables": 6,
-   "secs": 1.1
+   "secs": 1.2
   },
   {
    "id": "revista-mercado",
    "name": "Revista Mercado",
    "ok": true,
    "items": 6,
-   "entradas": 19,
+   "entradas": 17,
    "canal": "gn",
    "indice_preferido": {
     "entradas": 10,
@@ -1105,7 +1097,7 @@
     "relevantes": 0,
     "con_extracto": 0
    },
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "economy-bo",
@@ -1114,14 +1106,14 @@
    "items": 0,
    "entradas": 1,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "5dias-py",
    "name": "5Días Paraguay",
    "ok": true,
-   "items": 4,
-   "entradas": 67,
+   "items": 2,
+   "entradas": 48,
    "canal": "gn",
    "secs": 0.3
   },
@@ -1130,16 +1122,16 @@
    "name": "Mila",
    "ok": true,
    "items": 1,
-   "entradas": 19,
+   "entradas": 20,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "sifted",
    "name": "Sifted",
    "ok": true,
-   "items": 5,
-   "entradas": 28,
+   "items": 6,
+   "entradas": 45,
    "canal": "gn",
    "secs": 0.3
   },
@@ -1150,7 +1142,7 @@
    "items": 0,
    "entradas": 0,
    "canal": "gn",
-   "secs": 0.1
+   "secs": 0.3
   },
   {
    "id": "turing-ai",
@@ -1159,7 +1151,7 @@
    "items": 0,
    "entradas": 2,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "nikkei-ai",
@@ -1177,67 +1169,67 @@
    "items": 0,
    "entradas": 0,
    "canal": "gn",
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "riken-aip",
    "name": "RIKEN AIP",
    "ok": true,
-   "items": 0,
-   "entradas": 6,
+   "items": 1,
+   "entradas": 9,
    "canal": "gn",
-   "secs": 0.3
+   "secs": 0.6
   },
   {
    "id": "techcabal-ai",
    "name": "TechCabal",
    "ok": true,
    "items": 6,
-   "entradas": 20,
+   "entradas": 26,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "techpoint-ai",
    "name": "Techpoint Africa",
    "ok": true,
    "items": 3,
-   "entradas": 15,
+   "entradas": 18,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "disrupt-africa-ai",
    "name": "Disrupt Africa",
    "ok": true,
    "items": 2,
-   "entradas": 14,
+   "entradas": 17,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "startup-daily-ai",
    "name": "Startup Daily",
    "ok": true,
    "items": 3,
-   "entradas": 22,
+   "entradas": 25,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "csiro-data61",
    "name": "CSIRO Data61",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "entradas": 1,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "afr-ai",
    "name": "Australian Financial Review",
    "ok": true,
-   "items": 23,
+   "items": 26,
    "entradas": 100,
    "canal": "gn",
    "secs": 0.5
@@ -1246,10 +1238,10 @@
    "id": "monos-estocasticos",
    "name": "Monos Estocásticos",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "entradas": 20,
    "canal": "rss",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "n8n-blog",
@@ -1258,7 +1250,7 @@
    "items": 5,
    "entradas": 15,
    "canal": "rss",
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "langchain-blog",
@@ -1269,7 +1261,7 @@
    "canal": "indice_publico",
    "no_consultadas_por_limite_de_indice": 8,
    "sin_metadatos_publicables": 2,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "id": "simon-willison",
@@ -1296,7 +1288,7 @@
    "items": 2,
    "entradas": 3,
    "canal": "gn",
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "id": "smol-ai",
@@ -1305,7 +1297,7 @@
    "items": 0,
    "entradas": 0,
    "canal": "gn",
-   "secs": 0.1
+   "secs": 0.2
   }
  ]
 }
