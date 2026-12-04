@@ -1,8 +1,59 @@
 {
- "updated": "2026-12-03T22:04:55.212014-05:00",
- "from": "2026-11-26",
- "to": "2026-12-03",
+ "updated": "2026-12-04T14:41:59.696790-05:00",
+ "from": "2026-11-27",
+ "to": "2026-12-04",
  "items": [
+  {
+   "t": "Las facturas de luz en EE. UU. tendrán nuevas protecciones tras una firma de Trump: ¿qué establece la nueva ley?",
+   "u": "https://gestion.pe/mix/usa/las-facturas-de-luz-en-ee-uu-tendran-nuevas-protecciones-tras-una-firma-de-donald-trump-que-establece-la-nueva-ley-estados-unidos-nnda-nnlt-noticia/",
+   "d": "2026-12-04T13:43:03+00:00",
+   "s": "Trump firmó una ley que podría influir en tu factura de luz. Te contamos qué cambia con los centros de datos de IA y quiénes estarían protegidos.",
+   "f": "Gestión",
+   "axes": [
+    "regulacion",
+    "empresas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "estudio",
+   "areas": [
+    "Legal",
+    "Tecnología"
+   ],
+   "ai_relevant": true,
+   "id": "e86de9e8794f",
+   "src": "gestion",
+   "tier": 2,
+   "trust": "Prensa de negocios",
+   "score": 9.73,
+   "also": []
+  },
+  {
+   "t": "S&P 500 cae por dudas sobre OpenAI y Nvidia, mientras el dólar se debilita tras cifras de empleo",
+   "u": "https://www.bloomberglinea.com/mercados/sp-500-cae-por-dudas-sobre-openai-y-nvidia-mientras-el-dolar-se-debilita-tras-cifras-de-empleo/",
+   "d": "2026-12-04T14:37:09+00:00",
+   "s": "El mercado laboral estadounidense muestra señales de debilidad a pocos días de la reunión de la Fed, en medio de una renovada preocupación por la rentabilidad de las inversiones en inteligencia artificial.",
+   "f": "Bloomberg Línea",
+   "axes": [
+    "empresas",
+    "regulacion",
+    "herramientas",
+    "latam"
+   ],
+   "region": "LATAM",
+   "type": "estudio",
+   "areas": [
+    "Finanzas",
+    "Administración"
+   ],
+   "ai_relevant": true,
+   "id": "21da0f61cc1e",
+   "src": "bloomberglinea",
+   "tier": 2,
+   "trust": "Prensa de negocios",
+   "score": 9.36,
+   "also": []
+  },
   {
    "t": "Wall Street cierra mixto y el Nasdaq sube 0,34% pese a alertas sobre seguridad de la IA",
    "u": "https://elcomercio.pe/economia/mercados/wall-street-cierra-mixto-y-el-nasdaq-sube-034-pese-a-alertas-sobre-seguridad-de-la-ia-l-mercados-l-wall-street-l-ultimas-noticia/",
@@ -25,69 +76,12 @@
    "src": "elcomercio",
    "tier": 2,
    "trust": "Prensa general",
-   "score": 9.26,
+   "score": 8.8,
+   "enlace_origen": "indice_publico",
    "also": [
     {
      "f": "El Comercio Perú",
-     "u": "https://elcomercio.pe/economia/mercados/wall-street-cierra-mixto-y-el-nasdaq-sube-034-pese-a-alertas-sobre-seguridad-de-la-ia-l-mercados-l-wall-street-l-ultimas-noticia/"
-    }
-   ],
-   "enlace_origen": "indice_publico"
-  },
-  {
-   "t": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
-   "u": "https://lacamara.pe/peru-destaca-en-soberania-de-datos-pero-solo-el-5-de-empresas-escala-uso-de-la-ia/",
-   "d": "2026-12-02T16:31:19+00:00",
-   "s": "Las empresas peruanas avanzan en el control y la protección de sus datos, pero todavía enfrentan dificultades para incorporar nuevas tecnologías a sus operaciones. Así lo revela el estudio Tech Pulse LATAM 2026, elaborado por TIVIT ALMAVIVA GROUP, que analiza la evolución de la inteligencia artificial (IA), la nube,…",
-   "f": "Cámara de Comercio de Lima",
-   "axes": [
-    "empresas",
-    "latam"
-   ],
-   "region": "PE",
-   "type": "estudio",
-   "areas": [
-    "Administración",
-    "Tecnología"
-   ],
-   "ai_relevant": true,
-   "id": "d566add3bf56",
-   "src": "camara-lima",
-   "tier": 2,
-   "trust": "Gremio empresarial",
-   "score": 8.34,
-   "also": [
-    {
-     "f": "lacamara.pe",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSDJ5dzNZdURqdkJ2ZGdacWt3NjhUZVYyMUdETW9DallLX19EaXdhbkVLU1VMWFM5RG45d0Zua1diLXEwMGZ1UFZTX2U0eWFfal9hNVhJYlpXUTBOR3paY0ctU1hnbjcxVm9zWGRfN1VJVFExQzdWcjdSRlFsSGs0bEc0dWp0Rjc1c2EyMXpCaFpySjl1cmdWMUdLcHFYYjR4YkFWWA?oc=5"
-    }
-   ]
-  },
-  {
-   "t": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
-   "u": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-   "d": "2026-12-02T10:50:23+00:00",
-   "s": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed, 12/02/2026 - 02:00 Opening: 02 December 2026 Closing: 08 January 2027 The Commission is collecting feedback on a draft addendum to the…",
-   "f": "Shaping Europe’s digital future",
-   "publisher_host": "digital-strategy.ec.europa.eu",
-   "axes": [
-    "regulacion",
-    "gobierno"
-   ],
-   "region": "INT",
-   "type": "norma",
-   "areas": [],
-   "ai_relevant": true,
-   "id": "7e238ab77dda",
-   "enlace_origen": "indice_publico",
-   "src": "eu-ai-act",
-   "tier": 3,
-   "trust": "Oficial",
-   "score": 8.08,
-   "also": [
-    {
-     "f": "Comisión Europea, estrategia digital",
-     "u": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+     "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSlNjVjBJN2p3ME9iREdyOF80WjM3S0QwRFU5TThtNjdhdzlHbWlfZVNwZGRwcDREWGZFWERzdzJ2MDdTLXNON0kwU0RlOVd3bThfZk9wRW9haGlmdUJDblN4TVJJSmVHSUx6VHRROXVTU0tXd3JZS0xmemlON0NsM3lZcmlhd2JjMXRRVHoxS0FDRUJ6cTIyclBURnk2eVlXZTgxX2Fab0hmTWlXemhEU25VSzlvY2tZZzlYcTNpX0dDeTczWUhyc3ZsWUtxLVBYUXhVYXI2RkZDQWxxNWpkcGdMdXdweEF2alp2MzFDTXNYbWxCYmRsWXBBWUV2UdIBkgJBVV95cUxQbE53VHdLUy1EOWttQnJ3ZUFTREdKaFlfdkxSQWY0TDVNRjY3eTJGUEN3WXJ6ZGlKX1NyZF91RV9DVVg0cUdCSWNIVlV0UWpabGZET29fQVFtM2hyRW9DeUxFbWZ6Zkh5aXRCcHVBZGVDT1M1NzQwcUV5T3VJcElJaTZFTmRBZDhxRzNkLXZlLWs5RFNrV2tyQUNrSWF6QlpyMzVQTlZyMUxsQW9FVUp1THlBYUlFWlAxbm9sUkswbW42U2ZNVkdxV1FJOWRXamNQSV9pcktnTDZ5S3FOTVpKTUN0dXpHV0QyVXlJUTdkY3c1UGxVOERITlQ4RlYzdktWVnJaNFFWSF8yNlA0RWNMbUpB?oc=5"
     }
    ]
   }

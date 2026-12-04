@@ -1,10 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T03:12:38.472Z",
+  "generatedAt": "2026-12-04T19:50:03.274Z",
   "week": "2026-11-30",
-  "windowFrom": "2026-11-26",
-  "windowTo": "2026-12-03",
+  "windowFrom": "2026-11-27",
+  "windowTo": "2026-12-04",
   "selection": [
+    {
+      "id": "e86de9e8794f",
+      "title": "Las facturas de luz en EE. UU. tendrán nuevas protecciones tras una firma de Trump: ¿qué establece la nueva ley?",
+      "source": "Gestión",
+      "url": "https://gestion.pe/mix/usa/las-facturas-de-luz-en-ee-uu-tendran-nuevas-protecciones-tras-una-firma-de-donald-trump-que-establece-la-nueva-ley-estados-unidos-nnda-nnlt-noticia/",
+      "date": "2026-12-04T13:43:03+00:00",
+      "original": "Las facturas de luz en EE. UU. tendrán nuevas protecciones tras una firma de Trump: ¿qué establece la nueva ley?"
+    },
+    {
+      "id": "21da0f61cc1e",
+      "title": "S&P 500 cae por dudas sobre OpenAI y Nvidia, mientras el dólar se debilita tras cifras de empleo",
+      "source": "Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com/mercados/sp-500-cae-por-dudas-sobre-openai-y-nvidia-mientras-el-dolar-se-debilita-tras-cifras-de-empleo/",
+      "date": "2026-12-04T14:37:09+00:00",
+      "original": "S&P 500 cae por dudas sobre OpenAI y Nvidia, mientras el dólar se debilita tras cifras de empleo"
+    },
     {
       "id": "38bf738098e7",
       "title": "Wall Street cierra mixto y el Nasdaq sube 0,34% pese a alertas sobre seguridad de la IA",
@@ -14,12 +30,20 @@
       "original": "Wall Street cierra mixto y el Nasdaq sube 0,34% pese a alertas sobre seguridad de la IA"
     },
     {
-      "id": "d566add3bf56",
-      "title": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
-      "source": "Cámara de Comercio de Lima",
-      "url": "https://lacamara.pe/peru-destaca-en-soberania-de-datos-pero-solo-el-5-de-empresas-escala-uso-de-la-ia/",
-      "date": "2026-12-02T16:31:19+00:00",
-      "original": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA"
+      "id": "ce90b2ae7181",
+      "title": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA",
+      "source": "El Comercio",
+      "url": "https://elcomercio.pe/tecnologia/ciberseguridad/cuando-tu-jefe-no-es-tu-jefe-asi-funciona-la-nueva-generacion-de-estafas-con-ia-noticia/",
+      "date": "2026-12-04T18:19:27+00:00",
+      "original": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA"
+    },
+    {
+      "id": "6668362dedb6",
+      "title": "El bitcoin cae a su nivel más bajo en dos años: por qué la IA amenaza la criptografía que lo protege",
+      "source": "Revista Mercado",
+      "url": "https://revistamercado.do/market-brief/finanzas/el-bitcoin-cae-a-su-nivel-mas-bajo-en-dos-anos-por-que-la-ia-amenaza-la-criptografia-que-lo-protege/?utm_source=rss&utm_medium=rss&utm_campaign=el-bitcoin-cae-a-su-nivel-mas-bajo-en-dos-anos-por-que-la-ia-amenaza-la-criptografia-que-lo-protege",
+      "date": "2026-12-04T17:37:08+00:00",
+      "original": "El bitcoin cae a su nivel más bajo en dos años: por qué la IA amenaza la criptografía que lo protege"
     },
     {
       "id": "872b367ceefe",
@@ -30,6 +54,22 @@
       "original": "Inversiones en Argentina: qué CEDEARs permiten aprovechar la demanda energética de la IA"
     },
     {
+      "id": "94b6e7dd9e01",
+      "title": "Cómo la IA puede impulsar una formalización productiva",
+      "source": "Gestión",
+      "url": "https://gestion.pe/opinion/como-la-ia-puede-impulsar-una-formalizacion-productiva-noticia/",
+      "date": "2026-12-04T12:00:00+00:00",
+      "original": "Cómo la IA puede impulsar una formalización productiva"
+    },
+    {
+      "id": "d566add3bf56",
+      "title": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
+      "source": "Cámara de Comercio de Lima",
+      "url": "https://lacamara.pe/peru-destaca-en-soberania-de-datos-pero-solo-el-5-de-empresas-escala-uso-de-la-ia/",
+      "date": "2026-12-02T16:31:19+00:00",
+      "original": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA"
+    },
+    {
       "id": "7e238ab77dda",
       "title": "Consulta sobre el proyecto de directrices sobre prácticas prohibidas para los sistemas de inteligencia artificial que generan material no confidencial y material de abuso sexual infantil",
       "source": "Shaping Europe’s digital future",
@@ -38,55 +78,31 @@
       "original": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material"
     },
     {
-      "id": "bf5d60b24c1b",
-      "title": "Jensen Huang considera “poco probable que el ejército chino dependa de tecnología de Estados Unidos”",
-      "source": "El Comercio",
-      "url": "https://elcomercio.pe/mundo/eeuu/jensen-huang-considera-poco-probable-que-el-ejercito-chino-dependa-de-tecnologia-de-estados-unidos-ultimas-noticia/",
-      "date": "2026-12-03T17:26:26+00:00",
-      "original": "Jensen Huang considera “poco probable que el ejército chino dependa de tecnología de Estados Unidos”"
-    },
-    {
-      "id": "a3d1474775ac",
-      "title": "Milei difunde un video realizado con IA donde aparece como un superhéroe que golpea periodistas",
-      "source": "El País América",
-      "url": "https://elpais.com/argentina/2026-12-04/milei-difunde-un-video-realizado-con-ia-donde-aparece-como-un-superheroe-que-golpea-periodistas.html",
-      "date": "2026-12-04T00:49:00+00:00",
-      "original": "Milei difunde un video realizado con IA donde aparece como un superhéroe que golpea periodistas"
-    },
-    {
-      "id": "43354e5202d6",
-      "title": "Un Marco de Gobernanza Reguladora para la Detección de Fraudes Financieros por AI en la Banca U.S.: Integrando OCC, SR 11-7, CFPB y FinCEN Requisitos de Cumplimiento para el Desarrollo Modelo, Validación y Monitoreo de Ciclos de Vida",
+      "id": "28e797024a5e",
+      "title": "PandaProbe: Agentes que aprenden de errores revisando sus propias reglas",
       "source": "arXiv · Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2605.04076",
-      "date": "2026-12-03T05:00:00+00:00",
-      "original": "A Regulatory Governance Framework for AI-Driven Financial Fraud Detection in U.S. Banking: Integrating OCC, SR 11-7, CFPB, and FinCEN Compliance Requirements for Model Development, Validation, and Monitoring Lifecycles"
-    },
-    {
-      "id": "1f8d04c4e6d0",
-      "title": "AWS permitirá ejecutar Claude dentro de los centros de datos de las empresas",
-      "source": "Infobae Tecno",
-      "url": "https://www.infobae.com/tecno/2026/12/03/aws-permitira-ejecutar-claude-dentro-de-los-centros-de-datos-de-las-empresas/",
-      "date": "2026-12-03T20:14:07+00:00",
-      "original": "AWS permitirá ejecutar Claude dentro de los centros de datos de las empresas"
-    },
-    {
-      "id": "2f16f4952baf",
-      "title": "Fenómeno El Niño: desarrollan tecnología con IA para localizar a personas tras huaicos",
-      "source": "Andina",
-      "url": "https://andina.pe/agencia/noticia-fenomeno-nino-desarrollan-tecnologia-ia-para-localizar-a-personas-tras-huaicos-1102331.aspx",
-      "date": "2026-12-03T08:07:00-05:00",
-      "original": "Fenómeno El Niño: desarrollan tecnología con IA para localizar a personas tras huaicos"
-    },
-    {
-      "id": "9ad9b7653bca",
-      "title": "AWS presenta herramientas para que agentes de IA operen a velocidad de máquina",
-      "source": "DPL News",
-      "url": "https://dplnews.com/aws-presenta-herramientas-agentes-a-velocidad-maquina/",
-      "date": "2026-12-03T23:40:15+00:00",
-      "original": "AWS presenta herramientas para que agentes de IA operen a velocidad de máquina"
+      "url": "https://arxiv.org/abs/2612.05227",
+      "date": "2026-12-04T05:00:00+00:00",
+      "original": "PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules"
     }
   ],
   "highlights": [
+    {
+      "id": "e86de9e8794f",
+      "title": "Las facturas de luz en EE. UU. tendrán nuevas protecciones tras una firma de Trump: ¿qué establece la nueva ley?",
+      "source": "Gestión",
+      "url": "https://gestion.pe/mix/usa/las-facturas-de-luz-en-ee-uu-tendran-nuevas-protecciones-tras-una-firma-de-donald-trump-que-establece-la-nueva-ley-estados-unidos-nnda-nnlt-noticia/",
+      "date": "2026-12-04T13:43:03+00:00",
+      "original": "Las facturas de luz en EE. UU. tendrán nuevas protecciones tras una firma de Trump: ¿qué establece la nueva ley?"
+    },
+    {
+      "id": "21da0f61cc1e",
+      "title": "S&P 500 cae por dudas sobre OpenAI y Nvidia, mientras el dólar se debilita tras cifras de empleo",
+      "source": "Bloomberg Línea",
+      "url": "https://www.bloomberglinea.com/mercados/sp-500-cae-por-dudas-sobre-openai-y-nvidia-mientras-el-dolar-se-debilita-tras-cifras-de-empleo/",
+      "date": "2026-12-04T14:37:09+00:00",
+      "original": "S&P 500 cae por dudas sobre OpenAI y Nvidia, mientras el dólar se debilita tras cifras de empleo"
+    },
     {
       "id": "38bf738098e7",
       "title": "Wall Street cierra mixto y el Nasdaq sube 0,34% pese a alertas sobre seguridad de la IA",
@@ -96,36 +112,20 @@
       "original": "Wall Street cierra mixto y el Nasdaq sube 0,34% pese a alertas sobre seguridad de la IA"
     },
     {
-      "id": "bf5d60b24c1b",
-      "title": "Jensen Huang considera “poco probable que el ejército chino dependa de tecnología de Estados Unidos”",
+      "id": "ce90b2ae7181",
+      "title": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA",
       "source": "El Comercio",
-      "url": "https://elcomercio.pe/mundo/eeuu/jensen-huang-considera-poco-probable-que-el-ejercito-chino-dependa-de-tecnologia-de-estados-unidos-ultimas-noticia/",
-      "date": "2026-12-03T17:26:26+00:00",
-      "original": "Jensen Huang considera “poco probable que el ejército chino dependa de tecnología de Estados Unidos”"
+      "url": "https://elcomercio.pe/tecnologia/ciberseguridad/cuando-tu-jefe-no-es-tu-jefe-asi-funciona-la-nueva-generacion-de-estafas-con-ia-noticia/",
+      "date": "2026-12-04T18:19:27+00:00",
+      "original": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA"
     },
     {
-      "id": "a3d1474775ac",
-      "title": "Milei difunde un video realizado con IA donde aparece como un superhéroe que golpea periodistas",
-      "source": "El País América",
-      "url": "https://elpais.com/argentina/2026-12-04/milei-difunde-un-video-realizado-con-ia-donde-aparece-como-un-superheroe-que-golpea-periodistas.html",
-      "date": "2026-12-04T00:49:00+00:00",
-      "original": "Milei difunde un video realizado con IA donde aparece como un superhéroe que golpea periodistas"
-    },
-    {
-      "id": "43354e5202d6",
-      "title": "Un Marco de Gobernanza Reguladora para la Detección de Fraudes Financieros por AI en la Banca U.S.: Integrando OCC, SR 11-7, CFPB y FinCEN Requisitos de Cumplimiento para el Desarrollo Modelo, Validación y Monitoreo de Ciclos de Vida",
-      "source": "arXiv · Artificial Intelligence",
-      "url": "https://arxiv.org/abs/2605.04076",
-      "date": "2026-12-03T05:00:00+00:00",
-      "original": "A Regulatory Governance Framework for AI-Driven Financial Fraud Detection in U.S. Banking: Integrating OCC, SR 11-7, CFPB, and FinCEN Compliance Requirements for Model Development, Validation, and Monitoring Lifecycles"
-    },
-    {
-      "id": "1f8d04c4e6d0",
-      "title": "AWS permitirá ejecutar Claude dentro de los centros de datos de las empresas",
-      "source": "Infobae Tecno",
-      "url": "https://www.infobae.com/tecno/2026/12/03/aws-permitira-ejecutar-claude-dentro-de-los-centros-de-datos-de-las-empresas/",
-      "date": "2026-12-03T20:14:07+00:00",
-      "original": "AWS permitirá ejecutar Claude dentro de los centros de datos de las empresas"
+      "id": "6668362dedb6",
+      "title": "El bitcoin cae a su nivel más bajo en dos años: por qué la IA amenaza la criptografía que lo protege",
+      "source": "Revista Mercado",
+      "url": "https://revistamercado.do/market-brief/finanzas/el-bitcoin-cae-a-su-nivel-mas-bajo-en-dos-anos-por-que-la-ia-amenaza-la-criptografia-que-lo-protege/?utm_source=rss&utm_medium=rss&utm_campaign=el-bitcoin-cae-a-su-nivel-mas-bajo-en-dos-anos-por-que-la-ia-amenaza-la-criptografia-que-lo-protege",
+      "date": "2026-12-04T17:37:08+00:00",
+      "original": "El bitcoin cae a su nivel más bajo en dos años: por qué la IA amenaza la criptografía que lo protege"
     }
   ],
   "models": [
@@ -520,6 +520,54 @@
         "url": "https://dplnews.com/aws-presenta-herramientas-agentes-a-velocidad-maquina/",
         "date": "2026-12-03T23:40:15+00:00",
         "original": "AWS presenta herramientas para que agentes de IA operen a velocidad de máquina"
+      },
+      {
+        "id": "e86de9e8794f",
+        "title": "Las facturas de luz en EE. UU. tendrán nuevas protecciones tras una firma de Trump: ¿qué establece la nueva ley?",
+        "source": "Gestión",
+        "url": "https://gestion.pe/mix/usa/las-facturas-de-luz-en-ee-uu-tendran-nuevas-protecciones-tras-una-firma-de-donald-trump-que-establece-la-nueva-ley-estados-unidos-nnda-nnlt-noticia/",
+        "date": "2026-12-04T13:43:03+00:00",
+        "original": "Las facturas de luz en EE. UU. tendrán nuevas protecciones tras una firma de Trump: ¿qué establece la nueva ley?"
+      },
+      {
+        "id": "21da0f61cc1e",
+        "title": "S&P 500 cae por dudas sobre OpenAI y Nvidia, mientras el dólar se debilita tras cifras de empleo",
+        "source": "Bloomberg Línea",
+        "url": "https://www.bloomberglinea.com/mercados/sp-500-cae-por-dudas-sobre-openai-y-nvidia-mientras-el-dolar-se-debilita-tras-cifras-de-empleo/",
+        "date": "2026-12-04T14:37:09+00:00",
+        "original": "S&P 500 cae por dudas sobre OpenAI y Nvidia, mientras el dólar se debilita tras cifras de empleo"
+      },
+      {
+        "id": "ce90b2ae7181",
+        "title": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA",
+        "source": "El Comercio",
+        "url": "https://elcomercio.pe/tecnologia/ciberseguridad/cuando-tu-jefe-no-es-tu-jefe-asi-funciona-la-nueva-generacion-de-estafas-con-ia-noticia/",
+        "date": "2026-12-04T18:19:27+00:00",
+        "original": "Cuando tu jefe no es tu jefe: así funciona la nueva generación de estafas con IA"
+      },
+      {
+        "id": "6668362dedb6",
+        "title": "El bitcoin cae a su nivel más bajo en dos años: por qué la IA amenaza la criptografía que lo protege",
+        "source": "Revista Mercado",
+        "url": "https://revistamercado.do/market-brief/finanzas/el-bitcoin-cae-a-su-nivel-mas-bajo-en-dos-anos-por-que-la-ia-amenaza-la-criptografia-que-lo-protege/?utm_source=rss&utm_medium=rss&utm_campaign=el-bitcoin-cae-a-su-nivel-mas-bajo-en-dos-anos-por-que-la-ia-amenaza-la-criptografia-que-lo-protege",
+        "date": "2026-12-04T17:37:08+00:00",
+        "original": "El bitcoin cae a su nivel más bajo en dos años: por qué la IA amenaza la criptografía que lo protege"
+      },
+      {
+        "id": "94b6e7dd9e01",
+        "title": "Cómo la IA puede impulsar una formalización productiva",
+        "source": "Gestión",
+        "url": "https://gestion.pe/opinion/como-la-ia-puede-impulsar-una-formalizacion-productiva-noticia/",
+        "date": "2026-12-04T12:00:00+00:00",
+        "original": "Cómo la IA puede impulsar una formalización productiva"
+      },
+      {
+        "id": "28e797024a5e",
+        "title": "PandaProbe: Agentes que aprenden de errores revisando sus propias reglas",
+        "source": "arXiv · Artificial Intelligence",
+        "url": "https://arxiv.org/abs/2612.05227",
+        "date": "2026-12-04T05:00:00+00:00",
+        "original": "PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules"
       }
     ]
   }
