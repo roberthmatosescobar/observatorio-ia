@@ -1,8 +1,39 @@
 {
- "updated": "2026-12-03T14:03:26.793518-05:00",
+ "updated": "2026-12-03T22:04:55.212014-05:00",
  "from": "2026-11-26",
  "to": "2026-12-03",
  "items": [
+  {
+   "t": "Wall Street cierra mixto y el Nasdaq sube 0,34% pese a alertas sobre seguridad de la IA",
+   "u": "https://elcomercio.pe/economia/mercados/wall-street-cierra-mixto-y-el-nasdaq-sube-034-pese-a-alertas-sobre-seguridad-de-la-ia-l-mercados-l-wall-street-l-ultimas-noticia/",
+   "d": "2026-12-03T22:12:25+00:00",
+   "s": "Wall Street cerró este jueves en mixto y el índice tecnológico Nasdaq subió un 0,34%, pese a una nueva bajada de Nvidia y a las advertencias de que la inteligencia artificial (IA) puede suponer una amenaza para la ciberseguridad.",
+   "f": "El Comercio",
+   "axes": [
+    "gobierno",
+    "empresas",
+    "herramientas",
+    "latam"
+   ],
+   "region": "PE",
+   "type": "estudio",
+   "areas": [
+    "Tecnología"
+   ],
+   "ai_relevant": true,
+   "id": "38bf738098e7",
+   "src": "elcomercio",
+   "tier": 2,
+   "trust": "Prensa general",
+   "score": 9.26,
+   "also": [
+    {
+     "f": "El Comercio Perú",
+     "u": "https://elcomercio.pe/economia/mercados/wall-street-cierra-mixto-y-el-nasdaq-sube-034-pese-a-alertas-sobre-seguridad-de-la-ia-l-mercados-l-wall-street-l-ultimas-noticia/"
+    }
+   ],
+   "enlace_origen": "indice_publico"
+  },
   {
    "t": "Perú destaca en soberanía de datos, pero solo el 5 % de empresas escala uso de la IA",
    "u": "https://lacamara.pe/peru-destaca-en-soberania-de-datos-pero-solo-el-5-de-empresas-escala-uso-de-la-ia/",
@@ -24,7 +55,7 @@
    "src": "camara-lima",
    "tier": 2,
    "trust": "Gremio empresarial",
-   "score": 8.56,
+   "score": 8.34,
    "also": [
     {
      "f": "lacamara.pe",
@@ -52,36 +83,13 @@
    "src": "eu-ai-act",
    "tier": 3,
    "trust": "Oficial",
-   "score": 8.31,
+   "score": 8.08,
    "also": [
     {
      "f": "Comisión Europea, estrategia digital",
      "u": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
     }
    ]
-  },
-  {
-   "t": "Flock to cut 28% of workforce as AI surveillance backlash takes toll",
-   "u": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
-   "d": "2026-12-02T21:15:23+00:00",
-   "s": "Start-up says past year has been ‘challenging’ as US lawmakers take steps to limit use of its camera technology",
-   "f": "Financial Times",
-   "axes": [
-    "gobierno",
-    "empresas"
-   ],
-   "region": "INT",
-   "type": "estudio",
-   "areas": [
-    "Administración"
-   ],
-   "ai_relevant": true,
-   "id": "3c08e33ef04c",
-   "src": "ft-ai",
-   "tier": 2,
-   "trust": "Prensa de negocios",
-   "score": 7.39,
-   "also": []
   }
  ]
 }

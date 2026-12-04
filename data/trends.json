@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:10:15.883598+00:00",
+ "updated": "2026-12-04T03:12:33.221405+00:00",
  "desde": "2026-11-15",
  "semanas": [
   "2026-10-12",
@@ -17,9 +17,9 @@
   0,
   0,
   7,
-  233,
-  692,
-  824
+  232,
+  693,
+  899
  ],
  "semanas_comparables": [],
  "ejes": {
@@ -30,8 +30,8 @@
    0,
    0,
    34,
-   113,
-   149
+   114,
+   157
   ],
   "gobierno": [
    0,
@@ -41,7 +41,7 @@
    2,
    33,
    107,
-   189
+   208
   ],
   "empresas": [
    0,
@@ -49,9 +49,9 @@
    0,
    0,
    2,
-   73,
-   289,
-   378
+   72,
+   290,
+   413
   ],
   "herramientas": [
    0,
@@ -60,8 +60,8 @@
    0,
    5,
    103,
-   304,
-   436
+   305,
+   465
   ],
   "latam": [
    0,
@@ -70,15 +70,15 @@
    0,
    1,
    90,
-   264,
-   213
+   265,
+   241
   ]
  },
  "temas_suben": [
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "actual": 115,
+   "actual": 117,
    "anterior": 60,
    "serie": [
     0,
@@ -88,13 +88,13 @@
     0,
     15,
     60,
-    115
+    117
    ]
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "actual": 103,
+   "actual": 112,
    "anterior": 58,
    "serie": [
     0,
@@ -104,77 +104,13 @@
     0,
     20,
     58,
-    103
-   ]
-  },
-  {
-   "id": "mineria",
-   "nombre": "Minería e industria",
-   "actual": 28,
-   "anterior": 19,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    19,
-    28
-   ]
-  },
-  {
-   "id": "ciberseguridad",
-   "nombre": "Ciberseguridad y fraude",
-   "actual": 40,
-   "anterior": 32,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    11,
-    32,
-    40
-   ]
-  },
-  {
-   "id": "banca",
-   "nombre": "Banca, finanzas y seguros",
-   "actual": 29,
-   "anterior": 23,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    6,
-    23,
-    29
-   ]
-  },
-  {
-   "id": "salud",
-   "nombre": "Salud",
-   "actual": 12,
-   "anterior": 6,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    6,
-    12
+    112
    ]
   },
   {
    "id": "mercados",
    "nombre": "Mercados e inversión",
-   "actual": 67,
+   "actual": 73,
    "anterior": 62,
    "serie": [
     0,
@@ -184,14 +120,46 @@
     1,
     15,
     62,
-    67
+    73
    ]
   },
   {
-   "id": "datos-personales",
-   "nombre": "Datos personales y privacidad",
-   "actual": 6,
-   "anterior": 2,
+   "id": "banca",
+   "nombre": "Banca, finanzas y seguros",
+   "actual": 34,
+   "anterior": 23,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    23,
+    34
+   ]
+  },
+  {
+   "id": "ciberseguridad",
+   "nombre": "Ciberseguridad y fraude",
+   "actual": 42,
+   "anterior": 32,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    32,
+    42
+   ]
+  },
+  {
+   "id": "mineria",
+   "nombre": "Minería e industria",
+   "actual": 29,
+   "anterior": 19,
    "serie": [
     0,
     0,
@@ -199,8 +167,40 @@
     0,
     0,
     3,
-    2,
-    6
+    19,
+    29
+   ]
+  },
+  {
+   "id": "salud",
+   "nombre": "Salud",
+   "actual": 16,
+   "anterior": 6,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    6,
+    16
+   ]
+  },
+  {
+   "id": "regulacion-ia",
+   "nombre": "Leyes y regulación de IA",
+   "actual": 43,
+   "anterior": 38,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    13,
+    38,
+    43
    ]
   }
  ],
@@ -208,7 +208,7 @@
   {
    "id": "amazon",
    "nombre": "Amazon",
-   "actual": 42,
+   "actual": 47,
    "anterior": 6,
    "serie": [
     0,
@@ -218,13 +218,13 @@
     0,
     1,
     6,
-    42
+    47
    ]
   },
   {
    "id": "google",
    "nombre": "Google",
-   "actual": 62,
+   "actual": 69,
    "anterior": 30,
    "serie": [
     0,
@@ -234,13 +234,13 @@
     0,
     18,
     30,
-    62
+    69
    ]
   },
   {
    "id": "anthropic",
    "nombre": "Anthropic",
-   "actual": 83,
+   "actual": 90,
    "anterior": 60,
    "serie": [
     0,
@@ -250,29 +250,13 @@
     0,
     13,
     60,
-    83
-   ]
-  },
-  {
-   "id": "openai",
-   "nombre": "OpenAI",
-   "actual": 75,
-   "anterior": 54,
-   "serie": [
-    0,
-    0,
-    0,
-    0,
-    2,
-    25,
-    54,
-    75
+    90
    ]
   },
   {
    "id": "nvidia",
    "nombre": "Nvidia",
-   "actual": 69,
+   "actual": 78,
    "anterior": 48,
    "serie": [
     0,
@@ -282,13 +266,29 @@
     0,
     10,
     48,
-    69
+    78
+   ]
+  },
+  {
+   "id": "openai",
+   "nombre": "OpenAI",
+   "actual": 82,
+   "anterior": 54,
+   "serie": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    25,
+    54,
+    82
    ]
   },
   {
    "id": "apple",
    "nombre": "Apple",
-   "actual": 18,
+   "actual": 20,
    "anterior": 6,
    "serie": [
     0,
@@ -298,13 +298,13 @@
     0,
     0,
     6,
-    18
+    20
    ]
   },
   {
    "id": "china",
    "nombre": "China",
-   "actual": 43,
+   "actual": 45,
    "anterior": 34,
    "serie": [
     0,
@@ -314,7 +314,7 @@
     0,
     5,
     34,
-    43
+    45
    ]
   },
   {
@@ -338,31 +338,31 @@
   {
    "id": "derechos-autor",
    "nombre": "Propiedad intelectual",
-   "mundo": 7,
+   "mundo": 8,
    "peru": 0
   },
   {
    "id": "agentes",
    "nombre": "Agentes de IA",
-   "mundo": 161,
+   "mundo": 162,
    "peru": 8
   },
   {
    "id": "chips",
    "nombre": "Chips y centros de datos",
-   "mundo": 141,
-   "peru": 12
+   "mundo": 147,
+   "peru": 14
   },
   {
-   "id": "salud",
-   "nombre": "Salud",
-   "mundo": 17,
-   "peru": 2
+   "id": "energia",
+   "nombre": "Energía y agua",
+   "mundo": 9,
+   "peru": 1
   },
   {
    "id": "regulacion-ia",
    "nombre": "Leyes y regulación de IA",
-   "mundo": 64,
+   "mundo": 66,
    "peru": 8
   },
   {
@@ -373,32 +373,32 @@
   }
  ],
  "conteo_temas": {
-  "agentes": 190,
-  "regulacion-ia": 92,
-  "empleo": 54,
-  "banca": 58,
-  "chips": 181,
-  "ciberseguridad": 83,
-  "mercados": 145,
-  "salud": 22,
+  "agentes": 192,
+  "regulacion-ia": 94,
+  "empleo": 58,
+  "banca": 63,
+  "chips": 190,
+  "ciberseguridad": 85,
+  "mercados": 151,
+  "salud": 26,
   "educacion": 42,
   "datos-personales": 11,
-  "derechos-autor": 8,
+  "derechos-autor": 9,
   "sector-publico": 13,
-  "energia": 14,
-  "mineria": 50
+  "energia": 16,
+  "mineria": 51
  },
  "conteo_entidades": {
-  "openai": 156,
-  "anthropic": 156,
-  "google": 110,
+  "openai": 163,
+  "anthropic": 163,
+  "google": 117,
   "microsoft": 28,
-  "nvidia": 127,
-  "meta": 39,
-  "amazon": 49,
-  "apple": 24,
-  "ue": 13,
-  "china": 82,
+  "nvidia": 136,
+  "meta": 41,
+  "amazon": 54,
+  "apple": 26,
+  "ue": 14,
+  "china": 84,
   "pcm": 4,
   "indecopi": 0,
   "sunat": 1,
@@ -408,6 +408,6 @@
   "bbva": 0,
   "scotiabank": 0,
   "cepal": 0,
-  "bid": 3
+  "bid": 4
  }
 }
