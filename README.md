@@ -1,6 +1,6 @@
 # Pulso IA · Executive Intelligence
 
-> **Archivado el 5 de diciembre de 2026.** Pulso IA dejó de actualizarse el 4 de diciembre de 2026 y el sitio público solo muestra una nota de cierre. La última versión activa está en la etiqueta `archivo-final`.
+> **Archivado el 5 de diciembre de 2026.** Pulso IA dejó de actualizarse el 4 de diciembre de 2026 y el sitio público solo muestra una nota de cierre. La última versión activa es el commit `5aaf540`.
 
 La inteligencia artificial que importa a quien dirige una organización: regulación, gobierno y riesgo, casos en empresas y estudios, del Perú, Latinoamérica y el mundo.
 
